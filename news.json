@@ -1,5 +1,29 @@
 [
   {
+    "title": "Foreldrum boðið á námskeiðið Tengjumst í leik",
+    "link": "https://www.akureyri.is/foreldrum-bodid-a-namskeidid-tengjumst-i-leik",
+    "summary": "Námskeiðið er alþjóðlegt og miðar að því að efla jákvæð samskipti og samveru foreldra og barna í gegnum leik.",
+    "date": "2026-11-30T12:39:04+00:00",
+    "image": "https://akureyri.payload.is/api/media/file/oddeyrarskoli-2-1815x1208.jpg",
+    "source": "Akureyrarbær",
+    "category": "Bærinn",
+    "cats": [
+      "Bærinn"
+    ]
+  },
+  {
+    "title": "Hvað eru margar bækur í bókajólatrénu '26?",
+    "link": "https://www.vikubladid.is/is/moya/news/hvad-eru-margar-baekur-i-bokajolatrenu-26",
+    "summary": "Eftirfarandi vangaveltur er að finna á vef VMA:",
+    "date": "2026-11-30T12:30:00+00:00",
+    "image": "https://www.vikubladid.is/static/news/sm/tre-2.jpg",
+    "source": "Vikudagur",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
     "title": "Aðstoða Sigurð á Akureyri",
     "link": "https://www.mbl.is/sport/efstadeild/2026/11/30/adstoda_sigurd_a_akureyri/",
     "summary": "Þór á Akureyri hefur gengið frá ráðningu þjálfarateymis sem mun aðstoða Sigurð Heiðar Höskuldsson við þjálfun meistaraflokks karla í fótbolta.",
@@ -1596,18 +1620,6 @@
     "category": "Bærinn",
     "cats": [
       "Bærinn"
-    ]
-  },
-  {
-    "title": "Famsýn - Hugur okkar er hjá öllum sem nú eiga um sárt að binda",
-    "link": "https://www.vikubladid.is/is/moya/news/famsyn-hugur-okkar-er-hja-ollum-sem-nu-eiga-um-sart-ad-binda-1",
-    "summary": "Framsýn stéttarfélag sendi eftirfarandi yfirlýsingu út á heimasíðu félagsins nú í morgun vegna hins hörmulega sjóslys sem var í gær þegar Jökull ÞH fórst.",
-    "date": "2026-11-26T11:37:00+00:00",
-    "image": "https://www.vikubladid.is/static/news/sm/1795693706_framsyn.jpg",
-    "source": "Vikudagur",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
     ]
   },
   {
@@ -4166,18 +4178,6 @@
     "category": "Nærsveitir",
     "cats": [
       "Nærsveitir"
-    ]
-  },
-  {
-    "title": "Akureyrarbær hlaut heiðursskjal Golfsambands Íslands",
-    "link": "https://www.akureyri.is/akureyrarbaer-hlaut-heidursskjal-golfsambands-islands",
-    "summary": "Akureyrarbær hlaut heiðursskjal Golfsambands Íslands þann 7. nóvember á formannafundi GSÍ. Heimir Örn Árnason tók við skjalinu fyrir hönd bæjarins.",
-    "date": "2026-11-09T09:00:00+00:00",
-    "image": "https://akureyri.payload.is/api/media/file/akureyrarbaer-og-golfsamband-islands-2000x1333.jpg",
-    "source": "Akureyrarbær",
-    "category": "Bærinn",
-    "cats": [
-      "Bærinn"
     ]
   },
   {
