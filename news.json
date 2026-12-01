@@ -1,5 +1,17 @@
 [
   {
+    "title": "Útikertastjakar Patreks vekja athygli",
+    "link": "https://www.vma.is/is/skolinn/frettir/utikertastjaki-patreks-rann-ut",
+    "summary": "patrekur",
+    "date": "2026-12-01T07:00:00+00:00",
+    "image": "https://www.vma.is/static/news/sm/patrekur-pall-petursson.jpeg",
+    "source": "VMA",
+    "category": "Menntun",
+    "cats": [
+      "Bærinn"
+    ]
+  },
+  {
     "title": "Byggðavegur 98 betri kostur en Hrísalundur 1",
     "link": "https://www.akureyri.net/is/moya/news/byggdavegur-98-betri-kostur-en-hrisalundur-1",
     "summary": "Karl Eskil Pálsson",
@@ -5020,18 +5032,6 @@
     "image": "https://www.samherji.is/static/news/sm/bestibitinn-frosidverd-3.jpg",
     "source": "Samherji",
     "category": "Fyrirtæki & félög",
-    "cats": [
-      "Bærinn"
-    ]
-  },
-  {
-    "title": "Áhugaverðar talnaupplýsingar",
-    "link": "https://www.vma.is/is/skolinn/frettir/frodlegar-talnaupplysingar",
-    "summary": "Tölulegar upplýsingar",
-    "date": "2026-10-29T07:00:00+00:00",
-    "image": "https://www.vma.is/static/news/sm/nutimaleg-skolalod-med-gagnsaeju-merki.png",
-    "source": "VMA",
-    "category": "Menntun",
     "cats": [
       "Bærinn"
     ]
