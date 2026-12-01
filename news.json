@@ -1,11 +1,35 @@
 [
   {
+    "title": "Fjárhagsáætlun 2027",
+    "link": "https://www.horgarsveit.is/is/moya/news/fjarhagsaaetlun-2027",
+    "summary": "Hér má sjá fjárhagsáætlun fyrir árið 2027",
+    "date": "2026-12-01T14:20:00+00:00",
+    "image": "https://www.horgarsveit.is/static/news/sm/fjarhagsaaetlun-mynd.webp",
+    "source": "Hörgársveit",
+    "category": "Nærsveitir",
+    "cats": [
+      "Nærsveitir"
+    ]
+  },
+  {
     "title": "1. desember – Dagur stúdenta",
     "link": "https://www.akureyri.net/is/moya/news/1-desember-dagur-studenta",
     "summary": "Aðalbjörn Jóhannsson",
     "date": "2026-12-01T14:00:00+00:00",
     "image": "https://www.akureyri.net/static/news/sm/adalbjorn-johannsson-forseti-sha.jpg",
     "source": "Akureyri.net",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
+    "title": "Þroskahjálp 30 ára Afmælisfagnaður á Vitanum n.k. fimmtudag",
+    "link": "https://www.vikubladid.is/is/moya/news/throskahjalp-30-ara-afmaelisfagnadur-a-vitanum-nk-fimmtudag",
+    "summary": "Félagið Þroskahjálp á Norðurlandi eystra var stofnað 1996 við samruna tveggja félaga sem starfað höfðu um árabil á Norðurlandi, Styrktarfélags vangefinna á Norðurlandi og Foreldrafélags barna með sérþarfir á Akureyri.",
+    "date": "2026-12-01T13:58:00+00:00",
+    "image": "https://www.vikubladid.is/static/news/sm/1796133644_30-ara.jpg",
+    "source": "Vikudagur",
     "category": "Fréttamiðlar",
     "cats": [
       "Fréttir"
@@ -1729,18 +1753,6 @@
     "category": "Menntun",
     "cats": [
       "Bærinn"
-    ]
-  },
-  {
-    "title": "Eyjafjarðarsveit - Kraftmikill íbúafundur um framtíð gamla Þinghússins",
-    "link": "https://www.vikubladid.is/is/moya/news/eyjafjardarsveit-kraftmikill-ibuafundur-um-framtid-gamla-thinghussins",
-    "summary": "Í fyrrakvöld fór fram íbúafundur í Laugarborg um framtíðarnotkun gamla Þinghússins í Hrafnagilshverfi og skipulagssvæðisins þar í kring. Rúmlega 40 manns sóttu fundinn og eftir hópavinnu á borðum komu fram fjömargar hugmyndir sem unnið verður úr næstu vikur og mánuði.",
-    "date": "2026-11-26T20:48:00+00:00",
-    "image": "https://www.vikubladid.is/static/news/sm/ibuafundur.jpg",
-    "source": "Vikudagur",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
     ]
   },
   {
@@ -4701,18 +4713,6 @@
     "category": "Menning",
     "cats": [
       "Bærinn"
-    ]
-  },
-  {
-    "title": "Fundaáætlun 2026",
-    "link": "https://www.horgarsveit.is/is/moya/news/fundaaaetlun-2026",
-    "summary": "Sveitarstjórn og skipulagsnefnd",
-    "date": "2026-11-04T08:49:00+00:00",
-    "image": "https://www.horgarsveit.is/static/news/sm/1782982327_horgarsveit-hviturbakgrunnur-frett.jpg",
-    "source": "Hörgársveit",
-    "category": "Nærsveitir",
-    "cats": [
-      "Nærsveitir"
     ]
   },
   {
