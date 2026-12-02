@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T12:53:48+00:00",
+ "updated": "2026-12-02T16:55:03+00:00",
  "trips": [
   {
    "kind": "trip",
@@ -203,6 +203,8 @@
  ],
  "unclear": [
   "Verdi Travel · Liverpool 9.4.2027: nefnir easyJet en passar ekki við dagatal",
+  "Verdi Travel · Man. Utd 22.1.2027: nefnir easyJet en passar ekki við dagatal",
+  "Verdi Travel · Man. Utd 26.2.2027: nefnir easyJet en passar ekki við dagatal",
   "Verdi Travel · Manchester frá Akureyri: engar dagsetningar á síðunni",
   "Verdi Travel · London frá Akureyri: engar dagsetningar á síðunni",
   "Verdi Travel · Brighton frá Akureyri: engar dagsetningar á síðunni"
