@@ -1,5 +1,17 @@
 [
   {
+    "title": "Ljótasta jólatréð!",
+    "link": "https://www.vma.is/is/skolinn/frettir/ljotasta-jolatred",
+    "summary": "Jólatré",
+    "date": "2026-12-02T14:47:00+00:00",
+    "image": "https://www.vma.is/static/news/sm/932091789_10247714567854122_4731706811523475630_n.jpg",
+    "source": "VMA",
+    "category": "Menntun",
+    "cats": [
+      "Bærinn"
+    ]
+  },
+  {
     "title": "París, Sigyn og Halldóra skrifa undir hjá KA",
     "link": "https://www.ka.is/knattspyrna/frettir/paris-sigyn-og-halldora-skrifa-undir-hja-ka",
     "summary": "Penninn er áfram sjóðheitur hjá nýstofnuðu kvennaliði KA en í dag skrifuðu þær París Hólm Jónsdóttir, Sigyn Elmarsdóttir og Halldóra Ósk Gunnlaugsdóttir Briem undir hjá liðinu",
@@ -5048,18 +5060,6 @@
     "date": "2026-10-30T13:22:00+00:00",
     "image": "https://www.ma.is/static/news/sm/4670.jpg",
     "source": "Menntaskólinn á Akureyri",
-    "category": "Menntun",
-    "cats": [
-      "Bærinn"
-    ]
-  },
-  {
-    "title": "Umsókn um nám í dagskóla á vorönn 2027",
-    "link": "https://www.vma.is/is/skolinn/frettir/umsokn-um-nam-i-dagskola-a-voronn-2027",
-    "summary": "Umsókn um nám í dagskóla á vorönn 2027",
-    "date": "2026-10-30T12:39:00+00:00",
-    "image": "https://www.vma.is/static/news/sm/1793364269_1790954745_brautaskipti.png",
-    "source": "VMA",
     "category": "Menntun",
     "cats": [
       "Bærinn"
