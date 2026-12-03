@@ -776,6 +776,22 @@
     "kind": "Leiklist"
   },
   {
+    "title": "Haukar – KA/Þór",
+    "source": "Íþróttir",
+    "sport": "Handbolti",
+    "gender": "Konur",
+    "link": "https://www.hsi.is/match/110550",
+    "start": "2026-12-12",
+    "end": "2026-12-12",
+    "time": "15:00",
+    "image": null,
+    "note": "Útileikur · Olís deild kvenna · Kuehne+Nagel höllin",
+    "teams": [
+      "KA/Þór"
+    ],
+    "kind": "Íþróttir"
+  },
+  {
     "title": "KA – Þróttur Fjarðabyggð",
     "source": "Íþróttir",
     "sport": "Blak",
@@ -901,22 +917,6 @@
     "note": "2.500 kr.",
     "venue": "Freyvangur, Eyjafjarðarsveit",
     "kind": "Leiklist"
-  },
-  {
-    "title": "Haukar – KA/Þór",
-    "source": "Íþróttir",
-    "sport": "Handbolti",
-    "gender": "Konur",
-    "link": "https://www.hsi.is/match/110550",
-    "start": "2026-12-13",
-    "end": "2026-12-13",
-    "time": "14:00",
-    "image": null,
-    "note": "Útileikur · Olís deild kvenna · Kuehne+Nagel höllin",
-    "teams": [
-      "KA/Þór"
-    ],
-    "kind": "Íþróttir"
   },
   {
     "title": "Þór – Víkingur",
@@ -1254,6 +1254,18 @@
     "note": "2.500 kr.",
     "venue": "Freyvangur, Eyjafjarðarsveit",
     "kind": "Leiklist"
+  },
+  {
+    "title": "Fersk skata!",
+    "source": "Lyst",
+    "link": "https://lyst.is/vidburdir/fersk-skata/",
+    "start": "2026-12-23",
+    "end": "2026-12-23",
+    "time": "11:30",
+    "image": "https://lyst.is/wp-content/uploads/2026/12/Skata-LYST.is-vidburdur-16x9-1.jpg",
+    "note": "",
+    "venue": "Lyst í Lystigarðinum",
+    "kind": "Fjölskylda"
   },
   {
     "title": "Killer Queen",
@@ -3028,7 +3040,7 @@
     "start": "2027-03-27",
     "end": "2027-03-27",
     "time": "21:00",
-    "image": "https://www.graenihatturinn.is/storage/event/poster/main/368x430/NpBsG2OueE2ogizLN6XvycjjDyI7rU-metaasOzbmFzIDIwMjcuanBn-.webp",
+    "image": "https://www.graenihatturinn.is/storage/event/poster/main/368x430/PsxlKH09gDnbbgjEb1Co0YAHs8tJon-metaSsOzbmFzIHDDoXNrYXIgMjcucG5n-.webp",
     "note": "Nýtt · Frá 8.900 kr.",
     "venue": "",
     "kind": "Tónlist"
@@ -3040,7 +3052,7 @@
     "start": "2027-03-28",
     "end": "2027-03-28",
     "time": "21:00",
-    "image": "https://www.graenihatturinn.is/storage/event/poster/main/368x430/96xr3NuQKOQg16QPpG8tZgP2ntildc-metaasOzbmFzIDIwMjcuanBn-.webp",
+    "image": "https://www.graenihatturinn.is/storage/",
     "note": "Nýtt · Frá 8.900 kr.",
     "venue": "",
     "kind": "Tónlist"
