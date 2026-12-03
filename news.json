@@ -1,5 +1,17 @@
 [
   {
+    "title": "AK Eldiviður til hliðar við námið",
+    "link": "https://www.vma.is/is/skolinn/frettir/ak-eldividur-til-hlidar-vid-namid",
+    "summary": "Eldiviður",
+    "date": "2026-12-03T07:00:00+00:00",
+    "image": "https://www.vma.is/static/news/sm/askur.jpg",
+    "source": "VMA",
+    "category": "Menntun",
+    "cats": [
+      "Bærinn"
+    ]
+  },
+  {
     "title": "Ný verslun 66°Norður við Oddeyrarbryggju",
     "link": "https://www.akureyri.net/is/moya/news/xxx-ny-verslun-66nordur-opnud-xxx-a-akureyri",
     "summary": "Ný verslun 66°Norður verður opnuð á Akureyri í dag, fimmtudag; í húsi sem kallað er Vitinn, við Oddeyrarbryggju. Þetta er þriðja verslun fyrirtækisins í bænum, fyrir eru verslanir við Hafnarstræti og í Skipagötu. „Saga 66°Norður hófst við sjói...",
@@ -65,6 +77,18 @@
     "title": "Náttúrugrið kærir stækkun gagnavers á Akureyri",
     "link": "https://www.ruv.is/frettir/innlent/2026-12-02-natturugrid-kaerir-staekkun-gagnavers-a-akureyri-494756/",
     "summary": "Náttúrugrið hefur kært ákvörðun HMS að leyfa stækkun gagnavers án umhverfismats. Þetta er í annað sinn sem samtökin kæra vegna fyrirhugaðrar stækkunar gagnavers.",
+    "date": "2026-12-02T20:44:56+00:00",
+    "image": "https://myndir.ruv.is/eyJidWNrZXQiOiAicnV2LXByb2QtcnV2aXMtcHVibGljIiwgImtleSI6ICJtZWRpYS9wdWJsaWMvb3JpZ2luYWxfaW1hZ2VzL0F0Tm9ydGhfQWt1cmV5cmktOS5qcGciLCAiZWRpdHMiOiB7InRvRm9ybWF0IjogIndlYnAiLCAid2VicCI6IHsicXVhbGl0eSI6IDYwfSwgInJlc2l6ZSI6IHsid2lkdGgiOiAiMTYwMCIsICJmaXQiOiAiY292ZXIiLCAiaGVpZ2h0IjogIjkwMCJ9fX0=",
+    "source": "RÚV",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
+    "title": "Náttúrugrið kæra stækkun gagnavers á Akureyri",
+    "link": "https://www.ruv.is/frettir/innlent/2026-12-02-natturugrid-kaera-staekkun-gagnavers-a-akureyri-494756/",
+    "summary": "Náttúrugrið hafa kært ákvörðun HMS að leyfa stækkun gagnavers án umhverfismats. Þetta er í annað sinn sem samtökin kæra vegna fyrirhugaðrar stækkunar gagnavers.",
     "date": "2026-12-02T20:44:56+00:00",
     "image": "https://myndir.ruv.is/eyJidWNrZXQiOiAicnV2LXByb2QtcnV2aXMtcHVibGljIiwgImtleSI6ICJtZWRpYS9wdWJsaWMvb3JpZ2luYWxfaW1hZ2VzL0F0Tm9ydGhfQWt1cmV5cmktOS5qcGciLCAiZWRpdHMiOiB7InRvRm9ybWF0IjogIndlYnAiLCAid2VicCI6IHsicXVhbGl0eSI6IDYwfSwgInJlc2l6ZSI6IHsid2lkdGgiOiAiMTYwMCIsICJmaXQiOiAiY292ZXIiLCAiaGVpZ2h0IjogIjkwMCJ9fX0=",
     "source": "RÚV",
@@ -5027,18 +5051,6 @@
     ]
   },
   {
-    "title": "Sendinefnd ArcticSkills í VMA",
-    "link": "https://www.vma.is/is/skolinn/frettir/sendinefnd-arcticskills-i-vma",
-    "summary": "ArcticSkills",
-    "date": "2026-11-02T07:00:00+00:00",
-    "image": "https://www.vma.is/static/news/sm/nordic-skills.jpg",
-    "source": "VMA",
-    "category": "Menntun",
-    "cats": [
-      "Bærinn"
-    ]
-  },
-  {
     "title": "Hörður Snævar og Jóhann Hreiðarsson mynda þjálfarateymi Dalvíkur/Reynis",
     "link": "https://dal.is/hordur-snaevar-og-johann-hreidarsson-mynda-thjalfarateymi-dalvikur-reynis/",
     "summary": "Í gær voru undirritaðir samningar þess efnis að Hörður Snævar Jónsson heldur áfram sem þjálfari meistaraflokks karla hjá Dalvík/Reyni og",
@@ -5725,19 +5737,6 @@
     "cats": [
       "Fréttir",
       "Nærsveitir"
-    ]
-  },
-  {
-    "title": "Þór síðasta liðið í 8-liða úrslit — voru í brasi með varapeyjana",
-    "link": "https://www.ruv.is/frettir/ithrottir/2026-10-17-thor-sidasta-lidid-i-8-lida-urslit-voru-i-brasi-med-varapeyjana-490248/",
-    "summary": "Síðasti leikurinn í 16-liða úrslitum bikarkeppni karla í handbolta fór fram í dag. Þórsarar unnu 30-27 sigur gegn ÍBV 2 í Vestmannaeyjum. Varaliðsmenn ÍBV voru sprækir í dag og var jafnt í hálfleik, 14-14. Eyjamenn voru sprækari lengst af í fyrri hálfleik og náðu oft eins og tveggja marka forskoti. ",
-    "date": "2026-10-17T17:49:56+00:00",
-    "image": "https://myndir.ruv.is/eyJidWNrZXQiOiAicnV2LXByb2QtcnV2aXMtcHVibGljIiwgImtleSI6ICJtZWRpYS9wdWJsaWMvb3JpZ2luYWxfaW1hZ2VzL0FfMTAxMTMzLmpwZyIsICJlZGl0cyI6IHsidG9Gb3JtYXQiOiAid2VicCIsICJ3ZWJwIjogeyJxdWFsaXR5IjogNjB9LCAicmVzaXplIjogeyJ3aWR0aCI6ICIxNjAwIiwgImZpdCI6ICJjb3ZlciIsICJoZWlnaHQiOiAiOTAwIn19fQ==",
-    "source": "RÚV",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir",
-      "Íþróttir"
     ]
   },
   {
