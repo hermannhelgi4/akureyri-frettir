@@ -980,6 +980,22 @@
     "kind": "Tónlist"
   },
   {
+    "title": "Þór – ÍBV",
+    "source": "Íþróttir",
+    "sport": "Handbolti",
+    "gender": "Karlar",
+    "link": "https://www.hsi.is/match/113100",
+    "start": "2026-12-17",
+    "end": "2026-12-17",
+    "time": "18:30",
+    "image": null,
+    "note": "Heimaleikur · Powerade bikar karla 2027 · Höllin Akureyri",
+    "teams": [
+      "Þór"
+    ],
+    "kind": "Íþróttir"
+  },
+  {
     "title": "KA/Þór – ÍR",
     "source": "Íþróttir",
     "sport": "Handbolti",
@@ -1008,22 +1024,6 @@
     "venue": "Glerárkirkja",
     "cat0": "Jól, Jólatónleikar",
     "kind": "Tónlist"
-  },
-  {
-    "title": "Þór – ÍBV",
-    "source": "Íþróttir",
-    "sport": "Handbolti",
-    "gender": "Karlar",
-    "link": "https://www.hsi.is/match/113100",
-    "start": "2026-12-18",
-    "end": "2026-12-18",
-    "time": "",
-    "image": null,
-    "note": "Heimaleikur · Powerade bikar karla 2027 · Höllin Akureyri",
-    "teams": [
-      "Þór"
-    ],
-    "kind": "Íþróttir"
   },
   {
     "title": "Þór Þ. – Þór Ak.",
