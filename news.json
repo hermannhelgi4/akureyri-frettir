@@ -1,5 +1,17 @@
 [
   {
+    "title": "Fjórða þyrlan",
+    "link": "https://www.akureyri.net/is/moya/news/fjorda-thyrlan",
+    "summary": "Vilmundur Árnason",
+    "date": "2026-12-03T21:45:00+00:00",
+    "image": "https://www.akureyri.net/static/news/sm/vilmundur-arnason.jpg",
+    "source": "Akureyri.net",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
     "title": "Haukar ósigraðir og KA-menn næstir",
     "link": "https://www.ruv.is/frettir/ithrottir/2026-12-03-haukar-osigradir-og-ka-menn-naestir-494959/",
     "summary": "Haukar eru áfram ósigraðir í Olísdeild karla í handbolta. Þeir léku tólfta leik sinn á tímabilinu þegar þeir unnu stórsigur á Stjörnunni á Ásvöllum í kvöld 34-16. Fjórum mörkum munaði í leikhléi; 14-10. Haukar eru nú með 24 stig á toppnum, fullt hús stiga. Stjörnumenn eru í níunda sæti með átta stig",
@@ -1563,18 +1575,6 @@
     "cats": [
       "Fréttir",
       "Íþróttir"
-    ]
-  },
-  {
-    "title": "27% með fastskráðan heimilislækni",
-    "link": "https://www.akureyri.net/is/moya/news/27-med-fastskradan-heimilislaekni",
-    "summary": "akureyri.net",
-    "date": "2026-11-30T14:00:00+00:00",
-    "image": "https://www.akureyri.net/static/news/sm/1796040927_heilsugaeslan-sunnuhlid.jpg",
-    "source": "Akureyri.net",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
     ]
   },
   {
