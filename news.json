@@ -1,5 +1,17 @@
 [
   {
+    "title": "SAk - Berglind Indriðadóttir nýr yfiriðjuþjálfi",
+    "link": "https://www.vikubladid.is/is/moya/news/sak-berglind-indridadottir-nyr-yfiridjuthjalfi",
+    "summary": "Berglind hefur starfað við iðjuþjálfun og öldrunarþjónustu á Landspítala, á hjúkrunarheimilum og í heimaþjónustu á höfuðborgarsvæðinu.",
+    "date": "2026-12-03T16:29:00+00:00",
+    "image": "https://www.vikubladid.is/static/news/sm/1796315497_sak.jpg",
+    "source": "Vikudagur",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
     "title": "Slökkviliðsstjóri Fjallabyggðar kynnti sér nýjan blásarabúnað fyrir jarðgöng",
     "link": "https://trolli.is/slokkvilidsstjori-fjallabyggdar-kynnti-ser-nyjan-blasarabunad-fyrir-jardgong/",
     "summary": "Jóhann K. Jóhannsson, slökkviliðsstjóri Fjallabyggðar, kynnti sér á dögunum nýjan og öflugan blásarabúnað sem Vegagerðin hefur látið smíða til að auka öryggi í jarðgöngum. Búnaðurinn verður afhentur slökkviliðum á næstu vikum, þar á meðal Slökkviliði Fjallabyggðar. Í tilkynningu sem Slökkvilið Fjall",
@@ -58,6 +70,18 @@
     "category": "Fréttamiðlar",
     "cats": [
       "Fréttir"
+    ]
+  },
+  {
+    "title": "Styrktu fótboltann í Þór og fáðu skattaafslátt í staðinn",
+    "link": "https://www.thorsport.is/is/frettir-greinar/styrktu-fotboltann-i-thor-og-fadu-skattaafslatt-fyrir",
+    "summary": "Framundan er spennandi ár í fótboltanum hjá Þór og þú getur lagt þitt af mörkum til að styðja við starfið og njóta í leiðinni skattaafsláttar. Ef þú vilt styrkja knattspyrnudeildina og nýta styrkinn jafnframt til lækkunar á tekjuskattsstofni þarftu ...",
+    "date": "2026-12-03T14:29:00+00:00",
+    "image": "https://www.thorsport.is/static/news/sm/screenshot-2026-12-03-at-16.32.56.png?v=1796315701",
+    "source": "Þór",
+    "category": "Íþróttir",
+    "cats": [
+      "Íþróttir"
     ]
   },
   {
@@ -1631,18 +1655,6 @@
     "summary": "Akureyrarbær og Drift EA hafa skrifað undir samstarfssamning um þróunarverkefnið Akureyri í sókn – sterkara atvinnulíf, sterkara samfélag. Markmiðið er að efla samtal og samstarf atvinnulífs, stofnana og bæjarins um þróun Akureyrar.",
     "date": "2026-11-30T09:16:00+00:00",
     "image": "https://www.vikubladid.is/static/news/sm/1796030400_drift.jpg",
-    "source": "Vikudagur",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
-    ]
-  },
-  {
-    "title": "Vill að menntun og þekking sjúkraliða nýtist betur",
-    "link": "https://www.vikubladid.is/is/moya/news/vill-ad-menntun-og-thekking-sjukralida-nytist-betur",
-    "summary": "Fanney Kristinsdóttir, sjúkraliði í heimahjúkrun hjá HSN á Akureyri, ætlaði sér aldrei að verða sjúkraliði, en á námskeiði í Noregi kynntist hún sjúkraliðastarfinu á öldrunarheimili og sá þá fljótt að þetta vildi hún gera.",
-    "date": "2026-11-30T09:00:00+00:00",
-    "image": "https://www.vikubladid.is/static/news/sm/1795975229_hsn.jpg",
     "source": "Vikudagur",
     "category": "Fréttamiðlar",
     "cats": [
@@ -6198,18 +6210,6 @@
     "summary": "Arna Sif Ásgrímsdóttir var hlaðin verðlaunum á lokahófi Þórs/KA sem fram fór í gærkvöld, valin besti leikmaðurinn, leikmaður leikmannanna og hlaut Kollubikarinn. Miðvarðaparið sem varð til snemma móts hirti verðlaun kvöldsins því Karen Hulda Hrafnsdóttir var valin efnilegust.",
     "date": "2026-10-04T15:00:00+00:00",
     "image": "https://www.thorsport.is/static/news/sm/arm19090.jpg?v=1",
-    "source": "Þór",
-    "category": "Íþróttir",
-    "cats": [
-      "Íþróttir"
-    ]
-  },
-  {
-    "title": "Körfuboltatímabilið að hefjast",
-    "link": "https://www.thorsport.is/is/frettir-greinar/korfuboltatimabilid-ad-hefjast",
-    "summary": "Körfuboltatímabilið í 1.deildinni hefst í dag og hefst tímabilið með tvíhöfða í Íþróttahöllinni.",
-    "date": "2026-10-04T12:53:00+00:00",
-    "image": "https://www.thorsport.is/static/news/sm/karfathor.jpg?v=1",
     "source": "Þór",
     "category": "Íþróttir",
     "cats": [
