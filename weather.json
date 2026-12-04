@@ -1,12 +1,12 @@
 {
- "upd": "04.12 14:42",
+ "upd": "04.12 15:44",
  "now": {
   "T": 6.3,
-  "F": 7.0,
-  "D": "S",
-  "W": "Heiðskírt",
+  "F": 5.0,
+  "D": "SSA",
+  "W": "Léttskýjað",
   "R": 0.0,
-  "night": false
+  "night": true
  },
  "days": [
   {
