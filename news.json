@@ -1,5 +1,29 @@
 [
   {
+    "title": "Jólin þín og mín í GPG-höllinni",
+    "link": "https://www.vikubladid.is/is/moya/news/jolin-thin-og-min-i-gpg-hollinni",
+    "summary": "Það er komið að árlegum jólatónleikum Tónasmiðjunnar á Húsavík. Tónleikarnir fara fram í GPG-höllinni laugardaginn 5. desember klukkan 16 og bera yfirskriftina Jólin þín og mín. Heiðursgestir að þessu sinni eru Guðrún Árný Karlsdóttir og Sigurður Hel...",
+    "date": "2026-12-04T07:00:00+00:00",
+    "image": "https://www.vikubladid.is/static/news/sm/tonamsidjan.avif",
+    "source": "Vikudagur",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
+    "title": "Jólapeysudagur í VMA",
+    "link": "https://www.vma.is/is/skolinn/frettir/jolapeysudagur-i-vma",
+    "summary": "Jólapeysudagur",
+    "date": "2026-12-04T07:00:00+00:00",
+    "image": "https://www.vma.is/static/news/sm/cozy-ugly-sweater-holiday-display.png",
+    "source": "VMA",
+    "category": "Menntun",
+    "cats": [
+      "Bærinn"
+    ]
+  },
+  {
     "title": "Gamla myndin: veistu hvar þetta er?",
     "link": "https://www.akureyri.net/is/moya/news/gamla-myndin-veistu-hvar-thetta-er-285",
     "summary": "Vikulega birtist gömul ljósmynd á akureyri.net í samstarfi við Minjasafnið á Akureyri. Þetta er 317. gamla myndin frá safninu sem birtist hér, ekki er ofsagt að þær njóti gríðarlegra vinsælda á meðal lesenda víða um land; nýjustu tölur frá Minjasafni...",
@@ -1661,18 +1685,6 @@
     "category": "Nærsveitir",
     "cats": [
       "Nærsveitir"
-    ]
-  },
-  {
-    "title": "Þrettándabrennan á Húsavík lögð af",
-    "link": "https://www.vikubladid.is/is/moya/news/threttandabrennan-a-husavik-logd-af",
-    "summary": "Ekki verður kveikt í þrettándabrennu á Húsavík í janúar næstkomandi en áfram verður boðið upp á flugeldasýningu í tilefni þrettándans.",
-    "date": "2026-11-30T11:17:00+00:00",
-    "image": "https://www.vikubladid.is/static/news/sm/threttandabrenna.jpg",
-    "source": "Vikudagur",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
     ]
   },
   {
@@ -5067,18 +5079,6 @@
     "cats": [
       "Fréttir",
       "Íþróttir"
-    ]
-  },
-  {
-    "title": "Línur lagðar fyrir Norrænu nemakeppnina í VMA í apríl 2027",
-    "link": "https://www.vma.is/is/skolinn/frettir/logdu-linur-fyrir-norraenu-nemakeppnina-i-vma-i-april-2027",
-    "summary": "Norræna nemakeppnin",
-    "date": "2026-11-03T07:00:00+00:00",
-    "image": "https://www.vma.is/static/news/sm/norraenir-matreidslumeistarar.jpg",
-    "source": "VMA",
-    "category": "Menntun",
-    "cats": [
-      "Bærinn"
     ]
   },
   {
