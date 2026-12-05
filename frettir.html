@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="is">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fréttir – Akureyrarblaðið</title>
+<meta name="description" content="Nýjustu fréttir frá Akureyri og nágrenni, frá staðbundnum miðlum, félögum og landsmiðlum, á einum stað.">
+<meta property="og:title" content="Fréttir – Akureyrarblaðið">
+<meta property="og:site_name" content="Akureyrarblaðið">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div id="site-header"></div>
+
+<main class="wrap">
+  <div class="page-h"><h1>Fréttir</h1></div>
+  <div class="ad ad-top" role="complementary" aria-label="Auglýsing"></div>
+
+  <div class="layout">
+    <section aria-label="Fréttalisti">
+      <div class="filters" role="search">
+        <div class="fld"><span class="sr" id="catLab">Flokkur</span><div class="chips" id="cats" role="group" aria-labelledby="catLab"></div></div>
+        <div class="fld"><label for="src">Miðill</label><select id="src"><option value="">Allir miðlar</option></select></div>
+        <div class="fld"><label for="q">Leita í fyrirsögnum</label><input id="q" type="search" autocomplete="off" placeholder="t.d. Hof"></div>
+      </div>
+      <div id="lead" class="lead"><p class="loading">Hleð fréttum…</p></div>
+      <div id="list" class="list"></div>
+      <div class="more-btn"><button class="btn" id="more" type="button" hidden>Sýna fleiri</button></div>
+    </section>
+
+    <aside class="side" aria-label="Hliðardálkur">
+      <section class="sec" aria-labelledby="h-top">
+        <div class="sec-h"><h2 id="h-top">Mest lesið</h2></div>
+        <ol class="top" id="top"></ol>
+        <p class="empty" id="topEmpty">Hleð…</p>
+      </section>
+      <div class="ad ad-mrec" role="complementary" aria-label="Auglýsing"></div>
+      <section class="sec" aria-labelledby="h-ev">
+        <div class="sec-h"><h2 id="h-ev">Næstu viðburðir</h2><a class="more" href="vidburdir.html">Sjá allt</a></div>
+        <div id="events"><p class="loading">Hleð…</p></div>
+      </section>
+      <div class="ad ad-half" role="complementary" aria-label="Auglýsing"></div>
+    </aside>
+  </div>
+</main>
+
+<div id="site-footer"></div>
+
+<script src="site.js"></script>
+<script>
+(function () {
+"use strict";
+var $ = AB.$, el = AB.el;
+AB.page({ page: "frettir", view: "news" });
+var NEWS = [], STEP = 20, shown = STEP, state = { cat: "", src: "", q: "" };
+var CAT_ORDER = ["Fréttir", "Bærinn", "Íþróttir", "Nærsveitir"];
+
+function matches(n) {
+  if (state.cat && (n.cats || [n.category]).indexOf(state.cat) < 0) return false;
+  if (state.src && n.source !== state.src) return false;
+  if (state.q && n.title.toLowerCase().indexOf(state.q.toLowerCase()) < 0) return false;
+  return true;
+}
+function render() {
+  var list = NEWS.filter(matches), lead = $("lead"), box = $("list");
+  lead.innerHTML = ""; box.innerHTML = "";
+  if (!list.length) { lead.appendChild(el("p", "empty", "Engar fréttir passa við valið. Prófaðu aðra síu eða leit.")); $("more").hidden = true; return; }
+  lead.appendChild(AB.newsLead(list[0]));
+  list.slice(1, shown).forEach(function (n) { box.appendChild(AB.newsItem(n, true)); });
+  $("more").hidden = list.length <= shown;
+}
+function buildFilters() {
+  var cats = {}; NEWS.forEach(function (n) { (n.cats || [n.category]).forEach(function (c) { if (c) cats[c] = 1; }); });
+  var order = Object.keys(cats).sort(function (a, b) { return ((CAT_ORDER.indexOf(a) + 1 || 99) - (CAT_ORDER.indexOf(b) + 1 || 99)) || a.localeCompare(b, "is"); });
+  var box = $("cats");
+  [""].concat(order).forEach(function (c) {
+    var b = el("button", "chip", c || "Allt"); b.type = "button"; b.setAttribute("aria-pressed", c === state.cat ? "true" : "false");
+    b.addEventListener("click", function () { state.cat = c; shown = STEP; [].forEach.call(box.children, function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); render(); });
+    box.appendChild(b);
+  });
+  var srcs = {}; NEWS.forEach(function (n) { srcs[n.source] = 1; });
+  Object.keys(srcs).sort(function (a, b) { return a.localeCompare(b, "is"); }).forEach(function (s) { var o = el("option", "", s); o.value = s; $("src").appendChild(o); });
+}
+$("src").addEventListener("change", function () { state.src = this.value; shown = STEP; render(); });
+$("q").addEventListener("input", function () { state.q = this.value.trim(); shown = STEP; render(); });
+$("more").addEventListener("click", function () { shown += STEP; render(); });
+
+AB.getJSON("news.json").then(function (n) {
+  NEWS = AB.sortNews(n); buildFilters(); render();
+  AB.renderTop($("top"), $("topEmpty"), NEWS);
+}).catch(function () { AB.fail($("lead"), "Gat ekki sótt fréttir. Reyndu aftur eftir smástund."); $("topEmpty").textContent = ""; });
+AB.getJSON("events.json").then(function (ev) {
+  var box = $("events"); box.innerHTML = "";
+  var up = AB.upcomingEvents(ev).slice(0, 3);
+  if (!up.length) box.appendChild(el("p", "empty", "Engir viðburðir framundan."));
+  up.forEach(function (e) { box.appendChild(AB.eventRow(e)); });
+}).catch(function () { AB.fail($("events"), "Gat ekki sótt viðburði."); });
+})();
+</script>
+</body>
+</html>

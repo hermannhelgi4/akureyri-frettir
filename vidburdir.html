@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="is">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Viðburðir – Akureyrarblaðið</title>
+<meta name="description" content="Tónleikar, leiksýningar og aðrir viðburðir á Akureyri og í nágrenni, raðað eftir dögum.">
+<meta property="og:title" content="Viðburðir – Akureyrarblaðið">
+<meta property="og:site_name" content="Akureyrarblaðið">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div id="site-header"></div>
+
+<main class="wrap">
+  <div class="page-h"><h1>Viðburðir</h1></div>
+  <div class="ad ad-top" role="complementary" aria-label="Auglýsing"></div>
+
+  <div class="layout">
+    <section aria-label="Viðburðalisti">
+      <div class="filters">
+        <div class="fld"><span class="sr" id="whenLab">Tími</span><div class="chips" id="when" role="group" aria-labelledby="whenLab"></div></div>
+        <div class="fld"><span class="sr" id="kindLab">Tegund</span><div class="chips" id="kinds" role="group" aria-labelledby="kindLab"></div></div>
+      </div>
+      <div id="list"><p class="loading">Hleð viðburðum…</p></div>
+    </section>
+
+    <aside class="side" aria-label="Hliðardálkur">
+      <div class="ad ad-mrec" role="complementary" aria-label="Auglýsing"></div>
+      <div class="ad ad-half" role="complementary" aria-label="Auglýsing"></div>
+    </aside>
+  </div>
+</main>
+
+<div id="site-footer"></div>
+
+<script src="site.js"></script>
+<script>
+(function () {
+"use strict";
+var $ = AB.$, el = AB.el, pd = AB.pd, ymd = AB.ymd;
+AB.page({ page: "vidburdir", view: "ev" });
+var UP = [], state = { when: "all", kind: "" };
+var WHEN = [["today", "Í dag"], ["week", "Þessa viku"], ["weekend", "Helgin"], ["all", "Allt"]];
+
+// Tímabil síunnar [frá, til] sem dagsetningar (ÁÁÁÁ-MM-DD). Vikan endar á sunnudegi; helgin er fös–sun (núverandi eða næsta).
+function windowFor(w) {
+  var t = pd(ymd(AB.nowUTC())), dow = t.getUTCDay(), day = function (n) { return ymd(new Date(t.getTime() + n * 864e5)); };
+  if (w === "today") return [day(0), day(0)];
+  if (w === "week") return [day(0), day((7 - dow) % 7)];
+  if (w === "weekend") { if (dow === 5 || dow === 6 || dow === 0) return [day(0), day((7 - dow) % 7)]; return [day(5 - dow), day(7 - dow)]; }
+  return null;
+}
+function render() {
+  var box = $("list"), win = windowFor(state.when); box.innerHTML = "";
+  var list = UP.filter(function (e) {
+    if (state.kind && e.kind !== state.kind) return false;
+    if (!win) return true;
+    var s = e.start.slice(0, 10), en = (e.end || e.start).slice(0, 10);
+    return s <= win[1] && en >= win[0]; // viðburðurinn stendur yfir einhvern tíma á tímabilinu
+  });
+  if (!list.length) { box.appendChild(el("p", "empty", "Engir viðburðir passa við valið. Prófaðu „Allt“ eða aðra tegund.")); return; }
+  var cur = "";
+  list.forEach(function (e) {
+    var d = AB.evDay(e);
+    if (win && d < win[0]) d = win[0];
+    if (d !== cur) { cur = d; box.appendChild(el("h2", "day-h", AB.dayHead(d))); }
+    box.appendChild(AB.eventRow(e, true));
+  });
+}
+function chips(box, items, key) {
+  items.forEach(function (it) {
+    var b = el("button", "chip", it[1]); b.type = "button"; b.setAttribute("aria-pressed", state[key] === it[0] ? "true" : "false");
+    b.addEventListener("click", function () { state[key] = it[0]; [].forEach.call(box.children, function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); render(); });
+    box.appendChild(b);
+  });
+}
+AB.getJSON("events.json").then(function (ev) {
+  UP = AB.upcomingEvents(ev);
+  chips($("when"), WHEN, "when");
+  var kinds = {}; UP.forEach(function (e) { if (e.kind) kinds[e.kind] = (kinds[e.kind] || 0) + 1; });
+  var ks = Object.keys(kinds).sort(function (a, b) { return kinds[b] - kinds[a]; });
+  if (ks.length > 1) chips($("kinds"), [["", "Allar tegundir"]].concat(ks.map(function (k) { return [k, k]; })), "kind");
+  render();
+}).catch(function () { AB.fail($("list"), "Gat ekki sótt viðburði. Reyndu aftur eftir smástund."); });
+})();
+</script>
+</body>
+</html>

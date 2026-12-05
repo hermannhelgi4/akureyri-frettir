@@ -1,0 +1,213 @@
+/* Akureyrarblaðið – sameiginlegt útlit allra síðna (hönnun B: nútímalegt dagblað) */
+/* Hönnun B – nútímalegt dagblað. Litir: pappír, blek, grenigrænt; gulbrúnt aðeins fyrir „Mitt lið“ og leiki í gangi. */
+:root{
+  --paper:#FBFBF9; --ink:#141414; --ink2:#4A4A46; --mute:#6B6A64; --rule:#141414; --hair:#D9D7CF;
+  --green:#1E5A46; --green-soft:#E6EFEA; --amber:#B4690E; --amber-soft:#F6EAD8; --ad:#F1F0EB;
+  --serif:"Bitstream Charter","Charter","Georgia","Times New Roman",serif;
+  --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 var(--sans);overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+a:hover .hl,a:hover.hl{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--green);outline-offset:2px;border-radius:2px}
+img{max-width:100%;display:block}
+.wrap{max-width:1200px;margin:0 auto;padding-inline:24px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border:1px solid var(--ink);background:transparent;color:var(--ink);font:600 14px var(--sans);border-radius:999px;cursor:pointer}
+.btn.solid{background:var(--green);border-color:var(--green);color:#fff}
+
+/* Haus */
+.mast{padding-top:18px;text-align:center;position:relative}
+.mast-top{display:flex;justify-content:space-between;align-items:center;min-height:44px}
+.mast h1{font:700 clamp(36px,6vw,64px)/1.05 var(--serif);margin:6px 0 4px;letter-spacing:-.5px}
+.mast .today{font:italic 17px var(--serif);color:var(--ink2);margin:0 0 12px}
+.nav{border-top:3px solid var(--rule);border-bottom:1px solid var(--rule);display:flex;justify-content:center;gap:4px;flex-wrap:wrap}
+.nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;font:500 15px var(--sans)}
+.nav a:hover{color:var(--green)}
+
+/* Auglýsingar: fastar stærðir svo ekkert hoppi */
+.ad{position:relative;background:var(--ad);border:1px solid var(--hair);margin-inline:auto;flex:none}
+.ad::before{content:"Auglýsing";position:absolute;top:4px;left:8px;font-size:11px;color:var(--mute)}
+.ad-top{width:970px;height:90px;margin-top:20px}
+.ad-mrec{width:300px;height:250px}
+.ad-half{width:300px;height:600px}
+
+.sec{margin-bottom:28px}
+.sec-h{display:flex;justify-content:space-between;align-items:baseline;border-top:3px solid var(--rule);padding-top:8px;margin-bottom:12px}
+.sec-h h2{font:700 22px/1.2 var(--serif);margin:0}
+.sec-h a.more{font-size:14px;font-weight:600;color:var(--green);min-height:44px;display:inline-flex;align-items:center}
+.empty{color:var(--mute);font-size:14px;padding:6px 0}
+
+/* Fréttir */
+.lead a{display:block}
+.lead .img{aspect-ratio:16/9;overflow:hidden;background:var(--ad)}
+.lead .img img{width:100%;height:100%;object-fit:cover}
+.lead h3{font:700 clamp(26px,3vw,36px)/1.15 var(--serif);margin:14px 0 8px;letter-spacing:-.3px}
+.lead p{margin:0 0 8px;color:var(--ink2);font-size:16px}
+.by{font-size:13px;color:var(--mute)}
+.by b{font-weight:600;color:var(--ink2)}
+.list{margin-top:18px;border-top:1px solid var(--rule)}
+.item{display:grid;grid-template-columns:minmax(0,1fr) 120px;gap:16px;padding:14px 0;border-bottom:1px solid var(--hair)}
+.item.noimg{grid-template-columns:minmax(0,1fr)}
+.item h4{font:700 19px/1.25 var(--serif);margin:0 0 6px}
+.item .th{aspect-ratio:4/3;overflow:hidden;background:var(--ad)}
+.item .th img{width:100%;height:100%;object-fit:cover}
+
+/* Leikir */
+.game{display:block;padding:12px 0;border-bottom:1px solid var(--hair)}
+.game:first-of-type{padding-top:2px}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
+.tag{font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--green-soft);color:var(--green)}
+.tag.g{background:#EEEDE7;color:var(--ink2)}
+.tag.mine{background:var(--amber-soft);color:var(--amber)}
+.tag.live{background:var(--amber);color:#fff}
+.teams{display:grid;grid-template-columns:minmax(0,1fr) auto;row-gap:4px;column-gap:10px;align-items:center}
+.tm{display:flex;align-items:center;gap:8px;min-width:0;font-weight:600;font-size:15px}
+.tm span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tm.lose{color:var(--mute);font-weight:500}
+.crest{width:22px;height:22px;object-fit:contain;flex:none}
+.crest.ph{display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:#EEEDE7;font-size:9px;font-weight:700;color:var(--ink2)}
+.sc{font:700 18px var(--serif);text-align:right;font-variant-numeric:tabular-nums}
+.sc.live{color:var(--amber)}
+.gst{font-size:13px;color:var(--mute);margin-top:6px}
+.gst.live{color:var(--amber);font-weight:600}
+.gv{font-size:13px;color:var(--mute)}
+
+/* Staðan */
+.st-pick{display:flex;flex-direction:column;gap:4px;margin-bottom:10px}
+.st-pick label{font-size:13px;color:var(--ink2);font-weight:600}
+.st-pick select{appearance:none;-webkit-appearance:none;min-height:44px;width:100%;padding:0 36px 0 12px;font:500 15px var(--sans);color:var(--ink);background:var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23141414' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 12px center;border:1px solid var(--ink);border-radius:0;cursor:pointer}
+.st-box{height:420px;overflow:auto;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+table.st{width:100%;border-collapse:collapse;font-size:13.5px;font-variant-numeric:tabular-nums}
+table.st th{position:sticky;top:0;background:var(--paper);font-weight:600;color:var(--mute);text-align:right;padding:8px 4px;border-bottom:1px solid var(--hair)}
+table.st td{padding:7px 4px;border-bottom:1px solid var(--hair);text-align:right;white-space:nowrap}
+table.st th:nth-child(2),table.st td:nth-child(2){text-align:left;width:100%}
+table.st td:first-child,table.st th:first-child{text-align:left;color:var(--mute);width:22px}
+table.st tr.me td{font-weight:600}
+table.st tr.mine td{background:var(--amber-soft);color:#5C3606}
+table.st tr.mine td:first-child{box-shadow:inset 3px 0 0 var(--amber)}
+
+/* Viðburðir */
+.ev{display:grid;grid-template-columns:52px 64px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--hair);align-items:start}
+.ev:first-of-type{padding-top:2px}
+.ev .dt{text-align:center;border-top:2px solid var(--green);padding-top:4px}
+.ev .dt b{display:block;font:700 28px/1 var(--serif);color:var(--green)}
+.ev .dt span{font-size:12px;color:var(--ink2)}
+.ev .pic{width:64px;height:64px;overflow:hidden;background:var(--ad)}
+.ev .pic img{width:100%;height:100%;object-fit:cover}
+.ev h4{font:700 16px/1.25 var(--serif);margin:0 0 4px}
+.ev .where{font-size:13px;color:var(--mute);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ev .price{display:inline-block;margin-top:4px;font-size:12px;font-weight:600;color:var(--green)}
+.ev .price.sold{color:var(--mute)}
+
+.fl{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:10px;padding:10px 0;border-bottom:1px solid var(--hair);align-items:baseline}
+.fl .flag{font-size:20px;line-height:1}
+.fl h4{font:700 17px/1.25 var(--serif);margin:0}
+.fl .sub{font-size:13px;color:var(--mute)}
+.fl .nx{font-size:13px;color:var(--ink2);text-align:right;white-space:nowrap}
+ol.top{list-style:none;margin:0;padding:0;counter-reset:n}
+ol.top li{counter-increment:n;border-bottom:1px solid var(--hair)}
+ol.top a{display:grid;grid-template-columns:30px minmax(0,1fr);gap:8px;padding:10px 0}
+ol.top a::before{content:counter(n);font:700 24px/1 var(--serif);color:var(--green)}
+ol.top h4{font:700 16px/1.3 var(--serif);margin:0 0 2px}
+
+/* Fótur */
+footer{border-top:3px solid var(--rule);margin-top:24px;padding:20px 0 40px;font-size:14px;color:var(--ink2)}
+footer .cols{display:flex;gap:32px;flex-wrap:wrap;justify-content:space-between}
+footer h2{font:700 18px var(--serif);margin:0 0 6px;color:var(--ink)}
+footer p{margin:0;max-width:52ch}
+footer nav a{display:inline-flex;align-items:center;min-height:44px;margin-right:18px;text-decoration:underline;text-underline-offset:3px}
+
+/* Liðaval */
+dialog{border:0;padding:0;max-width:440px;width:calc(100% - 32px);background:var(--paper);color:var(--ink)}
+dialog::backdrop{background:rgba(20,20,20,.45)}
+.dlg-h{padding:18px 20px 8px;border-bottom:3px solid var(--rule)}
+.dlg-h h2{font:700 24px var(--serif);margin:0}
+.dlg-h p{margin:4px 0 8px;font-size:14px;color:var(--ink2)}
+.dlg-b{max-height:60vh;overflow:auto;padding:4px 20px 12px}
+.dlg-b h3{font:700 16px var(--serif);margin:14px 0 4px}
+.dlg-b label{display:flex;align-items:center;gap:12px;min-height:44px;border-bottom:1px solid var(--hair);cursor:pointer;font-size:15px}
+.dlg-b input{width:20px;height:20px;accent-color:var(--green)}
+.dlg-f{display:flex;justify-content:flex-end;gap:10px;padding:12px 20px;border-top:1px solid var(--hair)}
+
+@media (max-width:1023px){ .ad-top{width:728px} }
+/* Sími: einn dálkur */
+@media (max-width:767px){
+  .wrap{padding-inline:16px}
+  .ad-top{width:320px;height:100px}
+  .item{grid-template-columns:minmax(0,1fr) 96px}
+  .st-box{height:auto;max-height:480px}
+}
+@media (prefers-reduced-motion:reduce){ *{animation:none!important;transition:none!important} }
+
+/* ===== Sameiginlegt fyrir allar síður (valstika, síðuheiti, síur, undirsíður) ===== */
+.mast .name{display:block;font:700 clamp(36px,6vw,64px)/1.05 var(--serif);margin:6px 0 4px;letter-spacing:-.5px}
+.nav a[aria-current="page"]{font-weight:700;box-shadow:inset 0 -3px 0 var(--ink)}
+.page-h{border-bottom:3px solid var(--rule);margin-top:22px;padding-bottom:6px}
+.page-h h1{font:700 clamp(30px,4vw,40px)/1.15 var(--serif);margin:0}
+.loading{color:var(--mute);font-size:15px;padding:16px 0}
+.err{color:#8A2D1B;font-size:15px;padding:16px 0}
+/* Síur: hnappabönd, fellilistar og leit */
+.filters{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:flex-end;padding:14px 0;border-bottom:1px solid var(--hair);margin-bottom:6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{min-height:44px;padding:0 14px;border:1px solid var(--ink);background:transparent;color:var(--ink);font:500 14px var(--sans);border-radius:999px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.fld{display:flex;flex-direction:column;gap:4px}
+.fld label{font-size:13px;color:var(--ink2);font-weight:600}
+.fld select,.fld input{min-height:44px;padding:0 12px;font:500 15px var(--sans);color:var(--ink);background:var(--paper);border:1px solid var(--ink);border-radius:0}
+.fld select{appearance:none;-webkit-appearance:none;padding-right:36px;background:var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23141414' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 12px center;cursor:pointer}
+.fld input{width:min(260px,100%)}
+.more-btn{display:flex;justify-content:center;margin:18px 0 8px}
+/* Undirsíður: aðalefni + hliðardálkur */
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;column-gap:40px;margin-top:24px;align-items:start}
+.layout.wide{grid-template-columns:minmax(0,2fr) minmax(300px,1fr)}
+.side{display:flex;flex-direction:column;gap:28px}
+.side .ad{margin:0}
+.day-h{font:700 20px/1.2 var(--serif);margin:22px 0 4px;padding-bottom:6px;border-bottom:1px solid var(--rule)}
+.day-h:first-child{margin-top:4px}
+.ev.big{grid-template-columns:64px 112px minmax(0,1fr);gap:16px;padding:16px 0}
+.ev.big .dt b{font-size:34px}
+.ev.big .pic{width:112px;height:84px}
+.ev.big h4{font-size:19px}
+.ev.big .where{white-space:normal}
+.item p.sum{margin:0 0 6px;color:var(--ink2);font-size:15px}
+.games-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px}
+.games-grid .game:first-of-type{padding-top:12px}
+/* Flug */
+table.fltab{width:100%;border-collapse:collapse;font-size:15px}
+table.fltab th{text-align:left;font-weight:600;color:var(--mute);font-size:13px;padding:8px 8px 8px 0;border-bottom:1px solid var(--rule)}
+table.fltab td{padding:12px 8px 12px 0;border-bottom:1px solid var(--hair);vertical-align:top}
+table.fltab td b{font:700 17px var(--serif)}
+table.fltab tr.next td{background:var(--green-soft)}
+table.fltab tr.next td:first-child{box-shadow:inset 3px 0 0 var(--green)}
+.badge{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--green-soft);color:var(--green)}
+.badge.sold{background:#EEEDE7;color:var(--ink2)}
+.tbl-wrap{overflow-x:auto}
+/* Meira */
+.prose{max-width:68ch}
+.prose h2{font:700 24px/1.2 var(--serif);margin:28px 0 8px;border-top:3px solid var(--rule);padding-top:8px}
+.prose p,.prose li{font-size:16px;color:var(--ink2)}
+.media-list{columns:2;column-gap:32px;padding:0;list-style:none}
+.media-list li{break-inside:avoid;padding:8px 0;border-bottom:1px solid var(--hair)}
+.media-list a{text-decoration:underline;text-underline-offset:3px;color:var(--ink)}
+.media-list small{display:block;color:var(--mute);font-size:13px}
+@media (max-width:1023px){
+  .layout,.layout.wide{grid-template-columns:minmax(0,1fr)}
+  .side{flex-direction:row;flex-wrap:wrap}
+  .side .ad-half{display:none}
+}
+@media (max-width:767px){
+  .nav{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .nav::-webkit-scrollbar{display:none}
+  .nav a{flex:none}
+  .side .ad{display:none}
+  .side{flex-direction:column}
+  .games-grid{grid-template-columns:minmax(0,1fr)}
+  .ev.big{grid-template-columns:52px 72px minmax(0,1fr);gap:12px}
+  .ev.big .pic{width:72px;height:72px}
+  .media-list{columns:1}
+  table.fltab .hide-s{display:none}
+}

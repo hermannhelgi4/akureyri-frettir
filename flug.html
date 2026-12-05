@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="is">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flug – Akureyrarblaðið</title>
+<meta name="description" content="Millilandaflug frá Akureyrarflugvelli: áætlunarflug, leiguflug og pakkaferðir með næstu brottför.">
+<meta property="og:title" content="Flug – Akureyrarblaðið">
+<meta property="og:site_name" content="Akureyrarblaðið">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div id="site-header"></div>
+
+<main class="wrap">
+  <div class="page-h"><h1>Flug</h1></div>
+  <div class="ad ad-top" role="complementary" aria-label="Auglýsing"></div>
+
+  <div class="layout">
+    <div>
+      <section class="sec" aria-labelledby="h-weekly">
+        <div class="sec-h"><h2 id="h-weekly">Áætlunarflug frá Akureyri</h2></div>
+        <div class="tbl-wrap" id="weekly"><p class="loading">Hleð flugi…</p></div>
+      </section>
+      <section class="sec" aria-labelledby="h-trips">
+        <div class="sec-h"><h2 id="h-trips">Leiguflug og pakkaferðir</h2></div>
+        <div class="tbl-wrap" id="trips"><p class="loading">Hleð…</p></div>
+      </section>
+      <p class="empty">Upplýsingar eru skráðar eftir heimasíðum flugfélaga og ferðaskrifstofa og geta breyst. Staðfestu alltaf tíma og verð við bókun.</p>
+    </div>
+    <aside class="side" aria-label="Hliðardálkur">
+      <div class="ad ad-mrec" role="complementary" aria-label="Auglýsing"></div>
+      <div class="ad ad-half" role="complementary" aria-label="Auglýsing"></div>
+    </aside>
+  </div>
+</main>
+
+<div id="site-footer"></div>
+
+<script src="site.js"></script>
+<script>
+(function () {
+"use strict";
+var $ = AB.$, el = AB.el, pd = AB.pd, WDS = AB.WDS;
+AB.page({ page: "flug", view: "fl" });
+
+function table(cols, rows) {
+  var t = el("table", "fltab"), thead = el("thead"), tr = el("tr");
+  cols.forEach(function (c) { var th = el("th", c[1] || "", c[0]); th.scope = "col"; tr.appendChild(th); });
+  thead.appendChild(tr); t.appendChild(thead);
+  var tb = el("tbody"); rows.forEach(function (r) { tb.appendChild(r); }); t.appendChild(tb);
+  return t;
+}
+function cell(tr, content, cls) { var td = el("td", cls || ""); if (typeof content === "string") td.textContent = content; else td.appendChild(content); tr.appendChild(td); return td; }
+function link(f) { var a = el("a", "", (f.linkText || "Nánar").replace(/\s*›\s*$/, "")); a.href = f.link; a.target = "_blank"; a.rel = "noopener"; a.style.textDecoration = "underline"; return a; }
+function dest(f) { var s = el("span"); s.appendChild(document.createTextNode((f.flag ? f.flag + " " : ""))); s.appendChild(el("b", "", f.to)); return s; }
+
+AB.loadFlights().then(function (list) {
+  var rows = AB.flightRows(list), weekly = rows.filter(function (r) { return r.kind === "weekly"; }), trips = rows.filter(function (r) { return r.kind === "trip"; });
+  // Áætlunarflug: næsta brottför efst og auðkennd
+  var wb = $("weekly"); wb.innerHTML = "";
+  if (!weekly.length) wb.appendChild(el("p", "empty", "Ekkert áætlunarflug skráð núna."));
+  else wb.appendChild(table([["Næsta brottför"], ["Til"], ["Flugfélag", "hide-s"], ["Dagar"], ["Tímabil", "hide-s"], [""]], weekly.map(function (r, i) {
+    var f = r.f, tr = el("tr", i === 0 ? "next" : "");
+    cell(tr, r.next ? WDS[r.next.getUTCDay()] + " " + AB.shortDate(r.next) : "–");
+    cell(tr, dest(f)); cell(tr, f.operator, "hide-s"); cell(tr, (f.days || []).join(", "));
+    cell(tr, AB.shortDate(pd(f.from)) + " – " + AB.shortDate(pd(f.until)), "hide-s");
+    cell(tr, f.link ? link(f) : "");
+    return tr;
+  })));
+  var tb = $("trips"); tb.innerHTML = "";
+  if (!trips.length) tb.appendChild(el("p", "empty", "Engar leiguferðir skráðar núna."));
+  else tb.appendChild(table([["Brottför"], ["Til"], ["Ferðaskrifstofa / flugfélag", "hide-s"], ["Verð"], [""]], trips.map(function (r, i) {
+    var f = r.f, tr = el("tr", i === 0 && !weekly.length ? "next" : "");
+    cell(tr, AB.shortDate(pd(f.start)) + (f.end ? " – " + AB.shortDate(pd(f.end)) : ""));
+    cell(tr, dest(f)); cell(tr, f.operator || "", "hide-s");
+    var sold = /uppselt/i.test(f.note || "");
+    cell(tr, sold ? el("span", "badge sold", "Uppselt") : (f.price || ""));
+    cell(tr, f.link ? link(f) : "");
+    return tr;
+  })));
+}).catch(function () { AB.fail($("weekly"), "Gat ekki sótt flug. Reyndu aftur eftir smástund."); $("trips").innerHTML = ""; });
+})();
+</script>
+</body>
+</html>

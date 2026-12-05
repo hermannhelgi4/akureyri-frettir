@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="is">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Íþróttir – Akureyrarblaðið</title>
+<meta name="description" content="Leikir Akureyrarliða í gangi, næstu leikir, úrslit og stöðutöflur: Þór, KA, KA/Þór og SA.">
+<meta property="og:title" content="Íþróttir – Akureyrarblaðið">
+<meta property="og:site_name" content="Akureyrarblaðið">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div id="site-header"></div>
+
+<main class="wrap">
+  <div class="page-h"><h1>Íþróttir</h1></div>
+  <div class="ad ad-top" role="complementary" aria-label="Auglýsing"></div>
+
+  <div class="layout wide">
+    <div>
+      <div class="filters">
+        <div class="fld"><label for="sport">Íþrótt</label><select id="sport"><option value="">Allar íþróttir</option></select></div>
+        <div class="fld"><label for="gender">Kyn</label><select id="gender"><option value="">Allir</option><option>Karlar</option><option>Konur</option></select></div>
+        <div class="fld"><span class="sr">Mín lið</span><button class="chip" id="mine" type="button" aria-pressed="false">Mín lið</button></div>
+      </div>
+      <div id="state"><p class="loading">Hleð leikjum…</p></div>
+      <section class="sec" id="liveSec" aria-labelledby="h-live" hidden>
+        <div class="sec-h"><h2 id="h-live">Leikir í gangi</h2></div>
+        <div class="games-grid" id="live"></div>
+      </section>
+      <section class="sec" id="nextSec" aria-labelledby="h-next" hidden>
+        <div class="sec-h"><h2 id="h-next">Næstu leikir</h2></div>
+        <div class="games-grid" id="next"></div>
+        <div class="more-btn"><button class="btn" id="moreNext" type="button" hidden>Sýna fleiri</button></div>
+      </section>
+      <section class="sec" id="resSec" aria-labelledby="h-res" hidden>
+        <div class="sec-h"><h2 id="h-res">Úrslit</h2></div>
+        <div class="games-grid" id="res"></div>
+        <div class="more-btn"><button class="btn" id="moreRes" type="button" hidden>Sýna fleiri</button></div>
+      </section>
+    </div>
+
+    <aside class="side" aria-label="Staðan">
+      <section class="sec" aria-labelledby="h-st">
+        <div class="sec-h"><h2 id="h-st">Staðan</h2></div>
+        <div class="st-pick"><label for="stSel">Veldu deild</label><select id="stSel"></select></div>
+        <div class="st-box" id="stBox" tabindex="0" aria-label="Stöðutafla"><p class="loading">Hleð…</p></div>
+      </section>
+      <div class="ad ad-mrec" role="complementary" aria-label="Auglýsing"></div>
+    </aside>
+  </div>
+</main>
+
+<div id="site-footer"></div>
+
+<script src="site.js"></script>
+<script>
+(function () {
+"use strict";
+var $ = AB.$, el = AB.el;
+AB.page({ page: "ithrottir", view: "sp" });
+var GAMES = [], STEP = 12, shownNext = STEP, shownRes = STEP, state = { sport: "", gender: "", mine: false }, renderStand = null;
+
+function pass(e) {
+  if (state.sport && e.sport !== state.sport) return false;
+  if (state.gender && e.gender !== state.gender) return false;
+  if (state.mine && !AB.gameMine(e)) return false;
+  return true;
+}
+function fill(box, list, n, moreBtn) {
+  box.innerHTML = "";
+  list.slice(0, n).forEach(function (e) { box.appendChild(AB.gameCard(e, { withDate: true })); });
+  if (moreBtn) moreBtn.hidden = list.length <= n;
+}
+function render() {
+  var st = $("state"); st.innerHTML = "";
+  if (state.mine && !AB.myTeams().length) {
+    st.appendChild(el("p", "empty", "Þú hefur ekki valið nein lið enn."));
+    var b = el("button", "btn solid", "Velja lið"); b.type = "button"; b.addEventListener("click", AB.openTeams); st.appendChild(b);
+    ["liveSec", "nextSec", "resSec"].forEach(function (id) { $(id).hidden = true; });
+    return;
+  }
+  var list = GAMES.filter(pass), live = [], next = [], res = [];
+  list.forEach(function (e) { var k = AB.gState(e).k; if (k === "live") live.push(e); else if (k === "fin") res.push(e); else next.push(e); });
+  next.sort(function (a, b) { return AB.startOf(a) - AB.startOf(b); });
+  res.sort(function (a, b) { return AB.startOf(b) - AB.startOf(a); });
+  $("liveSec").hidden = !live.length; fill($("live"), live, 99);
+  $("nextSec").hidden = !next.length; fill($("next"), next, shownNext, $("moreNext"));
+  $("resSec").hidden = !res.length; fill($("res"), res, shownRes, $("moreRes"));
+  if (!list.length) st.appendChild(el("p", "empty", "Engir leikir passa við valið. Prófaðu aðra íþrótt eða kyn."));
+}
+$("sport").addEventListener("change", function () { state.sport = this.value; shownNext = shownRes = STEP; render(); });
+$("gender").addEventListener("change", function () { state.gender = this.value; shownNext = shownRes = STEP; render(); });
+$("mine").addEventListener("click", function () { state.mine = !state.mine; this.setAttribute("aria-pressed", state.mine ? "true" : "false"); render(); });
+$("moreNext").addEventListener("click", function () { shownNext += STEP; render(); });
+$("moreRes").addEventListener("click", function () { shownRes += STEP; render(); });
+AB.onTeams(function () { render(); if (renderStand) renderStand(); });
+
+Promise.all([AB.getJSON("events.json"), AB.loadLogos()]).then(function (r) {
+  GAMES = r[0].filter(function (e) { return e.source === "Íþróttir"; });
+  var sp = {}; GAMES.forEach(function (e) { if (e.sport) sp[e.sport] = 1; });
+  AB.SPORT_ORDER.filter(function (s) { return sp[s]; }).forEach(function (s) { var o = el("option", "", s); o.value = s; $("sport").appendChild(o); });
+  render();
+  AB.pollLive(GAMES, render); setInterval(function () { if (!document.hidden) AB.pollLive(GAMES, render); }, 30000);
+}).catch(function () { AB.fail($("state"), "Gat ekki sótt leiki. Reyndu aftur eftir smástund."); });
+AB.getJSON("standings.json").then(function (s) { renderStand = AB.standings($("stSel"), $("stBox"), s || []); })
+  .catch(function () { AB.fail($("stBox"), "Gat ekki sótt stöðutöflur."); });
+})();
+</script>
+</body>
+</html>

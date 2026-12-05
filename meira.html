@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="is">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Meira – Akureyrarblaðið</title>
+<meta name="description" content="Um Akureyrarblaðið, hafa samband, persónuvernd, auglýsingar á vefnum og listi yfir miðlana sem eru lesnir.">
+<meta property="og:title" content="Meira – Akureyrarblaðið">
+<meta property="og:site_name" content="Akureyrarblaðið">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div id="site-header"></div>
+
+<main class="wrap">
+  <div class="page-h"><h1>Meira</h1></div>
+  <div class="ad ad-top" role="complementary" aria-label="Auglýsing"></div>
+
+  <div class="layout">
+    <article class="prose">
+      <h2 id="um">Um Akureyrarblaðið</h2>
+      <p>Akureyrarblaðið safnar á einn stað fréttum, viðburðum, íþróttaleikjum, flugi og veðri frá Akureyri og nágrenni. Fréttirnar koma frá staðbundnum miðlum, sveitarfélögum, félögum og fyrirtækjum, og frá landsmiðlum þegar frétt fjallar um Akureyri. Hver frétt vísar á upprunalegu greinina hjá miðlinum sem birti hana. Við afritum ekki efnið.</p>
+
+      <h2 id="appid">Appið</h2>
+      <p id="appTxt">AkureyrarAppið fyrir iPhone er væntanlegt í App Store. Þar er sama efni og hér, auk tilkynninga á leikdögum þinna liða.</p>
+      <p><a class="btn solid" id="appStore" href="#" hidden>Sækja appið í App Store</a></p>
+
+      <h2 id="samband">Hafa samband</h2>
+      <p>Ábendingar, leiðréttingar og spurningar: <a href="mailto:hermannh2000@gmail.com" style="text-decoration:underline">hermannh2000@gmail.com</a></p>
+
+      <h2 id="personuvernd">Persónuvernd</h2>
+      <p>Við biðjum ekki um nafn eða netfang og vistum ekki IP-tölur. Nánar í <a href="personuvernd.html" style="text-decoration:underline">persónuverndarstefnunni</a>.</p>
+
+      <h2 id="auglysa">Auglýsa á vefnum</h2>
+      <p>Auglýsingapláss eru í þremur stöðluðum stærðum: <b>970×90</b> (borði efst; 728×90 á spjaldtölvum og 320×100 í símum), <b>300×250</b> og <b>300×600</b> (hliðardálkur). Sendu fyrirspurn á <a href="mailto:hermannh2000@gmail.com?subject=Auglýsing%20á%20Akureyrarblaðinu" style="text-decoration:underline">hermannh2000@gmail.com</a>.</p>
+
+      <h2 id="midlar">Miðlarnir sem eru lesnir</h2>
+      <ul class="media-list" id="media"></ul>
+    </article>
+    <aside class="side" aria-label="Hliðardálkur">
+      <div class="ad ad-mrec" role="complementary" aria-label="Auglýsing"></div>
+    </aside>
+  </div>
+</main>
+
+<div id="site-footer"></div>
+
+<script src="site.js"></script>
+<script>
+(function () {
+"use strict";
+var $ = AB.$, el = AB.el;
+AB.page({ page: "meira", view: "more" });
+if (AB.APP_STORE_URL) { $("appStore").href = AB.APP_STORE_URL; $("appStore").hidden = false; $("appTxt").textContent = "AkureyrarAppið fyrir iPhone: sama efni og hér, auk tilkynninga á leikdögum þinna liða."; }
+// Miðlarnir sem gagnavélin les (úr FEEDS í frettir.py, desember 2026)
+var MEDIA = [
+  ["Akureyri.net", "https://www.akureyri.net/", "Fréttamiðill"], ["Kaffið", "https://www.kaffid.is/", "Fréttamiðill"], ["Vikudagur", "https://www.vikudagur.is/", "Fréttamiðill"],
+  ["Trölli.is", "https://trolli.is/", "Fréttamiðill"], ["Dal.is", "https://dal.is/", "Fréttamiðill"],
+  ["RÚV", "https://www.ruv.is/", "Landsmiðill (fréttir um Akureyri)"], ["mbl.is", "https://www.mbl.is/", "Landsmiðill (fréttir um Akureyri)"], ["Vísir", "https://www.visir.is/", "Landsmiðill (fréttir um Akureyri)"],
+  ["Fótbolti.net", "https://fotbolti.net/", "Íþróttir"], ["KA", "https://www.ka.is/", "Íþróttir"], ["Þór", "https://www.thorsport.is/", "Íþróttir"], ["Skautafélag Akureyrar", "https://www.sasport.is/", "Íþróttir"], ["Hlíðarfjall", "https://www.hlidarfjall.is/", "Íþróttir"],
+  ["Akureyrarbær", "https://www.akureyri.is/", "Bærinn"], ["Norðurorka", "https://www.no.is/", "Bærinn"], ["Vistorka", "https://www.vistorka.is/", "Bærinn"],
+  ["Fjallabyggð", "https://www.fjallabyggd.is/", "Nærsveitir"], ["Eyjafjarðarsveit", "https://www.esveit.is/", "Nærsveitir"], ["Hörgársveit", "https://www.horgarsveit.is/", "Nærsveitir"], ["Grýtubakkahreppur", "https://www.grenivik.is/", "Nærsveitir"], ["Svalbarðsstrandarhreppur", "https://www.svalbardsstrond.is/", "Nærsveitir"],
+  ["Háskólinn á Akureyri", "https://www.unak.is/", "Menntun"], ["Menntaskólinn á Akureyri", "https://www.ma.is/", "Menntun"], ["VMA", "https://www.vma.is/", "Menntun"],
+  ["Menningarfélag Akureyrar", "https://www.mak.is/", "Menning"], ["Listasafnið á Akureyri", "https://www.listak.is/", "Menning"], ["Minjasafnið á Akureyri", "https://www.minjasafnid.is/", "Menning"], ["Visit Akureyri", "https://www.visitakureyri.is/", "Menning"],
+  ["Samherji", "https://www.samherji.is/", "Fyrirtæki"], ["Kjarnafæði Norðlenska", "https://www.kn.is/", "Fyrirtæki"], ["Norlandair", "https://www.norlandair.is/", "Fyrirtæki"], ["SBA-Norðurleið", "https://www.sba.is/", "Fyrirtæki"], ["Glerártorg", "https://www.glerartorg.is/", "Fyrirtæki"]
+];
+MEDIA.forEach(function (m) {
+  var li = el("li"), a = el("a", "", m[0]); a.href = m[1]; a.target = "_blank"; a.rel = "noopener";
+  li.appendChild(a); li.appendChild(el("small", "", m[2])); $("media").appendChild(li);
+});
+})();
+</script>
+</body>
+</html>

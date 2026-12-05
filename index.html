@@ -12,36 +12,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
 <style>
-/* Hönnun B – nútímalegt dagblað. Litir: pappír, blek, grenigrænt; gulbrúnt aðeins fyrir „Mitt lið“ og leiki í gangi. */
-:root{
-  --paper:#FBFBF9; --ink:#141414; --ink2:#4A4A46; --mute:#6B6A64; --rule:#141414; --hair:#D9D7CF;
-  --green:#1E5A46; --green-soft:#E6EFEA; --amber:#B4690E; --amber-soft:#F6EAD8; --ad:#F1F0EB;
-  --serif:"Bitstream Charter","Charter","Georgia","Times New Roman",serif;
-  --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-}
-*{box-sizing:border-box}
-[hidden]{display:none!important}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 var(--sans);overflow-x:hidden}
-a{color:inherit;text-decoration:none}
-a:hover .hl,a:hover.hl{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-:focus-visible{outline:3px solid var(--green);outline-offset:2px;border-radius:2px}
-img{max-width:100%;display:block}
-.wrap{max-width:1200px;margin:0 auto;padding-inline:24px}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border:1px solid var(--ink);background:transparent;color:var(--ink);font:600 14px var(--sans);border-radius:999px;cursor:pointer}
-.btn.solid{background:var(--green);border-color:var(--green);color:#fff}
-
-/* Haus */
-.mast{padding-top:18px;text-align:center;position:relative}
-.mast-top{display:flex;justify-content:space-between;align-items:center;min-height:44px}
-.mast h1{font:700 clamp(36px,6vw,64px)/1.05 var(--serif);margin:6px 0 4px;letter-spacing:-.5px}
-.mast .today{font:italic 17px var(--serif);color:var(--ink2);margin:0 0 12px}
-.nav{border-top:3px solid var(--rule);border-bottom:1px solid var(--rule);display:flex;justify-content:center;gap:4px;flex-wrap:wrap}
-.nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;font:500 15px var(--sans)}
-.nav a:hover{color:var(--green)}
-
+/* Aðeins á forsíðunni: veðurgluggi, dálkar og neðri röð */
 /* Veðurgluggi */
 .wx{--wx-h:250px;--live-x:60%;--live-y:75%;--live-zoom:1;position:relative;height:var(--wx-h);margin-top:20px;overflow:hidden;background:#3c5568;color:#fff;isolation:isolate}
 .wx svg.scene{position:absolute;inset:0;width:100%;height:100%;z-index:0}
@@ -73,127 +46,19 @@ img{max-width:100%;display:block}
 .wx .toggle{position:absolute;top:12px;right:12px;z-index:4;min-height:36px;padding:0 12px;border-radius:999px;border:1px solid rgba(255,255,255,.75);background:rgba(10,16,22,.45);color:#fff;font:600 13px var(--sans);cursor:pointer}
 .wx .toggle[hidden]{display:none}
 
-/* Auglýsingar: fastar stærðir svo ekkert hoppi */
-.ad{position:relative;background:var(--ad);border:1px solid var(--hair);margin-inline:auto;flex:none}
-.ad::before{content:"Auglýsing";position:absolute;top:4px;left:8px;font-size:11px;color:var(--mute)}
-.ad-top{width:970px;height:90px;margin-top:20px}
-.ad-mrec{width:300px;height:250px}
-.ad-half{width:300px;height:600px}
-
 /* Dálkar */
 .grid{display:grid;grid-template-columns:270px minmax(0,1fr) 300px;grid-template-rows:auto 1fr;grid-template-areas:"games main events" "stand main adside";column-gap:32px;margin-top:28px;align-items:start}
 .c-games{grid-area:games}.c-main{grid-area:main}.c-events{grid-area:events}.c-stand{grid-area:stand}.c-adside{grid-area:adside;padding-top:24px}
 .c-main{border-left:1px solid var(--hair);border-right:1px solid var(--hair);padding-inline:32px}
-.sec{margin-bottom:28px}
-.sec-h{display:flex;justify-content:space-between;align-items:baseline;border-top:3px solid var(--rule);padding-top:8px;margin-bottom:12px}
-.sec-h h2{font:700 22px/1.2 var(--serif);margin:0}
-.sec-h a.more{font-size:14px;font-weight:600;color:var(--green);min-height:44px;display:inline-flex;align-items:center}
-.empty{color:var(--mute);font-size:14px;padding:6px 0}
-
-/* Fréttir */
-.lead a{display:block}
-.lead .img{aspect-ratio:16/9;overflow:hidden;background:var(--ad)}
-.lead .img img{width:100%;height:100%;object-fit:cover}
-.lead h3{font:700 clamp(26px,3vw,36px)/1.15 var(--serif);margin:14px 0 8px;letter-spacing:-.3px}
-.lead p{margin:0 0 8px;color:var(--ink2);font-size:16px}
-.by{font-size:13px;color:var(--mute)}
-.by b{font-weight:600;color:var(--ink2)}
-.list{margin-top:18px;border-top:1px solid var(--rule)}
-.item{display:grid;grid-template-columns:minmax(0,1fr) 120px;gap:16px;padding:14px 0;border-bottom:1px solid var(--hair)}
-.item.noimg{grid-template-columns:minmax(0,1fr)}
-.item h4{font:700 19px/1.25 var(--serif);margin:0 0 6px}
-.item .th{aspect-ratio:4/3;overflow:hidden;background:var(--ad)}
-.item .th img{width:100%;height:100%;object-fit:cover}
-
-/* Leikir */
-.game{display:block;padding:12px 0;border-bottom:1px solid var(--hair)}
-.game:first-of-type{padding-top:2px}
-.tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
-.tag{font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--green-soft);color:var(--green)}
-.tag.g{background:#EEEDE7;color:var(--ink2)}
-.tag.mine{background:var(--amber-soft);color:var(--amber)}
-.tag.live{background:var(--amber);color:#fff}
-.teams{display:grid;grid-template-columns:minmax(0,1fr) auto;row-gap:4px;column-gap:10px;align-items:center}
-.tm{display:flex;align-items:center;gap:8px;min-width:0;font-weight:600;font-size:15px}
-.tm span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.tm.lose{color:var(--mute);font-weight:500}
-.crest{width:22px;height:22px;object-fit:contain;flex:none}
-.crest.ph{display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:#EEEDE7;font-size:9px;font-weight:700;color:var(--ink2)}
-.sc{font:700 18px var(--serif);text-align:right;font-variant-numeric:tabular-nums}
-.sc.live{color:var(--amber)}
-.gst{font-size:13px;color:var(--mute);margin-top:6px}
-.gst.live{color:var(--amber);font-weight:600}
-.gv{font-size:13px;color:var(--mute)}
-
-/* Staðan */
-.st-pick{display:flex;flex-direction:column;gap:4px;margin-bottom:10px}
-.st-pick label{font-size:13px;color:var(--ink2);font-weight:600}
-.st-pick select{appearance:none;-webkit-appearance:none;min-height:44px;width:100%;padding:0 36px 0 12px;font:500 15px var(--sans);color:var(--ink);background:var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23141414' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 12px center;border:1px solid var(--ink);border-radius:0;cursor:pointer}
-.st-box{height:420px;overflow:auto;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
-table.st{width:100%;border-collapse:collapse;font-size:13.5px;font-variant-numeric:tabular-nums}
-table.st th{position:sticky;top:0;background:var(--paper);font-weight:600;color:var(--mute);text-align:right;padding:8px 4px;border-bottom:1px solid var(--hair)}
-table.st td{padding:7px 4px;border-bottom:1px solid var(--hair);text-align:right;white-space:nowrap}
-table.st th:nth-child(2),table.st td:nth-child(2){text-align:left;width:100%}
-table.st td:first-child,table.st th:first-child{text-align:left;color:var(--mute);width:22px}
-table.st tr.me td{font-weight:600}
-table.st tr.mine td{background:var(--amber-soft);color:#5C3606}
-table.st tr.mine td:first-child{box-shadow:inset 3px 0 0 var(--amber)}
-
-/* Viðburðir */
-.ev{display:grid;grid-template-columns:52px 64px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--hair);align-items:start}
-.ev:first-of-type{padding-top:2px}
-.ev .dt{text-align:center;border-top:2px solid var(--green);padding-top:4px}
-.ev .dt b{display:block;font:700 28px/1 var(--serif);color:var(--green)}
-.ev .dt span{font-size:12px;color:var(--ink2)}
-.ev .pic{width:64px;height:64px;overflow:hidden;background:var(--ad)}
-.ev .pic img{width:100%;height:100%;object-fit:cover}
-.ev h4{font:700 16px/1.25 var(--serif);margin:0 0 4px}
-.ev .where{font-size:13px;color:var(--mute);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.ev .price{display:inline-block;margin-top:4px;font-size:12px;font-weight:600;color:var(--green)}
-.ev .price.sold{color:var(--mute)}
-
 /* Neðri röð */
 .bottom{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 300px;column-gap:32px;border-top:1px solid var(--hair);padding-top:8px;margin-top:8px;align-items:start}
-.fl{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:10px;padding:10px 0;border-bottom:1px solid var(--hair);align-items:baseline}
-.fl .flag{font-size:20px;line-height:1}
-.fl h4{font:700 17px/1.25 var(--serif);margin:0}
-.fl .sub{font-size:13px;color:var(--mute)}
-.fl .nx{font-size:13px;color:var(--ink2);text-align:right;white-space:nowrap}
-ol.top{list-style:none;margin:0;padding:0;counter-reset:n}
-ol.top li{counter-increment:n;border-bottom:1px solid var(--hair)}
-ol.top a{display:grid;grid-template-columns:30px minmax(0,1fr);gap:8px;padding:10px 0}
-ol.top a::before{content:counter(n);font:700 24px/1 var(--serif);color:var(--green)}
-ol.top h4{font:700 16px/1.3 var(--serif);margin:0 0 2px}
-
-/* Fótur */
-footer{border-top:3px solid var(--rule);margin-top:24px;padding:20px 0 40px;font-size:14px;color:var(--ink2)}
-footer .cols{display:flex;gap:32px;flex-wrap:wrap;justify-content:space-between}
-footer h2{font:700 18px var(--serif);margin:0 0 6px;color:var(--ink)}
-footer p{margin:0;max-width:52ch}
-footer nav a{display:inline-flex;align-items:center;min-height:44px;margin-right:18px;text-decoration:underline;text-underline-offset:3px}
-
-/* Liðaval */
-dialog{border:0;padding:0;max-width:440px;width:calc(100% - 32px);background:var(--paper);color:var(--ink)}
-dialog::backdrop{background:rgba(20,20,20,.45)}
-.dlg-h{padding:18px 20px 8px;border-bottom:3px solid var(--rule)}
-.dlg-h h2{font:700 24px var(--serif);margin:0}
-.dlg-h p{margin:4px 0 8px;font-size:14px;color:var(--ink2)}
-.dlg-b{max-height:60vh;overflow:auto;padding:4px 20px 12px}
-.dlg-b h3{font:700 16px var(--serif);margin:14px 0 4px}
-.dlg-b label{display:flex;align-items:center;gap:12px;min-height:44px;border-bottom:1px solid var(--hair);cursor:pointer;font-size:15px}
-.dlg-b input{width:20px;height:20px;accent-color:var(--green)}
-.dlg-f{display:flex;justify-content:flex-end;gap:10px;padding:12px 20px;border-top:1px solid var(--hair)}
-
 /* Meðalbreidd: aðalefni + hægri dálkur, leikir og staða undir */
 @media (max-width:1179px){
   .grid{grid-template-columns:minmax(0,1fr) 300px;grid-template-rows:auto 1fr auto;grid-template-areas:"main events" "main adside" "games stand"}
   .c-main{border-left:0;padding-left:0}
   .c-games{padding-right:32px}
 }
-@media (max-width:1023px){ .ad-top{width:728px} }
-/* Sími: einn dálkur */
 @media (max-width:767px){
-  .wrap{padding-inline:16px}
   .wx{height:250px;margin-inline:-16px}
   .wx .txt{padding:16px 16px 34px;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:10px}
   .wx .now .lab{display:none}
@@ -204,35 +69,17 @@ dialog::backdrop{background:rgba(20,20,20,.45)}
   .wx .fc b{font-size:18px}
   .wx .fc .fw{display:none}
   .wx .meta{left:16px;right:16px}
-  .ad-top{width:320px;height:100px}
   .grid{grid-template-columns:minmax(0,1fr);grid-template-rows:none;grid-template-areas:"main" "games" "events" "stand"}
   .c-main{border-right:0;padding-right:0}
   .c-games{padding-right:0}
   .c-adside{display:none}
-  .item{grid-template-columns:minmax(0,1fr) 96px}
   .bottom{grid-template-columns:minmax(0,1fr)}
   .bottom .ad{display:none}
-  .st-box{height:auto;max-height:480px}
 }
-@media (prefers-reduced-motion:reduce){ *{animation:none!important;transition:none!important} }
 </style>
 </head>
 <body>
-<header class="wrap mast">
-  <div class="mast-top">
-    <span></span>
-    <span></span>
-    <span style="display:flex;gap:8px">
-      <button class="btn" id="teamsBtn" type="button">Mín lið</button>
-      <a class="btn solid" id="appBtn" href="#" hidden>Sækja appið</a>
-    </span>
-  </div>
-  <h1>Akureyrarblaðið</h1>
-  <p class="today" id="today"></p>
-  <nav class="nav" aria-label="Efnisflokkar">
-    <a href="#frettir">Fréttir</a><a href="#vidburdir">Viðburðir</a><a href="#ithrottir">Íþróttir</a><a href="#flug">Flug</a><a href="#vedur">Veður</a><a href="#meira">Meira</a>
-  </nav>
-</header>
+<div id="site-header"></div>
 
 <main class="wrap">
   <section class="wx" id="vedur" aria-label="Veðrið á Akureyri">
@@ -251,18 +98,18 @@ dialog::backdrop{background:rgba(20,20,20,.45)}
 
   <div class="grid">
     <section class="c-main sec" id="frettir" aria-labelledby="h-frettir">
-      <div class="sec-h"><h2 id="h-frettir">Fréttir</h2><a class="more" href="gamla.html">Sjá allt</a></div>
+      <div class="sec-h"><h2 id="h-frettir">Fréttir</h2><a class="more" href="frettir.html">Sjá allt</a></div>
       <div id="lead" class="lead"></div>
       <div id="news" class="list"></div>
     </section>
 
     <section class="c-games sec" id="ithrottir" aria-labelledby="h-games">
-      <div class="sec-h"><h2 id="h-games">Leikir í dag</h2><a class="more" href="gamla.html#sp">Sjá allt</a></div>
+      <div class="sec-h"><h2 id="h-games">Leikir í dag</h2><a class="more" href="ithrottir.html">Sjá allt</a></div>
       <div id="games"><p class="empty">Sæki leiki…</p></div>
     </section>
 
     <section class="c-events sec" id="vidburdir" aria-labelledby="h-ev">
-      <div class="sec-h"><h2 id="h-ev">Næstu viðburðir</h2><a class="more" href="gamla.html#ev">Sjá allt</a></div>
+      <div class="sec-h"><h2 id="h-ev">Næstu viðburðir</h2><a class="more" href="vidburdir.html">Sjá allt</a></div>
       <div id="events"><p class="empty">Sæki viðburði…</p></div>
     </section>
 
@@ -277,7 +124,7 @@ dialog::backdrop{background:rgba(20,20,20,.45)}
 
   <div class="bottom">
     <section class="sec" id="flug" aria-labelledby="h-fl">
-      <div class="sec-h"><h2 id="h-fl">Flug</h2><a class="more" href="gamla.html#fl">Sjá allt</a></div>
+      <div class="sec-h"><h2 id="h-fl">Flug</h2><a class="more" href="flug.html">Sjá allt</a></div>
       <div id="flights"><p class="empty">Sæki flug…</p></div>
     </section>
     <section class="sec" id="mest" aria-labelledby="h-top">
@@ -289,78 +136,17 @@ dialog::backdrop{background:rgba(20,20,20,.45)}
   </div>
 </main>
 
-<footer class="wrap" id="meira">
-  <div class="cols">
-    <div><h2>Um vefinn</h2><p>Akureyrarblaðið safnar fréttum, viðburðum, íþróttaleikjum og flugi á Akureyri á einn stað. Efnið kemur frá miðlunum og félögunum sjálfum og við vísum á það, en afritum það ekki.</p></div>
-    <nav aria-label="Annað">
-      <a href="personuvernd.html">Persónuvernd</a><a href="personuvernd.html#samband">Hafa samband</a><a href="gamla.html">Allar fréttir og síur</a><a id="appLink" href="#" hidden>Sækja appið</a>
-    </nav>
-  </div>
-</footer>
+<div id="site-footer"></div>
 
-<dialog id="teamsDlg" aria-labelledby="dlgTitle">
-  <form method="dialog">
-    <div class="dlg-h"><h2 id="dlgTitle">Mín lið</h2><p>Leikir þinna liða fá merkið „Mitt lið“ og þau eru auðkennd í stöðutöflunni. Valið vistast aðeins í þessum vafra.</p></div>
-    <div class="dlg-b" id="dlgBody"></div>
-    <div class="dlg-f"><button class="btn" value="cancel" type="submit">Hætta við</button><button class="btn solid" value="save" id="dlgSave" type="submit">Vista</button></div>
-  </form>
-</dialog>
-
+<script src="site.js"></script>
 <script>
 (function () {
 "use strict";
-// ---- Stillingar ----
-var API = "https://akureyri-smellir.hermannh2000.workers.dev"; // teljari (Mest lesið) og bein staða leikja
-var APP_STORE_URL = "";      // sett þegar appið er komið í App Store; þá birtist „Sækja appið“
+var $ = AB.$, el = AB.el, store = AB.store, getJSON = AB.getJSON, nowUTC = AB.nowUTC, pd = AB.pd, ymd = AB.ymd;
+var WDS = AB.WDS, MON = AB.MON, MONS = AB.MONS;
 var YT_ID = "6U3WSsDAtEY";   // „Rósenborg“, rás Akureyrarbæjar
 var LIVE_TIMEOUT = 8000;     // ef útsendingin byrjar ekki innan 8 sek. er teikningin sýnd áfram
-
-// ---- Hjálparföll ----
-var $ = function (id) { return document.getElementById(id); };
-function el(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
-function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
-function getJSON(u) { return fetch(u, { cache: "no-cache" }).then(function (r) { if (!r.ok) throw r.status; return r.json(); }); }
-var WD = ["sunnudagur", "mánudagur", "þriðjudagur", "miðvikudagur", "fimmtudagur", "föstudagur", "laugardagur"];
-var WDS = ["sun.", "mán.", "þri.", "mið.", "fim.", "fös.", "lau."];
-var MON = ["janúar", "febrúar", "mars", "apríl", "maí", "júní", "júlí", "ágúst", "september", "október", "nóvember", "desember"];
-var MONS = ["jan.", "feb.", "mars", "apr.", "maí", "júní", "júlí", "ág.", "sept.", "okt.", "nóv.", "des."];
-// Íslenskur tími = UTC allt árið
-// ?nu=2026-12-05T13:00Z líkir eftir öðrum tíma (aðeins til prófunar)
-var NOW_OFF = (function () { var q = new URLSearchParams(location.search).get("nu"); var t = q ? Date.parse(q) : NaN; return isNaN(t) ? 0 : t - Date.now(); })();
-function nowUTC() { return new Date(Date.now() + NOW_OFF); }
-function ymd(d) { return d.toISOString().slice(0, 10); }
-function pd(s) { var p = (s || "").slice(0, 10).split("-"); return new Date(Date.UTC(+p[0], +p[1] - 1, +p[2])); }
-function ago(iso) {
-  if (!iso) return "";
-  var m = Math.round((Date.now() - new Date(iso).getTime()) / 60000);
-  if (m < 1) return "rétt í þessu"; if (m < 60) return m + " mín."; var h = Math.round(m / 60);
-  if (h < 24) return h + " klst."; var d = Math.round(h / 24); return d === 1 ? "í gær" : d + " dögum";
-}
-function agoTxt(iso) { var a = ago(iso); return !a ? "" : (/mín|klst|dögum/.test(a) ? "fyrir " + a : a); }
-
-var today = nowUTC();
-$("today").textContent = WD[today.getUTCDay()] + " " + today.getUTCDate() + ". " + MON[today.getUTCMonth()] + " " + today.getUTCFullYear();
-if (APP_STORE_URL) { ["appBtn", "appLink"].forEach(function (i) { $(i).href = APP_STORE_URL; $(i).hidden = false; }); }
-
-// ---- Lið: sama nafnasamræming og í appinu („Þór Ak.“ = Þór) ----
-var ALIAS = { "þór ak.": "Þór", "þór ak": "Þór", "þór akureyri": "Þór", "ka akureyri": "KA", "skautafélag akureyrar": "SA" };
-function teamName(x) { x = (x || "").trim(); return ALIAS[x.toLowerCase()] || x; }
-var HOME = ["Þór", "KA", "KA/Þór"];
-var SPORT_ORDER = ["Handbolti", "Fótbolti", "Körfubolti", "Blak", "Íshokkí"];
-var SPORT_ICON = { "Fótbolti": "⚽", "Handbolti": "🤾", "Körfubolti": "🏀", "Blak": "🏐", "Íshokkí": "🏒" };
-var BASE_TEAMS = [["Þór","Handbolti","Karlar"],["KA","Handbolti","Karlar"],["KA/Þór","Handbolti","Konur"],["Þór","Fótbolti","Karlar"],["KA","Fótbolti","Karlar"],["Þór","Fótbolti","Konur"],["KA","Fótbolti","Konur"],["Þór","Körfubolti","Karlar"],["Þór","Körfubolti","Konur"],["KA","Blak","Karlar"],["KA","Blak","Konur"],["SA","Íshokkí","Karlar"],["SA","Íshokkí","Konur"]];
-function myTeams() { try { return JSON.parse(store("myTeams") || "[]"); } catch (e) { return []; } }
-function isMine(club, sport, gender) { var k = club + "|" + sport + "|" + gender; return myTeams().indexOf(k) >= 0; }
-function gameMine(e) { return (e.teams || []).some(function (t) { return isMine(teamName(t), e.sport, e.gender); }); }
-
-var LOGOS = {};
-function logoFor(n) { n = teamName(n); return LOGOS[n] || LOGOS[n === "Þór" ? "Þór Ak." : n] || ""; }
-function crest(n) {
-  var u = logoFor(n);
-  if (u) { var i = el("img", "crest"); i.src = u; i.alt = ""; i.loading = "lazy"; i.onerror = function () { i.replaceWith(ph(n)); }; return i; }
-  return ph(n);
-  function ph(n) { var s = el("span", "crest ph", (n || "?").replace(/[^A-Za-zÁÐÉÍÓÚÝÞÆÖáðéíóúýþæö]/g, "").slice(0, 3).toUpperCase()); s.setAttribute("aria-hidden", "true"); return s; }
-}
+AB.page({ page: "index", view: "news" });
 
 // ================= Veðurgluggi =================
 var WX = null;
@@ -587,255 +373,62 @@ setToggle(liveAllowed && wantLive());
 (function () { var q = new URLSearchParams(location.search); if (q.get("ly")) $("vedur").style.setProperty("--live-y", q.get("ly") + "%"); })(); // aðeins til prófunar
 if (liveAllowed && wantLive()) window.addEventListener("load", function () { setTimeout(startLive, 600); });
 
-// ================= Fréttir =================
-function renderNews(news) {
-  news = news.filter(function (a) { return a.title; }).sort(function (a, b) { return (b.date || "").localeCompare(a.date || ""); });
-  var lead = news[0], box = $("lead"); box.innerHTML = "";
-  if (!lead) { box.appendChild(el("p", "empty", "Engar fréttir fundust.")); return; }
-  var a = el("a"); a.href = lead.link; a.target = "_blank"; a.rel = "noopener"; a.dataset.track = "1";
-  if (lead.image) { var im = el("div", "img"), i = el("img"); i.src = lead.image; i.alt = lead.title; im.appendChild(i); a.appendChild(im); }
-  var h = el("h3", "hl", lead.title); a.appendChild(h);
-  if (lead.summary) a.appendChild(el("p", "", lead.summary));
-  var by = el("div", "by"); by.appendChild(el("b", "", lead.source)); by.appendChild(document.createTextNode(" · " + agoTxt(lead.date))); a.appendChild(by);
-  box.appendChild(a);
-  var list = $("news"); list.innerHTML = "";
-  news.slice(1, 5).forEach(function (n) {
-    var it = el("a", "item" + (n.image ? "" : " noimg")); it.href = n.link; it.target = "_blank"; it.rel = "noopener"; it.dataset.track = "1";
-    var t = el("div"); t.appendChild(el("h4", "hl", n.title));
-    var b = el("div", "by"); b.appendChild(el("b", "", n.source)); b.appendChild(document.createTextNode(" · " + agoTxt(n.date))); t.appendChild(b);
-    it.appendChild(t);
-    if (n.image) { var th = el("div", "th"), ti = el("img"); ti.src = n.image; ti.alt = n.title; ti.loading = "lazy"; th.appendChild(ti); it.appendChild(th); }
-    list.appendChild(it);
-  });
-  NEWS = news;
-}
-var NEWS = [];
-// Smellur á frétt telst í „Mest lesið“ (sama teljari og appið; engin önnur rakning)
-document.addEventListener("click", function (e) {
-  var a = e.target.closest && e.target.closest("a[data-track]"); if (!a) return;
-  try { navigator.sendBeacon(API + "/click", a.href); } catch (x) {}
-});
-// Sama nafnlausa heimsóknatalning og á gömlu síðunni (tilviljanakennt auðkenni í vafranum, engin IP-tala vistuð)
-(function () {
-  var id = ""; try { id = localStorage.getItem("vid") || ""; if (!id) { id = Math.random().toString(36).slice(2) + Date.now().toString(36); localStorage.setItem("vid", id); } } catch (e) { id = "s" + Math.random().toString(36).slice(2) + Date.now().toString(36); }
-  function ping() { if (document.hidden) return; try { navigator.sendBeacon(API + "/visit", JSON.stringify({ i: id, v: "news" })); } catch (e) {} }
-  ping(); setInterval(ping, 120000); document.addEventListener("visibilitychange", function () { if (!document.hidden) ping(); });
-})();
-
-// ================= Leikir =================
-var GAMES = [], HB = {}, BB = {}, hbT = 0, bbT = {};
-function startOf(e) { var t = (e.time || "00:00").split(":"), d = pd(e.start); return Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate(), +t[0] || 0, +t[1] || 0); }
-function nk(x) { return teamName(x).toLowerCase().replace(/[ .]/g, ""); }
-function sides(e) { var p = (e.title || "").split(" – "); return [teamName(p[0] || ""), teamName(p[1] || "")]; }
-function fiba(e) { return e.fiba || (((e.live || "").match(/\/u\/KKI\/(\d+)/) || [])[1]) || ""; }
-function liveWindow(e) { var ms = startOf(e) - Date.now(); return e.time && ms <= 9e5 && ms > -108e5; }
-function pollLive() {
-  var need = GAMES.filter(function (e) { return !e.res && liveWindow(e); });
-  if (need.some(function (e) { return e.sport === "Handbolti"; }) && Date.now() - hbT > 25000) {
-    hbT = Date.now();
-    getJSON(API + "/hb").then(function (d) { var m = {}; ["upcoming", "finished", "live"].forEach(function (k) { (d[k] || []).forEach(function (g) { m[nk(g.home.name) + "|" + nk(g.away.name)] = { h: g.home.score, a: g.away.score, st: g.status, clock: g.clock }; }); }); HB = m; renderGames(); }).catch(function () {});
-  }
-  need.filter(function (e) { return e.sport === "Körfubolti" && fiba(e); }).forEach(function (e) {
-    var id = fiba(e); if (Date.now() - (bbT[id] || 0) < 25000) return; bbT[id] = Date.now();
-    getJSON(API + "/kki?id=" + id).then(function (d) { if (d && d.home) { BB[id] = { h: d.home.score, a: d.away.score, st: d.state, period: d.period, pt: d.periodType, clock: d.clock || "" }; renderGames(); } }).catch(function () {});
-  });
-}
-function gState(e) {
-  var s = sides(e), hb = e.sport === "Handbolti" ? HB[nk(s[0]) + "|" + nk(s[1])] : null, bb = e.sport === "Körfubolti" ? BB[fiba(e)] : null;
-  var note = (e.note || "").toLowerCase();
-  if (/frestað|aflýst/.test(note)) return { k: "post", txt: /aflýst/.test(note) ? "Aflýst" : "Frestað" };
-  if (hb && (hb.st === "live" || hb.st === "halftime")) { var m = parseInt((hb.clock || "").split(":")[0], 10); return { k: "live", h: hb.h, a: hb.a, txt: hb.st === "halftime" ? "Hálfleikur" : (isNaN(m) ? "Í gangi" : (m < 30 ? "1." : "2.") + " hálfleikur · " + (m + 1) + "′") }; }
-  if (bb && (bb.st === "live" || bb.st === "break")) return { k: "live", h: bb.h, a: bb.a, txt: bb.pt === "OVERTIME" ? "Framlenging " + bb.clock : bb.st === "break" ? (bb.period === 2 ? "Hálfleikur" : "Eftir " + bb.period + ". leikhluta") : bb.period + ". leikhluti · " + bb.clock };
-  if (hb && hb.st === "finished") return { k: "fin", h: hb.h, a: hb.a };
-  if (bb && bb.st === "finished") return { k: "fin", h: bb.h, a: bb.a };
-  if (e.res) { var p = e.res.split("–"); return { k: "fin", h: (p[0] || "").trim(), a: (p[1] || "").trim() }; }
-  return { k: "next" };
+// ================= Forsíðan: fréttir, leikir, viðburðir, staðan, flug, mest lesið =================
+var GAMES = [], NEWS = [];
+function renderNews() {
+  var box = $("lead"), list = $("news"); box.innerHTML = ""; list.innerHTML = "";
+  if (!NEWS.length) { box.appendChild(el("p", "empty", "Engar fréttir fundust.")); return; }
+  box.appendChild(AB.newsLead(NEWS[0]));
+  NEWS.slice(1, 5).forEach(function (n) { list.appendChild(AB.newsItem(n)); });
 }
 function renderGames() {
   var box = $("games"), t0 = ymd(nowUTC());
-  var mineClubs = myTeams().map(function (k) { return k.split("|")[0]; });
-  var ours = GAMES.filter(function (e) { return (e.teams || []).some(function (t) { var n = teamName(t); return HOME.indexOf(n) >= 0 || mineClubs.indexOf(n) >= 0; }); });
+  var mineClubs = AB.myTeams().map(function (k) { return k.split("|")[0]; });
+  var ours = GAMES.filter(function (e) { return (e.teams || []).some(function (t) { var n = AB.teamName(t); return AB.HOME.indexOf(n) >= 0 || mineClubs.indexOf(n) >= 0; }); });
   var day = ours.filter(function (e) { return e.start.slice(0, 10) === t0; }), title = "Leikir í dag";
   if (!day.length) {
-    var fut = ours.filter(function (e) { return e.start.slice(0, 10) > t0 && !e.res; }).sort(function (a, b) { return startOf(a) - startOf(b); });
+    var fut = ours.filter(function (e) { return e.start.slice(0, 10) > t0 && !e.res; }).sort(function (a, b) { return AB.startOf(a) - AB.startOf(b); });
     if (fut.length) { var d1 = fut[0].start.slice(0, 10), dd = pd(d1), diff = Math.round((dd - pd(t0)) / 864e5); day = fut.filter(function (e) { return e.start.slice(0, 10) === d1; }); title = "Næsti leikur · " + (diff === 1 ? "á morgun" : WDS[dd.getUTCDay()] + " " + dd.getUTCDate() + ". " + MONS[dd.getUTCMonth()]); }
   }
   $("h-games").textContent = title;
-  var rank = { live: 0, next: 1, post: 2, fin: 3 };
-  day.sort(function (a, b) { return (rank[gState(a).k] - rank[gState(b).k]) || (startOf(a) - startOf(b)); });
+  day.sort(function (a, b) { return (AB.gameRank[AB.gState(a).k] - AB.gameRank[AB.gState(b).k]) || (AB.startOf(a) - AB.startOf(b)); });
   box.innerHTML = "";
   if (!day.length) { box.appendChild(el("p", "empty", "Engir leikir framundan.")); return; }
-  day.slice(0, 6).forEach(function (e) {
-    var g = gState(e), s = sides(e), a = el("a", "game"); a.href = e.live || e.link || "gamla.html#sp"; a.target = "_blank"; a.rel = "noopener";
-    var tags = el("div", "tags");
-    tags.appendChild(el("span", "tag", (SPORT_ICON[e.sport] || "") + " " + e.sport));
-    if (e.gender) tags.appendChild(el("span", "tag g", e.gender));
-    if (gameMine(e)) tags.appendChild(el("span", "tag mine", "Mitt lið"));
-    if (g.k === "live") tags.appendChild(el("span", "tag live", "Í gangi"));
-    a.appendChild(tags);
-    var tm = el("div", "teams"), win = g.k === "fin" ? (+g.h > +g.a ? 0 : +g.a > +g.h ? 1 : -1) : -1;
-    [0, 1].forEach(function (i) {
-      var row = el("div", "tm" + (win >= 0 && win !== i ? " lose" : "")); row.appendChild(crest(s[i])); row.appendChild(el("span", "", s[i])); tm.appendChild(row);
-      var sc = el("div", "sc" + (g.k === "live" ? " live" : ""), g.k === "live" || g.k === "fin" ? String(i ? g.a : g.h) : (i === 0 ? (e.time || "") : ""));
-      tm.appendChild(sc);
-    });
-    a.appendChild(tm);
-    var info = (e.note || "").split(" · ").filter(function (x) { return x && x !== "Heimaleikur" && x !== "Útileikur" && !/frestað|aflýst/i.test(x); }).slice(0, 2).join(" · ");
-    var st = g.k === "live" ? el("div", "gst live", g.txt) : g.k === "fin" ? el("div", "gst", "Lokið" + (info ? " · " + info : "")) : g.k === "post" ? el("div", "gst", g.txt + " · nýr tími kemur síðar") : el("div", "gst", (e.start.slice(0, 10) === t0 ? "Í dag" : "") + (info ? (e.start.slice(0, 10) === t0 ? " · " : "") + info : ""));
-    a.appendChild(st);
-    box.appendChild(a);
-  });
-}
-
-// ================= Staðan =================
-var STAND = [];
-function standKey(g) { return g.sport + "|" + g.gender + "|" + g.comp; }
-function renderStandPicker() {
-  var sel = $("stSel"); sel.innerHTML = "";
-  var sorted = STAND.slice().sort(function (a, b) { return (SPORT_ORDER.indexOf(a.sport) - SPORT_ORDER.indexOf(b.sport)) || a.gender.localeCompare(b.gender); });
-  var groups = {};
-  sorted.forEach(function (g) { (groups[g.sport] = groups[g.sport] || []).push(g); });
-  Object.keys(groups).forEach(function (sp) {
-    var og = document.createElement("optgroup"); og.label = sp;
-    groups[sp].forEach(function (g) { var o = document.createElement("option"); o.value = standKey(g); o.textContent = g.comp; og.appendChild(o); });
-    sel.appendChild(og);
-  });
-  var saved = store("stTable"), keys = STAND.map(standKey);
-  var mine = STAND.find(function (g) { return g.rows.some(function (r) { return isMine(teamName(r.t), g.sport, g.gender); }); });
-  sel.value = saved && keys.indexOf(saved) >= 0 ? saved : mine ? standKey(mine) : (keys[0] || "");
-  var tq = new URLSearchParams(location.search).get("tafla"); // aðeins til prófunar: ?tafla=3 velur 4. valkost
-  if (tq && sel.options[+tq]) sel.selectedIndex = +tq;
-  renderStand();
-}
-function renderStand() {
-  var key = $("stSel").value, g = STAND.find(function (x) { return standKey(x) === key; }), box = $("stBox");
-  box.innerHTML = "";
-  if (!g) { box.appendChild(el("p", "empty", "Engar stöðutöflur tiltækar.")); return; }
-  var draws = g.rows.some(function (r) { return r.d > 0; }), goals = g.rows.some(function (r) { return r.g; });
-  var t = el("table", "st"), cap = el("caption", "sr", g.comp); t.appendChild(cap);
-  var diff = function (g) { var m = String(g || "").match(/(\d+)\s*[-–:]\s*(\d+)/); if (!m) return ""; var d = +m[1] - +m[2]; return (d > 0 ? "+" : "") + d; };
-  var th = el("tr"); ["#", "Lið", "L", "U"].concat(draws ? ["J"] : []).concat(["T"]).concat(goals ? ["+/−"] : []).concat(["Stig"]).forEach(function (h) { var c = el("th", "", h); c.scope = "col"; th.appendChild(c); });
-  var thead = el("thead"); thead.appendChild(th); t.appendChild(thead);
-  var tb = el("tbody");
-  g.rows.forEach(function (r) {
-    var mine = isMine(teamName(r.t), g.sport, g.gender), tr = el("tr", (r.me ? "me" : "") + (mine ? " mine" : ""));
-    [r.n, teamName(r.t), r.p, r.w].concat(draws ? [r.d] : []).concat([r.l]).concat(goals ? [diff(r.g)] : []).concat([r.pts]).forEach(function (v) { tr.appendChild(el("td", "", v)); });
-    tb.appendChild(tr);
-  });
-  t.appendChild(tb); box.appendChild(t); box.scrollTop = 0;
-}
-$("stSel").addEventListener("change", function () { store("stTable", this.value); renderStand(); });
-
-// ================= Viðburðir =================
-function renderEvents(evs) {
-  var t0 = ymd(nowUTC()), hm = nowUTC().toISOString().slice(11, 16);
-  var day = function (e) { var s = e.start.slice(0, 10); return s < t0 ? t0 : s; };
-  var up = evs.filter(function (e) {
-    if (e.source === "Íþróttir" || e.sport) return false;
-    var s = e.start.slice(0, 10), en = (e.end || e.start).slice(0, 10);
-    if (en < t0) return false;
-    if (s === t0 && en === t0 && e.time && e.time < hm) return false;
-    return true;
-  }).sort(function (a, b) { return day(a).localeCompare(day(b)) || (a.time || "").localeCompare(b.time || ""); });
-  // Allir viðburðir fyrsta dagsins; fyllt upp í þrjá; mest átta (sama regla og í appinu)
-  var n = up.length ? up.filter(function (e) { return day(e) === day(up[0]); }).length : 0;
-  var show = up.slice(0, Math.min(8, Math.max(n, 3)));
-  var box = $("events"); box.innerHTML = "";
-  if (!show.length) { box.appendChild(el("p", "empty", "Engir viðburðir framundan.")); return; }
-  show.forEach(function (e) {
-    var a = el("a", "ev"); a.href = e.link; a.target = "_blank"; a.rel = "noopener";
-    var dd = pd(day(e)), dt = el("div", "dt"); dt.appendChild(el("b", "", dd.getUTCDate())); dt.appendChild(el("span", "", MONS[dd.getUTCMonth()])); a.appendChild(dt);
-    var pic = el("div", "pic"); if (e.image) { var i = el("img"); i.src = e.image; i.alt = e.title; i.loading = "lazy"; pic.appendChild(i); } a.appendChild(pic);
-    var tx = el("div"); tx.appendChild(el("h4", "hl", e.title));
-    var place = e.venue || e.source || "";
-    tx.appendChild(el("div", "where", [ymd(dd) === t0 ? "Í dag" : WDS[dd.getUTCDay()], e.time, place].filter(Boolean).join(" · ")));
-    var tags = (e.note || "").split(" · "), sold = tags.indexOf("Uppselt") >= 0, few = tags.indexOf("Fáir miðar") >= 0;
-    var price = tags.filter(function (x) { return /kr\.?$|Ókeypis/.test(x); })[0];
-    if (sold) tx.appendChild(el("span", "price sold", "Uppselt")); else if (price || few) tx.appendChild(el("span", "price", [few ? "Fáir miðar" : "", price || ""].filter(Boolean).join(" · ")));
-    a.appendChild(tx); box.appendChild(a);
-  });
-}
-
-// ================= Flug =================
-var DAYS = ["sun", "mán", "þri", "mið", "fim", "fös", "lau"];
-function nextDep(f) {
-  var t = pd(ymd(nowUTC())), from = pd(f.from), until = pd(f.until), d = t < from ? from : t;
-  for (var i = 0; i < 14; i++) { var x = new Date(d.getTime() + i * 864e5); if (x > until) return null; if ((f.days || []).indexOf(DAYS[x.getUTCDay()]) >= 0) return x; }
-  return null;
+  day.slice(0, 6).forEach(function (e) { box.appendChild(AB.gameCard(e)); });
 }
 function renderFlights(list) {
-  var box = $("flights"), t0 = ymd(nowUTC()); box.innerHTML = "";
-  var rows = [];
-  list.forEach(function (f) {
-    if (f.kind === "weekly" && f.until >= t0) { var nx = nextDep(f); rows.push({ f: f, sort: nx ? ymd(nx) : f.from, sub: f.operator + " · " + (f.days || []).join(" og "), nx: nx ? "Næst " + WDS[nx.getUTCDay()] + " " + nx.getUTCDate() + ". " + MONS[nx.getUTCMonth()] : "Frá " + pd(f.from).getUTCDate() + ". " + MONS[pd(f.from).getUTCMonth()] + " " + pd(f.from).getUTCFullYear() }); }
-    else if (f.kind === "trip" && f.start >= t0) { var s = pd(f.start); rows.push({ f: f, sort: f.start, sub: f.operator + (f.price ? " · " + f.price : ""), nx: s.getUTCDate() + ". " + MONS[s.getUTCMonth()] + (s.getUTCFullYear() !== nowUTC().getUTCFullYear() ? " " + s.getUTCFullYear() : "") }); }
-  });
-  rows.sort(function (a, b) { return a.sort.localeCompare(b.sort); });
+  var box = $("flights"); box.innerHTML = "";
+  var rows = AB.flightRows(list);
   if (!rows.length) { box.appendChild(el("p", "empty", "Engin flug skráð.")); return; }
   rows.slice(0, 6).forEach(function (r) {
-    var a = el("a", "fl"); a.href = r.f.link || "gamla.html#fl"; a.target = "_blank"; a.rel = "noopener";
-    a.appendChild(el("span", "flag", r.f.flag || "✈︎"));
-    var tx = el("div"); tx.appendChild(el("h4", "hl", r.f.to)); tx.appendChild(el("div", "sub", r.sub)); a.appendChild(tx);
-    a.appendChild(el("span", "nx", r.nx)); box.appendChild(a);
+    var f = r.f, a = el("a", "fl"); a.href = f.link || "flug.html"; a.target = "_blank"; a.rel = "noopener";
+    a.appendChild(el("span", "flag", f.flag || "✈︎"));
+    var tx = el("div"); tx.appendChild(el("h4", "hl", f.to));
+    tx.appendChild(el("div", "sub", r.kind === "weekly" ? f.operator + " · " + (f.days || []).join(" og ") : f.operator + (f.price ? " · " + f.price : "")));
+    a.appendChild(tx);
+    var nx = r.kind === "weekly" ? (r.next ? "Næst " + WDS[r.next.getUTCDay()] + " " + r.next.getUTCDate() + ". " + MONS[r.next.getUTCMonth()] : "Frá " + AB.shortDate(pd(f.from))) : AB.shortDate(r.next);
+    a.appendChild(el("span", "nx", nx)); box.appendChild(a);
   });
 }
+AB.onTeams(function () { renderGames(); if (renderStand) renderStand(); });
+var renderStand = null;
 
-// ================= Mest lesið =================
-function renderTop(links) {
-  var by = {}; NEWS.forEach(function (n) { by[n.link] = n; });
-  var items = (links || []).map(function (l) { return by[l]; }).filter(Boolean).slice(0, 5);
-  var ol = $("top"); ol.innerHTML = "";
-  $("topEmpty").textContent = items.length ? "" : "Ekki nóg af lestri enn til að raða.";
-  $("topEmpty").hidden = !!items.length;
-  items.forEach(function (n) {
-    var li = el("li"), a = el("a"); a.href = n.link; a.target = "_blank"; a.rel = "noopener"; a.dataset.track = "1";
-    var t = el("div"); t.appendChild(el("h4", "hl", n.title)); t.appendChild(el("div", "by", n.source)); a.appendChild(t); li.appendChild(a); ol.appendChild(li);
-  });
-}
-
-// ================= Liðaval =================
-function openTeams() {
-  var body = $("dlgBody"), sel = myTeams(); body.innerHTML = "";
-  var teams = BASE_TEAMS.slice();
-  GAMES.forEach(function (e) { (e.teams || []).forEach(function (t) { var k = [teamName(t), e.sport, e.gender]; if (e.sport && e.gender && !teams.some(function (x) { return x.join("|") === k.join("|"); })) teams.push(k); }); });
-  teams.sort(function (a, b) { return (SPORT_ORDER.indexOf(a[1]) - SPORT_ORDER.indexOf(b[1])) || (["Þór", "KA", "KA/Þór", "SA"].indexOf(a[0]) - ["Þór", "KA", "KA/Þór", "SA"].indexOf(b[0])) || (a[2] === "Karlar" ? -1 : 1); });
-  var h = el("h3", "", "Félög"); body.appendChild(h);
-  ["Þór", "KA", "SA"].forEach(function (c) {
-    var of = teams.filter(function (t) { return t[0] === c || t[0].split("/").indexOf(c) >= 0; });
-    var lab = el("label"), cb = el("input"); cb.type = "checkbox"; cb.dataset.club = c;
-    cb.checked = of.every(function (t) { return sel.indexOf(t.join("|")) >= 0; });
-    cb.addEventListener("change", function () { of.forEach(function (t) { var x = body.querySelector('input[value="' + t.join("|") + '"]'); if (x) x.checked = cb.checked; }); });
-    lab.appendChild(cb); lab.appendChild(document.createTextNode(c + " – öll lið")); body.appendChild(lab);
-  });
-  var cur = "";
-  teams.forEach(function (t) {
-    if (t[1] !== cur) { cur = t[1]; body.appendChild(el("h3", "", (SPORT_ICON[cur] || "") + " " + cur)); }
-    var lab = el("label"), cb = el("input"); cb.type = "checkbox"; cb.value = t.join("|"); cb.checked = sel.indexOf(cb.value) >= 0;
-    lab.appendChild(cb); lab.appendChild(document.createTextNode(t[0] + " " + (t[2] === "Konur" ? "kvenna" : "karla"))); body.appendChild(lab);
-  });
-  $("teamsDlg").showModal();
-}
-$("teamsBtn").addEventListener("click", openTeams);
-$("teamsDlg").addEventListener("close", function () {
-  if ($("teamsDlg").returnValue !== "save") return;
-  var v = [].slice.call($("dlgBody").querySelectorAll("input[value]")).filter(function (x) { return x.checked; }).map(function (x) { return x.value; });
-  store("myTeams", JSON.stringify(v));
-  renderGames(); renderStand();
-});
-
-// ================= Hleðsla =================
 getJSON("weather.json").then(renderWeather).catch(function () { renderWeather(null); });
-getJSON("logos.json").then(function (l) { LOGOS = l || {}; renderGames(); }).catch(function () {});
+AB.loadLogos().then(renderGames);
 getJSON("news.json").then(function (n) {
-  renderNews(n);
-  return getJSON(API + "/top").then(renderTop, function () { $("topEmpty").textContent = "Mest lesið er ekki tiltækt í augnablikinu."; });
+  NEWS = AB.sortNews(n); renderNews();
+  AB.renderTop($("top"), $("topEmpty"), NEWS);
 }).catch(function () { $("lead").innerHTML = '<p class="empty">Gat ekki sótt fréttir.</p>'; $("topEmpty").textContent = ""; });
 getJSON("events.json").then(function (ev) {
   GAMES = ev.filter(function (e) { return e.source === "Íþróttir"; });
-  renderGames(); renderEvents(ev); pollLive(); setInterval(function () { if (!document.hidden) pollLive(); }, 30000);
+  renderGames();
+  var evs = AB.homeEvents(AB.upcomingEvents(ev)), box = $("events"); box.innerHTML = "";
+  if (!evs.length) box.appendChild(el("p", "empty", "Engir viðburðir framundan."));
+  evs.forEach(function (e) { box.appendChild(AB.eventRow(e)); });
+  AB.pollLive(GAMES, renderGames); setInterval(function () { if (!document.hidden) AB.pollLive(GAMES, renderGames); }, 30000);
 }).catch(function () { $("games").innerHTML = '<p class="empty">Gat ekki sótt leiki.</p>'; $("events").innerHTML = '<p class="empty">Gat ekki sótt viðburði.</p>'; });
-getJSON("standings.json").then(function (s) { STAND = s || []; renderStandPicker(); }).catch(function () { STAND = []; renderStandPicker(); });
-Promise.all([getJSON("flug.json").catch(function () { return []; }), getJSON("flug_nytt.json").catch(function () { return []; })]).then(function (r) { renderFlights(r[0].concat(r[1])); });
+getJSON("standings.json").then(function (s) { renderStand = AB.standings($("stSel"), $("stBox"), s || []); }).catch(function () { renderStand = AB.standings($("stSel"), $("stBox"), []); });
+AB.loadFlights().then(renderFlights).catch(function () { $("flights").innerHTML = '<p class="empty">Gat ekki sótt flug.</p>'; });
 })();
 </script>
 </body>
