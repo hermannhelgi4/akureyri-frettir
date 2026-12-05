@@ -1,36 +1,36 @@
 {
- "upd": "05.12 13:23",
+ "upd": "05.12 14:24",
  "now": {
-  "T": 5.5,
-  "F": 9.0,
+  "T": 6.1,
+  "F": 8.0,
   "D": "SV",
-  "W": "Skúrir",
+  "W": "Lítils háttar rigning",
   "R": 0.0,
   "night": false
  },
  "days": [
   {
    "date": "2026-12-06",
-   "T": 4.0,
-   "F": 12.0,
+   "T": 5.0,
+   "F": 11.0,
    "D": "VSV",
    "W": "Heiðskírt",
    "R": null
   },
   {
    "date": "2026-12-07",
-   "T": -1.0,
+   "T": -2.0,
    "F": 1.0,
-   "D": "SSV",
+   "D": "SV",
    "W": "Heiðskírt",
    "R": null
   },
   {
    "date": "2026-12-08",
-   "T": 7.0,
-   "F": 1.0,
-   "D": "NNA",
-   "W": "Lítils háttar rigning",
+   "T": 2.0,
+   "F": 5.0,
+   "D": "N",
+   "W": "Léttskýjað",
    "R": null
   }
  ]
