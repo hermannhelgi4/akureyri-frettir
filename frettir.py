@@ -12,7 +12,7 @@ from datetime import datetime, timezone
 FEEDS = [
     # Fréttamiðlar (cat = flokkur í appinu)
     {"name": "Akureyri.net", "url": "https://www.akureyri.net/feed", "local": True, "cat": "Fréttamiðlar"},
-    {"name": "Kaffið", "url": "https://www.kaffid.is/feed", "local": True, "cat": "Fréttamiðlar"},
+    {"name": "Kaffið", "url": "https://www.kaffid.is/rss.xml", "local": True, "cat": "Fréttamiðlar"},  # nýr vefur ~20.11.2026 (/feed → 404)
     {"name": "Vikudagur", "url": "https://www.vikudagur.is/feed", "local": True, "cat": "Fréttamiðlar"},
     {"name": "mbl.is", "url": "https://www.mbl.is/feeds/innlent/", "local": False, "cat": "Fréttamiðlar"},
     {"name": "RÚV", "url": "https://www.ruv.is/rss/frettir", "local": False, "cat": "Fréttamiðlar"},
@@ -58,7 +58,7 @@ FEEDS = [
     {"name": "Samherji", "url": "https://www.samherji.is/is/moya/feed", "local": True, "cat": "Fyrirtæki & félög"},
     {"name": "Kjarnafæði Norðlenska", "url": "https://www.kn.is/feed/rss2", "local": True, "cat": "Fyrirtæki & félög"},
     {"name": "Norlandair", "url": "https://www.norlandair.is/is/feed", "local": True, "cat": "Fyrirtæki & félög"},
-    {"name": "Glerártorg", "url": "https://www.glerartorg.is/is/feed", "local": True, "cat": "Fyrirtæki & félög"},
+    {"name": "Glerártorg", "url": "https://www.glerartorg.is/feed/rss2", "local": True, "cat": "Fyrirtæki & félög"},  # /is/feed vísar á forsíðu
 ]
 CAT_BY_SOURCE = {f["name"]: f["cat"] for f in FEEDS}
 MAX_BY_SOURCE = {f["name"]: f.get("max", 30) for f in FEEDS}
@@ -71,7 +71,7 @@ CAT_BY_SOURCE["Fótbolti.net"] = "Íþróttir"
 KEYWORDS = [
     "akureyr", "eyjafjörð", "eyjafjarð", "eyjafirð", "hlíðarfj", "vaðlaheið", "dalvík", "hrísey",
     "grímsey", "grenivík", "hörgársveit", "fjallabyggð", "siglufj", "ólafsfj",
-    "þór/ka", "ka/þór", "norðurorka", "samherj", "kjarnaskóg",
+    "þór/ka", "ka/þór", "norðurorka", "samherj", "kjarnaskóg", "norðurland", "markaðsstof",
 ]
 
 class Redirect308(urllib.request.HTTPRedirectHandler):
@@ -3455,7 +3455,7 @@ def collect_fotbolti(checked, known, by_link, budget=120):
 
 _AK_RE = re.compile(
     r"(?<!\w)(?:akureyr|eyjafjörð|eyjafjarð|eyjafirð|hlíðarfj|vaðlaheið|dalvík|hrísey|grímsey|grenivík|hörgársveit|"
-    r"fjallabyggð|siglufj|ólafsfj|kjarnaskóg|norðurorka)\w*", re.I)
+    r"fjallabyggð|siglufj|ólafsfj|kjarnaskóg|norðurorka|norðurland(?!a))\w*", re.I)  # Norðurland(i/s), ekki Norðurlanda-
 _OTHER_PLACES = re.compile(
     r"(?<!\w)(?:reykjav|kópavog|hafnarfj|garðab|keflavík|reykjanes|selfoss|ísafj|egilsst|vestmannaey|"
     r"borgarnes|akranes|grindavík|suðurnes|mosfellsb|seltjarnarn|höfuðborgarsv|húsavík|reyðarfj|neskaupst|"
@@ -3469,33 +3469,143 @@ def ak_count(text, ctx=""):
     return len(_AK_RE.findall(text)) + team_mentions(text, ctx)
 
 
+def _next_article_paras(page):
+    """RÚV (Next.js) setur meginmálið ekki í <p> á síðunni heldur í __NEXT_DATA__:
+    props.pageProps.data.article → subtitle (inngangur) + body[].text_block.html. Tengdar greinar (internal_embed_block) sleppa."""
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', page, re.S)
+    if not m:
+        return []
+    try:
+        art = json.loads(m.group(1))["props"]["pageProps"]["data"]["article"]
+    except (ValueError, KeyError, TypeError):
+        return []
+    if not isinstance(art, dict):
+        return []
+    out = [clean(art.get("subtitle") or "")]
+    for b in art.get("body") or []:
+        tb = b.get("text_block") if isinstance(b, dict) else None
+        if isinstance(tb, dict):
+            out += [clean(p) for p in re.findall(r"<p[^>]*>(.*?)</p>", tb.get("html") or "", re.S | re.I)]
+    return out
+
+
+def paras_from_page(page):
+    """Málsgreinar (>40 stafir) úr síðu; ef nær engar finnast í <p> er reynt __NEXT_DATA__ (RÚV)."""
+    raw = page
+    page = re.sub(r"<(nav|aside|footer|header|script|style|noscript)\b.*?</\1>", " ", page, flags=re.S | re.I)
+    paras = [p for p in (clean(p) for p in re.findall(r"<p[^>]*>(.*?)</p>", page, re.S | re.I)) if len(p) > 40]
+    if len(paras) < 2:
+        paras = [p for p in _next_article_paras(raw) if len(p) > 40] or paras
+    return paras
+
+
 def read_article_paras(url):
     """Sækir síðu og skilar málsgreinum (>40 stafir). None = tókst ekki, [] = enginn texti."""
     try:
         req = urllib.request.Request(url, headers=DEEP_UA)
         with OPENER.open(req, timeout=15) as r:
-            page = r.read(600000).decode("utf-8", "ignore")
+            page = r.read(2000000).decode("utf-8", "ignore")  # RÚV: textinn er aftarlega í __NEXT_DATA__
     except Exception:
         return None
-    page = re.sub(r"<(nav|aside|footer|header|script|style|noscript)\b.*?</\1>", " ", page, flags=re.S | re.I)
-    paras = [clean(p) for p in re.findall(r"<p[^>]*>(.*?)</p>", page, re.S | re.I)]
-    return [p for p in paras if len(p) > 40]
+    return paras_from_page(page)
 
 
-def judge_regional(title, paras):
+def norm_link(l):
+    """Slóð til samanburðar: án bila og skástriks aftast (RÚV vísar /slóð/ → /slóð)."""
+    return (l or "").strip().rstrip("/")
+
+
+def load_link_list(name):
+    """alltaf.json / aldrei.json: listi af slóðum (eða {"slodir": [...]}). Vantar skrá = tómur listi."""
+    try:
+        with open(name, encoding="utf-8") as f:
+            d = json.load(f)
+    except FileNotFoundError:
+        return set()
+    except Exception as e:
+        print("X  %s: ógild skrá (%s) – hunsuð" % (name, e))
+        return set()
+    if isinstance(d, dict):
+        d = d.get("slodir") or []
+    return {norm_link(x) for x in d if isinstance(x, str) and x.strip().startswith("http")}
+
+
+def page_item(url):
+    """Frétt búin til af síðunni sjálfri (fyrir alltaf.json þegar hún er ekki lengur í veitu)."""
+    try:
+        req = urllib.request.Request(url, headers=DEEP_UA)
+        with OPENER.open(req, timeout=15) as r:
+            page = r.read(2000000).decode("utf-8", "ignore")
+    except Exception:
+        return None
+
+    def meta(prop):
+        for pat in (r'<meta[^>]+(?:property|name)=["\']%s["\'][^>]+content=["\']([^"\']*)' % prop,
+                    r'<meta[^>]+content=["\']([^"\']*)["\'][^>]+(?:property|name)=["\']%s["\']' % prop):
+            m = re.search(pat, page, re.I)
+            if m:
+                return html.unescape(m.group(1)).strip()
+        return ""
+    title = re.sub(r"\s+[-|–]\s+(RÚV\.is|mbl\.is|Vísir|Akureyri\.net)\s*$", "", meta("og:title"))
+    if not title:
+        return None
+    when = meta("article:published_time")
+    if not when:
+        m = re.search(r'"(?:first_published_at|datePublished|published_at)"\s*:\s*"([^"]+)"', page)
+        when = m.group(1) if m else ""
+    try:
+        d = datetime.fromisoformat(when.replace("Z", "+00:00")) if when else None
+    except ValueError:
+        d = None
+    host = urlparse(url).netloc.replace("www.", "")
+    feed = next((f for f in FEEDS if urlparse(f["url"]).netloc.replace("www.", "") == host), None)
+    return {"title": clean(title), "link": url.strip(), "summary": short(meta("og:description") or meta("description")),
+            "date": d.isoformat() if d else None, "image": meta("og:image") or None,
+            "source": feed["name"] if feed else host, "category": feed["cat"] if feed else "Fréttamiðlar"}
+
+
+STALE_DAYS = 3  # viðvörun ef staðbundinn miðill hefur ekki birt frétt lengur en þetta
+
+
+def write_source_status(by_link, fetch_status):
+    """Nýjasta frétt hvers staðbundins miðils; viðvörun í logga og stöðuskrá midlar.json."""
+    today = datetime.now(timezone.utc).date()
+    rows, warned = [], 0
+    for name in dict.fromkeys(f["name"] for f in FEEDS if f["local"]):
+        dates = [o["date"][:10] for o in by_link.values() if o.get("source") == name and o.get("date")]
+        newest = max(dates) if dates else None
+        days = (today - date.fromisoformat(newest)).days if newest else None
+        err = fetch_status.get(name)
+        stale = err is not None or days is None or days > STALE_DAYS
+        rows.append({"midill": name, "straumur_virkar": err is None, "villa": err, "nyjast": newest, "dagar": days, "vidvorun": stale})
+        if stale:
+            warned += 1
+            why = ("STRAUMUR BILAÐUR (%s)" % err) if err else "straumurinn virkar – miðillinn birtir líklega sjaldan"
+            print("VIÐVÖRUN %s: engin ný frétt í %s daga (síðast %s) – %s" % (name, days if days is not None else "?", newest or "aldrei", why))
+    with open("midlar.json", "w", encoding="utf-8") as f:
+        json.dump({"uppfaert": datetime.now(timezone.utc).isoformat(timespec="seconds"), "dagar_vidvorun": STALE_DAYS,
+                   "midlar": rows}, f, ensure_ascii=False, indent=1)
+    print("Staða miðla: %d staðbundnir, %d með viðvörun (sjá midlar.json)" % (len(rows), warned))
+
+
+def judge_regional(title, paras, summary=""):
     """Fjallar frétt landsmiðils um Akureyri og nágrenni? Ekki nóg að það sé nefnt.
-    Skilar (já/nei, ástæða)."""
-    ctx = " ".join([title] + list(paras or []))  # öll greinin, fyrir Akureyrarmerki
+    summary = útdráttur úr RSS (gildir eins og inngangur). Skilar (já/nei, ástæða)."""
+    sh = "­"  # ósýnileg bandstrik (Vísir: „Akur­eyri“) – annars þekkjast orðin ekki
+    title, summary = (title or "").replace(sh, ""), (summary or "").replace(sh, "")
+    paras = [p.replace(sh, "") for p in paras] if paras else paras
+    ctx = " ".join([title, summary] + list(paras or []))  # öll greinin, fyrir Akureyrarmerki
     if ak_count(title, ctx):
         return True, "í fyrirsögn"
+    s_hit = ak_count(summary, ctx)
     if not paras:
-        return False, "ólesanleg og ekki í fyrirsögn"
-    lead = ak_count(" ".join(paras[:2]), ctx)
+        return (True, "í útdrætti (greinin ólesanleg)") if s_hit else (False, "ólesanleg og ekki í fyrirsögn")
+    lead = ak_count(" ".join([summary] + paras[:2]), ctx)
     body = ak_count(" ".join(paras), ctx)
     others = len(_OTHER_PLACES.findall(" ".join(paras)))
     hit_par = sum(1 for p in paras if ak_count(p, ctx))
     share = hit_par / len(paras)
-    if ak_count(paras[0], ctx) >= 1 and others == 0 and len(paras) <= 5:
+    if (s_hit or ak_count(paras[0], ctx) >= 1) and others == 0 and len(paras) <= 5:
         return True, "stutt frétt sem gerist á Akureyri"
     if lead >= 1 and body >= 3 and share >= 0.4 and body >= others:
         return True, "%d nefningar í %d af %d málsgreinum" % (body, hit_par, len(paras))
@@ -3613,7 +3723,11 @@ def main():
     unreadable = 0
 
     nonlocal_sources = {f["name"] for f in FEEDS if not f["local"]}
-    V = "v2:"  # ný og strangari sía; gamlar niðurstöður (án V) eru ekki notaðar
+    # v3 (2026-12-05): RÚV-texti lesinn úr __NEXT_DATA__, útdráttur úr RSS gildir, Norðurland telst með.
+    # Fyrri niðurstöður (v2) eru ekki notaðar, svo fréttir sem enn eru í veitunum eru metnar upp á nýtt.
+    V = "v3:"
+    always, never = load_link_list("alltaf.json"), load_link_list("aldrei.json")
+    fetch_status = {}  # miðill -> villa (None = tókst)
 
     BROWSER_UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15",
                   "Accept": "application/rss+xml, application/xml, text/xml, */*;q=0.8",
@@ -3622,12 +3736,7 @@ def main():
     def get_feed(feed):
         # Fyrst venjulega; ef það bregst reynum við aftur með vafra-haus og öðrum slóðum (sumar síður loka á vélmenni)
         url = feed["url"]
-        tries = [(url, UA)]
-        if feed["name"] == "Kaffið":
-            tries += [(url, BROWSER_UA), (url.rstrip("/") + "/", BROWSER_UA),
-                      ("https://kaffid.is/feed", BROWSER_UA), ("https://www.kaffid.is/?feed=rss2", BROWSER_UA)]
-        else:
-            tries += [(url, BROWSER_UA)]
+        tries = [(url, UA), (url, BROWSER_UA)]
         err = None
         for u, h in tries:
             try:
@@ -3645,6 +3754,8 @@ def main():
     # Staðbundnir miðlar koma allir inn; landsmiðlar fara í biðröð til yfirlesturs.
     cands = {}
     for feed, (items, err) in zip(FEEDS, results):
+        if feed["local"] or feed["name"] not in fetch_status:
+            fetch_status[feed["name"]] = err if items is None else None
         if items is None:
             print("X  %s: tókst ekki að sækja (%s)" % (feed["name"], err))
             continue
@@ -3679,14 +3790,22 @@ def main():
     pre = dict(zip(todo, pmap(read_article_paras, todo, workers=6)))
     print("Tími: %d fréttir lesnar á %.0f sek." % (len(todo), time.time() - t_read))
 
+    # Útdráttur úr RSS fyrir hverja frétt (gildir eins og inngangur þegar greinin er metin)
+    summaries = {l: (o.get("summary") or "") for l, o in by_link.items()}
+    summaries.update({l: (c[0].get("summary") or "") for l, c in cands.items()})
+
     def judge_link(link, title):
+        if norm_link(link) in never:
+            return False
+        if norm_link(link) in always:
+            return True
         key = V + link
         if key in checked:
             return checked[key]
         paras = pre.get(link)
         if paras is None:  # ekki sótt (tókst ekki eða enginn tími) – reynt aftur næst
             return None
-        ok, why = judge_regional(title, paras)
+        ok, why = judge_regional(title, paras, summaries.get(link, ""))
         checked[key] = bool(ok)
         print("   %s  %s  [%s]" % ("TEKIN  " if ok else "hafnað ", title[:70], why))
         return bool(ok)
@@ -3712,6 +3831,29 @@ def main():
             new_count += 1
             accepted[feed["name"]] = accepted.get(feed["name"], 0) + 1
     print("Landsmiðlar: %s teknir með í þessari keyrslu" % (accepted or "engin ný frétt"))
+
+    # aldrei.json: slóðir sem eiga aldrei að vera inni (allir miðlar)
+    for l in [l for l in by_link if norm_link(l) in never]:
+        del by_link[l]
+        print("   aldrei.json: tekin út %s" % l)
+    # alltaf.json: slóðir sem eiga alltaf að vera inni; ef fréttin er ekki lengur í veitu er hún sótt af síðunni
+    have = {norm_link(l) for l in by_link}
+    for l in always:
+        if l in have or not allowed(l):
+            continue
+        it = page_item(l)
+        if it:
+            by_link[it["link"]] = it
+            new_count += 1
+            print("   alltaf.json: sett inn „%s“ (%s)" % (it["title"][:60], it["source"]))
+        else:
+            print("X  alltaf.json: gat ekki sótt %s" % l)
+
+    # Viðvörun: staðbundinn miðill án nýrrar fréttar í meira en 3 daga (sést í logga og í midlar.json)
+    try:
+        write_source_status(by_link, fetch_status)
+    except Exception as e:
+        print("X  midlar.json: tókst ekki (%s)" % e)
 
     # Myndir sem vantar eru sóttar samtímis
     noimg = [l for l, o in by_link.items() if not o.get("image")]
