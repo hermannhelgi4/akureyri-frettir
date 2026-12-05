@@ -1,12 +1,12 @@
 {
- "upd": "05.12 14:24",
+ "upd": "05.12 15:22",
  "now": {
-  "T": 6.1,
-  "F": 8.0,
-  "D": "SV",
+  "T": 5.7,
+  "F": 3.0,
+  "D": "SSA",
   "W": "Lítils háttar rigning",
   "R": 0.0,
-  "night": false
+  "night": true
  },
  "days": [
   {
