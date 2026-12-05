@@ -1,4 +1,4 @@
-# Akureyri í fréttum – gagnavél
+# Akureyrarblaðið – gagnavél
 
 `frettir.py` safnar fréttum, viðburðum, leikjum o.fl. og býr til `news.json`, `events.json` o.s.frv.
 GitHub Actions („Uppfæra fréttir“) keyrir hana sjálfkrafa.

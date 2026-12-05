@@ -203,7 +203,7 @@ def about_akureyri(item):
     return any(k in text for k in KEYWORDS)
 
 
-HTML = """<!DOCTYPE html><html lang="is"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Akureyri í fréttum</title><style>
+HTML = """<!DOCTYPE html><html lang="is"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Akureyrarblaðið</title><style>
 :root{--bg:#f5f7fa;--card:#fff;--tx:#14202b;--mu:#64748b;--ac:#0b6e99;--bd:#e2e8f0}
 @media(prefers-color-scheme:dark){:root{--bg:#0e1620;--card:#16212d;--tx:#e8eef4;--mu:#94a3b8;--ac:#5cc0e8;--bd:#25323f}}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font-family:system-ui,sans-serif}
@@ -294,7 +294,7 @@ main .strip{max-width:none;margin:0;padding:0;min-width:0;overflow:hidden}.strip
 .tm{display:grid;grid-template-columns:38px 1fr auto;gap:10px;align-items:center;margin:6px 0}.tm .cr{width:38px;height:38px;font-size:10px;margin:0;border-width:1.5px;letter-spacing:-.3px}.tm .n{font-weight:700;font-size:15px}.tm .s{font-weight:800;font-size:20px}.tm.lose .n,.tm.lose .s{color:var(--mu);font-weight:600}
 .badge{display:inline-block;font-size:11px;font-weight:800;padding:3px 9px;border-radius:999px;background:#16a34a;color:#fff;white-space:nowrap}.badge.l{background:#dc2626}.badge.t{background:#94a3b8}
 #splist{display:grid;gap:8px}
-</style></head><body><header><h1>Akureyri í fréttum</h1><div class="sub" id="upd"></div><div class="wx" id="wx"></div></header><nav class="tabbar"><button data-v="news" class="on" onclick="setView('news')"><svg viewBox="0 0 24 24"><path d="M4 5h13v14H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v8a2 2 0 0 1-2 2"/><path d="M7 9h7M7 12h7M7 15h4"/></svg>Fréttir</button><button data-v="ev" onclick="setView('ev')"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></svg>Viðburðir</button><button data-v="sp" onclick="setView('sp')"><svg viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8 20h8M10 17h4"/></svg>Íþróttir</button><button data-v="fl" onclick="setView('fl')"><svg viewBox="0 0 24 24"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>Flug</button><button data-v="of" onclick="setView('of')"><svg viewBox="0 0 24 24"><path d="M3 12V4h8l9 9-8 8z"/><circle cx="7.5" cy="8.5" r="1.2"/></svg>Tilboð</button></nav><div id="viewNews"><div class="chips" id="chips"></div><div class="strip" id="strip"></div><div class="wrap"><main id="list"></main><aside><div class="top" id="top"></div></aside></div></div><div id="viewEv" hidden><div class="chips" id="evchips"></div><div class="evwrap"><div id="evlist"></div></div></div><div id="viewSp" hidden><div class="chips" id="spteams"></div><div class="spdd" id="spdd"></div><div class="seg" id="spseg"></div><div class="spwrap"><div id="splist"></div></div></div><div id="viewFl" hidden><div class="chips" id="flchips"></div><div class="flwrap"><div id="fllist"></div></div></div><div id="viewOf" hidden><div class="chips" id="ofchips"></div><div class="ofwrap"><div id="oflist"></div></div></div>
+</style></head><body><header><h1>Akureyrarblaðið</h1><div class="wx" id="wx"></div></header><nav class="tabbar"><button data-v="news" class="on" onclick="setView('news')"><svg viewBox="0 0 24 24"><path d="M4 5h13v14H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v8a2 2 0 0 1-2 2"/><path d="M7 9h7M7 12h7M7 15h4"/></svg>Fréttir</button><button data-v="ev" onclick="setView('ev')"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></svg>Viðburðir</button><button data-v="sp" onclick="setView('sp')"><svg viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8 20h8M10 17h4"/></svg>Íþróttir</button><button data-v="fl" onclick="setView('fl')"><svg viewBox="0 0 24 24"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>Flug</button><button data-v="of" onclick="setView('of')"><svg viewBox="0 0 24 24"><path d="M3 12V4h8l9 9-8 8z"/><circle cx="7.5" cy="8.5" r="1.2"/></svg>Tilboð</button></nav><div id="viewNews"><div class="chips" id="chips"></div><div class="strip" id="strip"></div><div class="wrap"><main id="list"></main><aside><div class="top" id="top"></div></aside></div></div><div id="viewEv" hidden><div class="chips" id="evchips"></div><div class="evwrap"><div id="evlist"></div></div></div><div id="viewSp" hidden><div class="chips" id="spteams"></div><div class="spdd" id="spdd"></div><div class="seg" id="spseg"></div><div class="spwrap"><div id="splist"></div></div></div><div id="viewFl" hidden><div class="chips" id="flchips"></div><div class="flwrap"><div id="fllist"></div></div></div><div id="viewOf" hidden><div class="chips" id="ofchips"></div><div class="ofwrap"><div id="oflist"></div></div></div>
 <script>
 const WEATHER=__WEATHER__;
 function wxIcon(t,night){t=(t||"").toLowerCase();const h=s=>t.indexOf(s)>=0;
@@ -322,7 +322,7 @@ function wxWind(f,d){if(f===null||f===undefined)return"";const g=WXD[(d||"").toU
 function wxT(v){return'<span class="'+(v>=0?"hot":"cold")+'">'+Math.round(v)+"°</span>"}
 function wxLink(d){return"https://www.gottvedur.is/vedur/spar/3471/"}
 function renderWx(){const b=document.getElementById("wx");if(!WEATHER||!WEATHER.now){b.hidden=true;return}const n=WEATHER.now,DN=["Sun","Mán","Þri","Mið","Fim","Fös","Lau"];
-let h='<a class="wxc now" target="_blank" rel="noopener" href="'+wxLink("")+'" title="Veðrið núna á Akureyri (mælt kl. '+WEATHER.upd+')"><div class="wxd">Núna</div><div class="wxt">'+wxIcon(n.W,n.night)+" "+(n.T===null?"–":wxT(n.T))+'</div><div class="wxw">'+wxWind(n.F,n.D)+"</div></a>";
+let h='<a class="wxc now" target="_blank" rel="noopener" href="'+wxLink("")+'" title="Veðrið núna á Akureyri"><div class="wxd">Núna</div><div class="wxt">'+wxIcon(n.W,n.night)+" "+(n.T===null?"–":wxT(n.T))+'</div><div class="wxw">'+wxWind(n.F,n.D)+"</div></a>";
 WEATHER.days.forEach(d=>{const dt=new Date(d.date+"T12:00:00Z");h+='<a class="wxc" target="_blank" rel="noopener" href="'+wxLink(d.date)+'" title="Spá kl. 12:00"><div class="wxd">'+DN[dt.getUTCDay()]+" "+dt.getUTCDate()+"."+(dt.getUTCMonth()+1)+'</div><div class="wxt">'+wxIcon(d.W,false)+" "+wxT(d.T)+'</div><div class="wxw">'+wxWind(d.F,d.D)+"</div></a>"});
 b.innerHTML=h}
 const NEWS=__DATA__;const EVENTS=__EVENTS__;const OFFERS=__OFFERS__;const STAND=__STAND__;const LOGOS=__LOGOS__;const FLIGHTS=__FLIGHTS__;let flCat="Allt";let ofCat="Allt",ofTimer=null;let spSport="",spGen="",spMode="fix",spTeam="",spOpen="";let evSrc="Allt",evSport="",evGen="",evRes=false;const API="__API__";let TOP=[];let cur="Allt";const CM={"Fréttamiðlar":"Fréttir","Nærsveitir":"Nærsveitir","Íþróttir":"Íþróttir"};NEWS.forEach(n=>{n.category=n.category||"Fréttamiðlar";n.cats=n.cats||[CM[n.category]||"Bærinn"]});const ORDER=["Fréttir","Bærinn","Nærsveitir","Íþróttir"];
@@ -503,7 +503,7 @@ window.__ping=ping;ping();setInterval(ping,120000);document.addEventListener("vi
 setTimeout(function(){if(ST0.y&&ST0.w===(window.CV||"news"))window.scrollTo(0,ST0.y)},120);
 function svY(){try{const o=JSON.parse(sessionStorage.getItem("st")||"{}");o.y=window.scrollY;o.w=window.CV||"news";sessionStorage.setItem("st",JSON.stringify(o))}catch(e){}}
 window.addEventListener("pagehide",svY);document.addEventListener("visibilitychange",function(){if(document.hidden)svY()});
-setInterval(function(){const v=document.getElementById("viewSp");if(v&&!v.hidden&&spMode==="fix"&&!spOpen)renderSp()},30000);document.getElementById("upd").textContent="Uppfært __TIME__";renderWx();if(API&&WEATHER)fetch(API+"/vedur").then(r=>r.json()).then(v=>{if(v&&v.T!==null&&v.T!==undefined){WEATHER.now.T=v.T;WEATHER.now.F=v.F;WEATHER.now.D=v.D;WEATHER.now.night=v.night;WEATHER.upd=v.time||WEATHER.upd;renderWx()}}).catch(()=>{});render();side();strip();if(API)fetch(API+"/top").then(r=>r.json()).then(t=>{TOP=t;side();strip();if(cur==="Mest lesið")render()}).catch(()=>{});
+setInterval(function(){const v=document.getElementById("viewSp");if(v&&!v.hidden&&spMode==="fix"&&!spOpen)renderSp()},30000);renderWx();if(API&&WEATHER)fetch(API+"/vedur").then(r=>r.json()).then(v=>{if(v&&v.T!==null&&v.T!==undefined){WEATHER.now.T=v.T;WEATHER.now.F=v.F;WEATHER.now.D=v.D;WEATHER.now.night=v.night;renderWx()}}).catch(()=>{});render();side();strip();if(API)fetch(API+"/top").then(r=>r.json()).then(t=>{TOP=t;side();strip();if(cur==="Mest lesið")render()}).catch(()=>{});
 </script></body></html>"""
 
 
@@ -606,15 +606,16 @@ def load_weather():
 
 
 CONTACT_EMAIL = "hermannh2000@gmail.com"  # netfang sem sýnt er í persónuverndartexta og í appinu (breyttu hér ef þú vilt annað)
-PRIVACY_HTML = """<!doctype html><html lang="is"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Persónuvernd – AkureyrarAppið</title>
+PRIVACY_HTML = """<!doctype html><html lang="is"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Persónuvernd – Akureyrarblaðið</title>
 <style>:root{color-scheme:light dark}body{font-family:-apple-system,system-ui,sans-serif;max-width:680px;margin:0 auto;padding:20px 16px 60px;line-height:1.55;color:#14202b;background:#f5f7fa}h1{font-size:26px}h2{font-size:18px;margin-top:26px}a{color:#0b6e99}small{color:#64748b}@media(prefers-color-scheme:dark){body{color:#e8eef4;background:#0e1620}a{color:#5cc0e8}small{color:#94a3b8}}</style></head><body>
-<h1>Persónuvernd</h1><small>AkureyrarAppið og vefsíðan · Síðast uppfært október 2026</small>
-<h2>Í stuttu máli</h2><p>AkureyrarAppið safnar fréttum, viðburðum, íþróttaleikjum og flugum á Akureyri á einn stað. Við biðjum ekki um nafn, netfang, kennitölu eða aðgang og við sýnum engar auglýsingar frá þriðja aðila. Við rekjum þig ekki á milli appa eða vefsíðna.</p>
+<h1>Persónuvernd</h1><small>Akureyrarblaðið, appið og vefsíðan</small>
+<h2>Í stuttu máli</h2><p>Akureyrarblaðið safnar fréttum, viðburðum, íþróttaleikjum og flugum á Akureyri á einn stað. Við biðjum ekki um nafn, netfang, kennitölu eða aðgang og við sýnum engar auglýsingar frá þriðja aðila. Við rekjum þig ekki á milli appa eða vefsíðna.</p>
 <h2>Hvað er talið</h2><p>Til að vita hversu margir nota appið og hvaða flipar eru skoðaðir er tilviljanakennt auðkenni búið til í tækinu þínu (t.d. „app3k2…“). Það inniheldur engar persónuupplýsingar og tengist hvorki nafni þínu né Apple-aðgangi. Með hverri tengingu sendist auðkennið, hvaða flipi er opinn (Fréttir, Viðburðir, Íþróttir eða Flug) og tímasetning. Við vistum hvorki IP-tölu þína né staðsetningu. Þegar þú opnar frétt er talinn einn smellur á þá frétt, óháð því hver þú ert, svo við getum sýnt „Mest lesið“.</p>
 <h2>Hvað er ekki gert</h2><ul><li>Engin skráning eða innskráning.</li><li>Engin staðsetning, engir tengiliðir, engar myndir eða hljóðnemi.</li><li>Engin gögn seld eða afhent þriðja aðila.</li></ul>
 <h2>Tenglar á aðrar síður</h2><p>Fréttir, viðburðir og leikir opna síður þeirra miðla og fyrirtækja sem eiga efnið (t.d. Akureyri.net, Vikudagur, Tix, KKÍ, HSÍ). Þegar þú ferð þangað gilda persónuverndarreglur þeirra, ekki okkar. Við afritum ekki efni þeirra heldur vísum fólki á það.</p>
+<h2>Bein útsending á vefnum</h2><p>Í veðurglugganum á forsíðu vefsins getur birst bein útsending frá Akureyrarbæ á YouTube. Hún hleðst aðeins á tölvuskjám (ekki í símum eða appinu) og aðeins ef þú hefur ekki beðið um minni hreyfingu. Við notum youtube-nocookie.com, en Google (YouTube) getur samt sett kökur eða sambærilegt þegar útsendingin hleðst. Hnappurinn „Teikning“ slekkur á henni og valið er munað í vafranum.</p>
 <h2>Geymsla og réttindi</h2><p>Talningargögnin eru geymd nafnlaus og engin leið er að rekja þau til einstaklings. Ef þú vilt að auðkenni tækisins sé fjarlægt, eyddu appinu: þá hverfur auðkennið úr tækinu.</p>
-<h2>Hafa samband</h2><p>Spurningar um persónuvernd eða ábendingar: <a href="mailto:__EMAIL__">__EMAIL__</a></p>
+<h2 id="samband">Hafa samband</h2><p>Spurningar um persónuvernd eða ábendingar: <a href="mailto:__EMAIL__">__EMAIL__</a></p>
 </body></html>"""
 
 
@@ -639,8 +640,10 @@ def write_html(items, events=None, offers=None, stand=None, flights=None, weathe
     except Exception:
         pass
     logodata = json.dumps(logos, ensure_ascii=False).replace("</", "<\\/")
-    page = HTML.replace("__WEATHER__", wxdata).replace("__FLIGHTS__", fldata).replace("__LOGOS__", logodata).replace("__STAND__", stdata).replace("__OFFERS__", ofdata).replace("__EVENTS__", evdata).replace("__DATA__", data).replace("__API__", COUNTER_URL).replace("__TIME__", datetime.now().strftime("%d.%m.%Y %H:%M"))
-    with open("index.html", "w", encoding="utf-8") as f:
+    page = HTML.replace("__WEATHER__", wxdata).replace("__FLIGHTS__", fldata).replace("__LOGOS__", logodata).replace("__STAND__", stdata).replace("__OFFERS__", ofdata).replace("__EVENTS__", evdata).replace("__DATA__", data).replace("__API__", COUNTER_URL)
+    # Nýja forsíðan (index.html) er föst skrá í repo-inu sem sækir JSON-skrárnar sjálf (2026-12-05).
+    # Gamla síðan, með öllum listum og síum, er skrifuð hér sem gamla.html („Sjá allt“ á forsíðunni vísar þangað).
+    with open("gamla.html", "w", encoding="utf-8") as f:
         f.write(page)
     try:
         with open("personuvernd.html", "w", encoding="utf-8") as pf:
