@@ -55,9 +55,11 @@ img{max-width:100%;display:block}
 .wx .sun{display:flex;align-items:center;gap:6px;font-size:14px;margin-top:4px;opacity:.95}
 .wx .sun svg{width:18px;height:18px;flex:none}
 @media (min-width:1025px){
-  .wx{--wx-h:clamp(320px,28vw,440px)}
-  .wx .txt{flex-direction:column-reverse;justify-content:space-between;align-items:flex-start;padding:22px 28px 36px}
-  .wx .scrim{background:linear-gradient(90deg,rgba(8,14,20,.70) 0%,rgba(8,14,20,.45) 30%,rgba(8,14,20,.08) 55%,rgba(8,14,20,0) 70%),linear-gradient(0deg,rgba(8,14,20,.35) 0%,rgba(8,14,20,0) 30%)}
+  /* Örlítið hærri en 250 px; veðurtextinn í einni röð vinstra megin svo kirkjan (hægra megin í útsendingunni) sést */
+  .wx{--wx-h:clamp(270px,20vw,310px)}
+  .wx .txt{justify-content:flex-start;align-items:flex-end;gap:44px;padding:20px 28px 34px}
+  .wx .now .t{font-size:58px}
+  .wx .scrim{background:linear-gradient(90deg,rgba(8,14,20,.70) 0%,rgba(8,14,20,.50) 35%,rgba(8,14,20,.12) 58%,rgba(8,14,20,0) 70%),linear-gradient(0deg,rgba(8,14,20,.35) 0%,rgba(8,14,20,0) 35%)}
 }
 .wx .now .lab{font-size:13px;opacity:.92}
 .wx .now .t{font:700 64px/1 var(--serif);margin:2px 0 4px}
