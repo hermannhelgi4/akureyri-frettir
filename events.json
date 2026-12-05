@@ -1,39 +1,5 @@
 [
   {
-    "title": "Selfoss – KA",
-    "source": "Íþróttir",
-    "sport": "Handbolti",
-    "gender": "Karlar",
-    "link": "https://www.hsi.is/match/111492",
-    "start": "2026-11-13",
-    "end": "2026-11-13",
-    "time": "18:00",
-    "image": null,
-    "note": "Útileikur · Olís deild karla · Set höllin",
-    "teams": [
-      "KA"
-    ],
-    "res": "30–36",
-    "kind": "Íþróttir"
-  },
-  {
-    "title": "KV – Þór Ak.",
-    "source": "Íþróttir",
-    "sport": "Körfubolti",
-    "gender": "Karlar",
-    "link": "https://www.kki.is/motamal/leikir-og-urslit/motayfirlit/Leikur?league_id=191&season_id=132571&game_id=6153963",
-    "start": "2026-11-13",
-    "end": "2026-11-13",
-    "time": "19:15",
-    "image": null,
-    "note": "Útileikur · Bæjarins Beztu deild karla · Meistaravellir",
-    "teams": [
-      "Þór Ak."
-    ],
-    "res": "96–90",
-    "kind": "Íþróttir"
-  },
-  {
     "title": "KA/Þór – Fram",
     "source": "Íþróttir",
     "sport": "Handbolti",
@@ -256,6 +222,19 @@
     "kind": "Íþróttir"
   },
   {
+    "title": "Jólaglögg",
+    "source": "MAK / Hof",
+    "link": "https://www.mak.is/is/vidburdir/jolaglogg-1",
+    "start": "2026-11-27",
+    "end": "2026-12-05",
+    "time": "",
+    "image": "https://www.mak.is/static/calendar/images/1_vidburdir-mak-1200x17002x-maria-pals4662.jpg?v=1796423899",
+    "note": "",
+    "cat0": "Leiksýningar",
+    "venue": "Hamrar, Hof",
+    "kind": "Leiklist"
+  },
+  {
     "title": "Þór Ak. – Selfoss",
     "source": "Íþróttir",
     "sport": "Körfubolti",
@@ -388,23 +367,8 @@
     "teams": [
       "Þór Ak."
     ],
-    "live": "https://fibalivestats.dcd.shared.geniussports.com/u/KKI/2856683/",
-    "fiba": "2856683",
     "res": "89–97",
     "kind": "Íþróttir"
-  },
-  {
-    "title": "Jólaglögg",
-    "source": "MAK / Hof",
-    "link": "https://www.mak.is/is/vidburdir/jolaglogg-1",
-    "start": "2026-12-04",
-    "end": "2026-12-05",
-    "time": "",
-    "image": "https://www.mak.is/static/calendar/images/1_vidburdir-mak-1200x17002x-maria-pals4662.jpg?v=1796423899",
-    "note": "",
-    "cat0": "Leiksýningar",
-    "venue": "Hamrar, Hof",
-    "kind": "Leiklist"
   },
   {
     "title": "HK – Þór",
@@ -420,21 +384,8 @@
     "teams": [
       "Þór"
     ],
-    "live": "https://www.hbstatz.is/?live=13108",
     "res": "38–41",
     "kind": "Íþróttir"
-  },
-  {
-    "title": "Lón",
-    "source": "Græni hatturinn",
-    "link": "https://www.graenihatturinn.is/is/lon-04-dec-2026/eid/294",
-    "start": "2026-12-04",
-    "end": "2026-12-04",
-    "time": "21:00",
-    "image": "https://www.graenihatturinn.is/storage/event/poster/main/368x430/Q1nJsUeACcLErMUQHPVVaB8gmg0qxL-metaTMOzbiBJLmpwZw==-.webp",
-    "note": "Fáir miðar · Frá 6.900 kr.",
-    "venue": "",
-    "kind": "Tónlist"
   },
   {
     "title": "Jólapartý Skoppu og Skrítlu",
