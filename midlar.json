@@ -1,0 +1,238 @@
+{
+ "uppfaert": "2026-12-05T21:11:17+00:00",
+ "dagar_vidvorun": 3,
+ "midlar": [
+  {
+   "midill": "Akureyri.net",
+   "straumur_virkar": true,
+   "villa": null,
+   "nyjast": "2026-12-05",
+   "dagar": 0,
+   "vidvorun": false
+  },
+  {
+   "midill": "Kaffið",
+   "straumur_virkar": true,
+   "villa": null,
+   "nyjast": "2026-12-05",
+   "dagar": 0,
+   "vidvorun": false
+  },
+  {
+   "midill": "Vikudagur",
+   "straumur_virkar": true,
+   "villa": null,
+   "nyjast": "2026-12-05",
+   "dagar": 0,
+   "vidvorun": false
+  },
+  {
+   "midill": "Trölli.is",
+   "straumur_virkar": true,
+   "villa": null,
+   "nyjast": "2026-12-05",
+   "dagar": 0,
+   "vidvorun": false
+  },
+  {
+   "midill": "Dal.is",
+   "straumur_virkar": true,
+   "villa": null,
+   "nyjast": "2026-12-01",
+   "dagar": 4,
+   "vidvorun": true
+  },
+  {
+   "midill": "SBA-Norðurleið",
+   "straumur_virkar": true,
+   "villa": null,
+   "nyjast": "2026-09-30",
+   "dagar": 66,
+   "vidvorun": true
+  },
+  {
+   "midill": "Fjallabyggð",
+   "straumur_virkar": true,
+   "villa": null,
+   "nyjast": "2026-12-04",
+   "dagar": 1,
+   "vidvorun": false
+  },
+  {
+   "midill": "Eyjafjarðarsveit",
+   "straumur_virkar": true,
+   "villa": null,
+   "nyjast": "2026-12-04",
+   "dagar": 1,
+   "vidvorun": false
+  },
+  {
+   "midill": "Hörgársveit",
+   "straumur_virkar": true,
+   "villa": null,
+   "nyjast": "2026-12-02",
+   "dagar": 3,
+   "vidvorun": false
+  },
+  {
+   "midill": "Grýtubakkahreppur",
+   "straumur_virkar": true,
+   "villa": null,
+   "nyjast": "2026-12-03",
+   "dagar": 2,
+   "vidvorun": false
+  },
+  {
+   "midill": "Svalbarðsstrandarhreppur",
+   "straumur_virkar": true,
+   "villa": null,
+   "nyjast": "2026-12-02",
+   "dagar": 3,
+   "vidvorun": false
+  },
+  {
+   "midill": "Akureyrarbær",
+   "straumur_virkar": true,
+   "villa": null,
+   "nyjast": "2026-12-03",
+   "dagar": 2,
+   "vidvorun": false
+  },
+  {
+   "midill": "Norðurorka",
+   "straumur_virkar": true,
+   "villa": null,
+   "nyjast": "2026-12-03",
+   "dagar": 2,
+   "vidvorun": false
+  },
+  {
+   "midill": "Vistorka",
+   "straumur_virkar": true,
+   "villa": null,
+   "nyjast": "2024-09-04",
+   "dagar": 822,
+   "vidvorun": true
+  },
+  {
+   "midill": "Háskólinn á Akureyri",
+   "straumur_virkar": true,
+   "villa": null,
+   "nyjast": "2026-12-03",
+   "dagar": 2,
+   "vidvorun": false
+  },
+  {
+   "midill": "Menntaskólinn á Akureyri",
+   "straumur_virkar": true,
+   "villa": null,
+   "nyjast": "2026-12-01",
+   "dagar": 4,
+   "vidvorun": true
+  },
+  {
+   "midill": "VMA",
+   "straumur_virkar": true,
+   "villa": null,
+   "nyjast": "2026-12-04",
+   "dagar": 1,
+   "vidvorun": false
+  },
+  {
+   "midill": "Menningarfélag Akureyrar",
+   "straumur_virkar": true,
+   "villa": null,
+   "nyjast": "2026-10-13",
+   "dagar": 53,
+   "vidvorun": true
+  },
+  {
+   "midill": "Listasafnið á Akureyri",
+   "straumur_virkar": true,
+   "villa": null,
+   "nyjast": "2026-12-04",
+   "dagar": 1,
+   "vidvorun": false
+  },
+  {
+   "midill": "Minjasafnið á Akureyri",
+   "straumur_virkar": true,
+   "villa": null,
+   "nyjast": "2026-11-25",
+   "dagar": 10,
+   "vidvorun": true
+  },
+  {
+   "midill": "Visit Akureyri",
+   "straumur_virkar": true,
+   "villa": null,
+   "nyjast": "2026-09-14",
+   "dagar": 82,
+   "vidvorun": true
+  },
+  {
+   "midill": "KA",
+   "straumur_virkar": true,
+   "villa": null,
+   "nyjast": "2026-12-04",
+   "dagar": 1,
+   "vidvorun": false
+  },
+  {
+   "midill": "Þór",
+   "straumur_virkar": true,
+   "villa": null,
+   "nyjast": "2026-12-05",
+   "dagar": 0,
+   "vidvorun": false
+  },
+  {
+   "midill": "Skautafélag Akureyrar",
+   "straumur_virkar": true,
+   "villa": null,
+   "nyjast": "2026-12-03",
+   "dagar": 2,
+   "vidvorun": false
+  },
+  {
+   "midill": "Hlíðarfjall",
+   "straumur_virkar": true,
+   "villa": null,
+   "nyjast": "2026-11-19",
+   "dagar": 16,
+   "vidvorun": true
+  },
+  {
+   "midill": "Samherji",
+   "straumur_virkar": true,
+   "villa": null,
+   "nyjast": "2026-12-03",
+   "dagar": 2,
+   "vidvorun": false
+  },
+  {
+   "midill": "Kjarnafæði Norðlenska",
+   "straumur_virkar": true,
+   "villa": null,
+   "nyjast": "2026-11-27",
+   "dagar": 8,
+   "vidvorun": true
+  },
+  {
+   "midill": "Norlandair",
+   "straumur_virkar": true,
+   "villa": null,
+   "nyjast": "2025-12-04",
+   "dagar": 366,
+   "vidvorun": true
+  },
+  {
+   "midill": "Glerártorg",
+   "straumur_virkar": true,
+   "villa": null,
+   "nyjast": "2026-11-26",
+   "dagar": 9,
+   "vidvorun": true
+  }
+ ]
+}
