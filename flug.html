@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Flug – Akureyrarblaðið</title>
-<meta name="description" content="Millilandaflug frá Akureyrarflugvelli: áætlunarflug, leiguflug og pakkaferðir með næstu brottför.">
+<meta name="description" content="Millilandaflug frá Akureyri: áætlunarflug með dagatali og bókun, leiguflug og pakkaferðir ferðaskrifstofa.">
 <meta property="og:title" content="Flug – Akureyrarblaðið">
 <meta property="og:site_name" content="Akureyrarblaðið">
 <meta property="og:type" content="website">
@@ -12,6 +12,56 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site.css">
+<style>
+/* Flug: spjöld í dálkum, dagatal við hlið upplýsinga þar sem pláss er */
+.fgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:0 32px}
+.fcard{border-top:3px solid var(--rule);padding:12px 0 22px}
+.fcard.cal{grid-column:1 / -1;display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,380px);gap:8px 40px;align-items:start}
+.fcard .op{font-size:13px;color:var(--mute)}
+.fcard h2{font:700 24px/1.2 var(--serif);margin:2px 0 6px;display:flex;justify-content:space-between;gap:12px}
+.fcard h2 .flag{font-size:28px;line-height:1}
+.fcard .when{font:700 17px var(--serif);margin:6px 0}
+.fcard .meta{font-size:14px;color:var(--ink2);margin:4px 0}
+.fcard .src{font-size:12px;color:var(--mute);margin-top:8px}
+.pill{display:inline-block;font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;background:#EEEDE7;color:var(--ink2)}
+.pill.warm{background:var(--amber-soft);color:#7A4507}
+.pill.sold{background:#EEEDE7;color:var(--mute)}
+.fbtn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;margin-top:10px;border-radius:999px;font:600 14px var(--sans);cursor:pointer;border:1px solid var(--green);background:var(--green);color:#fff;text-align:center}
+.fbtn.line{background:transparent;color:var(--green)}
+.fcard .fbtn{display:flex;width:fit-content}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--ink2);margin:8px 0}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:0}
+.wkrow{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin:10px 0}
+.wkrow span{text-align:center;padding:7px 0;font-size:13px;background:#EEEDE7;color:var(--mute)}
+.wkrow span.on{background:var(--green);color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+/* Dagatal */
+.cal-nav{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px}
+.cal-nav b{font:700 17px var(--serif)}
+.cal-nav button{min-width:44px;min-height:44px;border:1px solid var(--hair);background:transparent;font-size:20px;cursor:pointer;color:var(--ink)}
+.cal-nav button:disabled{opacity:.3;cursor:default}
+.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:3px}
+.cal-grid .wd{text-align:center;font-size:12px;font-weight:600;color:var(--mute);padding:4px 0}
+.cal-grid button,.cal-grid .blank{aspect-ratio:1;min-height:40px}
+.cal-grid button{position:relative;border:1px solid transparent;background:transparent;font:500 14px var(--sans);color:var(--ink);cursor:default;padding:0}
+.cal-grid button.past{color:#B5B3AA}
+.cal-grid button.fl{color:#fff;font-weight:700;cursor:pointer}
+/* Flugdagur: litur OG punktur undir tölunni (ekki aðeins litur) */
+.cal-grid button.fl::after{content:"";position:absolute;left:50%;bottom:5px;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:#fff}
+.cal-grid button.fl.past{opacity:.35;cursor:default}
+.cal-grid button.ret{border:2px dashed var(--green);cursor:pointer}
+.cal-grid button.today{border-color:var(--ink2)}
+.cal-grid button.sel{outline:3px solid var(--ink);outline-offset:-3px}
+.cal-grid button small{position:absolute;top:2px;left:0;right:0;font-size:9px;font-weight:700}
+.pick{font-size:14px;line-height:1.5;margin-top:10px}
+.hint{font-size:13px;color:var(--mute);margin-top:8px}
+.chips.sm .chip{min-height:40px}
+.pk{margin-top:14px;border-top:1px solid var(--hair)}
+.pk > button{display:flex;justify-content:space-between;width:100%;min-height:44px;align-items:center;border:0;background:transparent;font:700 14px var(--sans);color:var(--ink);cursor:pointer;padding:0}
+.pk a{display:flex;justify-content:space-between;min-height:44px;align-items:center;border-top:1px solid var(--hair);font-size:15px;font-weight:600}
+.pk a span{color:var(--green);font-weight:600;font-size:14px}
+@media (max-width:1023px){ .fcard.cal{grid-template-columns:minmax(0,1fr)} }
+@media (max-width:767px){ .fgrid{grid-template-columns:minmax(0,1fr)} }
+</style>
 </head>
 <body>
 <div id="site-header"></div>
@@ -22,19 +72,11 @@
 
   <div class="layout">
     <div>
-      <section class="sec" aria-labelledby="h-weekly">
-        <div class="sec-h"><h2 id="h-weekly">Áætlunarflug frá Akureyri</h2></div>
-        <div class="tbl-wrap" id="weekly"><p class="loading">Hleð flugi…</p></div>
-      </section>
-      <section class="sec" aria-labelledby="h-trips">
-        <div class="sec-h"><h2 id="h-trips">Leiguflug og pakkaferðir</h2></div>
-        <div class="tbl-wrap" id="trips"><p class="loading">Hleð…</p></div>
-      </section>
-      <p class="empty">Upplýsingar eru skráðar eftir heimasíðum flugfélaga og ferðaskrifstofa og geta breyst. Staðfestu alltaf tíma og verð við bókun.</p>
+      <div class="fgrid" id="flights"><p class="loading">Hleð flugi…</p></div>
+      <p class="empty" id="disclaimer" hidden>Upplýsingar eru skráðar eftir heimasíðum flugfélaga og ferðaskrifstofa og geta breyst. Staðfestu alltaf tíma og verð við bókun.</p>
     </div>
     <aside class="side" aria-label="Hliðardálkur">
       <div class="ad ad-mrec" role="complementary" aria-label="Auglýsing"></div>
-      <div class="ad ad-half" role="complementary" aria-label="Auglýsing"></div>
     </aside>
   </div>
 </main>
@@ -45,45 +87,234 @@
 <script>
 (function () {
 "use strict";
-var $ = AB.$, el = AB.el, pd = AB.pd, WDS = AB.WDS;
+var $ = AB.$, el = AB.el;
 AB.page({ page: "flug", view: "fl" });
 
-function table(cols, rows) {
-  var t = el("table", "fltab"), thead = el("thead"), tr = el("tr");
-  cols.forEach(function (c) { var th = el("th", c[1] || "", c[0]); th.scope = "col"; tr.appendChild(th); });
-  thead.appendChild(tr); t.appendChild(thead);
-  var tb = el("tbody"); rows.forEach(function (r) { tb.appendChild(r); }); t.appendChild(tb);
-  return t;
-}
-function cell(tr, content, cls) { var td = el("td", cls || ""); if (typeof content === "string") td.textContent = content; else td.appendChild(content); tr.appendChild(td); return td; }
-function link(f) { var a = el("a", "", (f.linkText || "Nánar").replace(/\s*›\s*$/, "")); a.href = f.link; a.target = "_blank"; a.rel = "noopener"; a.style.textDecoration = "underline"; return a; }
-function dest(f) { var s = el("span"); s.appendChild(document.createTextNode((f.flag ? f.flag + " " : ""))); s.appendChild(el("b", "", f.to)); return s; }
+// ---- Sömu gögn og reglur og Flug-flipinn í appinu (lib/main.dart, _FlightsPageState) ----
+var FL_ORDER = ["mán", "þri", "mið", "fim", "fös", "lau", "sun"];
+var DAY_NAMES = ["sun", "mán", "þri", "mið", "fim", "fös", "lau"];
+var MON_SHORT = ["jan", "feb", "mar", "apr", "maí", "jún", "júl", "ágú", "sep", "okt", "nóv", "des"];
+var MON_FULL = AB.MON;
+var COLORS = ["#1E5A46", "#B4690E", "#6B3FA0", "#0F766E"]; // ein fyrir hvern áfangastað í dagatali
+var PLURAL = { "mán": "mánudaga", "þri": "þriðjudaga", "mið": "miðvikudaga", "fim": "fimmtudaga", "fös": "föstudaga", "lau": "laugardaga", "sun": "sunnudaga" };
+var DAY = 864e5;
+function pday(s) { if (!s) return null; var p = String(s).slice(0, 10).split("-"); if (p.length < 3) return null; return Date.UTC(+p[0], +p[1] - 1, +p[2]); }
+function addDays(t, n) { return t + n * DAY; }
+function dObj(t) { return new Date(t); }
+function iso(t) { return dObj(t).toISOString().slice(0, 10); }
+function fdate(t) { var d = dObj(t); return d.getUTCDate() + ". " + MON_SHORT[d.getUTCMonth()]; }
+function full(t) { var d = dObj(t); return d.getUTCDate() + ". " + MON_FULL[d.getUTCMonth()]; }
+function dayName(t) { return DAY_NAMES[dObj(t).getUTCDay()]; }
+function joinIs(x) { return x.length <= 1 ? x.join("") : x.slice(0, -1).join(", ") + " og " + x[x.length - 1]; }
+function noArrow(s) { return String(s || "").replace(/\s*[›→]\s*$/, ""); }
+var T0 = pday(AB.ymd(AB.nowUTC()));
 
-AB.loadFlights().then(function (list) {
-  var rows = AB.flightRows(list), weekly = rows.filter(function (r) { return r.kind === "weekly"; }), trips = rows.filter(function (r) { return r.kind === "trip"; });
-  // Áætlunarflug: næsta brottför efst og auðkennd
-  var wb = $("weekly"); wb.innerHTML = "";
-  if (!weekly.length) wb.appendChild(el("p", "empty", "Ekkert áætlunarflug skráð núna."));
-  else wb.appendChild(table([["Næsta brottför"], ["Til"], ["Flugfélag", "hide-s"], ["Dagar"], ["Tímabil", "hide-s"], [""]], weekly.map(function (r, i) {
-    var f = r.f, tr = el("tr", i === 0 ? "next" : "");
-    cell(tr, r.next ? WDS[r.next.getUTCDay()] + " " + AB.shortDate(r.next) : "–");
-    cell(tr, dest(f)); cell(tr, f.operator, "hide-s"); cell(tr, (f.days || []).join(", "));
-    cell(tr, AB.shortDate(pd(f.from)) + " – " + AB.shortDate(pd(f.until)), "hide-s");
-    cell(tr, f.link ? link(f) : "");
-    return tr;
-  })));
-  var tb = $("trips"); tb.innerHTML = "";
-  if (!trips.length) tb.appendChild(el("p", "empty", "Engar leiguferðir skráðar núna."));
-  else tb.appendChild(table([["Brottför"], ["Til"], ["Ferðaskrifstofa / flugfélag", "hide-s"], ["Verð"], [""]], trips.map(function (r, i) {
-    var f = r.f, tr = el("tr", i === 0 && !weekly.length ? "next" : "");
-    cell(tr, AB.shortDate(pd(f.start)) + (f.end ? " – " + AB.shortDate(pd(f.end)) : ""));
-    cell(tr, dest(f)); cell(tr, f.operator || "", "hide-s");
-    var sold = /uppselt/i.test(f.note || "");
-    cell(tr, sold ? el("span", "badge sold", "Uppselt") : (f.price || ""));
-    cell(tr, f.link ? link(f) : "");
-    return tr;
-  })));
-}).catch(function () { AB.fail($("weekly"), "Gat ekki sótt flug. Reyndu aftur eftir smástund."); $("trips").innerHTML = ""; });
+function item(m) {
+  if (!m || typeof m !== "object") return null;
+  return { kind: m.kind || "", to: m.to || "", short: m.short || "", operator: m.operator || "", note: m.note || "", flag: m.flag || "",
+    link: m.link || "", linkText: m.linkText || "", bookRT: m.bookRT || "", bookOW: m.bookOW || "", times: m.times || "", price: m.price || "",
+    days: (m.days || []).map(String), from: pday(m.from), until: pday(m.until), start: pday(m.start), end: pday(m.end), last: pday(m.last), soldout: m.soldout === true };
+}
+function label(f) { return f.short || f.to; }
+function onDay(f, t) {
+  if (f.from == null || f.until == null || t < f.from || t > f.until) return false;
+  var wd = FL_ORDER[(dObj(t).getUTCDay() + 6) % 7];
+  return f.days.indexOf(wd) >= 0;
+}
+function nextFlight(w, t0) { var d = t0; for (var i = 0; i < 500; i++) { if (w.some(function (f) { return onDay(f, d); })) return d; d = addDays(d, 1); } return null; }
+function tripNext(f, t0) {
+  if (f.last == null || !f.days.length || !(t0 > f.start)) return f.start;
+  var d = t0, i = FL_ORDER.indexOf(f.days[0]);
+  while (d <= f.last) { if (i >= 0 && (dObj(d).getUTCDay() + 6) % 7 === i) return d; d = addDays(d, 1); }
+  return f.last;
+}
+function range(f) {
+  var s = dObj(f.start), e = dObj(f.end != null ? f.end : f.start);
+  if (s.getUTCFullYear() === e.getUTCFullYear() && s.getUTCMonth() === e.getUTCMonth()) return s.getUTCDate() + ".–" + e.getUTCDate() + ". " + MON_SHORT[e.getUTCMonth()] + " " + e.getUTCFullYear();
+  return fdate(f.start) + (s.getUTCFullYear() !== e.getUTCFullYear() ? " " + s.getUTCFullYear() : "") + " – " + fdate(f.end) + " " + e.getUTCFullYear();
+}
+function src(f) { var i = f.link.indexOf("//"); return i < 0 ? "" : f.link.slice(i + 2).split("/")[0].replace("www.", ""); }
+
+var ALL = [], PK = [], CALS = {};
+
+function render() {
+  var box = $("flights"); box.innerHTML = "";
+  var weekly = ALL.filter(function (f) { return f.kind === "weekly" && f.until != null && f.until >= T0; });
+  var blocks = [], byOp = {};
+  weekly.forEach(function (f) { (byOp[f.operator] = byOp[f.operator] || []).push(f); });
+  Object.keys(byOp).forEach(function (op) {
+    var nx = nextFlight(byOp[op], T0);
+    blocks.push({ key: nx != null ? nx : 1e15, node: calendar(op, byOp[op]) });
+  });
+  ALL.filter(function (f) { return f.kind !== "weekly"; }).forEach(function (f) {
+    if (f.start == null || (f.last != null ? f.last : f.start) < T0) return; // ferð hverfur daginn eftir brottför
+    var nd = tripNext(f, T0);
+    blocks.push({ key: f.soldout ? 1e14 + nd : nd, node: trip(f) }); // uppseldar ferðir raðast neðst
+  });
+  blocks.sort(function (a, b) { return a.key - b.key; });
+  $("disclaimer").hidden = !blocks.length;
+  if (!blocks.length) { box.appendChild(el("p", "empty", "Engin flug skráð.")); return; }
+  blocks.forEach(function (b) { box.appendChild(b.node); });
+}
+
+// ---- Stök ferð (leiguflug) ----
+function trip(f) {
+  var c = el("article", "fcard"), dd = Math.round((tripNext(f, T0) - T0) / DAY);
+  c.appendChild(el("div", "op", f.operator + " · leiguflug"));
+  var h = el("h2"); h.appendChild(el("span", "", "Akureyri – " + f.to)); h.appendChild(el("span", "flag", f.flag || "✈︎")); c.appendChild(h);
+  c.appendChild(el("div", "when", range(f)));
+  var pill = dd > 1 ? "Eftir " + dd + " daga" : dd === 1 ? "Á morgun" : dd === 0 ? "Í dag" : "Ferðin er hafin";
+  c.appendChild(el("span", "pill" + (dd > 0 && dd <= 14 ? " warm" : ""), pill));
+  if (f.soldout) { c.appendChild(document.createTextNode(" ")); c.appendChild(el("span", "pill sold", "Uppselt")); }
+  if (f.times) c.appendChild(el("div", "meta", "Tímar: " + f.times));
+  if (f.price) c.appendChild(el("div", "meta", f.price)).style.fontWeight = "600";
+  if (f.note) c.appendChild(el("div", "meta", f.note));
+  if (f.link) { var a = el("a", "fbtn line", noArrow(f.linkText) || "Skoða"); a.href = f.link; a.target = "_blank"; a.rel = "noopener"; c.appendChild(a); }
+  if (src(f)) c.appendChild(el("div", "src", "Heimild: " + src(f)));
+  return c;
+}
+
+// ---- Pakkaferðir með áætlunarflugi (úr ferdir.json „groups“) ----
+function pkList(w, st, wrap) {
+  var ops = {}; w.forEach(function (f) { ops[f.operator] = 1; });
+  var list = PK.filter(function (k) { return ops[k.operator] && (k.last == null || k.last >= T0); });
+  if (!list.length) return;
+  list = list.filter(function (k) { return !k.soldout; }).concat(list.filter(function (k) { return k.soldout; }));
+  var pk = el("div", "pk"), b = el("button", "", ""); b.type = "button"; b.setAttribute("aria-expanded", st.pkOpen ? "true" : "false");
+  b.appendChild(el("span", "", "Pakkaferðir með þessu flugi (" + list.length + ")")); b.appendChild(el("span", "", st.pkOpen ? "▴" : "▾"));
+  b.addEventListener("click", function () { st.pkOpen = !st.pkOpen; render(); });
+  pk.appendChild(b);
+  if (st.pkOpen) list.forEach(function (g) {
+    var a = el(g.link ? "a" : "div"); if (g.link) { a.href = g.link; a.target = "_blank"; a.rel = "noopener"; }
+    a.appendChild(document.createTextNode(g.agency)); if (g.link) a.appendChild(el("span", "", "Sjá nánar"));
+    pk.appendChild(a);
+  });
+  wrap.appendChild(pk);
+}
+
+// ---- Áætlunarflug: eitt dagatal á flugfélag ----
+function calendar(op, w) {
+  var st = CALS[op] = CALS[op] || { filter: "", viewMonth: null, out: null, outF: null, ret: null, expanded: null, pkOpen: false };
+  var labels = []; w.forEach(function (f) { if (labels.indexOf(label(f)) < 0) labels.push(label(f)); });
+  var sel = w.filter(function (f) { return !st.filter || label(f) === st.filter; });
+  var t0d = dObj(T0), first = Date.UTC(t0d.getUTCFullYear(), t0d.getUTCMonth(), 1), minFrom = null, lastDay = T0;
+  w.forEach(function (f) { if (f.from != null && (minFrom == null || f.from < minFrom)) minFrom = f.from; if (f.until != null && f.until > lastDay) lastDay = f.until; });
+  if (minFrom != null) { var mf = dObj(minFrom), m = Date.UTC(mf.getUTCFullYear(), mf.getUTCMonth(), 1); if (m > first) first = m; }
+  var ld = dObj(lastDay), lastM = Date.UTC(ld.getUTCFullYear(), ld.getUTCMonth(), 1);
+  var vm = st.viewMonth != null ? st.viewMonth : first;
+  var nx = nextFlight(sel.length ? sel : w, T0);
+  var ops = w.map(function (f) { return f.operator; }).filter(function (x, i, a) { return a.indexOf(x) === i; }).join(", ");
+  var route = labels.join(" og ");
+  var flag = (w.filter(function (f) { return f.flag; })[0] || w[0]).flag;
+  var far = nx != null && (nx - T0) / DAY > 60;
+
+  var c = el("article", "fcard cal"), info = el("div");
+  c.appendChild(info);
+  info.appendChild(el("div", "op", ops + " · áætlunarflug"));
+  var h = el("h2"); h.appendChild(el("span", "", "Akureyri – " + route)); h.appendChild(el("span", "flag", flag || "✈︎")); info.appendChild(h);
+
+  // Flug langt í burtu (yfir 60 dagar): samandregið spjald fyrst, eins og í appinu
+  if (far && st.expanded !== true) {
+    c.className = "fcard";
+    var days = {}; w.forEach(function (f) { f.days.forEach(function (d) { days[d] = 1; }); });
+    var wk = el("div", "wkrow"); FL_ORDER.forEach(function (d) { var s = el("span", days[d] ? "on" : "", d); if (days[d]) s.setAttribute("aria-label", d + ": flogið"); wk.appendChild(s); }); info.appendChild(wk);
+    w.forEach(function (f) { if (f.from != null && f.until != null) info.appendChild(el("div", "when", "Alla " + joinIs(FL_ORDER.filter(function (d) { return f.days.indexOf(d) >= 0; }).map(function (d) { return PLURAL[d] || d; })) + " · " + full(f.from) + " – " + full(f.until) + " " + dObj(f.until).getUTCFullYear())); });
+    info.appendChild(el("span", "pill", "Næsta flug: " + dayName(nx) + ". " + full(nx) + " · eftir " + Math.round((nx - T0) / DAY) + " daga"));
+    var ex = el("button", "fbtn line", "Sjá dagatal og bóka"); ex.type = "button"; ex.style.display = "flex"; ex.addEventListener("click", function () { st.expanded = true; render(); }); info.appendChild(ex);
+    pkList(w, st, info);
+    return c;
+  }
+  if (far) { var hide = el("button", "chip", "Fela dagatal"); hide.type = "button"; hide.addEventListener("click", function () { st.expanded = false; render(); }); info.appendChild(hide); }
+
+  if (nx != null) {
+    var fl = w.filter(function (f) { return onDay(f, nx); }).map(label).join(" + ");
+    var p = el("p", "meta"); p.appendChild(document.createTextNode("Næsta flug: ")); p.appendChild(el("b", "", dayName(nx) + ". " + fdate(nx))); p.appendChild(document.createTextNode(" · " + fl)); info.appendChild(p);
+  } else info.appendChild(el("p", "meta", "Engin flug framundan"));
+
+  if (labels.length > 1) {
+    var chips = el("div", "chips sm"); chips.setAttribute("role", "group"); chips.setAttribute("aria-label", "Áfangastaður");
+    ["Allt"].concat(labels).forEach(function (x) {
+      var b = el("button", "chip", x); b.type = "button"; b.setAttribute("aria-pressed", (x === "Allt" ? !st.filter : st.filter === x) ? "true" : "false");
+      b.addEventListener("click", function () { st.filter = x === "Allt" ? "" : x; st.out = st.outF = st.ret = null; render(); });
+      chips.appendChild(b);
+    });
+    info.appendChild(chips);
+  }
+  var lg = el("div", "legend"); labels.forEach(function (l, i) { var s = el("span"); var dot = el("i"); dot.style.background = COLORS[i % COLORS.length]; s.appendChild(dot); s.appendChild(document.createTextNode(l)); lg.appendChild(s); }); info.appendChild(lg);
+
+  // Valið flug og bókunarhnappur ({dd}/{rd} fyllt inn eins og í appinu)
+  if (st.out != null && st.outF) {
+    var f = st.outF, pk = el("div", "pick");
+    pk.appendChild(el("b", "", "Út: ")); pk.appendChild(document.createTextNode(dayName(st.out) + ". " + fdate(st.out) + " · Akureyri – " + label(f)));
+    pk.appendChild(el("br"));
+    if (st.ret != null) { pk.appendChild(el("b", "", "Heim: ")); pk.appendChild(document.createTextNode(dayName(st.ret) + ". " + fdate(st.ret))); }
+    else pk.appendChild(el("span", "hint", "Veldu heimferðardag á dagatalinu (merktir með brotinni línu), eða bókaðu aðra leið."));
+    info.appendChild(pk);
+    var tmpl = st.ret != null ? f.bookRT : f.bookOW, href = tmpl || f.link;
+    if (href) {
+      var a = el("a", "fbtn", st.ret != null ? "Bóka fram og til baka á " + f.operator : "Bóka aðra leið á " + f.operator);
+      a.href = href.replace(/\{dd\}/g, iso(st.out)).replace(/\{rd\}/g, st.ret != null ? iso(st.ret) : ""); a.target = "_blank"; a.rel = "noopener";
+      info.appendChild(a);
+    }
+    info.appendChild(el("p", "hint", "Tímar og verð sjást hjá " + f.operator + ", og þar er hægt að breyta dögum." + (f.note ? " " + f.note : "")));
+  } else info.appendChild(el("p", "hint", "Veldu flugdag á dagatalinu til að skoða flug og bóka."));
+  pkList(w, st, info);
+
+  // Mánaðardagatal
+  var cal = el("div"); c.appendChild(cal);
+  var nav = el("div", "cal-nav"), vmd = dObj(vm);
+  var prev = el("button", "", "‹"); prev.type = "button"; prev.setAttribute("aria-label", "Fyrri mánuður"); prev.disabled = !(vm > first);
+  prev.addEventListener("click", function () { st.viewMonth = Date.UTC(vmd.getUTCFullYear(), vmd.getUTCMonth() - 1, 1); render(); });
+  var next = el("button", "", "›"); next.type = "button"; next.setAttribute("aria-label", "Næsti mánuður"); next.disabled = !(vm < lastM);
+  next.addEventListener("click", function () { st.viewMonth = Date.UTC(vmd.getUTCFullYear(), vmd.getUTCMonth() + 1, 1); render(); });
+  nav.appendChild(prev); var mt = el("b", "", MON_FULL[vmd.getUTCMonth()] + " " + vmd.getUTCFullYear()); mt.setAttribute("aria-live", "polite"); nav.appendChild(mt); nav.appendChild(next);
+  cal.appendChild(nav);
+  var g = el("div", "cal-grid"); g.setAttribute("role", "grid"); g.setAttribute("aria-label", "Flugdagar í " + MON_FULL[vmd.getUTCMonth()]);
+  FL_ORDER.forEach(function (d) { g.appendChild(el("div", "wd", d)); });
+  var offset = (dObj(vm).getUTCDay() + 6) % 7, nDays = new Date(Date.UTC(vmd.getUTCFullYear(), vmd.getUTCMonth() + 1, 0)).getUTCDate();
+  for (var i = 0; i < offset; i++) g.appendChild(el("div", "blank"));
+  for (var d = 1; d <= nDays; d++) g.appendChild(dayCell(w, sel, Date.UTC(vmd.getUTCFullYear(), vmd.getUTCMonth(), d), st, labels));
+  cal.appendChild(g);
+  return c;
+}
+
+function dayCell(w, sel, t, st, labels) {
+  var fl = sel.filter(function (f) { return onDay(f, t); }), past = t < T0, isOut = st.out === t, isRet = st.ret === t;
+  var inRange = st.out != null && st.outF && st.ret == null && t > st.out && onDay(st.outF, t);
+  var b = el("button"); b.type = "button";
+  var cls = []; if (past) cls.push("past"); if (t === T0) cls.push("today"); if (fl.length) cls.push("fl"); if (isOut || isRet) cls.push("sel"); if (inRange) cls.push("ret");
+  b.className = cls.join(" ");
+  if (fl.length) b.style.background = COLORS[labels.indexOf(label(fl[0])) % COLORS.length];
+  if (isOut || isRet) b.appendChild(el("small", "", isOut ? "út" : "heim"));
+  b.appendChild(document.createTextNode(String(dObj(t).getUTCDate())));
+  var desc = dayName(t) + ". " + fdate(t) + (fl.length ? ": flug til " + fl.map(label).join(" og ") : "");
+  b.setAttribute("aria-label", desc + (isOut ? " (útflug valið)" : isRet ? " (heimflug valið)" : inRange ? " (hægt að velja sem heimferð)" : ""));
+  var usable = !past && (fl.length || inRange || isOut);
+  if (!usable) { b.disabled = true; return b; }
+  b.addEventListener("click", function () {
+    if (st.out != null && st.out === t) { st.out = st.outF = st.ret = null; }
+    else if (fl.length && (st.out == null || st.ret != null || t < st.out || fl[0] !== st.outF)) { st.out = t; st.outF = fl[0]; st.ret = null; }
+    else if (st.out != null && st.ret == null && t > st.out && onDay(st.outF, t)) { st.ret = t; }
+    render();
+  });
+  return b;
+}
+
+// ---- Hleðsla: flug.json + flug_nytt.json + ferdir.json (trips og groups), eins og appið ----
+Promise.all([
+  AB.getJSON("flug.json"),
+  AB.getJSON("flug_nytt.json").catch(function () { return []; }),
+  AB.getJSON("ferdir.json").catch(function () { return {}; })
+]).then(function (r) {
+  var test = new URLSearchParams(location.search).get("tomt") === "1"; // aðeins til prófunar á tómu ástandi
+  ALL = test ? [] : (r[0] || []).concat(r[1] || [], (r[2] && r[2].trips) || []).map(item).filter(Boolean);
+  PK = test ? [] : (((r[2] && r[2].groups) || []).map(function (g) {
+    var dests = (g.dests || []).map(String);
+    if (!g.operator || !g.agency || !dests.length) return null;
+    return { operator: g.operator, agency: g.agency, dests: dests, link: g.link || "", soldout: g.soldout === true, last: pday(g.last) };
+  }).filter(Boolean));
+  render();
+}).catch(function () { AB.fail($("flights"), "Gat ekki sótt flug. Athugaðu netið og reyndu aftur."); });
 })();
 </script>
 </body>
