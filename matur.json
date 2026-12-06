@@ -20,7 +20,8 @@
    },
    "verified": "2026-12-06",
    "src": "va",
-   "srcUrl": "https://www.visitakureyri.is/en/see-and-do/eat-drink/hot-meals-hrisalundur"
+   "srcUrl": "https://www.visitakureyri.is/en/see-and-do/eat-drink/hot-meals-hrisalundur",
+   "lesid": "2026-12-06"
   },
   {
    "id": "akureyri-backpackers",
@@ -46,27 +47,35 @@
    },
    "verified": "2026-12-06",
    "src": "vefur",
-   "srcUrl": "https://www.akureyribackpackers.com/contact-us/"
+   "srcUrl": "https://www.akureyribackpackers.com/contact-us/",
+   "lesid": "2026-12-06"
   },
   {
    "id": "aurora",
    "n": "Aurora",
    "t": "mat",
    "c": "Veitingastaður",
-   "d": "Veitingastaður Berjaya-hótelsins með hráefni úr heimabyggð. Hádegismatur 12–14, kvöldmatur 18–21.",
+   "d": "Veitingastaður Berjaya-hótelsins með hráefni úr heimabyggð.",
    "a": "",
    "p": "518 1000",
-   "h": "Mán-Sun 12-21",
+   "h": "Sun-Mán 7-10, Þri-Lau 7-10&17-21",
    "tags": [],
-   "unc": "",
+   "unc": "Morgunverður daglega 7–10, kvöldverður þri–lau 17–21. Barinn er opinn þri–lau 16–22 og sun–mán 16–19.",
    "site": "",
    "sources": {
     "va": "aurora-resturant-at-icelandair-hotel",
     "pdf": "Aurora - Berjaya Iceland"
    },
-   "verified": "2026-03-23",
-   "src": "pdf",
-   "srcUrl": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf"
+   "verified": "2026-12-06",
+   "src": "vefur",
+   "srcUrl": null,
+   "handvirkt": {
+    "h": "Sun-Mán 7-10, Þri-Lau 7-10&17-21",
+    "src": "vefur",
+    "heimild": "heimasíða staðarins",
+    "dags": "2026-12-06"
+   },
+   "lesid": "2026-12-06"
   },
   {
    "id": "bautinn",
@@ -90,7 +99,8 @@
    },
    "verified": "2026-12-06",
    "src": "vefur",
-   "srcUrl": "https://bautinn.is/stadurinn/"
+   "srcUrl": "https://bautinn.is/stadurinn/",
+   "lesid": "2026-12-06"
   },
   {
    "id": "centrum",
@@ -110,9 +120,17 @@
     "va": "centrum-kitchen-bar",
     "pdf": "Centrum Kitchen & Bar"
    },
-   "verified": "2026-03-23",
+   "verified": "2026-12-06",
    "src": "pdf",
-   "srcUrl": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf"
+   "srcUrl": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf",
+   "handvirkt": {
+    "h": "Sun-Mið 11:30-23, Fim-Lau 11:30-24",
+    "src": "pdf",
+    "heimild": "Visit Akureyri 2026 (PDF-listinn)",
+    "dags": "2026-12-06",
+    "slod": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf"
+   },
+   "lesid": "2026-12-06"
   },
   {
    "id": "eyja",
@@ -122,7 +140,7 @@
    "d": "Vínbar með bjór úr héraði og bistró-réttum.",
    "a": "",
    "p": "853 8002",
-   "h": "Þri-Fim 16-22, Fös-Lau 16-24",
+   "h": "Sun-Fim 16-22, Fös-Lau 16-23:30",
    "tags": [],
    "unc": "",
    "site": "https://www.eyjaak.is/",
@@ -136,9 +154,17 @@
     "va": "eyja-wine-bar-bistro",
     "pdf": "Eyja Wine Bar & Bistro"
    },
-   "verified": null,
-   "src": null,
-   "srcUrl": null
+   "verified": "2026-12-06",
+   "src": "vefur",
+   "srcUrl": "https://www.eyjaak.is/",
+   "handvirkt": {
+    "h": "Sun-Fim 16-22, Fös-Lau 16-23:30",
+    "src": "vefur",
+    "heimild": "heimasíða staðarins",
+    "dags": "2026-12-06",
+    "slod": "https://www.eyjaak.is/"
+   },
+   "lesid": "2026-12-06"
   },
   {
    "id": "greifinn",
@@ -162,7 +188,8 @@
    },
    "verified": "2026-12-06",
    "src": "vefur",
-   "srcUrl": "https://www.greifinn.is/"
+   "srcUrl": "https://www.greifinn.is/",
+   "lesid": "2026-12-06"
   },
   {
    "id": "indian-curry-house",
@@ -170,9 +197,9 @@
    "t": "mat",
    "c": "Indverskur",
    "d": "Indverskur matur í miðbænum, líka grænmetisréttir. Á staðnum eða tekið með.",
-   "a": "",
+   "a": "Ráðhústorg 3",
    "p": "461 4242",
-   "h": "Mán-Fös 11:30-13:30&17-21, Lau-Sun 17-21",
+   "h": "Þri-Fös 11:30-13:30&17-21, Lau-Sun 17-21",
    "tags": [
     "Grænmetisréttir"
    ],
@@ -182,9 +209,16 @@
     "va": "indian-curry-house",
     "pdf": "Indian Curry House"
    },
-   "verified": "2026-03-23",
-   "src": "pdf",
-   "srcUrl": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf"
+   "verified": "2026-12-06",
+   "src": "vefur",
+   "srcUrl": null,
+   "handvirkt": {
+    "h": "Þri-Fös 11:30-13:30&17-21, Lau-Sun 17-21",
+    "src": "vefur",
+    "heimild": "heimasíða staðarins",
+    "dags": "2026-12-06"
+   },
+   "lesid": "2026-12-06"
   },
   {
    "id": "idunn",
@@ -210,7 +244,8 @@
    },
    "verified": "2026-12-06",
    "src": "vefur",
-   "srcUrl": "https://idunnmatholl.is/"
+   "srcUrl": "https://idunnmatholl.is/",
+   "lesid": "2026-12-06"
   },
   {
    "id": "krua-siam",
@@ -236,7 +271,8 @@
    },
    "verified": "2026-12-06",
    "src": "vefur",
-   "srcUrl": "https://kruasiam.is/is"
+   "srcUrl": "https://kruasiam.is/is",
+   "lesid": "2026-12-06"
   },
   {
    "id": "majo",
@@ -253,9 +289,17 @@
    "sources": {
     "pdf": "Majó (Hof)"
    },
-   "verified": "2026-03-23",
+   "verified": "2026-12-06",
    "src": "pdf",
-   "srcUrl": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf"
+   "srcUrl": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf",
+   "handvirkt": {
+    "h": "Mán-Fös 11:30-14",
+    "src": "pdf",
+    "heimild": "Visit Akureyri 2026 (PDF-listinn)",
+    "dags": "2026-12-06",
+    "slod": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf"
+   },
+   "lesid": "2026-12-06"
   },
   {
    "id": "mulaberg",
@@ -277,7 +321,8 @@
    },
    "verified": "2026-12-06",
    "src": "va",
-   "srcUrl": "https://www.visitakureyri.is/en/see-and-do/eat-drink/mulaberg"
+   "srcUrl": "https://www.visitakureyri.is/en/see-and-do/eat-drink/mulaberg",
+   "lesid": "2026-12-06"
   },
   {
    "id": "north",
@@ -285,9 +330,9 @@
    "t": "mat",
    "c": "Veitingastaður",
    "d": "Smakkseðill úr hráefni af Norðurlandi. Morgunverður daglega, kvöldverður frá miðvikudegi til laugardags.",
-   "a": "",
+   "a": "Hafnarstræti 67",
    "p": "454 5070",
-   "h": "Mán-Sun 7-11, Mið-Lau 18-22",
+   "h": "Sun-Þri 7-11, Mið-Lau 7-11&18-22",
    "tags": [],
    "unc": "",
    "site": "https://www.northrestaurant.is/",
@@ -295,9 +340,17 @@
     "va": "north-restaurant",
     "pdf": "North"
    },
-   "verified": "2026-03-23",
+   "verified": "2026-12-06",
    "src": "pdf",
-   "srcUrl": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf"
+   "srcUrl": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf",
+   "handvirkt": {
+    "h": "Sun-Þri 7-11, Mið-Lau 7-11&18-22",
+    "src": "pdf",
+    "heimild": "Visit Akureyri 2026 (PDF-listinn)",
+    "dags": "2026-12-06",
+    "slod": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf"
+   },
+   "lesid": "2026-12-06"
   },
   {
    "id": "presley",
@@ -305,9 +358,9 @@
    "t": "mat",
    "c": "Grill og bar",
    "d": "Hamborgarar, pítsur og grillmatur við Kaupvangsstræti, líka vegan réttir.",
-   "a": "Kaupvangsstræti",
+   "a": "Kaupvangsstræti 23",
    "p": "846 3093",
-   "h": "Mán-Fim 18-23, Fös 18-01, Lau 13-01, Sun 13-23",
+   "h": "Mán-Fim 18-23, Fös 18-1, Lau 13-1, Sun 13-23",
    "tags": [
     "Vegan valkostir"
    ],
@@ -317,9 +370,17 @@
     "va": "grillstofan",
     "pdf": "Presley bar & grill"
    },
-   "verified": "2026-03-23",
+   "verified": "2026-12-06",
    "src": "pdf",
-   "srcUrl": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf"
+   "srcUrl": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf",
+   "handvirkt": {
+    "h": "Mán-Fim 18-23, Fös 18-1, Lau 13-1, Sun 13-23",
+    "src": "pdf",
+    "heimild": "Visit Akureyri 2026 (PDF-listinn)",
+    "dags": "2026-12-06",
+    "slod": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf"
+   },
+   "lesid": "2026-12-06"
   },
   {
    "id": "rub23",
@@ -343,7 +404,8 @@
    },
    "verified": "2026-12-06",
    "src": "vefur",
-   "srcUrl": "https://rub23.is/stadurinn/"
+   "srcUrl": "https://rub23.is/stadurinn/",
+   "lesid": "2026-12-06"
   },
   {
    "id": "shanghai",
@@ -361,9 +423,17 @@
     "va": "sjanghae",
     "pdf": "Shanghai"
    },
-   "verified": "2026-03-23",
+   "verified": "2026-12-06",
    "src": "pdf",
-   "srcUrl": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf"
+   "srcUrl": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf",
+   "handvirkt": {
+    "h": "Mán-Fim 11-21:30, Fös-Lau 16:30-22, Sun 16:30-21:30",
+    "src": "pdf",
+    "heimild": "Visit Akureyri 2026 (PDF-listinn)",
+    "dags": "2026-12-06",
+    "slod": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf"
+   },
+   "lesid": "2026-12-06"
   },
   {
    "id": "strikid",
@@ -381,9 +451,17 @@
     "va": "strikid",
     "pdf": "Strikið"
    },
-   "verified": "2026-03-23",
+   "verified": "2026-12-06",
    "src": "pdf",
-   "srcUrl": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf"
+   "srcUrl": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf",
+   "handvirkt": {
+    "h": "Mán-Fim 11:30-21, Fös 11:30-22, Lau 12-22, Sun 12-21",
+    "src": "pdf",
+    "heimild": "Visit Akureyri 2026 (PDF-listinn)",
+    "dags": "2026-12-06",
+    "slod": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf"
+   },
+   "lesid": "2026-12-06"
   },
   {
    "id": "terian",
@@ -407,7 +485,8 @@
    },
    "verified": "2026-12-06",
    "src": "vefur",
-   "srcUrl": "https://www.terian.is/opnunartimar"
+   "srcUrl": "https://www.terian.is/opnunartimar",
+   "lesid": "2026-12-06"
   },
   {
    "id": "verksmidjan",
@@ -425,9 +504,17 @@
     "va": "verksmidjan",
     "pdf": "Verksmiðjan - Glerártorg"
    },
-   "verified": "2026-03-23",
+   "verified": "2026-12-06",
    "src": "pdf",
-   "srcUrl": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf"
+   "srcUrl": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf",
+   "handvirkt": {
+    "h": "Sun-Fim 11:30-21, Fös-Lau 11:30-21:30",
+    "src": "pdf",
+    "heimild": "Visit Akureyri 2026 (PDF-listinn)",
+    "dags": "2026-12-06",
+    "slod": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf"
+   },
+   "lesid": "2026-12-06"
   },
   {
    "id": "vitinn",
@@ -439,15 +526,23 @@
    "p": "462 1400",
    "h": "Mán-Fös 11-14",
    "tags": [],
-   "unc": "",
+   "unc": "Aðrir tímar aðeins fyrir hópa.",
    "site": "",
    "sources": {
     "va": "vitinn",
     "pdf": "Vitinn mathús"
    },
-   "verified": "2026-03-23",
+   "verified": "2026-12-06",
    "src": "pdf",
-   "srcUrl": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf"
+   "srcUrl": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf",
+   "handvirkt": {
+    "h": "Mán-Fös 11-14",
+    "src": "pdf",
+    "heimild": "Visit Akureyri 2026 (PDF-listinn)",
+    "dags": "2026-12-06",
+    "slod": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf"
+   },
+   "lesid": "2026-12-06"
   },
   {
    "id": "ak-inn",
@@ -459,7 +554,7 @@
    "p": "464 6474",
    "h": "Mán-Fös 8-23:30, Lau-Sun 9-23:30",
    "tags": [],
-   "unc": "",
+   "unc": "Tíminn á við lúguna. Salurinn lokar kl. 23.",
    "site": "https://www.nestin.is/",
    "sources": {
     "vefur": {
@@ -472,7 +567,15 @@
    },
    "verified": "2026-12-06",
    "src": "vefur",
-   "srcUrl": "https://www.nestin.is/"
+   "srcUrl": "https://www.nestin.is/",
+   "handvirkt": {
+    "h": "Mán-Fös 8-23:30, Lau-Sun 9-23:30",
+    "src": "vefur",
+    "heimild": "heimasíða staðarins",
+    "dags": "2026-12-06",
+    "slod": "https://www.nestin.is/"
+   },
+   "lesid": "2026-12-06"
   },
   {
    "id": "astro-pizza",
@@ -489,9 +592,17 @@
    "sources": {
     "va": "astro-pizza"
    },
-   "verified": null,
-   "src": null,
-   "srcUrl": null
+   "verified": "2026-12-06",
+   "src": "va",
+   "srcUrl": "https://www.visitakureyri.is/en/see-and-do/eat-drink/astro-pizza",
+   "handvirkt": {
+    "h": "Mán-Sun 16-21",
+    "src": "va",
+    "heimild": "Visit Akureyri 2026",
+    "dags": "2026-12-06",
+    "slod": "https://www.visitakureyri.is/en/see-and-do/eat-drink/astro-pizza"
+   },
+   "lesid": "2026-12-06"
   },
   {
    "id": "dj-grill",
@@ -499,7 +610,7 @@
    "t": "fljot",
    "c": "Grill",
    "d": "Hamborgarar og grillmatur.",
-   "a": "",
+   "a": "Strandgata 11",
    "p": "462 1800",
    "h": "Mán-Fös 11:30-21, Lau-Sun 12-21",
    "tags": [],
@@ -509,9 +620,16 @@
     "va": "dj-grill",
     "pdf": "DJ Grill"
    },
-   "verified": "2026-03-23",
-   "src": "pdf",
-   "srcUrl": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf"
+   "verified": "2026-12-06",
+   "src": "vefur",
+   "srcUrl": null,
+   "handvirkt": {
+    "h": "Mán-Fös 11:30-21, Lau-Sun 12-21",
+    "src": "vefur",
+    "heimild": "heimasíða staðarins",
+    "dags": "2026-12-06"
+   },
+   "lesid": "2026-12-06"
   },
   {
    "id": "dominos",
@@ -519,18 +637,25 @@
    "t": "fljot",
    "c": "Pítsustaður",
    "d": "Pítsur til að sækja eða fá sendar.",
-   "a": "",
-   "p": "",
-   "h": "Mán-Fös 11:30-21, Lau-Sun 12-21",
+   "a": "Undirhlíð 1",
+   "p": "581 2345",
+   "h": "Sun-Fim 11-22, Fös-Lau 11-24",
    "tags": [],
-   "unc": "Opnunartími er ekki staðfestur fyrir þennan vetur.",
+   "unc": "",
    "site": "https://www.dominos.is/",
    "sources": {
     "va": "dominos-pizza"
    },
-   "verified": null,
-   "src": null,
-   "srcUrl": null
+   "verified": "2026-12-06",
+   "src": "google",
+   "srcUrl": null,
+   "handvirkt": {
+    "h": "Sun-Fim 11-22, Fös-Lau 11-24",
+    "src": "google",
+    "heimild": "Google-skráning, yfirfarin af eiganda síðunnar",
+    "dags": "2026-12-06"
+   },
+   "lesid": "2026-12-06"
   },
   {
    "id": "leirunesti",
@@ -540,16 +665,29 @@
    "d": "Grill og sjoppa með akstursafgreiðslu.",
    "a": "Leiruvegur",
    "p": "461 3008",
-   "h": null,
+   "h": "Mán-Fös 8-23:30, Lau-Sun 9-23:30",
    "tags": [],
-   "unc": "",
-   "site": "",
+   "unc": "Tíminn á við lúguna. Salurinn lokar kl. 22.",
+   "site": "https://www.nestin.is/",
    "sources": {
-    "va": "leirunesti"
+    "va": "leirunesti",
+    "vefur": {
+     "url": "https://www.nestin.is/",
+     "lesari": "texti",
+     "fra": "LEIRUNESTI",
+     "til": "Veitingasalur"
+    }
    },
-   "verified": null,
-   "src": null,
-   "srcUrl": null
+   "verified": "2026-12-06",
+   "src": "vefur",
+   "srcUrl": "https://www.nestin.is/",
+   "handvirkt": {
+    "h": "Mán-Fös 8-23:30, Lau-Sun 9-23:30",
+    "src": "google",
+    "heimild": "Google-skráning, yfirfarin af eiganda síðunnar",
+    "dags": "2026-12-06"
+   },
+   "lesid": "2026-12-06"
   },
   {
    "id": "malik",
@@ -559,16 +697,24 @@
    "d": "Kebab, pítsur og hamborgarar. Opið langt fram á nótt um helgar.",
    "a": "Skipagata 2",
    "p": "791 4900",
-   "h": "Sun-Fim 11-23, Fös-Lau 11-05",
+   "h": "Sun-Fim 11-23, Fös-Lau 11-5",
    "tags": [],
    "unc": "",
    "site": "https://malik.is/",
    "sources": {
     "pdf": "Malik, kebab & pizza"
    },
-   "verified": "2026-03-23",
+   "verified": "2026-12-06",
    "src": "pdf",
-   "srcUrl": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf"
+   "srcUrl": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf",
+   "handvirkt": {
+    "h": "Sun-Fim 11-23, Fös-Lau 11-5",
+    "src": "pdf",
+    "heimild": "Visit Akureyri 2026 (PDF-listinn)",
+    "dags": "2026-12-06",
+    "slod": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf"
+   },
+   "lesid": "2026-12-06"
   },
   {
    "id": "pizzasmidjan",
@@ -591,7 +737,8 @@
    },
    "verified": "2026-12-06",
    "src": "vefur",
-   "srcUrl": "https://pizzasmidjan.is/stadurinn/"
+   "srcUrl": "https://pizzasmidjan.is/stadurinn/",
+   "lesid": "2026-12-06"
   },
   {
    "id": "pylsuvagninn",
@@ -601,7 +748,7 @@
    "d": "Lítill pylsuvagn í miðbænum með hefðbundnum pylsum og vegan valkostum.",
    "a": "Hafnarstræti",
    "p": "849 8827",
-   "h": null,
+   "h": "Mán-Lau 11-18, Sun 12-17",
    "tags": [
     "Vegan valkostir"
    ],
@@ -610,9 +757,16 @@
    "sources": {
     "va": "hot-dog-stand-pylsuvagninn"
    },
-   "verified": null,
-   "src": null,
-   "srcUrl": null
+   "verified": "2026-12-06",
+   "src": "google",
+   "srcUrl": null,
+   "handvirkt": {
+    "h": "Mán-Lau 11-18, Sun 12-17",
+    "src": "google",
+    "heimild": "Google-skráning, yfirfarin af eiganda síðunnar",
+    "dags": "2026-12-06"
+   },
+   "lesid": "2026-12-06"
   },
   {
    "id": "saffran",
@@ -620,7 +774,7 @@
    "t": "fljot",
    "c": "Hollur skyndibiti",
    "d": "Hollur og ferskur skyndibiti fyrir alla fjölskylduna.",
-   "a": "",
+   "a": "Austursíða 2",
    "p": "578 7874",
    "h": "Mán-Fös 11-21, Lau-Sun 11:30-21",
    "tags": [],
@@ -630,9 +784,17 @@
     "va": "saffran",
     "pdf": "Saffran"
    },
-   "verified": "2026-03-23",
+   "verified": "2026-12-06",
    "src": "pdf",
-   "srcUrl": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf"
+   "srcUrl": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf",
+   "handvirkt": {
+    "h": "Mán-Fös 11-21, Lau-Sun 11:30-21",
+    "src": "pdf",
+    "heimild": "Visit Akureyri 2026 (PDF-listinn)",
+    "dags": "2026-12-06",
+    "slod": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf"
+   },
+   "lesid": "2026-12-06"
   },
   {
    "id": "serrano",
@@ -650,9 +812,17 @@
     "va": "serrano",
     "pdf": "Serrano"
    },
-   "verified": "2026-03-23",
+   "verified": "2026-12-06",
    "src": "pdf",
-   "srcUrl": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf"
+   "srcUrl": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf",
+   "handvirkt": {
+    "h": "Mán-Lau 11-21, Sun 12-21",
+    "src": "pdf",
+    "heimild": "Visit Akureyri 2026 (PDF-listinn)",
+    "dags": "2026-12-06",
+    "slod": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf"
+   },
+   "lesid": "2026-12-06"
   },
   {
    "id": "sprettur-inn",
@@ -670,9 +840,17 @@
     "va": "sprettur-inn",
     "pdf": "Sprettur-Inn"
    },
-   "verified": "2026-03-23",
+   "verified": "2026-12-06",
    "src": "pdf",
-   "srcUrl": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf"
+   "srcUrl": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf",
+   "handvirkt": {
+    "h": "Sun-Fim 11:30-21, Fös-Lau 11:30-22",
+    "src": "pdf",
+    "heimild": "Visit Akureyri 2026 (PDF-listinn)",
+    "dags": "2026-12-06",
+    "slod": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf"
+   },
+   "lesid": "2026-12-06"
   },
   {
    "id": "subway",
@@ -680,19 +858,27 @@
    "t": "fljot",
    "c": "Samlokur",
    "d": "Samlokur, vefjur og salöt.",
-   "a": "",
+   "a": "Kaupvangsstræti 1",
    "p": "620 5910",
    "h": "Mán-Fös 10-22, Lau-Sun 11-22",
    "tags": [],
-   "unc": "",
+   "unc": "Líka á Glerártorgi.",
    "site": "https://subway.is/",
    "sources": {
     "va": "subway",
     "pdf": "Subway"
    },
-   "verified": "2026-03-23",
+   "verified": "2026-12-06",
    "src": "pdf",
-   "srcUrl": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf"
+   "srcUrl": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf",
+   "handvirkt": {
+    "h": "Mán-Fös 10-22, Lau-Sun 11-22",
+    "src": "pdf",
+    "heimild": "Visit Akureyri 2026 (PDF-listinn)",
+    "dags": "2026-12-06",
+    "slod": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf"
+   },
+   "lesid": "2026-12-06"
   },
   {
    "id": "axels",
@@ -713,7 +899,8 @@
    },
    "verified": "2026-12-06",
    "src": "va",
-   "srcUrl": "https://www.visitakureyri.is/en/see-and-do/eat-drink/axels-bakery"
+   "srcUrl": "https://www.visitakureyri.is/en/see-and-do/eat-drink/axels-bakery",
+   "lesid": "2026-12-06"
   },
   {
    "id": "bakariid-vid-bruna",
@@ -739,7 +926,8 @@
    },
    "verified": "2026-12-06",
    "src": "vefur",
-   "srcUrl": "https://www.bakariidvidbruna.is/"
+   "srcUrl": "https://www.bakariidvidbruna.is/",
+   "lesid": "2026-12-06"
   },
   {
    "id": "berlin",
@@ -765,7 +953,8 @@
    },
    "verified": "2026-12-06",
    "src": "vefur",
-   "srcUrl": "https://berlinakureyri.is/"
+   "srcUrl": "https://berlinakureyri.is/",
+   "lesid": "2026-12-06"
   },
   {
    "id": "blaa-kannan",
@@ -775,7 +964,7 @@
    "d": "Kaffihús í miðbænum með nýbökuðu brauði, kökum og léttum réttum.",
    "a": "Hafnarstræti 96",
    "p": "461 4600",
-   "h": "Mán-Fös 9-22, Lau-Sun 10-22",
+   "h": "Mán-Fös 9-21, Lau-Sun 10-21",
    "tags": [],
    "unc": "",
    "site": "",
@@ -783,9 +972,16 @@
     "va": "blaa-kannan-cafe",
     "pdf": "Bláa kannan"
    },
-   "verified": "2026-03-23",
-   "src": "pdf",
-   "srcUrl": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf"
+   "verified": "2026-12-06",
+   "src": "google",
+   "srcUrl": null,
+   "handvirkt": {
+    "h": "Mán-Fös 9-21, Lau-Sun 10-21",
+    "src": "google",
+    "heimild": "Google-skráning, yfirfarin af eiganda síðunnar",
+    "dags": "2026-12-06"
+   },
+   "lesid": "2026-12-06"
   },
   {
    "id": "braudgerdarhus",
@@ -803,9 +999,17 @@
     "va": "braudgerdarhus",
     "pdf": "Brauðgerðahús Akureyrar"
    },
-   "verified": "2026-03-23",
+   "verified": "2026-12-06",
    "src": "pdf",
-   "srcUrl": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf"
+   "srcUrl": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf",
+   "handvirkt": {
+    "h": "Mán-Fös 7:30-17, Lau 7:30-16, Sun 8:30-14",
+    "src": "pdf",
+    "heimild": "Visit Akureyri 2026 (PDF-listinn)",
+    "dags": "2026-12-06",
+    "slod": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf"
+   },
+   "lesid": "2026-12-06"
   },
   {
    "id": "kaffi-ilmur",
@@ -813,19 +1017,27 @@
    "t": "kaffi",
    "c": "Kaffihús",
    "d": "Lítið kaffihús í gömlu húsi við Skátagil, þekkt fyrir kökur og súpur.",
-   "a": "Skátagil",
+   "a": "Hafnarstræti 107 B",
    "p": "680 5851",
    "h": "Mán-Sun 10-17",
    "tags": [],
-   "unc": "Opið á kvöldin fimmtudaga til laugardaga eða eftir pöntun.",
+   "unc": "Á kvöldin fimmtudaga til laugardaga aðeins eftir bókun.",
    "site": "https://kaffiilmur.is/",
    "sources": {
     "va": "cafe-ilmur",
     "pdf": "Kaffi Ilmur, Skátagil"
    },
-   "verified": "2026-03-23",
+   "verified": "2026-12-06",
    "src": "pdf",
-   "srcUrl": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf"
+   "srcUrl": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf",
+   "handvirkt": {
+    "h": "Mán-Sun 10-17",
+    "src": "pdf",
+    "heimild": "Visit Akureyri 2026 (PDF-listinn)",
+    "dags": "2026-12-06",
+    "slod": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf"
+   },
+   "lesid": "2026-12-06"
   },
   {
    "id": "kaffipressan",
@@ -851,7 +1063,8 @@
    },
    "verified": "2026-12-06",
    "src": "vefur",
-   "srcUrl": "https://kaffistofan.is/"
+   "srcUrl": "https://kaffistofan.is/",
+   "lesid": "2026-12-06"
   },
   {
    "id": "ketilkaffi",
@@ -869,9 +1082,17 @@
     "va": "cafe-ketilkaffi",
     "pdf": "Ketilkaffi - Art Museum"
    },
-   "verified": "2026-03-23",
+   "verified": "2026-12-06",
    "src": "pdf",
-   "srcUrl": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf"
+   "srcUrl": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf",
+   "handvirkt": {
+    "h": "Mán-Sun 7:30-17",
+    "src": "pdf",
+    "heimild": "Visit Akureyri 2026 (PDF-listinn)",
+    "dags": "2026-12-06",
+    "slod": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf"
+   },
+   "lesid": "2026-12-06"
   },
   {
    "id": "lyst",
@@ -897,7 +1118,8 @@
    },
    "verified": "2026-12-06",
    "src": "vefur",
-   "srcUrl": "https://lyst.is/"
+   "srcUrl": "https://lyst.is/",
+   "lesid": "2026-12-06"
   },
   {
    "id": "lyst-penninn",
@@ -923,7 +1145,8 @@
    },
    "verified": "2026-12-06",
    "src": "vefur",
-   "srcUrl": "https://lyst.is/"
+   "srcUrl": "https://lyst.is/",
+   "lesid": "2026-12-06"
   },
   {
    "id": "sykurverk",
@@ -949,7 +1172,8 @@
    },
    "verified": "2026-12-06",
    "src": "vefur",
-   "srcUrl": "https://www.sykurverk.is/"
+   "srcUrl": "https://www.sykurverk.is/",
+   "lesid": "2026-12-06"
   },
   {
    "id": "brynjuis",
@@ -977,7 +1201,8 @@
    },
    "verified": "2026-12-06",
    "src": "vefur",
-   "srcUrl": "https://www.brynju.is/"
+   "srcUrl": "https://www.brynju.is/",
+   "lesid": "2026-12-06"
   },
   {
    "id": "isgerdin",
@@ -995,9 +1220,17 @@
     "va": "ice-cream-isgerdin",
     "pdf": "Ís- & Salatgerðin"
    },
-   "verified": "2026-03-23",
+   "verified": "2026-12-06",
    "src": "pdf",
-   "srcUrl": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf"
+   "srcUrl": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf",
+   "handvirkt": {
+    "h": "Mán-Fim 14-22, Fös 13-23, Lau 12-23, Sun 12-22",
+    "src": "pdf",
+    "heimild": "Visit Akureyri 2026 (PDF-listinn)",
+    "dags": "2026-12-06",
+    "slod": "https://www.visitakureyri.is/static/files/2012-VISIT/pdf/restaurants-in-akureyri-2026.pdf"
+   },
+   "lesid": "2026-12-06"
   },
   {
    "id": "huppa",
@@ -1005,18 +1238,26 @@
    "t": "is",
    "c": "Ísbúð",
    "d": "Mjúkís með nammi, sósum og ávöxtum.",
-   "a": "",
-   "p": "",
-   "h": null,
+   "a": "Glerárgata 30",
+   "p": "419 6060",
+   "h": "Mán-Fös 14-23, Lau-Sun 12-23",
    "tags": [],
    "unc": "",
    "site": "https://www.isbudhuppu.is/",
    "sources": {
     "va": "isbud-huppu"
    },
-   "verified": null,
-   "src": null,
-   "srcUrl": null
+   "verified": "2026-12-06",
+   "src": "va",
+   "srcUrl": "https://www.visitakureyri.is/en/see-and-do/eat-drink/isbud-huppu",
+   "handvirkt": {
+    "h": "Mán-Fös 14-23, Lau-Sun 12-23",
+    "src": "va",
+    "heimild": "Visit Akureyri 2026",
+    "dags": "2026-12-06",
+    "slod": "https://www.visitakureyri.is/en/see-and-do/eat-drink/isbud-huppu"
+   },
+   "lesid": "2026-12-06"
   },
   {
    "id": "isbudin-akureyri",
@@ -1040,7 +1281,8 @@
    },
    "verified": "2026-12-06",
    "src": "vefur",
-   "srcUrl": "https://www.isbudinakureyri.is/"
+   "srcUrl": "https://www.isbudinakureyri.is/",
+   "lesid": "2026-12-06"
   }
  ]
 }

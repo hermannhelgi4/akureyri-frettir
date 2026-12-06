@@ -68,5 +68,19 @@
   "gamalt": "Þri-Sun 11:30-20",
   "nytt": "Mán-Sun 11:30-20",
   "upptok": "heimasíða https://www.sykurverk.is/"
+ },
+ {
+  "dags": "2026-12-06",
+  "stadur": "eyja",
+  "gamalt": "Sun-Fim 16-22, Fös-Lau 16-23:30",
+  "nytt": "Sun-Fim 16-22, Fös-Lau 16-23:30",
+  "upptok": "heimasíða (samþykkt)"
+ },
+ {
+  "dags": "2026-12-06",
+  "stadur": "ak-inn",
+  "gamalt": "Mán-Fös 8-23, Lau-Sun 9-23",
+  "nytt": "Mán-Fös 8-23:30, Lau-Sun 9-23:30",
+  "upptok": "handvirk leiðrétting (lúgan, eins og Leirunesti)"
  }
 ]

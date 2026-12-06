@@ -854,6 +854,39 @@ def apply_answers(data, till, sersok, changes, t):
     return done
 
 
+# Forgangsröð heimilda (lægri tala = hærri í röðinni). Google er aðeins skráð handvirkt, aldrei lesið sjálfvirkt.
+RANK = {"vefur": 1, "google": 2, "va": 3, "pdf": 4}
+SRC_LABEL = {"vefur": "heimasíða", "google": "Google-skráning", "va": "Visit Akureyri", "pdf": "PDF"}
+
+
+def handvirkt(v):
+    """Handvirk leiðrétting staðarins (reiturinn "handvirkt" í matur.json), ef hún er gild."""
+    hv = v.get("handvirkt")
+    return hv if isinstance(hv, dict) and hv.get("h") and parse_compact(hv["h"]) and hv.get("dags") else None
+
+
+def decide(v, res, t, stale_days):
+    """Hvaða tímar gilda fyrir staðinn í dag.
+    res = (dagar, upptök, slóð, staðfest-dags) eða None.
+    Skilar ("handvirkt", hv), ("nota", res) eða ("halda", ástæða)."""
+    hv = handvirkt(v)
+    if hv and not (res and res[1] == "vefur"):
+        # Aðeins heimasíða staðarins má skrifa yfir handvirka leiðréttingu.
+        if v.get("src") == "vefur" and (v.get("verified") or "") > hv["dags"]:
+            return "halda", "heimasíðan staðfesti nýrri tíma en handvirku leiðréttinguna"
+        return "handvirkt", hv
+    if not res:
+        return "halda", "ekkert upptak"
+    if (v.get("verified") or "") > res[3]:
+        # Eldri heimild (t.d. gamalt PDF) skrifar aldrei yfir nýrri staðfestingu.
+        return "halda", "nýrri staðfesting"
+    fresh = bool(v.get("verified")) and (t - date.fromisoformat(v["verified"])).days <= stale_days
+    if RANK[res[1]] > RANK.get(v.get("src"), 9) and fresh:
+        # Lægri heimild skrifar ekki yfir hærri heimild sem er enn í gildi (t.d. ef heimasíðan svaraði ekki í dag).
+        return "halda", "hærri heimild gildir"
+    return "nota", res
+
+
 def propose(till, p):
     """Bætir við tillögu nema hún bíði þegar eða hafi verið afgreidd áður."""
     if p["lykill"] in till.get("hafnad", []) or any(x["lykill"] == p["lykill"] for x in till.get("bida", [])):
@@ -878,7 +911,7 @@ def run(net):
     breyt = load(F_BREYT, []) or []
     stada = load(F_STADA, {}) or {}
     stada.setdefault("villur", {})
-    rep = {"upptok": {}, "breytingar": [], "storar": [], "ny_till": [], "pdf_osamraemi": [], "lesvillur": {}, "afgreitt": []}
+    rep = {"upptok": {}, "breytingar": [], "storar": [], "ny_till": [], "pdf_osamraemi": [], "handv_osamraemi": [], "lesvillur": {}, "afgreitt": []}
     changes = []
 
     rep["afgreitt"] = apply_answers(data, till, sersok, changes, t)
@@ -946,25 +979,42 @@ def run(net):
         # PDF-ið notað til að staðfesta hin upptökin
         if res and res[1] != "pdf" and pdf_d and pdf_d != res[0]:
             rep["pdf_osamraemi"].append("%s: %s segir „%s“, PDF-ið „%s“" % (v["n"], "heimasíðan" if res[1] == "vefur" else "Visit Akureyri", compact(res[0]), compact(pdf_d)))
-        # Villur í röð (aðeins fyrir staði sem hafa lifandi upptök a eða b)
-        if live_tried and (not res or res[1] == "pdf"):
+        # Villur í röð (aðeins fyrir staði sem hafa lifandi upptök a eða b; handvirkir staðir án heimasíðu teljast ekki)
+        if live_tried and (not res or res[1] == "pdf") and not (handvirkt(v) and not src.get("vefur")):
             stada["villur"][v["id"]] = stada["villur"].get(v["id"], 0) + 1
             rep["lesvillur"][v["id"]] = errs
         else:
             stada["villur"].pop(v["id"], None)
-        if not res:
-            rep["upptok"][v["id"]] = None
+        act, x = decide(v, res, t, stale_days)
+        if act == "handvirkt":
+            hv = x
+            rep["upptok"][v["id"]] = "handvirkt"
+            low = res[0] if res else pdf_d
+            if low and low != parse_compact(hv["h"]):
+                rep["handv_osamraemi"].append("%s: %s segir „%s“, handvirka leiðréttingin „%s“ gildir" % (
+                    v["n"], SRC_LABEL[res[1]] if res else "PDF", compact(low), hv["h"]))
+            if v.get("h") != hv["h"]:
+                changes.append({"dags": t.isoformat(), "stadur": v["id"], "gamalt": v.get("h"), "nytt": hv["h"],
+                                "upptok": "handvirk leiðrétting (%s, %s)" % (hv.get("heimild") or SRC_LABEL.get(hv.get("src"), "?"), hv["dags"])})
+                rep["breytingar"].append("%s: „%s“ → „%s“ (handvirk leiðrétting)" % (v["n"], v.get("h"), hv["h"]))
+                v["h"] = hv["h"]
+            v["src"], v["srcUrl"], v["lesid"] = hv.get("src") or "google", hv.get("slod"), hv["dags"]
+            if (v.get("verified") or "") < hv["dags"]:
+                v["verified"] = hv["dags"]
+            continue
+        if act == "halda":
+            rep["upptok"][v["id"]] = res[1] if res else None
+            if res and res[0] != old and x == "hærri heimild gildir":
+                rep["handv_osamraemi"].append("%s: %s segir „%s“, en %s („%s“) gildir" % (
+                    v["n"], SRC_LABEL[res[1]], compact(res[0]), SRC_LABEL.get(v.get("src"), "?"), v.get("h")))
             continue
         new, kind, url, ver = res
         rep["upptok"][v["id"]] = kind
-        if (v.get("verified") or "") > ver:
-            # Núverandi tímar voru staðfestir af nýrri heimild (t.d. heimasíðu) en þeirri sem svaraði í dag (eldra PDF):
-            # eldri heimild skrifar aldrei yfir nýrri staðfestingu. Gömlu gildin haldast.
-            continue
+        lesid = (pdf.get("lesid") or t.isoformat()) if kind == "pdf" else t.isoformat()
         if old == new:
             if (v.get("verified") or "") < ver:
                 v["verified"] = ver
-            v["src"], v["srcUrl"] = kind, url
+            v["src"], v["srcUrl"], v["lesid"] = kind, url, lesid
             continue
         nh = compact(new)
         big = big_change(old, new)
@@ -979,7 +1029,7 @@ def run(net):
         changes.append({"dags": t.isoformat(), "stadur": v["id"], "gamalt": v.get("h"), "nytt": nh,
                         "upptok": {"vefur": "heimasíða", "va": "Visit Akureyri", "pdf": "PDF"}[kind] + " " + (url or "")})
         rep["breytingar"].append("%s: „%s“ → „%s“" % (v["n"], v.get("h"), nh))
-        v["h"], v["verified"], v["src"], v["srcUrl"] = nh, ver, kind, url
+        v["h"], v["verified"], v["src"], v["srcUrl"], v["lesid"] = nh, ver, kind, url, lesid
 
     # ---- Fréttir sem nefna stað og opnunartíma/hátíð (aðeins tillaga, aldrei birt sjálfkrafa) ----
     if feast_season:
@@ -1076,7 +1126,7 @@ def report(data, stale_days, stada, till, rep, sersok, t, net):
     names = {v["id"]: v["n"] for v in places}
     ver = [v for v in places if v.get("verified") and (t - date.fromisoformat(v["verified"])).days <= stale_days and v.get("h")]
     unver = [v for v in places if v not in ver]
-    by = {"vefur": [], "va": [], "pdf": [], None: []}
+    by = {"vefur": [], "va": [], "pdf": [], "handvirkt": [], None: []}
     for v in places:
         by[rep["upptok"].get(v["id"])].append(v["n"])
     L = ["# Matur – skýrsla %s" % t.isoformat(), ""]
@@ -1085,7 +1135,7 @@ def report(data, stale_days, stada, till, rep, sersok, t, net):
         L += ["> **VIÐVÖRUN:** %d af %d stöðum (%d%%) eru óstaðfestir (ekki staðfestir síðustu %d daga). Vefurinn sýnir „Opnunartími óstaðfestur“ hjá þeim." % (len(unver), len(places), round(100 * len(unver) / len(places)), stale_days), ""]
     L += ["## Yfirlit", "",
           "- Staðfestir opnunartímar síðustu %d daga: **%d af %d**" % (stale_days, len(ver), len(places)),
-          "- Heimasíða staðarins (a): %d · Visit Akureyri (b): %d · aðeins PDF (c): %d · ekkert upptak virkaði: %d" % (len(by["vefur"]), len(by["va"]), len(by["pdf"]), len(by[None])),
+          "- Heimasíða staðarins (a): %d · handvirk leiðrétting: %d · Visit Akureyri (b): %d · aðeins PDF (c): %d · ekkert upptak virkaði: %d" % (len(by["vefur"]), len(by["handvirkt"]), len(by["va"]), len(by["pdf"]), len(by[None])),
           "- Breytingar í dag: %d · Stórar breytingar sem bíða: %d · Tillögur sem bíða samþykkis: %d" % (len(rep["breytingar"]), len(rep["storar"]), len(till.get("bida", []))),
           ""]
     for name, _, days in big_feasts(t):
@@ -1107,10 +1157,13 @@ def report(data, stale_days, stada, till, rep, sersok, t, net):
         L += ["Nýjar tillögur í dag: " + "; ".join(rep["ny_till"]), ""]
     L += ["## Upptök hvers staðar", "",
           "- **Heimasíða (a):** " + (", ".join(by["vefur"]) or "–"),
+          "- **Handvirk leiðrétting (reiturinn handvirkt):** " + (", ".join("%s (%s)" % (v["n"], SRC_LABEL.get(v["handvirkt"].get("src"), "?")) for v in places if rep["upptok"].get(v["id"]) == "handvirkt") or "–"),
           "- **Visit Akureyri (b):** " + (", ".join(by["va"]) or "–"),
           "- **Aðeins PDF (c):** " + (", ".join(by["pdf"]) or "–"),
           "- **Ekkert virkaði í dag:** " + (", ".join(by[None]) or "–"),
           "- **Óstaðfestir núna:** " + (", ".join(v["n"] for v in unver) or "–"), ""]
+    if rep["handv_osamraemi"]:
+        L += ["## Lægri heimild stangast á við hærri (til upplýsingar, hærri heimild gildir)", ""] + ["- " + x for x in rep["handv_osamraemi"]] + [""]
     pdf = stada.get("pdf") or {}
     L += ["## PDF Visit Akureyri", "", "- %s, útgáfa %s, síðast lesið %s" % ((pdf.get("url") or "–").rsplit("/", 1)[-1], pdf.get("dags") or "?", pdf.get("lesid") or "aldrei")]
     if rep.get("ny_pdf"):
@@ -1203,7 +1256,27 @@ def selftest():
     if big_change(parse_compact("Mán-Sun 11-22"), parse_compact("Lau-Sun 11-22")) is False or big_change(parse_compact("Mán-Sun 11-22"), parse_compact("Mán-Sun 11-21")):
         bad += 1
         print("VILLA big_change")
-    print("Sjálfprófanir: %d villur af %d" % (bad, len(cases) + 9))
+    # forgangsröð heimilda og handvirkar leiðréttingar
+    T = date(2026, 12, 10)
+    hvp = {"id": "x", "h": "Mán-Sun 9-17", "src": "google", "verified": "2026-12-06",
+           "handvirkt": {"h": "Mán-Sun 9-17", "src": "google", "dags": "2026-12-06"}}
+    D = parse_compact
+    checks = [
+        (decide(hvp, (D("Mán-Sun 10-17"), "va", "", "2026-12-10"), T, 120)[0], "handvirkt"),     # VA skrifar ekki yfir handvirkt
+        (decide(hvp, (D("Mán-Sun 10-17"), "pdf", "", "2026-12-10"), T, 120)[0], "handvirkt"),    # PDF ekki heldur
+        (decide(hvp, None, T, 120)[0], "handvirkt"),
+        (decide(hvp, (D("Mán-Sun 10-17"), "vefur", "", "2026-12-10"), T, 120)[0], "nota"),       # heimasíðan má það
+        (decide(dict(hvp, h="Mán-Sun 10-17", src="vefur", verified="2026-12-08"), None, T, 120)[0], "halda"),  # heimasíða nýrri, bilar í dag
+        (decide({"h": "Mán-Sun 9-17", "src": "vefur", "verified": "2026-12-09"}, (D("Mán-Sun 10-17"), "va", "", "2026-12-10"), T, 120)[0], "halda"),
+        (decide({"h": "Mán-Sun 9-17", "src": "vefur", "verified": "2026-01-01"}, (D("Mán-Sun 10-17"), "va", "", "2026-12-10"), T, 120)[0], "nota"),  # útrunnið
+        (decide({"h": "Mán-Sun 9-17", "src": "va", "verified": "2026-12-09"}, (D("Mán-Sun 10-17"), "vefur", "", "2026-12-10"), T, 120)[0], "nota"),
+        (decide({"h": "Mán-Sun 9-17", "src": "vefur", "verified": "2026-12-09"}, (D("Mán-Sun 10-17"), "pdf", "", "2026-03-23"), T, 120)[0], "halda"),
+    ]
+    for i, (got, want) in enumerate(checks):
+        if got != want:
+            bad += 1
+            print("VILLA decide #%d: fékk %s, vildi %s" % (i, got, want))
+    print("Sjálfprófanir: %d villur af %d" % (bad, len(cases) + 9 + len(checks)))
     return 1 if bad else 0
 
 

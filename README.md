@@ -47,14 +47,24 @@ VIÐVÖRUN Visit Akureyri: engin ný frétt í 82 daga (síðast 2026-09-14) –
 ## Matur-síðan (`matur.html`)
 
 Listinn og opnunartímarnir eru í `matur.json`. Keyrslan **„Uppfæra mat“** (`matur.py`) uppfærir þá sjálf einu sinni á dag, kl. 05:23.
-Hún sækir tímana í þessari röð og notar fyrsta svarið sem gengur upp:
+Heimildir gilda í þessari röð. Ef þær stangast á gildir sú sem er ofar:
 
-1. heimasíðu staðarins,
-2. síðu staðarins hjá Visit Akureyri,
-3. veitingastaðalista Visit Akureyri (PDF, lesinn einu sinni í viku).
+1. heimasíða staðarins,
+2. Google-skráning staðarins (aðeins handvirkt, sjá „Handvirkar leiðréttingar“ hér fyrir neðan; keyrslan les Google aldrei),
+3. síða staðarins hjá Visit Akureyri,
+4. veitingastaðalisti Visit Akureyri (PDF, lesinn einu sinni í viku).
 
-Ef lesturinn mistekst haldast gömlu tímarnir. Staður sem hefur ekki verið staðfestur í 120 daga sýnir „Opnunartími óstaðfestur“ á vefnum.
+Wolt og ferðasíður eru aldrei notaðar fyrir opnunartíma. Ef lesturinn mistekst haldast gömlu tímarnir.
+Í `matur.json` sést hvaða heimild var notuð fyrir hvern stað (`src`, `srcUrl`) og hvenær hún var lesin (`lesid`). Staður sem hefur ekki verið staðfestur í 120 daga sýnir „Opnunartími óstaðfestur“ á vefnum.
 Þú getur breytt tölunni 120 með `"ostadfest_dagar"` efst í `matur.json`.
+
+### Handvirkar leiðréttingar (reiturinn `"handvirkt"` í `matur.json`)
+
+Dæmi: `"handvirkt": {"h": "Mán-Fös 9-21, Lau-Sun 10-21", "src": "google", "heimild": "Google-skráning", "dags": "2026-12-06"}`
+
+- `src` er heimildin: `vefur` (heimasíða), `google`, `va` (síða Visit Akureyri) eða `pdf`.
+- Keyrslan skrifar aldrei yfir þessa tíma, nema heimasíða staðarins sýni aðra tíma.
+- Tímarnir teljast staðfestir frá `dags` og verða „óstaðfestir“ eftir 120 daga. Uppfærðu þá `h` og `dags`.
 
 ### Skýrslan
 

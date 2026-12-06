@@ -1,21 +1,18 @@
 # Matur – skýrsla 2026-12-06
 
-> **VIÐVÖRUN:** 27 af 47 stöðum (57%) eru óstaðfestir (ekki staðfestir síðustu 120 daga). Vefurinn sýnir „Opnunartími óstaðfestur“ hjá þeim.
-
 ## Yfirlit
 
-- Staðfestir opnunartímar síðustu 120 daga: **20 af 47**
-- Heimasíða staðarins (a): 18 · Visit Akureyri (b): 3 · aðeins PDF (c): 21 · ekkert upptak virkaði: 5
-- Breytingar í dag: 0 · Stórar breytingar sem bíða: 1 · Tillögur sem bíða samþykkis: 9
+- Staðfestir opnunartímar síðustu 120 daga: **47 af 47**
+- Heimasíða staðarins (a): 19 · handvirk leiðrétting: 25 · Visit Akureyri (b): 3 · aðeins PDF (c): 0 · ekkert upptak virkaði: 0
+- Breytingar í dag: 0 · Stórar breytingar sem bíða: 0 · Tillögur sem bíða samþykkis: 8
 
-## Stórar breytingar – EKKI birtar, bíða samþykkis í matur_tillogur.json
+## Afgreiddar tillögur
 
-- Eyja Vínbar & Bistro: „Þri-Fim 16-22, Fös-Lau 16-24“ → „Sun-Fim 16-22, Fös-Lau 16-23:30“ (opnir dagar 5 → 7, https://www.eyjaak.is/)
+- Breytt: Eyja Vínbar & Bistro
 
 ## Tillögur sem bíða samþykkis (matur_tillogur.json)
 
 - hátíð: Bautinn: hátíðartímar á heimasíðu
-- breyting: Eyja Vínbar & Bistro: stór breyting (opnir dagar 5 → 7)
 - hátíð: Rub23: hátíðartímar á heimasíðu
 - hátíð: Pizzasmiðjan: hátíðartímar á heimasíðu
 - nýr: Flugkaffi Backpackers (nýr á lista Visit Akureyri)
@@ -26,11 +23,18 @@
 
 ## Upptök hvers staðar
 
-- **Heimasíða (a):** Akureyri Backpackers, Bautinn, Eyja Vínbar & Bistro, Greifinn, Iðunn mathöll, Krua Siam, Rub23, Terían Brasserie, Ak-inn, Pizzasmiðjan, Bakaríið við Brúna, Berlín, Kaffipressan, LYST, LYST í Pennanum Eymundsson, Sykurverk, Brynjuís, Ísbúðin Akureyri
+- **Heimasíða (a):** Akureyri Backpackers, Bautinn, Eyja Vínbar & Bistro, Greifinn, Iðunn mathöll, Krua Siam, Rub23, Terían Brasserie, Ak-inn, Leirunesti, Pizzasmiðjan, Bakaríið við Brúna, Berlín, Kaffipressan, LYST, LYST í Pennanum Eymundsson, Sykurverk, Brynjuís, Ísbúðin Akureyri
+- **Handvirk leiðrétting (reiturinn handvirkt):** Aurora (heimasíða), Centrum Kitchen & Bar (PDF), Indian Curry House (heimasíða), Majó í Hofi (PDF), North (PDF), Presley bar & grill (PDF), Shanghai (PDF), Strikið (PDF), Verksmiðjan (PDF), Vitinn mathús (PDF), Astro Pizza (Visit Akureyri), DJ Grill (heimasíða), Domino's (Google-skráning), Malik Kebab & Pizza (PDF), Pylsuvagninn (Google-skráning), Saffran (PDF), Serrano (PDF), Sprettur-Inn (PDF), Subway (PDF), Bláa kannan (Google-skráning), Brauðgerðarhús Akureyrar (PDF), Kaffi Ilmur (PDF), Ketilkaffi (PDF), Ís- & Salatgerðin (PDF), Ísbúð Huppu (Visit Akureyri)
 - **Visit Akureyri (b):** 600 mathús í Hrísalundi, Múlaberg, Axel's bakarí
-- **Aðeins PDF (c):** Aurora, Centrum Kitchen & Bar, Indian Curry House, Majó í Hofi, North, Presley bar & grill, Shanghai, Strikið, Verksmiðjan, Vitinn mathús, DJ Grill, Malik Kebab & Pizza, Saffran, Serrano, Sprettur-Inn, Subway, Bláa kannan, Brauðgerðarhús Akureyrar, Kaffi Ilmur, Ketilkaffi, Ís- & Salatgerðin
-- **Ekkert virkaði í dag:** Astro Pizza, Domino's, Leirunesti, Pylsuvagninn, Ísbúð Huppu
-- **Óstaðfestir núna:** Aurora, Centrum Kitchen & Bar, Eyja Vínbar & Bistro, Indian Curry House, Majó í Hofi, North, Presley bar & grill, Shanghai, Strikið, Verksmiðjan, Vitinn mathús, Astro Pizza, DJ Grill, Domino's, Leirunesti, Malik Kebab & Pizza, Pylsuvagninn, Saffran, Serrano, Sprettur-Inn, Subway, Bláa kannan, Brauðgerðarhús Akureyrar, Kaffi Ilmur, Ketilkaffi, Ís- & Salatgerðin, Ísbúð Huppu
+- **Aðeins PDF (c):** –
+- **Ekkert virkaði í dag:** –
+- **Óstaðfestir núna:** –
+
+## Lægri heimild stangast á við hærri (til upplýsingar, hærri heimild gildir)
+
+- Aurora: PDF segir „Mán-Sun 12-21“, handvirka leiðréttingin „Sun-Mán 7-10, Þri-Lau 7-10&17-21“ gildir
+- Indian Curry House: PDF segir „Mán-Fös 11:30-13:30&17-21, Lau-Sun 17-21“, handvirka leiðréttingin „Þri-Fös 11:30-13:30&17-21, Lau-Sun 17-21“ gildir
+- Bláa kannan: PDF segir „Mán-Fös 9-22, Lau-Sun 10-22“, handvirka leiðréttingin „Mán-Fös 9-21, Lau-Sun 10-21“ gildir
 
 ## PDF Visit Akureyri
 

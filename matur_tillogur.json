@@ -20,20 +20,6 @@
    "svar": ""
   },
   {
-   "lykill": "breyting:eyja:39ea6755",
-   "tegund": "breyting",
-   "stadur": "eyja",
-   "lysing": "Eyja Vínbar & Bistro: stór breyting (opnir dagar 5 → 7)",
-   "gamalt": "Þri-Fim 16-22, Fös-Lau 16-24",
-   "nytt": "Sun-Fim 16-22, Fös-Lau 16-23:30",
-   "upptok": "heimasíða",
-   "slod": "https://www.eyjaak.is/",
-   "src": "vefur",
-   "dags": "2026-12-06",
-   "hvad_gerist": "já = nýju tímarnir birtast. nei = gömlu tímarnir haldast (og þessi tillaga kemur ekki aftur).",
-   "svar": ""
-  },
-  {
    "lykill": "hatid:rub23:e1d27c2e",
    "tegund": "hátíð",
    "stadur": "rub23",
@@ -210,5 +196,7 @@
    "svar": ""
   }
  ],
- "hafnad": []
+ "hafnad": [
+  "breyting:eyja:39ea6755"
+ ]
 }
