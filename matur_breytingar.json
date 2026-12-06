@@ -82,5 +82,26 @@
   "gamalt": "Mán-Fös 8-23, Lau-Sun 9-23",
   "nytt": "Mán-Fös 8-23:30, Lau-Sun 9-23:30",
   "upptok": "handvirk leiðrétting (lúgan, eins og Leirunesti)"
+ },
+ {
+  "dags": "2026-12-06",
+  "stadur": "north",
+  "gamalt": null,
+  "nytt": "Mið-Lau 18-21:30",
+  "upptok": "heimasíða https://www.northrestaurant.is/"
+ },
+ {
+  "dags": "2026-12-06",
+  "stadur": "presley",
+  "gamalt": null,
+  "nytt": "Mán-Sun 17-21",
+  "upptok": "heimasíða https://presleygrill.is/"
+ },
+ {
+  "dags": "2026-12-06",
+  "stadur": "shanghai",
+  "gamalt": null,
+  "nytt": null,
+  "upptok": "staðurinn tekinn út – lokaður (Hermann)"
  }
 ]

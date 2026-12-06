@@ -47,22 +47,25 @@ VIÐVÖRUN Visit Akureyri: engin ný frétt í 82 daga (síðast 2026-09-14) –
 ## Matur-síðan (`matur.html`)
 
 Listinn og opnunartímarnir eru í `matur.json`. Keyrslan **„Uppfæra mat“** (`matur.py`) uppfærir þá sjálf einu sinni á dag, kl. 05:23.
-Heimildir gilda í þessari röð. Ef þær stangast á gildir sú sem er ofar:
+Aðeins tvær heimildir gilda fyrir opnunartíma. Ef þær stangast á gildir sú efri:
 
-1. heimasíða staðarins,
-2. Google-skráning staðarins (aðeins handvirkt, sjá „Handvirkar leiðréttingar“ hér fyrir neðan; keyrslan les Google aldrei),
-3. síða staðarins hjá Visit Akureyri,
-4. veitingastaðalisti Visit Akureyri (PDF, lesinn einu sinni í viku).
+1. heimasíða staðarins (lesin sjálfvirkt),
+2. Google-skráning staðarins (aðeins handvirkt, sjá „Handvirkar skráningar“ hér fyrir neðan; keyrslan les Google aldrei).
 
-Wolt og ferðasíður eru aldrei notaðar fyrir opnunartíma. Ef lesturinn mistekst haldast gömlu tímarnir.
-Í `matur.json` sést hvaða heimild var notuð fyrir hvern stað (`src`, `srcUrl`) og hvenær hún var lesin (`lesid`). Staður sem hefur ekki verið staðfestur í 120 daga sýnir „Opnunartími óstaðfestur“ á vefnum.
+Visit Akureyri (listinn, síður staðanna og PDF-listinn), Wolt og ferðasíður eru aldrei notaðar fyrir opnunartíma.
+Visit Akureyri er aðeins notað til að finna nýja staði og staði sem gætu hafa lokað.
+Staður sem hefur hvoruga heimildina sýnir „Opnunartími óstaðfestur / Hringdu til að athuga“, en er samt á lukkuhjólinu.
+Ef heimasíðan svarar ekki einn daginn haldast síðustu tímar hennar.
+Í `matur.json` sést hvaða heimild var notuð fyrir hvern stað (`src`, `srcUrl`) og hvenær hún var lesin (`lesid`).
+
+Staður sem hefur ekki verið staðfestur í 120 daga sýnir „Opnunartími óstaðfestur“ á vefnum.
 Þú getur breytt tölunni 120 með `"ostadfest_dagar"` efst í `matur.json`.
 
-### Handvirkar leiðréttingar (reiturinn `"handvirkt"` í `matur.json`)
+### Handvirkar skráningar (reiturinn `"handvirkt"` í `matur.json`)
 
 Dæmi: `"handvirkt": {"h": "Mán-Fös 9-21, Lau-Sun 10-21", "src": "google", "heimild": "Google-skráning", "dags": "2026-12-06"}`
 
-- `src` er heimildin: `vefur` (heimasíða), `google`, `va` (síða Visit Akureyri) eða `pdf`.
+- `src` er heimildin: `vefur` (heimasíða) eða `google`.
 - Keyrslan skrifar aldrei yfir þessa tíma, nema heimasíða staðarins sýni aðra tíma.
 - Tímarnir teljast staðfestir frá `dags` og verða „óstaðfestir“ eftir 120 daga. Uppfærðu þá `h` og `dags`.
 
