@@ -8,19 +8,25 @@
    "t": "mat",
    "c": "Heimilismatur",
    "d": "Tilbúnir réttir í hádeginu og á kvöldin, borðað á staðnum eða tekið með.",
-   "a": "",
+   "a": "Hrísalundur 5",
    "p": "462 2200",
-   "h": null,
+   "h": "Mán-Fös 11:30-13:30&17-19:15",
    "tags": [],
    "unc": "",
    "site": "",
    "sources": {
     "va": "hot-meals-hrisalundur"
    },
-   "verified": null,
-   "src": null,
+   "verified": "2026-12-06",
+   "src": "google",
    "srcUrl": null,
-   "lesid": null
+   "lesid": "2026-12-06",
+   "handvirkt": {
+    "h": "Mán-Fös 11:30-13:30&17-19:15",
+    "src": "google",
+    "heimild": "Google-skráning, yfirfarin af eiganda síðunnar",
+    "dags": "2026-12-06"
+   }
   },
   {
    "id": "akureyri-backpackers",
@@ -293,21 +299,27 @@
    "t": "mat",
    "c": "Bistró og bar",
    "d": "Bistró og kokteilbar í Hótel KEA. Steikur, fiskur og vegan réttir.",
-   "a": "Hafnarstræti 87–89",
+   "a": "Hótel KEA, Hafnarstræti 89",
    "p": "460 2020",
-   "h": null,
+   "h": "Mán-Mið 11:30-23, Fim-Lau 11:30-1, Sun 16-23",
    "tags": [
     "Vegan valkostir"
    ],
-   "unc": "",
+   "unc": "Eldhúsið lokar fyrr, núna kl. 21:30.",
    "site": "https://www.mulaberg.is/",
    "sources": {
     "va": "mulaberg"
    },
-   "verified": null,
-   "src": null,
+   "verified": "2026-12-06",
+   "src": "google",
    "srcUrl": null,
-   "lesid": null
+   "lesid": "2026-12-06",
+   "handvirkt": {
+    "h": "Mán-Mið 11:30-23, Fim-Lau 11:30-1, Sun 16-23",
+    "src": "google",
+    "heimild": "Google-skráning, yfirfarin af eiganda síðunnar",
+    "dags": "2026-12-06"
+   }
   },
   {
    "id": "north",
@@ -766,19 +778,26 @@
    "t": "fljot",
    "c": "Pítsur og borgarar",
    "d": "Pítsur og hamborgarar. Heimsending í boði.",
-   "a": "Mýrarvegur",
+   "a": "Mýrarvegur, Kaupangi",
    "p": "464 6464",
-   "h": null,
+   "h": "Sun-Fim 11:30-21, Fös-Lau 11:30-22",
    "tags": [],
    "unc": "",
    "site": "https://www.spretturinn.is/",
    "sources": {
     "va": "sprettur-inn"
    },
-   "verified": null,
-   "src": null,
-   "srcUrl": null,
-   "lesid": null
+   "verified": "2026-12-06",
+   "src": "vefur",
+   "srcUrl": "https://www.spretturinn.is/#/page/um-okkur",
+   "lesid": "2026-12-06",
+   "handvirkt": {
+    "h": "Sun-Fim 11:30-21, Fös-Lau 11:30-22",
+    "src": "vefur",
+    "heimild": "heimasíða staðarins",
+    "dags": "2026-12-06",
+    "slod": "https://www.spretturinn.is/#/page/um-okkur"
+   }
   },
   {
    "id": "subway",
@@ -812,19 +831,25 @@
    "t": "kaffi",
    "c": "Bakarí",
    "d": "Bakarí og kaffihús með samlokum og súpu.",
-   "a": "",
+   "a": "Hvannavellir 14",
    "p": "461 4010",
-   "h": null,
+   "h": "Mán-Fös 7-17, Lau 7-16, Sun 8-16",
    "tags": [],
    "unc": "",
    "site": "",
    "sources": {
     "va": "axels-bakery"
    },
-   "verified": null,
-   "src": null,
+   "verified": "2026-12-06",
+   "src": "google",
    "srcUrl": null,
-   "lesid": null
+   "lesid": "2026-12-06",
+   "handvirkt": {
+    "h": "Mán-Fös 7-17, Lau 7-16, Sun 8-16",
+    "src": "google",
+    "heimild": "Google-skráning, yfirfarin af eiganda síðunnar",
+    "dags": "2026-12-06"
+   }
   },
   {
    "id": "bakariid-vid-bruna",
@@ -990,17 +1015,23 @@
    "d": "Kaffihús í Listasafninu með kökum, súpum, léttum réttum og víni.",
    "a": "Listasafnið, Kaupvangsstræti 8–12",
    "p": "869 8447",
-   "h": null,
+   "h": "Mán-Sun 8-17",
    "tags": [],
    "unc": "",
    "site": "https://www.ketilkaffi.is/",
    "sources": {
     "va": "cafe-ketilkaffi"
    },
-   "verified": null,
-   "src": null,
+   "verified": "2026-12-06",
+   "src": "google",
    "srcUrl": null,
-   "lesid": null
+   "lesid": "2026-12-06",
+   "handvirkt": {
+    "h": "Mán-Sun 8-17",
+    "src": "google",
+    "heimild": "Google-skráning, yfirfarin af eiganda síðunnar",
+    "dags": "2026-12-06"
+   }
   },
   {
    "id": "lyst",
