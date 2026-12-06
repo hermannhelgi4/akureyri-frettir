@@ -1,0 +1,214 @@
+{
+ "_lesa": "Tillögur sem bíða samþykkis. Breyttu \"svar\" í \"já\" til að samþykkja eða \"nei\" til að hafna, og vistaðu (Commit changes). Næsta keyrsla (daglega) framkvæmir það. Hafnaðar og samþykktar tillögur fara á listann \"hafnad\" og koma ekki aftur.",
+ "bida": [
+  {
+   "lykill": "hatid:bautinn:b257b702",
+   "tegund": "hátíð",
+   "stadur": "bautinn",
+   "lysing": "Bautinn: hátíðartímar á heimasíðu",
+   "texti": [
+    "24. til 25. desember (Aðfangadagur og jóladagur): lokað",
+    "26. desember (Annar í jólum): 16:00-22:00"
+   ],
+   "slod": "https://bautinn.is/stadurinn/",
+   "tillaga": {
+    "2026-12-24": "lokað",
+    "2026-12-25": "lokað",
+    "2026-12-26": "16-22"
+   },
+   "hvad_gerist": "já = dagarnir í \"tillaga\" fara í matur_sersok.json og birtast á vefnum. Lagaðu \"tillaga\" fyrst ef lesturinn er rangur. nei = ekkert gerist.",
+   "svar": ""
+  },
+  {
+   "lykill": "breyting:eyja:39ea6755",
+   "tegund": "breyting",
+   "stadur": "eyja",
+   "lysing": "Eyja Vínbar & Bistro: stór breyting (opnir dagar 5 → 7)",
+   "gamalt": "Þri-Fim 16-22, Fös-Lau 16-24",
+   "nytt": "Sun-Fim 16-22, Fös-Lau 16-23:30",
+   "upptok": "heimasíða",
+   "slod": "https://www.eyjaak.is/",
+   "src": "vefur",
+   "dags": "2026-12-06",
+   "hvad_gerist": "já = nýju tímarnir birtast. nei = gömlu tímarnir haldast (og þessi tillaga kemur ekki aftur).",
+   "svar": ""
+  },
+  {
+   "lykill": "hatid:rub23:e1d27c2e",
+   "tegund": "hátíð",
+   "stadur": "rub23",
+   "lysing": "Rub23: hátíðartímar á heimasíðu",
+   "texti": [
+    "24. til 25. desember (Aðfangadagur og jóladagur): lokað",
+    "26. desember (Annar í jólum): 17:00-23:00"
+   ],
+   "slod": "https://rub23.is/stadurinn/",
+   "tillaga": {
+    "2026-12-24": "lokað",
+    "2026-12-25": "lokað",
+    "2026-12-26": "17-23"
+   },
+   "hvad_gerist": "já = dagarnir í \"tillaga\" fara í matur_sersok.json og birtast á vefnum. Lagaðu \"tillaga\" fyrst ef lesturinn er rangur. nei = ekkert gerist.",
+   "svar": ""
+  },
+  {
+   "lykill": "hatid:pizzasmidjan:b257b702",
+   "tegund": "hátíð",
+   "stadur": "pizzasmidjan",
+   "lysing": "Pizzasmiðjan: hátíðartímar á heimasíðu",
+   "texti": [
+    "24. til 25. desember (Aðfangadagur og jóladagur): lokað",
+    "26. desember (Annar í jólum): 16:00-22:00"
+   ],
+   "slod": "https://pizzasmidjan.is/stadurinn/",
+   "tillaga": {
+    "2026-12-24": "lokað",
+    "2026-12-25": "lokað",
+    "2026-12-26": "16-22"
+   },
+   "hvad_gerist": "já = dagarnir í \"tillaga\" fara í matur_sersok.json og birtast á vefnum. Lagaðu \"tillaga\" fyrst ef lesturinn er rangur. nei = ekkert gerist.",
+   "svar": ""
+  },
+  {
+   "lykill": "nyr:flugkaffi",
+   "tegund": "nýr",
+   "lysing": "Flugkaffi Backpackers (nýr á lista Visit Akureyri)",
+   "slod": "https://www.visitakureyri.is/en/see-and-do/eat-drink/flugkaffi",
+   "drog": {
+    "id": "flugkaffi-backpackers",
+    "n": "Flugkaffi Backpackers",
+    "t": "kaffi",
+    "c": "Kaffihús",
+    "d": "The Akureyri Airport café is offering sandwiches, sweets, coffee, beer and more.",
+    "a": "",
+    "p": "462 5017",
+    "h": null,
+    "tags": [],
+    "unc": "",
+    "site": "",
+    "sources": {
+     "va": "flugkaffi"
+    },
+    "verified": null,
+    "src": null,
+    "srcUrl": null
+   },
+   "athugasemd": "Lýsingin er drög úr enska textanum hjá Visit Akureyri – þýddu og lagaðu hana í \"drog\" áður en þú svarar já.",
+   "hvad_gerist": "já = staðurinn birtist á vefnum með drögunum. nei = hann kemur ekki aftur.",
+   "svar": ""
+  },
+  {
+   "lykill": "nyr:jadar-bistro",
+   "tegund": "nýr",
+   "lysing": "Jaðar Bistro (nýr á lista Visit Akureyri)",
+   "slod": "https://www.visitakureyri.is/en/see-and-do/eat-drink/jadar-bistro",
+   "drog": {
+    "id": "jadar-bistro",
+    "n": "Jaðar Bistro",
+    "t": "mat",
+    "c": "Veitingastaður",
+    "d": "The restaurant is located in the clubhouse at Jaðar, offering beautiful views over the golf course and a terrace for those who wish to sit outside.",
+    "a": "",
+    "p": "846 2485",
+    "h": null,
+    "tags": [],
+    "unc": "",
+    "site": "",
+    "sources": {
+     "va": "jadar-bistro"
+    },
+    "verified": null,
+    "src": null,
+    "srcUrl": null
+   },
+   "athugasemd": "Lýsingin er drög úr enska textanum hjá Visit Akureyri – þýddu og lagaðu hana í \"drog\" áður en þú svarar já.",
+   "hvad_gerist": "já = staðurinn birtist á vefnum með drögunum. nei = hann kemur ekki aftur.",
+   "svar": ""
+  },
+  {
+   "lykill": "nyr:kurdo",
+   "tegund": "nýr",
+   "lysing": "Kurdo Kebab (nýr á lista Visit Akureyri)",
+   "slod": "https://www.visitakureyri.is/en/see-and-do/eat-drink/kurdo",
+   "drog": {
+    "id": "kurdo-kebab",
+    "n": "Kurdo Kebab",
+    "t": "fljot",
+    "c": "Kebab",
+    "d": "Kurdo kebab is a restaurant which specializes in delicious kebab dishes for the whole family, located in center of town.",
+    "a": "Skipagata 2",
+    "p": "783 8383",
+    "h": null,
+    "tags": [],
+    "unc": "",
+    "site": "",
+    "sources": {
+     "va": "kurdo"
+    },
+    "verified": null,
+    "src": null,
+    "srcUrl": null
+   },
+   "athugasemd": "Lýsingin er drög úr enska textanum hjá Visit Akureyri – þýddu og lagaðu hana í \"drog\" áður en þú svarar já.",
+   "hvad_gerist": "já = staðurinn birtist á vefnum með drögunum. nei = hann kemur ekki aftur.",
+   "svar": ""
+  },
+  {
+   "lykill": "nyr:leyni",
+   "tegund": "nýr",
+   "lysing": "Leyni (nýr á lista Visit Akureyri)",
+   "slod": "https://www.visitakureyri.is/en/see-and-do/eat-drink/leyni",
+   "drog": {
+    "id": "leyni",
+    "n": "Leyni",
+    "t": "mat",
+    "c": "Veitingastaður",
+    "d": "Leyni is a cozy and welcoming bar where great atmosphere and quality drinks take center stage.",
+    "a": "Hafnarstræti 95",
+    "p": "",
+    "h": null,
+    "tags": [],
+    "unc": "",
+    "site": "",
+    "sources": {
+     "va": "leyni"
+    },
+    "verified": null,
+    "src": null,
+    "srcUrl": null
+   },
+   "athugasemd": "Lýsingin er drög úr enska textanum hjá Visit Akureyri – þýddu og lagaðu hana í \"drog\" áður en þú svarar já.",
+   "hvad_gerist": "já = staðurinn birtist á vefnum með drögunum. nei = hann kemur ekki aftur.",
+   "svar": ""
+  },
+  {
+   "lykill": "nyr:veganesti",
+   "tegund": "nýr",
+   "lysing": "Veganesti (nýr á lista Visit Akureyri)",
+   "slod": "https://www.visitakureyri.is/en/see-and-do/eat-drink/veganesti",
+   "drog": {
+    "id": "veganesti",
+    "n": "Veganesti",
+    "t": "fljot",
+    "c": "Skyndibiti",
+    "d": "Refreshments, grill, drive-through kiosk.",
+    "a": "",
+    "p": "461 3012",
+    "h": null,
+    "tags": [],
+    "unc": "",
+    "site": "",
+    "sources": {
+     "va": "veganesti"
+    },
+    "verified": null,
+    "src": null,
+    "srcUrl": null
+   },
+   "athugasemd": "Lýsingin er drög úr enska textanum hjá Visit Akureyri – þýddu og lagaðu hana í \"drog\" áður en þú svarar já.",
+   "hvad_gerist": "já = staðurinn birtist á vefnum með drögunum. nei = hann kemur ekki aftur.",
+   "svar": ""
+  }
+ ],
+ "hafnad": []
+}

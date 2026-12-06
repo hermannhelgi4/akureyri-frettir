@@ -43,3 +43,58 @@ VIÐVÖRUN Visit Akureyri: engin ný frétt í 82 daga (síðast 2026-09-14) –
 ```
 
 „STRAUMUR BILAÐUR“ þarf að laga (slóðin hefur oftast breyst). „birtir líklega sjaldan“ er yfirleitt í lagi.
+
+## Matur-síðan (`matur.html`)
+
+Listinn og opnunartímarnir eru í `matur.json`. Keyrslan **„Uppfæra mat“** (`matur.py`) uppfærir þá sjálf einu sinni á dag, kl. 05:23.
+Hún sækir tímana í þessari röð og notar fyrsta svarið sem gengur upp:
+
+1. heimasíðu staðarins,
+2. síðu staðarins hjá Visit Akureyri,
+3. veitingastaðalista Visit Akureyri (PDF, lesinn einu sinni í viku).
+
+Ef lesturinn mistekst haldast gömlu tímarnir. Staður sem hefur ekki verið staðfestur í 120 daga sýnir „Opnunartími óstaðfestur“ á vefnum.
+Þú getur breytt tölunni 120 með `"ostadfest_dagar"` efst í `matur.json`.
+
+### Skýrslan
+
+`matur_skyrsla.md` sýnir þetta eftir hverja keyrslu:
+- hve margir staðir eru staðfestir,
+- hvað breyttist,
+- hvaða staði tókst ekki að lesa,
+- hvaða tillögur bíða.
+
+Sama skýrsla sést í keyrslunni sjálfri: Actions → Uppfæra mat → nýjasta keyrslan.
+
+### Tillögur sem bíða samþykkis (`matur_tillogur.json`)
+
+Ekkert nýtt birtist á vefnum fyrr en þú samþykkir það. Þetta fer í tillögur:
+- nýir staðir á lista Visit Akureyri,
+- staðir sem gætu hafa lokað,
+- stórar breytingar á opnunartíma (t.d. úr daglegu opnu í aðeins helgar),
+- hátíðartímar sem fundust á heimasíðum eða í fréttum.
+
+1. Opnaðu `matur_tillogur.json` á GitHub og smelltu á blýantinn (**Edit**).
+2. Finndu tillöguna og breyttu `"svar": ""` í `"svar": "já"` (samþykkja) eða `"svar": "nei"` (hafna).
+3. Smelltu á **Commit changes**. Næsta keyrsla framkvæmir svarið.
+
+Tillaga sem er afgreidd (já eða nei) kemur ekki aftur.
+Ef nýr staður fær lýsingu á ensku skaltu þýða hana í `"drog"` → `"d"` áður en þú svarar já.
+
+### Sérstakir opnunartímar (`matur_sersok.json`)
+
+Á hátíðisdögum (jól, áramót, páskar, 17. júní o.fl.) birtist borði efst á síðunni.
+Staðir sem hafa ekki skráða tíma fyrir daginn sýna þá „Óvíst í dag“.
+Svona skráirðu tíma fyrir ákveðinn dag:
+
+```json
+{
+  "2026-12-24": {"bautinn": "11:30-14", "greifinn": "lokað"},
+  "2026-12-31": {"rub23": "17-22"}
+}
+```
+
+- Auðkenni staða (`id`) eru í `matur.json`.
+- Tvö tímabil sama dag eru skrifuð `"11:30-14&17-21"`.
+- Lína sem byrjar á `_` er hunsuð.
+- Vika fyrir jól, áramót og páska segir skýrslan hve marga staði vantar hátíðartíma.

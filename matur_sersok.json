@@ -1,0 +1,9 @@
+{
+ "_lesa": "Sérstakir opnunartímar á ákveðnum dögum (hátíðir, lokanir). Snið: \"ÁÁÁÁ-MM-DD\": {\"auðkenni staðar\": \"11:30-14\"}. Tvö tímabil: \"11:30-14&17-21\". Lokað allan daginn: \"lokað\". Auðkenni staða (id) eru í matur.json. Á hátíðisdögum sýnir vefurinn „Óvíst í dag“ hjá stöðum sem eru ekki skráðir hér.",
+ "_daemi": {
+  "2026-12-24": {
+   "bautinn": "11:30-14",
+   "greifinn": "lokað"
+  }
+ }
+}

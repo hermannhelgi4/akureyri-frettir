@@ -1,0 +1,72 @@
+[
+ {
+  "dags": "2026-12-06",
+  "stadur": "bautinn",
+  "gamalt": "Mán-Fim 11:30-21:30, Fös 11:30-22, Lau 12-22, Sun 12-21:30",
+  "nytt": "Mán-Fim 11:30-21, Fös 11:30-22, Lau 12-22, Sun 12-21",
+  "upptok": "heimasíða https://bautinn.is/stadurinn/"
+ },
+ {
+  "dags": "2026-12-06",
+  "stadur": "krua-siam",
+  "gamalt": "Mán-Fös 11:30-13:30&17-21:30, Lau-Sun 17-21:30",
+  "nytt": "Mán-Fim 11:30-13:30&17-21:30, Fös 11:30-21:30, Lau 12-21:30, Sun 17-21:30",
+  "upptok": "heimasíða https://kruasiam.is/is"
+ },
+ {
+  "dags": "2026-12-06",
+  "stadur": "rub23",
+  "gamalt": "Mán-Fim 11:30-14&17-22, Fös 11:30-14&17-23, Lau-Sun 17-23",
+  "nytt": "Mán-Fim 11:30-14&17-22, Fös 11:30-14&17-23, Lau 17-23, Sun 17-22",
+  "upptok": "heimasíða https://rub23.is/stadurinn/"
+ },
+ {
+  "dags": "2026-12-06",
+  "stadur": "terian",
+  "gamalt": "Mán-Sun 7-10, Mið-Sun 11:30-14&17-21",
+  "nytt": "Mán-Þri 7-10, Mið-Sun 7-10&11:30-21",
+  "upptok": "heimasíða https://www.terian.is/opnunartimar"
+ },
+ {
+  "dags": "2026-12-06",
+  "stadur": "idunn",
+  "gamalt": "Sun-Fim 11:30-21, Fös-Lau 11:30-22",
+  "nytt": "Mán-Fim 11:30-20, Fös-Lau 11:30-21, Sun 12-20",
+  "upptok": "heimasíða https://idunnmatholl.is/"
+ },
+ {
+  "dags": "2026-12-06",
+  "stadur": "pizzasmidjan",
+  "gamalt": "Mán-Sun 17-",
+  "nytt": "Mán-Fim 11:30-21, Fös 11:30-22, Lau 12-22, Sun 12-21",
+  "upptok": "heimasíða https://pizzasmidjan.is/stadurinn/"
+ },
+ {
+  "dags": "2026-12-06",
+  "stadur": "ak-inn",
+  "gamalt": null,
+  "nytt": "Mán-Fös 8-23:30, Lau-Sun 9-23:30",
+  "upptok": "heimasíða https://www.nestin.is/"
+ },
+ {
+  "dags": "2026-12-06",
+  "stadur": "lyst",
+  "gamalt": "Sun-Fim 10-19, Fös-Lau 10-23",
+  "nytt": "Mán-Mið 10-21, Fim-Lau 10-23, Sun 10-19",
+  "upptok": "heimasíða https://lyst.is/"
+ },
+ {
+  "dags": "2026-12-06",
+  "stadur": "lyst-penninn",
+  "gamalt": "Mán-Fös 9-21, Lau-Sun 10-21",
+  "nytt": "Mán-Sun 8-18",
+  "upptok": "heimasíða https://lyst.is/"
+ },
+ {
+  "dags": "2026-12-06",
+  "stadur": "sykurverk",
+  "gamalt": "Þri-Sun 11:30-20",
+  "nytt": "Mán-Sun 11:30-20",
+  "upptok": "heimasíða https://www.sykurverk.is/"
+ }
+]

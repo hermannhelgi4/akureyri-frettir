@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="is">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Matur – Akureyrarblaðið</title>
+<meta name="description" content="Veitingastaðir, kaffihús, skyndibiti og ísbúðir á Akureyri með opnunartíma dagsins, og lukkuhjól fyrir þá sem geta ekki valið.">
+<meta property="og:title" content="Matur – Akureyrarblaðið">
+<meta property="og:site_name" content="Akureyrarblaðið">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+/* Matur: listi með stöðu dagsins + lukkuhjól í hliðardálki */
+.page-h.m{display:flex;align-items:baseline;justify-content:space-between;gap:6px 16px;flex-wrap:wrap}
+.page-h.m p{margin:0;color:var(--mute);font-size:15px}
+.page-h.m p b{color:var(--green)}
+.layout.matur{grid-template-columns:minmax(0,1fr) 360px}
+.hol{margin-top:18px;padding:12px 16px;background:var(--amber-soft);border-left:4px solid var(--amber);color:#5C3606;font-size:15px}
+.hol b{color:#3F2504}
+.mfil{align-items:center}
+.mfil .search{flex:1 1 200px;min-width:160px;min-height:44px;padding:0 12px;font:500 15px var(--sans);color:var(--ink);background:var(--paper);border:1px solid var(--ink);border-radius:0}
+.chk{display:flex;align-items:center;gap:8px;font-weight:600;font-size:14px;cursor:pointer;min-height:44px}
+.chk input{width:20px;height:20px;accent-color:var(--green);margin:0}
+.count{font-size:14px;color:var(--mute);padding:8px 0 2px}
+.count b{color:var(--green)}
+.mlist{list-style:none;margin:0;padding:0}
+.mlist>li{border-bottom:1px solid var(--hair)}
+.mlist details>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 24px;padding:16px 0 14px}
+.mlist details>summary::-webkit-details-marker{display:none}
+.mlist details>summary:hover h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.vn{min-width:0}
+.vn h3{font:700 21px/1.2 var(--serif);margin:0;letter-spacing:-.01em}
+.vn .m{display:flex;flex-wrap:wrap;gap:0 14px;font-size:13px;color:var(--mute);margin-top:2px}
+.vn .m b{color:var(--green);font-weight:650}
+.vn .d{margin:5px 0 0;color:var(--ink2);max-width:62ch;font-size:15px}
+.mst{text-align:right;min-width:160px}
+.mst strong{display:block;font-weight:700;font-size:15px;line-height:1.3}
+.mst>span{display:block;font-size:13px;color:var(--mute);margin-top:2px}
+.s-open strong{color:var(--green)}
+.s-soon strong{color:var(--amber)}
+.s-later strong{color:var(--ink)}
+.s-closed strong,.s-unk strong,.s-hol strong{color:#77766F}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:7px;vertical-align:1px;background:#8A8A84}
+.s-open .dot{background:var(--green)}
+.s-soon .dot{background:var(--amber)}
+.s-later .dot{background:transparent;border:2px solid var(--ink)}
+.s-unk .dot,.s-hol .dot{background:transparent;border:2px dashed #8A8A84}
+.mmore{grid-column:1/-1;font-size:13px;font-weight:650;color:var(--green);margin-top:4px}
+.mmore::before{content:"Sjá alla vikuna"}
+.mlist details[open] .mmore::before{content:"Fela"}
+.mbody{padding:2px 0 18px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 32px}
+.week{width:100%;border-collapse:collapse;font-size:14px}
+.week td{padding:4px 0;border-top:1px solid var(--hair);vertical-align:top}
+.week tr:first-child td{border-top:0}
+.week td:first-child{color:var(--mute);width:130px;padding-right:8px}
+.week tr.today td{font-weight:700;color:var(--ink)}
+.week tr.today td:first-child{color:var(--green)}
+.week .x{color:var(--amber);font-weight:600}
+.info{font-size:14px;color:var(--ink2)}
+.info p{margin:0}
+.info p+p,.info p+div{margin-top:6px}
+.info a{color:var(--green);font-weight:650;text-decoration:underline;text-underline-offset:3px}
+.note{font-size:13px;color:var(--mute)}
+.mtags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.mtags span{font-size:12.5px;font-weight:600;background:var(--green-soft);color:var(--green);padding:2px 9px;border-radius:999px}
+.msrc{font-size:13px;color:var(--mute);margin-top:26px;max-width:70ch}
+/* Lukkuhjól */
+.wheelbox{position:sticky;top:16px}
+.wheelbox h2{font:700 28px/1.1 var(--serif);letter-spacing:-.02em;border-top:3px solid var(--green);padding-top:8px;margin:0}
+.wheelbox .lead{color:var(--ink2);margin:6px 0 14px}
+.wheelbox .chip{min-height:40px;padding:0 12px;font-size:13.5px}
+.wopts{display:flex;flex-direction:column;gap:8px;margin-bottom:16px}
+.wstage{position:relative;width:min(100%,340px);aspect-ratio:1;margin:0 auto}
+.wstage canvas{width:100%;height:100%;display:block}
+.pointer{position:absolute;left:50%;top:-6px;width:0;height:0;transform:translateX(-50%);border-left:14px solid transparent;border-right:14px solid transparent;border-top:26px solid var(--amber);filter:drop-shadow(0 1px 0 rgba(0,0,0,.25));z-index:2}
+.hub{position:absolute;left:50%;top:50%;width:25%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:var(--paper);border:3px solid var(--ink);font:700 18px var(--serif);color:var(--ink);cursor:pointer;z-index:2;padding:0}
+.hub:hover{background:var(--amber-soft)}
+.hub:disabled{cursor:default;background:var(--paper);color:var(--mute)}
+.wbar{display:flex;gap:10px;justify-content:center;margin-top:14px;flex-wrap:wrap}
+.wbtn{border:2px solid var(--ink);background:var(--ink);color:#fff;border-radius:999px;padding:0 18px;font:700 14px var(--sans);cursor:pointer;min-height:44px}
+.wbtn.alt{background:transparent;color:var(--ink)}
+.wbtn:disabled{opacity:.45;cursor:default}
+.wmeta{text-align:center;font-size:13px;color:var(--mute);margin-top:8px;min-height:32px}
+.wmeta button{background:none;border:0;color:var(--green);font:650 13px var(--sans);cursor:pointer;text-decoration:underline;text-underline-offset:3px;padding:0 2px;min-height:32px}
+.res{margin-top:14px;border-top:1px solid var(--ink);padding-top:14px;min-height:96px}
+.res .k{font-size:13px;color:var(--mute)}
+.res h3{font:700 30px/1.1 var(--serif);letter-spacing:-.02em;margin:2px 0 4px}
+.res .d{color:var(--ink2);font-size:15px}
+.res .st2{margin-top:8px;font-weight:700}
+.res .st2 .dot{margin-right:6px}
+.res .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.res .msg{color:var(--mute);margin:0}
+.wheelbox .ad{margin-top:26px}
+@media (max-width:1023px){
+  .layout.matur{grid-template-columns:minmax(0,1fr)}
+  .layout.matur>.side{order:-1;margin-bottom:28px}
+  .wheelbox{position:static;width:100%}
+}
+@media (max-width:640px){
+  .mlist details>summary{grid-template-columns:minmax(0,1fr)}
+  .mst{text-align:left;min-width:0;margin-top:6px}
+  .mbody{grid-template-columns:minmax(0,1fr)}
+}
+</style>
+</head>
+<body>
+<div id="site-header"></div>
+
+<main class="wrap">
+  <div class="page-h m"><h1>Matur</h1><p id="sub"></p></div>
+  <div class="ad ad-top" role="complementary" aria-label="Auglýsing"></div>
+  <div class="hol" id="hol" role="status" hidden></div>
+
+  <div class="layout matur">
+    <div>
+      <div class="filters mfil">
+        <div class="chips" id="cats" role="group" aria-label="Tegund"></div>
+        <label class="chk"><input type="checkbox" id="onlyOpen"> Aðeins opið núna</label>
+        <input class="search" id="q" type="search" placeholder="Leita að stað" aria-label="Leita að stað">
+      </div>
+      <div class="count" id="count" aria-live="polite"></div>
+      <ol class="mlist" id="list"><li class="loading">Hleð stöðum…</li></ol>
+      <p class="msrc">Opnunartímar eru sóttir sjálfvirkt af heimasíðum staðanna og af vef Visit Akureyri. Þeir geta breyst, sérstaklega um hátíðir. Hringdu í staðinn til að fá vissu.</p>
+    </div>
+
+    <aside class="side" aria-label="Lukkuhjól">
+      <div class="wheelbox">
+        <h2 id="wh">Lukkuhjólið</h2>
+        <p class="lead">Veistu ekki hvert þú átt að fara? Snúðu hjólinu.</p>
+        <div class="wopts">
+          <div class="chips" id="wcats" role="group" aria-label="Hvað langar þig í?"></div>
+          <label class="chk"><input type="checkbox" id="wOpen" checked> Aðeins staðir sem eru opnir núna</label>
+        </div>
+        <div class="wstage">
+          <div class="pointer" aria-hidden="true"></div>
+          <canvas id="wheel" width="720" height="720" role="img" aria-label="Lukkuhjól"></canvas>
+          <button class="hub" id="hub" type="button" aria-label="Snúa hjólinu">Snúa</button>
+        </div>
+        <div class="wbar"><button class="wbtn" id="spin" type="button">Snúa hjólinu</button></div>
+        <div class="wmeta" id="wmeta"></div>
+        <div class="res" id="res" aria-live="polite"><p class="msg">Hjólið velur stað af handahófi úr þeim sem þú hefur síað.</p></div>
+        <div class="ad ad-mrec" role="complementary" aria-label="Auglýsing"></div>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<div id="site-footer"></div>
+
+<script src="site.js"></script>
+<script>
+(function () {
+"use strict";
+var $ = AB.$;
+AB.page({ page: "matur", view: "matur" });
+
+var CATS = [["all", "Allt"], ["mat", "Matur"], ["fljot", "Fljótlegt"], ["kaffi", "Kaffi og bakarí"], ["is", "Ís"]];
+var DAYS = ["Mán", "Þri", "Mið", "Fim", "Fös", "Lau", "Sun"];
+var DAYFULL = ["mánudag", "þriðjudag", "miðvikudag", "fimmtudag", "föstudag", "laugardag", "sunnudag"];
+var DAYNOM = ["Mánudagur", "Þriðjudagur", "Miðvikudagur", "Fimmtudagur", "Föstudagur", "Laugardagur", "Sunnudagur"];
+var SRC_NAME = { vefur: "heimasíða staðarins", va: "vefur Visit Akureyri", pdf: "listi Visit Akureyri yfir veitingastaði" };
+
+var V = [], SERSOK = {}, STALE_DAYS = 120;
+
+// ---------- Tími: Atlantic/Reykjavik (?nu=2026-12-24T12:00Z hermir annan tíma, sjá site.js) ----------
+var FMT = new Intl.DateTimeFormat("en-GB", { timeZone: "Atlantic/Reykjavik", weekday: "short", hour: "2-digit", minute: "2-digit", hour12: false, day: "numeric", month: "numeric", year: "numeric" });
+function nowInfo() {
+  var parts = FMT.formatToParts(AB.nowUTC()), g = function (k) { return parts.find(function (p) { return p.type === k; }).value; };
+  var y = +g("year"), mo = +g("month"), d = +g("day");
+  return { wd: ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"].indexOf(g("weekday")), m: (+g("hour") % 24) * 60 + (+g("minute")), t: Date.UTC(y, mo - 1, d) };
+}
+var DAYMS = 864e5;
+function key(t) { return new Date(t).toISOString().slice(0, 10); }
+function wdOf(t) { return (new Date(t).getUTCDay() + 6) % 7; }
+function short(t) { var d = new Date(t); return d.getUTCDate() + ". " + AB.MONS[d.getUTCMonth()]; }
+var NOW = nowInfo();
+
+// ---------- Hátíðisdagar (reiknaðir, páskar með reikniriti) ----------
+function easter(y) {
+  var a = y % 19, b = Math.floor(y / 100), c = y % 100, d = Math.floor(b / 4), e = b % 4, f = Math.floor((b + 8) / 25), g = Math.floor((b - f + 1) / 3);
+  var h = (19 * a + b - d - g + 15) % 30, i = Math.floor(c / 4), k = c % 4, l = (32 + 2 * e + 2 * i - h - k) % 7, m = Math.floor((a + 11 * h + 22 * l) / 451);
+  var mo = Math.floor((h + l - 7 * m + 114) / 31), da = ((h + l - 7 * m + 114) % 31) + 1;
+  return Date.UTC(y, mo - 1, da);
+}
+var HOLCACHE = {};
+function holidays(y) {
+  if (HOLCACHE[y]) return HOLCACHE[y];
+  var H = {}, E = easter(y);
+  function add(t, n) { H[key(t)] = n; }
+  function fixed(m, d, n) { add(Date.UTC(y, m - 1, d), n); }
+  function firstWd(m, wd, from) { var t = Date.UTC(y, m - 1, from || 1); while (wdOf(t) !== wd) t += DAYMS; return t; }
+  fixed(1, 1, "nýársdagur");
+  add(E - 3 * DAYMS, "skírdagur"); add(E - 2 * DAYMS, "föstudagurinn langi"); add(E, "páskadagur"); add(E + DAYMS, "annar í páskum");
+  add(firstWd(4, 3, 19), "sumardagurinn fyrsti");               // fyrsti fimmtudagur eftir 18. apríl
+  fixed(5, 1, "1. maí, baráttudagur verkalýðsins");
+  add(E + 39 * DAYMS, "uppstigningardagur"); add(E + 49 * DAYMS, "hvítasunnudagur"); add(E + 50 * DAYMS, "annar í hvítasunnu");
+  var sjo = firstWd(6, 6); if (sjo === E + 49 * DAYMS) sjo += 7 * DAYMS; add(sjo, "sjómannadagurinn"); // fyrsti sunnudagur í júní, nema hann sé hvítasunnudagur
+  fixed(6, 17, "17. júní, þjóðhátíðardagurinn");
+  add(firstWd(8, 0), "frídagur verslunarmanna");                // fyrsti mánudagur í ágúst
+  fixed(12, 23, "Þorláksmessa"); fixed(12, 24, "aðfangadagur jóla"); fixed(12, 25, "jóladagur"); fixed(12, 26, "annar í jólum");
+  fixed(12, 30, "30. desember, dagurinn fyrir gamlársdag"); fixed(12, 31, "gamlársdagur");
+  return (HOLCACHE[y] = H);
+}
+function holidayName(t) { return holidays(new Date(t).getUTCFullYear())[key(t)] || ""; }
+
+// ---------- Opnunartímar: "Mán-Fös 11:30-13:30&17-21, Lau 12-22" (11-05 = til kl. 5 næsta dag; "17-" = lokatími óþekktur) ----------
+var pad = function (n) { return String(n).padStart(2, "0"); };
+function toMin(s) { if (s === "" || s == null) return null; var p = s.split(":"); return (+p[0]) * 60 + (+(p[1] || 0)); }
+function fmt(m) { if (m === 1440) return "24:00"; m = ((m % 1440) + 1440) % 1440; return pad(Math.floor(m / 60)) + ":" + pad(m % 60); }
+function ivs(tp) {
+  if (/^lokað$/i.test(tp.trim())) return [];
+  return tp.split("&").map(function (iv) { var p = iv.trim().split("-"), o = toMin(p[0]), c = toMin(p[1] || ""); if (c !== null && c <= o) c += 1440; return { o: o, c: c }; }).sort(function (a, b) { return a.o - b.o; });
+}
+function parseHours(str) {
+  if (!str) return null;
+  var days = [[], [], [], [], [], [], []];
+  try {
+    str.split(",").forEach(function (part) {
+      var mm = part.trim().match(/^([^\d]+?)\s+(.+)$/); if (!mm) throw 0;
+      var dp = mm[1].trim(), list = [];
+      if (dp.indexOf("-") >= 0) { var ab = dp.split("-"), i = DAYS.indexOf(ab[0]), j = DAYS.indexOf(ab[1]); if (i < 0 || j < 0) throw 0; for (var k = i; ; k = (k + 1) % 7) { list.push(k); if (k === j) break; } }
+      else { var x = DAYS.indexOf(dp); if (x < 0) throw 0; list = [x]; }
+      var iv = ivs(mm[2]); list.forEach(function (d) { days[d] = days[d].concat(iv); });
+    });
+  } catch (e) { return null; }
+  days.forEach(function (a) { a.sort(function (x, y) { return x.o - y.o; }); });
+  return days;
+}
+function ivText(a) { return !a.length ? "Lokað" : a.map(function (iv) { return iv.c === null ? "frá " + fmt(iv.o) : fmt(iv.o) + "–" + fmt(iv.c); }).join(" og "); }
+
+function stale(v) {
+  if (!v.verified) return true;
+  return (NOW.t - Date.parse(v.verified + "T00:00:00Z")) / DAYMS > STALE_DAYS;
+}
+// Dagskrá staðar fyrir ákveðinn dag: sérstakir tímar > hátíðisdagur (óvíst) > venjulegir tímar
+function sched(v, t) {
+  var k = key(t), ex = SERSOK[k] && SERSOK[k][v.id];
+  if (typeof ex === "string") return { iv: ivs(ex), kind: "exc" };
+  if (holidayName(t)) return { iv: null, kind: "hol" };
+  return { iv: v.days[wdOf(t)], kind: "reg" };
+}
+function status(v) {
+  if (!v.days) return { k: "unk", rank: 4, main: "Opnunartími óstaðfestur", sub: "Hringdu til að athuga" };
+  if (stale(v)) return { k: "unk", rank: 4, main: "Opnunartími óstaðfestur", sub: "Hringdu til að athuga" };
+  var m = NOW.m, t = NOW.t, today = sched(v, t), yest = sched(v, t - DAYMS), i, iv;
+  // Opið frá því í gær (lokar eftir miðnætti)
+  var yIv = yest.iv || v.days[wdOf(t - DAYMS)];
+  for (i = 0; i < yIv.length; i++) { iv = yIv[i];
+    if (iv.c !== null && iv.c > 1440 && m < iv.c - 1440) {
+      if (yest.kind === "hol") return hol(today);
+      var r = open(iv.c - 1440, false, today);
+      r.sub = "Opnaði í gær kl. " + fmt(iv.o);
+      return r;
+    }
+  }
+  if (today.kind === "hol") return hol(today);
+  for (i = 0; i < today.iv.length; i++) { iv = today.iv[i]; var c = iv.c === null ? 1440 : iv.c; if (m >= iv.o && m < c) return open(c, iv.c === null, today, iv.o); }
+  var nxt = today.iv.find(function (x) { return x.o > m; });
+  var exNote = today.kind === "exc" ? " (sérstakur opnunartími í dag)" : "";
+  if (nxt) return { k: "later", rank: 1, main: "Opnar kl. " + fmt(nxt.o), sub: "Lokað núna" + exNote, at: nxt.o };
+  for (var off = 1; off <= 7; off++) {
+    var s = sched(v, t + off * DAYMS), dn = off === 1 ? "á morgun" : DAYFULL[wdOf(t + off * DAYMS)];
+    if (s.kind === "hol") return { k: "closed", rank: 3, main: "Lokað í dag", sub: "Óvíst " + dn + " (" + holidayName(t + off * DAYMS).split(",")[0] + ")" };
+    if (s.iv.length) return { k: "closed", rank: 3, main: "Lokað í dag", sub: "Opnar " + dn + " kl. " + fmt(s.iv[0].o) + exNote };
+  }
+  return { k: "closed", rank: 3, main: "Lokað", sub: "" };
+  function open(until, endUnknown, td, from) {
+    if (endUnknown) return { k: "open", rank: 0, main: "Opið frá " + fmt(from), sub: "Lokatími óstaðfestur" };
+    var soon = until - m <= 60;
+    return { k: soon ? "soon" : "open", rank: 0, main: (soon ? "Lokar kl. " : "Opið til ") + (until === 1440 ? "miðnættis" : fmt(until)), sub: (td.kind === "exc" ? "Sérstakur opnunartími í dag: " : "Í dag ") + (td.iv ? ivText(td.iv) : ""), until: until };
+  }
+  function hol() {
+    var reg = v.days[NOW.wd];
+    return { k: "hol", rank: 2, main: "Óvíst í dag", sub: reg.length ? "Venjulega " + ivText(reg) : "Venjulega lokað á " + DAYFULL[NOW.wd] + "um" };
+  }
+}
+var isOpenNow = function (v) { var s = status(v); return s.k === "open" || s.k === "soon"; };
+
+// ---------- Listi ----------
+var cat = "all", onlyOpen = false, query = "";
+function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+function norm(s) { return s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); }
+function weekHtml(v) {
+  if (!v.days) return '<p class="note">Opnunartími er ekki staðfestur. Hringdu eða skoðaðu síðu staðarins.</p>';
+  var rows = DAYS.map(function (_, i) {
+    var t = NOW.t + ((i - NOW.wd + 7) % 7) * DAYMS, s = sched(v, t), hn = holidayName(t), txt = ivText(v.days[i]), lab = DAYNOM[i];
+    if (s.kind === "exc") { lab += " " + short(t); txt = '<span class="x">' + esc(ivText(s.iv)) + "</span>" + (hn ? " (" + esc(hn.split(",")[0]) + ")" : " (sérstakur opnunartími)"); }
+    else if (s.kind === "hol") { lab += " " + short(t); txt = '<span class="x">Óvíst</span> (' + esc(hn.split(",")[0]) + "). Venjulega " + esc(txt.toLowerCase() === "lokað" ? "lokað" : txt); }
+    else txt = esc(txt);
+    return '<tr class="' + (i === NOW.wd ? "today" : "") + '"><td>' + lab + "</td><td>" + txt + "</td></tr>";
+  }).join("");
+  return '<table class="week"><caption class="sr">Opnunartímar ' + esc(v.n) + "</caption>" + rows + "</table>" + (stale(v) ? '<p class="note">Þessir tímar hafa ekki verið staðfestir nýlega og gætu hafa breyst.</p>' : "");
+}
+function rowHtml(v, s) {
+  var src = SRC_NAME[v.src] ? (v.srcUrl ? '<a href="' + esc(v.srcUrl) + '" target="_blank" rel="noopener">' + SRC_NAME[v.src] + "</a>" : SRC_NAME[v.src]) : "";
+  return '<li><details data-id="' + esc(v.id) + '"><summary>' +
+    '<div class="vn"><h3>' + esc(v.n) + '</h3><div class="m"><b>' + esc(v.c) + "</b>" + (v.a ? "<span>" + esc(v.a) + "</span>" : "") + '</div><p class="d">' + esc(v.d) + "</p></div>" +
+    '<div class="mst s-' + s.k + '"><strong><span class="dot" aria-hidden="true"></span>' + esc(s.main) + "</strong><span>" + esc(s.sub) + "</span></div>" +
+    '<div class="mmore" aria-hidden="true"></div></summary>' +
+    '<div class="mbody"><div>' + weekHtml(v) + '</div><div class="info">' +
+    (v.p ? '<p>Sími <a href="tel:' + v.p.replace(/\s/g, "") + '">' + esc(v.p) + "</a></p>" : "") +
+    (v.site ? '<p><a href="' + esc(v.site) + '" target="_blank" rel="noopener">Heimasíða</a></p>' : "") +
+    (v.unc ? '<p class="note">' + esc(v.unc) + "</p>" : "") +
+    (src ? '<p class="note">Heimild opnunartíma: ' + src + "</p>" : "") +
+    (v.tags && v.tags.length ? '<div class="mtags">' + v.tags.map(function (t) { return "<span>" + esc(t) + "</span>"; }).join("") + "</div>" : "") +
+    "</div></div></details></li>";
+}
+function filtered() {
+  var q = norm(query.trim());
+  return V.filter(function (v) { return (cat === "all" || v.t === cat) && (!onlyOpen || isOpenNow(v)) && (!q || norm(v.n + " " + v.c + " " + v.d).indexOf(q) >= 0); });
+}
+function renderList() {
+  var openIds = [].slice.call(document.querySelectorAll("#list details[open]")).map(function (d) { return d.dataset.id; });
+  var arr = filtered().map(function (v) { return { v: v, s: status(v) }; }).sort(function (a, b) { return a.s.rank - b.s.rank || (a.s.rank === 1 ? a.s.at - b.s.at : 0) || a.v.n.localeCompare(b.v.n, "is"); });
+  $("list").innerHTML = arr.length ? arr.map(function (x) { return rowHtml(x.v, x.s); }).join("") : '<li class="empty">Enginn staður passar við síuna. Taktu hakið úr „Aðeins opið núna“ eða veldu aðra tegund.</li>';
+  openIds.forEach(function (id) { var d = document.querySelector('#list details[data-id="' + id + '"]'); if (d) d.open = true; });
+  var openN = V.filter(isOpenNow).length;
+  $("count").innerHTML = "<b>" + openN + "</b> af " + V.length + " stöðum " + (openN === 1 ? "er opinn" : "eru opnir") + " núna. Sýni " + arr.length + ".";
+}
+function chips(box, cur, onPick) {
+  box.innerHTML = CATS.map(function (c) { return '<button type="button" class="chip" data-k="' + c[0] + '" aria-pressed="' + (c[0] === cur) + '">' + c[1] + "</button>"; }).join("");
+  box.onclick = function (e) { var b = e.target.closest("button"); if (b) onPick(b.dataset.k); };
+}
+function setCat(k) { cat = k; chips($("cats"), cat, setCat); renderList(); }
+function renderHead() {
+  $("sub").innerHTML = "<b>" + V.length + "</b> staðir á Akureyri. Opnunartímar dagsins í dag.";
+  var hn = holidayName(NOW.t), box = $("hol");
+  box.hidden = !hn;
+  if (hn) box.innerHTML = "<b>Í dag er " + esc(hn) + ".</b> Opnunartímar geta verið aðrir en venjulega, hringdu til að staðfesta.";
+}
+
+// ---------- Lukkuhjól ----------
+var WMAX = 10, wcat = "all", wOpen = true, excluded = {}, slices = [], rot = -Math.PI / 2, spinning = false, lastPool = "";
+var cv = $("wheel"), ctx = cv.getContext("2d");
+var TONES = [["#1E5A46", "#FFFFFF"], ["#2E7A62", "#FFFFFF"], ["#DCE9E2", "#141414"]];
+var reduce = matchMedia("(prefers-reduced-motion: reduce)");
+function pool() { return V.filter(function (v) { return (wcat === "all" || v.t === wcat) && (!wOpen || isOpenNow(v)) && !excluded[v.id]; }); }
+function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), x = a[i]; a[i] = a[j]; a[j] = x; } return a; }
+function rebuild(keepResult) {
+  var p = pool(); lastPool = p.map(function (v) { return v.id; }).join("|");
+  slices = shuffle(p).slice(0, WMAX); rot = -Math.PI / 2; draw();
+  var ok = slices.length >= 2;
+  $("hub").disabled = !ok; $("spin").disabled = !ok;
+  cv.setAttribute("aria-label", ok ? "Lukkuhjól með " + slices.length + " stöðum: " + slices.map(function (v) { return v.n; }).join(", ") : "Lukkuhjól, of fáir staðir passa við valið");
+  $("wmeta").innerHTML = ok ? slices.length + " af " + p.length + " stöðum á hjólinu" + (p.length > WMAX ? ' <button type="button" id="reshuffle">Stokka upp</button>' : "") : "";
+  if ($("reshuffle")) $("reshuffle").onclick = function () { if (!spinning) { rebuild(); $("reshuffle") && $("reshuffle").focus(); } };
+  if (!keepResult) $("res").innerHTML = ok ? '<p class="msg">Ýttu á „Snúa hjólinu“ og farðu þangað sem það stoppar.</p>' : '<p class="msg">Of fáir staðir passa við valið. Taktu hakið úr „Aðeins staðir sem eru opnir núna“ eða veldu aðra tegund.</p>';
+}
+function draw() {
+  var W = cv.width, R = W / 2 - 10, n = slices.length;
+  ctx.clearRect(0, 0, W, W); ctx.save(); ctx.translate(W / 2, W / 2);
+  if (n < 2) { ctx.beginPath(); ctx.arc(0, 0, R, 0, Math.PI * 2); ctx.fillStyle = "#EFEFEA"; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = "#141414"; ctx.stroke(); ctx.restore(); return; }
+  var a = Math.PI * 2 / n;
+  slices.forEach(function (v, i) {
+    var tone = TONES[i % 3 === 0 && i === n - 1 && n % 3 === 1 ? 1 : i % 3];
+    ctx.beginPath(); ctx.moveTo(0, 0); ctx.arc(0, 0, R, rot + i * a, rot + (i + 1) * a); ctx.closePath();
+    ctx.fillStyle = tone[0]; ctx.fill(); ctx.lineWidth = 2; ctx.strokeStyle = "#FBFBF9"; ctx.stroke();
+    ctx.save(); ctx.rotate(rot + (i + 0.5) * a); ctx.textAlign = "right"; ctx.textBaseline = "middle"; ctx.fillStyle = tone[1];
+    ctx.font = "700 " + (n <= 6 ? 34 : n <= 8 ? 30 : 27) + 'px "Bitstream Charter",Charter,Georgia,serif';
+    var label = v.n, maxW = R * 0.58;
+    while (ctx.measureText(label).width > maxW && label.length > 4) label = label.slice(0, -1);
+    if (label !== v.n) label = label.trimEnd() + "…";
+    ctx.fillText(label, R - 26, 0); ctx.restore();
+  });
+  ctx.beginPath(); ctx.arc(0, 0, R, 0, Math.PI * 2); ctx.lineWidth = 6; ctx.strokeStyle = "#141414"; ctx.stroke(); ctx.restore();
+}
+function spin() {
+  if (spinning || slices.length < 2) return;
+  var n = slices.length, a = Math.PI * 2 / n, w = Math.floor(Math.random() * n); // vinningsstaður valinn jafndreift ÁÐUR en hjólið snýst
+  var target = -Math.PI / 2 - (w + 0.5) * a, jitter = (Math.random() - 0.5) * a * 0.7;
+  var delta = ((target + jitter - rot) % (Math.PI * 2) + Math.PI * 2) % (Math.PI * 2) + Math.PI * 2 * (5 + Math.floor(Math.random() * 3));
+  var start = rot, dur = reduce.matches ? 0 : 4600, t0 = performance.now(), hadFocus = document.activeElement;
+  spinning = true; $("spin").disabled = true; $("hub").disabled = true;
+  $("res").innerHTML = '<p class="msg">Hjólið snýst…</p>';
+  function step(t) {
+    var p = dur ? Math.min(1, (t - t0) / dur) : 1, e = 1 - Math.pow(1 - p, 4);
+    rot = start + delta * e; draw();
+    if (p < 1) requestAnimationFrame(step);
+    else { spinning = false; $("spin").disabled = false; $("hub").disabled = false; show(slices[w], hadFocus); }
+  }
+  requestAnimationFrame(step);
+}
+function show(v, hadFocus) {
+  var s = status(v);
+  $("res").innerHTML = '<div class="k">Hjólið valdi</div><h3>' + esc(v.n) + "</h3>" +
+    '<div class="d">' + esc(v.c) + (v.a ? ", " + esc(v.a) : "") + ". " + esc(v.d) + "</div>" +
+    '<div class="st2 s-' + s.k + '"><span class="mst"><strong style="display:inline"><span class="dot" aria-hidden="true"></span>' + esc(s.main) + "</strong></span>" + (s.sub && s.k !== "unk" ? ' <span class="note">' + esc(s.sub) + "</span>" : "") + "</div>" +
+    '<div class="row"><button class="wbtn" type="button" id="again">Snúa aftur</button><button class="wbtn alt" type="button" id="skip">Ekki þennan, snúa aftur</button></div>';
+  $("again").onclick = spin;
+  $("skip").onclick = function () { excluded[v.id] = 1; rebuild(true); if (slices.length >= 2) spin(); else rebuild(); };
+  // Lyklaborð: fókusinn fer á „Snúa aftur“ ef notandinn ræsti hjólið með hnappi í niðurstöðunni (annars helst hann þar sem hann var)
+  if (hadFocus && ($("res").contains(hadFocus) || !document.body.contains(hadFocus))) $("again").focus();
+}
+function setW(k) { if (spinning) return; wcat = k; excluded = {}; chips($("wcats"), wcat, setW); rebuild(); }
+
+// ---------- Endurreikna á hverri mínútu og þegar flipinn verður sýnilegur ----------
+function tick() {
+  NOW = nowInfo(); renderHead(); renderList();
+  var ids = pool().map(function (v) { return v.id; }).join("|");
+  if (!spinning && ids !== lastPool) rebuild(true);
+}
+function startClock() {
+  setTimeout(function () { tick(); setInterval(tick, 60000); }, (60 - new Date().getSeconds()) * 1000 + 50);
+  document.addEventListener("visibilitychange", function () { if (!document.hidden) tick(); });
+}
+
+// ---------- Hleðsla ----------
+Promise.all([AB.getJSON("matur.json"), AB.getJSON("matur_sersok.json").catch(function () { return {}; })]).then(function (r) {
+  var data = r[0] || {};
+  STALE_DAYS = +data.ostadfest_dagar || 120;
+  V = (data.stadir || []).filter(function (v) { return v && v.id && v.n; }).map(function (v) { v.days = parseHours(v.h); return v; });
+  SERSOK = {};
+  Object.keys(r[1] || {}).forEach(function (k) { if (/^\d{4}-\d\d-\d\d$/.test(k) && r[1][k] && typeof r[1][k] === "object") SERSOK[k] = r[1][k]; });
+  chips($("cats"), cat, setCat); chips($("wcats"), wcat, setW);
+  $("onlyOpen").onchange = function (e) { onlyOpen = e.target.checked; renderList(); };
+  $("q").oninput = function (e) { query = e.target.value; renderList(); };
+  $("wOpen").onchange = function (e) { if (spinning) { e.target.checked = wOpen; return; } wOpen = e.target.checked; excluded = {}; rebuild(); };
+  $("hub").onclick = spin; $("spin").onclick = spin;
+  renderHead(); renderList(); rebuild(); startClock();
+  if (new URLSearchParams(location.search).has("auto")) setTimeout(spin, 200); // aðeins til prófunar
+}).catch(function () { AB.fail($("list"), "Gat ekki sótt lista yfir staði. Athugaðu netið og reyndu aftur."); $("count").textContent = ""; });
+})();
+</script>
+</body>
+</html>
