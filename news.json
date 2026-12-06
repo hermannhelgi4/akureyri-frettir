@@ -1,5 +1,29 @@
 [
   {
+    "title": "Glitský á Norðurlandi í dag",
+    "link": "https://kaffid.is/glitsky-a-nordurlandi-i-dag",
+    "summary": "Glitský eru heldur sjaldgæft veðurfyrirbrigði sem mynda gífurfagurt sjónarspil á himni. Glitský myndast þegar óvenju kalt er í heiðhvolfinu og sjást þess vegna…",
+    "date": "2026-12-06T15:10:00+00:00",
+    "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/IMG_2322%20(1)-1600x900.webp",
+    "source": "Kaffið",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
+    "title": "Akureyringur bjargar mannslífi í Manchester",
+    "link": "https://kaffid.is/akureyringur-bjargar-mannslifi-i-manchester",
+    "summary": "Valur Freyr",
+    "date": "2026-12-06T14:38:56+00:00",
+    "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/Screenshot%202026-12-06%20141434-800x450.webp",
+    "source": "Kaffið",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
     "title": "Framtíðarbiðsvæði leigubíla til skoðunar Vilja færa biðsvæði leigubíla í Skipagötu",
     "link": "https://www.vikubladid.is/is/moya/news/framtidarbidsvaedi-leigubila-til-skodunar-vilja-faera-bidsvaedi-leigubila-i-skipagotu",
     "summary": "Skipulagsráð Akureyrarbæjar hefur til skoðunar framtíðarstaðsetningu biðsvæðis leigubíla í miðbænum. Núverandi biðsvæði við Túngötu var tekið upp eftir að BSO þurfti að víkja af lóðinni við Hofsbót 1 vegna fyrirhugaðrar uppbyggingar.",
@@ -1931,30 +1955,6 @@
     "date": "2026-12-01T20:57:00+00:00",
     "image": "https://www.vikubladid.is/static/news/sm/1796159432_samfo.jpg",
     "source": "Vikudagur",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
-    ]
-  },
-  {
-    "title": "Rúnalestur Stu hjá Svörtum bókum fyrir desember",
-    "link": "https://kaffid.is/runalestur-stu-hja-svortum-bokum-fyrir-desember",
-    "summary": "Rúnaspá fyrir desember Hrúturinn – Týr (ᛏ) Desember hvetur þig til að fylgja metnaði þínum af hugrekki, einbeitingu og skýrari sýn á það sem þú vilt ná fram.…",
-    "date": "2026-12-01T20:29:45+00:00",
-    "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/download-9-1600x900.webp",
-    "source": "Kaffið",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
-    ]
-  },
-  {
-    "title": "30 ár, barátta og sigrar",
-    "link": "https://kaffid.is/30-ar-baratta-og-sigrar",
-    "summary": "Félagið Þroskahjálp á Norðurlandi eystra var stofnað 1996 við samruna tveggja félaga sem starfað höfðu um árabil á Norðurlandi, Styrktarfélags vangefinna á…",
-    "date": "2026-12-01T19:37:43+00:00",
-    "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/pexels-max-zhang-2164054577-40449385-1600x900.webp",
-    "source": "Kaffið",
     "category": "Fréttamiðlar",
     "cats": [
       "Fréttir"
