@@ -1,5 +1,41 @@
 [
   {
+    "title": "Næturlokanir í Héðinsfjarðargöngum vegna framkvæmda.",
+    "link": "https://www.fjallabyggd.is/is/frettir/naeturlokanir-i-hedinsfjardargongum-vegna-framkvaemda",
+    "summary": "Framkvæmdir í Héðinsfjarðargöngum hefjast þriðjudaginn 8. desember. Vegna framkvæmdanna verður nauðsynlegt að loka göngunum fjórar nætur. Áætlaðar lokanir eru eftirfarandi: Þriðjudagur 8. des. kl. 21:00 – miðvikudagur 9. des. kl. 06:00 ...",
+    "date": "2026-12-07T10:29:00+00:00",
+    "image": "https://www.fjallabyggd.is/static/news/sm/hedinsfjordur-vetur.jpg",
+    "source": "Fjallabyggð",
+    "category": "Nærsveitir",
+    "cats": [
+      "Nærsveitir"
+    ]
+  },
+  {
+    "title": "Sonja Lí og Einar Árni skíðafólk ársins hjá SKA",
+    "link": "https://kaffid.is/sonja-li-og-einar-arni-skidafolk-arsins",
+    "summary": "Þann 26. nóvember síðastliðinn fór fram félagsfundur SKA í Drift þar sem foreldrum og öðrum velunnurum SKA var boðið að koma og eiga notalega stund saman,…",
+    "date": "2026-12-07T10:11:55+00:00",
+    "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/sonein.webp",
+    "source": "Kaffið",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
+    "title": "Miðgarðakirkja styður Vini Akureyrarkirkju",
+    "link": "https://kaffid.is/midgardakirkja-stydur-vini-akureyrarkirkju",
+    "summary": "Bygging nýrrar Miðgarðakirkju í Grímsey er nú komin á lokastig og sóknarnefnd kirkjunnar hefur ákveðið að láta gott af sér leiða með því að styrkja Vini…",
+    "date": "2026-12-07T10:06:45+00:00",
+    "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/midgardakirkja-mynd-maria-h-tryggvadottir-2000x1334-800x450.webp",
+    "source": "Kaffið",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
     "title": "Frestur til að sækja um frístundastyrk 2026 er til og með 23. desember 2026",
     "link": "https://www.svalbardsstrond.is/is/mannlifid/frettir/frestur-til-ad-saekja-um-fristundastyrk-2026-er-til-og-med-23-desember-2026",
     "summary": "Frestur til að sækja um frístundastyrki fyrir 2026 er til og með 23. desember n.k. Frístundastyrkur barna er 65.000 kr á ári og frístundastyrkur eldriborgara er 25.000 kr á ári. Hægt er að senda inn umsókn hér Nánari upplýsingar ...",
@@ -1910,30 +1946,6 @@
     "category": "Nærsveitir",
     "cats": [
       "Nærsveitir"
-    ]
-  },
-  {
-    "title": "Tilgangurinn að styrkja byggð í Grímsey frekar en veikja",
-    "link": "https://kaffid.is/tilgangurinn-ad-styrkja-byggd-i-grimsey-frekar-en-veikja",
-    "summary": "Hlynur Jóhannsson, bæjarfulltrúi Miðflokksins á Akureyri, sakar meirihlutann í bænum um vísi að spillingu. Akureyrarbær hyggst selja tvær eignir í Grímsey og…",
-    "date": "2026-12-02T09:37:09+00:00",
-    "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/Screenshot2026-12-02at10-800x450.webp",
-    "source": "Kaffið",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
-    ]
-  },
-  {
-    "title": "Hvað ef Akureyri væri 50 þúsund manna bær?",
-    "link": "https://kaffid.is/hvad-ef-akur-eyri-vaeri-50-thusund-manna-baer",
-    "summary": "Ég sé fyrir mér Akureyri sem 50 þúsund manna bæ sem iðar af lífi, þar sem fólk býr, starfar og skapar. Bæ sem er ein stór, lifandi tilraunastofa. Hingað kemur…",
-    "date": "2026-12-02T09:30:00+00:00",
-    "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/sesselja-3-1600x900.webp",
-    "source": "Kaffið",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
     ]
   },
   {
@@ -4451,18 +4463,6 @@
     "category": "Íþróttir",
     "cats": [
       "Íþróttir"
-    ]
-  },
-  {
-    "title": "Óveður gengur yfir Norðurland, fólk hvatt til að forðast ferðalög",
-    "link": "https://www.fjallabyggd.is/is/frettir/ovedur-gengur-yfir-nordurland-folk-hvatt-til-ad-fordast-ferdalog",
-    "summary": "Veðurstofan hefur gefið út veðurviðvaranir vegna óveðurs sem gengur yfir landið í dag, föstudaginn 13. nóvember. Samkvæmt uppfærðum veðurspám er útlit fyrir að veður versni fyrr en upphaflega var gert ráð fyrir, meðal annars á Tröllaskaga og Norðurla...",
-    "date": "2026-11-13T12:11:00+00:00",
-    "image": "https://www.fjallabyggd.is/static/news/sm/1794572177_vedur.jpg",
-    "source": "Fjallabyggð",
-    "category": "Nærsveitir",
-    "cats": [
-      "Nærsveitir"
     ]
   },
   {
