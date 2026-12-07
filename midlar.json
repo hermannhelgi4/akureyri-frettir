@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-07T15:11:03+00:00",
+ "uppfaert": "2026-12-07T15:30:52+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -118,9 +118,9 @@
    "midill": "Háskólinn á Akureyri",
    "straumur_virkar": true,
    "villa": null,
-   "nyjast": "2026-12-03",
-   "dagar": 4,
-   "vidvorun": true
+   "nyjast": "2026-12-07",
+   "dagar": 0,
+   "vidvorun": false
   },
   {
    "midill": "Menntaskólinn á Akureyri",
