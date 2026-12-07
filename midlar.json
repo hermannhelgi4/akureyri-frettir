@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-07T15:50:51+00:00",
+ "uppfaert": "2026-12-07T16:40:51+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -212,8 +212,8 @@
   },
   {
    "midill": "Kjarnafæði Norðlenska",
-   "straumur_virkar": false,
-   "villa": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)> [https://www.kn.is/feed/rss2]",
+   "straumur_virkar": true,
+   "villa": null,
    "nyjast": "2026-11-27",
    "dagar": 10,
    "vidvorun": true
@@ -228,8 +228,8 @@
   },
   {
    "midill": "Glerártorg",
-   "straumur_virkar": false,
-   "villa": "<urlopen error [Errno 104] Connection reset by peer> [https://www.glerartorg.is/feed/rss2]",
+   "straumur_virkar": true,
+   "villa": null,
    "nyjast": "2026-11-26",
    "dagar": 11,
    "vidvorun": true
