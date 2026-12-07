@@ -485,22 +485,6 @@
     "kind": "Leiklist"
   },
   {
-    "title": "Haukar – KA/Þór",
-    "source": "Íþróttir",
-    "sport": "Handbolti",
-    "gender": "Konur",
-    "link": "https://www.hsi.is/match/110550",
-    "start": "2026-12-12",
-    "end": "2026-12-12",
-    "time": "15:00",
-    "image": null,
-    "note": "Útileikur · Olís deild kvenna · Kuehne+Nagel höllin",
-    "teams": [
-      "KA/Þór"
-    ],
-    "kind": "Íþróttir"
-  },
-  {
     "title": "KA – Þróttur Fjarðabyggð",
     "source": "Íþróttir",
     "sport": "Blak",
@@ -542,6 +526,22 @@
     "note": "Heimaleikur · Toppdeild kvenna",
     "teams": [
       "SA"
+    ],
+    "kind": "Íþróttir"
+  },
+  {
+    "title": "Haukar – KA/Þór",
+    "source": "Íþróttir",
+    "sport": "Handbolti",
+    "gender": "Konur",
+    "link": "https://www.hsi.is/match/110550",
+    "start": "2026-12-12",
+    "end": "2026-12-12",
+    "time": "17:00",
+    "image": null,
+    "note": "Útileikur · Olís deild kvenna · Kuehne+Nagel höllin",
+    "teams": [
+      "KA/Þór"
     ],
     "kind": "Íþróttir"
   },
