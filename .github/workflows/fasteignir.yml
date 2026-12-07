@@ -1,0 +1,44 @@
+name: Uppfæra fasteignir
+# Eignir til sölu á Akureyri (fasteignir.py) úr söluskrám Byggðar, Kasa og FS fasteigna. Sér keyrsla, tvisvar á dag.
+
+on:
+  schedule:
+    - cron: "41 6,16 * * *"   # kl. 06:41 og 16:41 (íslenskur tími = UTC)
+  workflow_dispatch:          # hægt að keyra handvirkt: Actions → Uppfæra fasteignir → Run workflow
+
+permissions:
+  contents: write
+
+# Ein keyrsla í einu (sér hópur, svo hún hindri ekki aðrar keyrslur)
+concurrency:
+  group: uppfaera-fasteignir
+  cancel-in-progress: false
+
+jobs:
+  fasteignir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Sækja eignir
+        run: python fasteignir.py
+      - name: Vista niðurstöðu
+        run: |
+          git config user.name "frettir-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add fasteignir.json fasteignir_stada.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Uppfæra fasteignir"
+          # Aðrar keyrslur vista oft; sæki nýjasta og reyni aftur ef þær vistuðu á meðan (aðrar skrár, rekast ekki á)
+          for i in 1 2 3 4 5; do
+            if git pull --rebase && git push; then
+              exit 0
+            fi
+            git rebase --abort 2>/dev/null || true
+            sleep 10
+          done
+          echo "Tókst ekki að vista eftir 5 tilraunir"
+          exit 1
