@@ -114,7 +114,7 @@ Svona skráirðu tíma fyrir ákveðinn dag:
 
 ## Fasteignir-síðan (`fasteignir.html`)
 
-Eignir til sölu á Akureyri (póstnúmer 600–607) úr söluskrám **Byggðar**, **Kasa** og **FS fasteigna**. Ekkert annað er notað (ekki Vísir eða mbl.is).
+Eignir til sölu á Akureyri (póstnúmer 600–607) úr söluskrám **Byggðar**, **Kasa**, **FS fasteigna**, **Eignavers** og **Kaupa** (áður Hvammur). Ekkert annað er notað (ekki Vísir eða mbl.is).
 Keyrslan **„Uppfæra fasteignir“** (`fasteignir.py`) uppfærir `fasteignir.json` tvisvar á dag, kl. 06:41 og 16:41.
 
 - Sama eign hjá fleiri en einni sölu birtist einu sinni, með merki fyrir hverja sölu.

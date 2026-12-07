@@ -3,11 +3,11 @@
 
 Keyrt tvisvar á dag í GitHub Actions („Uppfæra fasteignir“, .github/workflows/fasteignir.yml).
 
-Heimildir (aðeins þessar þrjár; ekki Vísir, mbl.is eða aðrir samsafnsvefir):
+Heimildir (aðeins söluskrár fasteignasalanna sjálfra; ekki Vísir, mbl.is eða aðrir samsafnsvefir):
   Byggð          https://www.byggd.is/soluskra
   Kasa           https://www.kasafasteignir.is/soluskra
   FS fasteignir  https://www.fsfasteignir.is/soluskra
-Allir þrír keyra á sama kerfi (WebEd Pro). Forsíða söluskrárinnar sýnir aðeins nýjustu eignirnar (30 / 120), svo listinn er
+Eignaver (eignaver.is) og Kaupa (kaupa.is, áður Hvammur) bættust við 2026-12-07. Allir keyra á sama kerfi (WebEd Pro). Forsíða söluskrárinnar sýnir aðeins nýjustu eignirnar (30 / 120), svo listinn er
 sóttur með leitarformi söluskrárinnar (póstnúmer 600–607; eitt POST → ein niðurstöðusíða). Byggð sýnir mest 100 í einni leit:
 ef leitin finnur fleiri er henni skipt eftir póstnúmerum.
 
@@ -29,13 +29,16 @@ SLEEP = 3.0                      # sekúndur á milli beiðna á sama vef
 POSTNR = range(600, 608)         # 600–607
 F_DATA, F_STADA = "fasteignir.json", "fasteignir_stada.json"
 MYNDIR = True                    # False = engar myndaslóðir sóttar (vefurinn hefur líka sína eigin stillingu)
-MYND_STAERD = {"byggd": "870x534", "kasa": "560x420", "fs": "560x420"}  # stærðir sem vefirnir nota sjálfir
+MYND_STAERD = {"byggd": "870x534", "kasa": "560x420", "fs": "560x420", "eignaver": "560x420", "kaupa": "560x420"}  # stærðir sem vefirnir nota sjálfir
 
 SITES = {
     "byggd": {"nafn": "Byggð", "host": "https://www.byggd.is", "snid": "byggd"},
     "kasa": {"nafn": "Kasa", "host": "https://www.kasafasteignir.is", "snid": "card"},
     "fs": {"nafn": "FS fasteignir", "host": "https://www.fsfasteignir.is", "snid": "card"},
+    "eignaver": {"nafn": "Eignaver", "host": "https://www.eignaver.is", "snid": "openhouse"},
+    "kaupa": {"nafn": "Kaupa", "host": "https://www.kaupa.is", "snid": "card"},  # áður Hvammur
 }
+HERB_SITES = {"byggd", "eignaver"}  # sölur sem merkja herbergjafjöldann skýrt (Kasa/FS/Kaupa sýna þrjár tölur með táknum)
 
 TEGUNDIR = {  # tegund á söluvef → tegund á okkar vef
     "fjölbýli": "Fjölbýli", "fjölbýlishús": "Fjölbýli", "íbúð": "Fjölbýli", "nýbygging": "Fjölbýli",
@@ -141,6 +144,12 @@ def form_info(page):
     return (mid.group(1) if mid else None), zips
 
 
+def form_htypes(page):
+    i = page.find('action="/soluskra/leitarnidurstodur"')
+    form = page[i:page.find("</form>", i)] if i >= 0 else ""
+    return sorted(set(re.findall(r'name="htype\[\]"[^>]*value="(\d+)"', form)), key=int)
+
+
 def heildarfjoldi(page):
     m = re.search(r"(\d+)\s*(?:<[^>]+>\s*)*eignir\s+fundust|(\d+)\s*(?:<[^>]+>\s*)*eignir", page)
     return int(m.group(1) or m.group(2)) if m else None
@@ -160,6 +169,20 @@ def parse_cards(page, site):
             out.append({"id": int(idm.group(1)), "titill": txt(g("street")), "bær": txt(g("town")), "teg": txt(g("type")),
                         "herb": int(herb.group(1)) if herb else None, "m2": m2(txt(g("size"))), "verd_txt": txt(g("price")),
                         "texti": txt(g("text"))[:300], "listamynd": img.group(1) if img else None})
+    elif SITES[site]["snid"] == "openhouse":
+        for b in page.split('class="open-house__block"')[1:]:
+            idm = re.search(r'href="/soluskra/eign/(\d+)"', b)
+            if not idm:
+                continue
+            street = txt((re.search(r'class="open-house__street"[^>]*>(.*?)</div>', b, re.S) or [None, ""])[1])
+            desc = {txt(m.group(1)).lower(): txt(m.group(2)) for m in re.finditer(r'open-house__first">(.*?)</span>\s*<span class="open-house__second">(.*?)</span>', b, re.S)}
+            price = txt((re.search(r'class="open-house__price"[^>]*>(.*?)</div>', b, re.S) or [None, ""])[1])
+            herb = re.search(r"(\d+)", desc.get("herbergi", ""))
+            img = re.search(r'src="(/thumb\.php\?file=[^"]+)"', b)
+            parts = street.rsplit(",", 1)
+            out.append({"id": int(idm.group(1)), "titill": parts[0].strip(), "bær": parts[1].strip() if len(parts) > 1 else "",
+                        "teg": desc.get("tegund", ""), "herb": int(herb.group(1)) if herb and int(herb.group(1)) > 0 else None,
+                        "m2": m2(desc.get("stærð", "").lower()), "verd_txt": price, "texti": "", "listamynd": img.group(1) if img else None})
     else:
         for b in page.split('<article class="object-card"')[1:]:
             idm = re.search(r'href="/soluskra/eign/(\d+)"', b)
@@ -184,6 +207,9 @@ def address(titill):
     """„Skútagil 3 - 101“, „Lautarmói 3 305“, „Hulduholt 2B 105“, „Keilusíða 9 - i 0“ → (gata, númer, stafur, íbúð, birting)."""
     t = LEIGA_RE.sub("", titill).strip()
     t = re.sub(r"\s+0$", "", t).strip(" -–")
+    rg = re.match(r"^(.*?[^\d\s])\s*(\d+[-–]\d+)$", t)  # „Lækjarmói 6-8“ = húsnúmer á bilinu, ekki íbúð
+    if rg:
+        return rg.group(1).strip(" ,"), rg.group(2).replace("–", "-"), "", "", "%s %s" % (rg.group(1).strip(" ,"), rg.group(2))
     m = re.match(r"^(.*?[^\d\s])\s*(\d+)\s*([a-zA-Z])?\b\s*(?:[-–]\s*)?(.*)$", t)
     if not m:
         return t, "", "", "", t
@@ -219,17 +245,17 @@ def build(site, raw, leiga_ids):
     verd = None if leiga else kr(raw["verd_txt"])
     return {"site": site, "id": raw["id"], "url": SITES[site]["host"] + "/soluskra/eign/%d" % raw["id"],
             "a": birt, "gata": gata, "nr": nr, "staf": staf, "ib": ib, "pn": int(pn.group(1)), "teg": teg(raw["teg"]),
-            "m2": raw["m2"], "herb": raw["herb"] if site == "byggd" else None, "verd": verd,
+            "m2": raw["m2"], "herb": raw["herb"] if site in HERB_SITES else None, "verd": verd,
             "verd_txt": raw["verd_txt"] if leiga else None, "leiga": leiga, "listamynd": raw.get("listamynd")}
 
 
 # =====================================================================================
 # Sókn á einn vef
 # =====================================================================================
-def leit(net, site, mid, zip_ids, rent=False):
+def leit(net, site, mid, zip_ids, rent=False, htypes=None):
     host = SITES[site]["host"]
     data = {"stage_module_id": mid, "stage": "1", "request": "1", "B1": "1", "rent": "true" if rent else "false",
-            "zip[]": zip_ids, "price_from": "0", "price_to": "", "size_from": "0", "size_to": "", "rooms_from": "0", "rooms_to": "", "street": ""}
+            "zip[]": zip_ids, "htype[]": htypes or [], "price_from": "0", "price_to": "", "size_from": "0", "size_to": "", "rooms_from": "0", "rooms_to": "", "street": ""}
     page, info = net.get(host + "/soluskra/leitarnidurstodur", data)
     if page is None:
         return None, "leit: " + info
@@ -244,26 +270,36 @@ def fetch_site(net, site):
     if front is None:
         return None, "söluskrá: " + info
     mid, zips = form_info(front)
+    htypes = form_htypes(front)
     if not mid or not zips:
         return None, "leitarform fannst ekki (stage_module_id=%s, póstnúmer=%s)" % (mid, sorted(zips))
-    found, total_all = {}, 0
-    queue = [sorted(zips.values())]
+    found, total_all, expected = {}, 0, None
+    queue = [(sorted(zips.values(), key=int), None)]
     while queue:
-        z = queue.pop(0)
-        res, err = leit(net, site, mid, z)
+        z, ht = queue.pop(0)
+        res, err = leit(net, site, mid, z, htypes=ht)
         if err:
             return None, err
         cards, total = res
+        if expected is None:
+            expected = total  # fyrsta leitin (öll póstnúmer) segir hve margar eignir eru alls
         if total and len(cards) < total:
-            if len(z) > 1:  # of margar í einni leit (Byggð sýnir mest 100) → skipta eftir póstnúmerum
-                queue += [z[:len(z) // 2], z[len(z) // 2:]]
+            # of margar í einni leit (leitin sýnir mest 100) → skipta eftir póstnúmerum, svo eftir tegundum
+            if len(z) > 1:
+                queue += [(z[:len(z) // 2], ht), (z[len(z) // 2:], ht)]
                 continue
-            return None, "leit sýnir %d af %d eignum í póstnúmeri %s – vantar síðuskiptingu" % (len(cards), total, z)
+            ht = ht or htypes
+            if ht and len(ht) > 1:
+                queue += [(z, ht[:len(ht) // 2]), (z, ht[len(ht) // 2:])]
+                continue
+            return None, "leit sýnir %d af %d eignum (póstnúmer %s, tegund %s) – vantar síðuskiptingu" % (len(cards), total, z, ht)
         for c in cards:
             found[c["id"]] = c
         total_all += total or len(cards)
+    if expected and len(found) < expected:
+        return None, "fann aðeins %d af %d eignum eftir skiptingu leitar" % (len(found), expected)
     leiga_ids = set()
-    res, err = leit(net, site, mid, sorted(zips.values()), rent=True)
+    res, err = leit(net, site, mid, sorted(zips.values(), key=int), rent=True)
     if not err:
         for c in res[0]:
             leiga_ids.add(c["id"])
@@ -431,6 +467,8 @@ def selftest():
         "Borgarsíða 37": ("Borgarsíða", "37", "", "", "Borgarsíða 37"),
         "Byggðavegur 98 - leiga 0": ("Byggðavegur", "98", "", "", "Byggðavegur 98"),
         "Gudmannshagi 1 403": ("Gudmannshagi", "1", "", "403", "Gudmannshagi 1, íb. 403"),
+        "Lækjarmói 6-8": ("Lækjarmói", "6-8", "", "", "Lækjarmói 6-8"),
+        "Lautarmói 3 íbúð 305": ("Lautarmói", "3", "", "305", "Lautarmói 3, íb. 305"),
     }
     for t, want in cases.items():
         got = address(t)
