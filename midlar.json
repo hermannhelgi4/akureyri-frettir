@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-06T23:15:24+00:00",
+ "uppfaert": "2026-12-07T00:00:52+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -7,7 +7,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-06",
-   "dagar": 0,
+   "dagar": 1,
    "vidvorun": false
   },
   {
@@ -15,7 +15,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-06",
-   "dagar": 0,
+   "dagar": 1,
    "vidvorun": false
   },
   {
@@ -23,7 +23,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-06",
-   "dagar": 0,
+   "dagar": 1,
    "vidvorun": false
   },
   {
@@ -31,7 +31,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-06",
-   "dagar": 0,
+   "dagar": 1,
    "vidvorun": false
   },
   {
@@ -39,7 +39,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-01",
-   "dagar": 5,
+   "dagar": 6,
    "vidvorun": true
   },
   {
@@ -47,7 +47,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-09-30",
-   "dagar": 67,
+   "dagar": 68,
    "vidvorun": true
   },
   {
@@ -55,7 +55,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-04",
-   "dagar": 2,
+   "dagar": 3,
    "vidvorun": false
   },
   {
@@ -63,7 +63,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-04",
-   "dagar": 2,
+   "dagar": 3,
    "vidvorun": false
   },
   {
@@ -71,7 +71,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-02",
-   "dagar": 4,
+   "dagar": 5,
    "vidvorun": true
   },
   {
@@ -79,15 +79,15 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-03",
-   "dagar": 3,
-   "vidvorun": false
+   "dagar": 4,
+   "vidvorun": true
   },
   {
    "midill": "Svalbarðsstrandarhreppur",
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-02",
-   "dagar": 4,
+   "dagar": 5,
    "vidvorun": true
   },
   {
@@ -95,23 +95,23 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-03",
-   "dagar": 3,
-   "vidvorun": false
+   "dagar": 4,
+   "vidvorun": true
   },
   {
    "midill": "Norðurorka",
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-03",
-   "dagar": 3,
-   "vidvorun": false
+   "dagar": 4,
+   "vidvorun": true
   },
   {
    "midill": "Vistorka",
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2024-09-04",
-   "dagar": 823,
+   "dagar": 824,
    "vidvorun": true
   },
   {
@@ -119,15 +119,15 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-03",
-   "dagar": 3,
-   "vidvorun": false
+   "dagar": 4,
+   "vidvorun": true
   },
   {
    "midill": "Menntaskólinn á Akureyri",
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-01",
-   "dagar": 5,
+   "dagar": 6,
    "vidvorun": true
   },
   {
@@ -135,7 +135,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-04",
-   "dagar": 2,
+   "dagar": 3,
    "vidvorun": false
   },
   {
@@ -143,7 +143,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-10-13",
-   "dagar": 54,
+   "dagar": 55,
    "vidvorun": true
   },
   {
@@ -151,7 +151,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-04",
-   "dagar": 2,
+   "dagar": 3,
    "vidvorun": false
   },
   {
@@ -159,7 +159,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-11-25",
-   "dagar": 11,
+   "dagar": 12,
    "vidvorun": true
   },
   {
@@ -167,7 +167,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-09-14",
-   "dagar": 83,
+   "dagar": 84,
    "vidvorun": true
   },
   {
@@ -175,7 +175,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-04",
-   "dagar": 2,
+   "dagar": 3,
    "vidvorun": false
   },
   {
@@ -183,7 +183,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-05",
-   "dagar": 1,
+   "dagar": 2,
    "vidvorun": false
   },
   {
@@ -191,15 +191,15 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-03",
-   "dagar": 3,
-   "vidvorun": false
+   "dagar": 4,
+   "vidvorun": true
   },
   {
    "midill": "Hlíðarfjall",
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-11-19",
-   "dagar": 17,
+   "dagar": 18,
    "vidvorun": true
   },
   {
@@ -207,15 +207,15 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-03",
-   "dagar": 3,
-   "vidvorun": false
+   "dagar": 4,
+   "vidvorun": true
   },
   {
    "midill": "Kjarnafæði Norðlenska",
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-11-27",
-   "dagar": 9,
+   "dagar": 10,
    "vidvorun": true
   },
   {
@@ -223,7 +223,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2025-12-04",
-   "dagar": 367,
+   "dagar": 368,
    "vidvorun": true
   },
   {
@@ -231,7 +231,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-11-26",
-   "dagar": 10,
+   "dagar": 11,
    "vidvorun": true
   }
  ]
