@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-07T16:50:55+00:00",
+ "uppfaert": "2026-12-07T17:11:24+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -28,11 +28,11 @@
   },
   {
    "midill": "Trölli.is",
-   "straumur_virkar": true,
-   "villa": null,
+   "straumur_virkar": false,
+   "villa": "The read operation timed out [https://trolli.is/feed]",
    "nyjast": "2026-12-06",
    "dagar": 1,
-   "vidvorun": false
+   "vidvorun": true
   },
   {
    "midill": "Dal.is",
