@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="is">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fasteignir – Akureyrarblaðið</title>
+<meta name="description" content="Eignir til sölu á Akureyri frá Byggð, Kasa og FS fasteignum á einum stað, með tengli á eignina hjá fasteignasölunni.">
+<meta property="og:title" content="Fasteignir – Akureyrarblaðið">
+<meta property="og:site_name" content="Akureyrarblaðið">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+/* Fasteignir: spjöld með mynd, síur í haus */
+.page-h.m{display:flex;align-items:baseline;justify-content:space-between;gap:6px 16px;flex-wrap:wrap}
+.page-h.m p{margin:0;color:var(--mute);font-size:15px}
+.page-h.m p b{color:var(--green)}
+.ffil{display:grid;gap:12px;padding:16px 0;border-bottom:1px solid var(--hair);margin-bottom:6px}
+.frow{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
+.flab{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);min-width:96px}
+.ffil .chip{min-height:40px;padding:0 13px;font-size:14px}
+.ffil .chip.pn{min-width:56px}
+.search,.fsel{min-height:44px;padding:0 12px;font:500 15px var(--sans);color:var(--ink);background:var(--paper);border:1px solid var(--ink);border-radius:0}
+.search{flex:1 1 240px;min-width:180px}
+.fsel{cursor:pointer;padding-right:30px;appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--ink) 50%),linear-gradient(135deg,var(--ink) 50%,transparent 50%);background-position:calc(100% - 16px) 19px,calc(100% - 11px) 19px;background-size:5px 5px;background-repeat:no-repeat}
+.fsl{display:flex;flex-direction:column;gap:3px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.count{font-size:14px;color:var(--mute);padding:8px 0 2px}
+.count b{color:var(--green)}
+.flist{list-style:none;margin:0;padding:0}
+.fe{display:grid;grid-template-columns:240px minmax(0,1fr);gap:18px 22px;padding:18px 0;border-bottom:1px solid var(--hair)}
+.fimg{display:block;position:relative;aspect-ratio:4/3;background:var(--ad);overflow:hidden}
+.fimg img{position:absolute;inset:0;z-index:1;width:100%;height:100%;object-fit:cover}
+.fph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:var(--mute);font-size:13px;font-weight:600;border:1px solid var(--hair);background:var(--ad)}
+.fph svg{width:40px;height:40px}
+.fbody{min-width:0;display:flex;flex-direction:column}
+.fbody h3{font:700 21px/1.2 var(--serif);margin:0;letter-spacing:-.01em}
+.fbody h3 a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.fmeta{display:flex;flex-wrap:wrap;gap:2px 14px;font-size:14px;color:var(--ink2);margin-top:4px}
+.fmeta b{color:var(--green);font-weight:650}
+.fprice{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin-top:10px}
+.fprice strong{font:700 22px/1.1 var(--sans);letter-spacing:-.01em}
+.fprice span{font-size:13px;color:var(--mute)}
+.fprice .two{font-size:14px;color:var(--ink2)}
+.ftags{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin-top:auto;padding-top:12px}
+.ftag{display:inline-flex;align-items:center;gap:4px;min-height:32px;padding:0 11px;border:1px solid var(--green);color:var(--green);border-radius:999px;font-size:13px;font-weight:650}
+a.ftag:hover{background:var(--green-soft)}
+.ftag.info{border-color:var(--hair);color:var(--ink2);background:var(--ad)}
+.ftag.warn{border-color:var(--amber);color:var(--amber);background:var(--amber-soft)}
+.ftag.rent{border-color:var(--ink);color:var(--ink);background:var(--paper)}
+.fmore{display:flex;justify-content:center;padding:22px 0 8px}
+.fbtn{border:2px solid var(--ink);background:var(--ink);color:var(--paper);border-radius:999px;padding:0 22px;font:700 14px var(--sans);cursor:pointer;min-height:44px}
+.fsrc{font-size:13px;color:var(--mute);margin-top:26px;max-width:70ch}
+.fsrc a{color:var(--green);font-weight:650;text-decoration:underline;text-underline-offset:3px}
+@media (max-width:640px){
+  .fe{grid-template-columns:minmax(0,1fr);gap:12px}
+  .flab{min-width:0;width:100%}
+  .fsl{flex:1 1 140px}
+  .fsel{width:100%}
+}
+</style>
+</head>
+<body>
+<div id="site-header"></div>
+
+<main class="wrap">
+  <div class="page-h m"><h1>Fasteignir</h1><p id="sub"></p></div>
+  <div class="ad ad-top" role="complementary" aria-label="Auglýsing"></div>
+
+  <div class="layout">
+    <div>
+      <form class="ffil" id="ffil" onsubmit="return false">
+        <div class="frow">
+          <input class="search" id="q" type="search" placeholder="Leita að götu" aria-label="Leita að götu" autocomplete="off">
+        </div>
+        <div class="frow"><span class="flab" id="lt">Tegund</span><div class="chips" id="types" role="group" aria-labelledby="lt"></div></div>
+        <div class="frow"><span class="flab" id="lp">Póstnúmer</span><div class="chips" id="pns" role="group" aria-labelledby="lp"></div></div>
+        <div class="frow">
+          <label class="fsl">Hámarksverð
+            <select class="fsel" id="maxp"></select></label>
+          <label class="fsl">Lágmarksstærð
+            <select class="fsel" id="mins"></select></label>
+          <label class="fsl">Röðun
+            <select class="fsel" id="sort">
+              <option value="new">Nýjast fyrst</option>
+              <option value="pa">Verð, lægst fyrst</option>
+              <option value="pd">Verð, hæst fyrst</option>
+              <option value="sd">Stærð, stærst fyrst</option>
+              <option value="sa">Stærð, minnst fyrst</option>
+              <option value="ad">Heimilisfang (A–Ö)</option>
+            </select></label>
+        </div>
+      </form>
+      <div class="count" id="count" aria-live="polite"></div>
+      <ol class="flist" id="list"><li class="loading">Hleð eignum…</li></ol>
+      <div class="fmore"><button class="fbtn" id="more" type="button" hidden>Sýna fleiri</button></div>
+      <p class="fsrc" id="src"></p>
+    </div>
+    <aside class="side" aria-label="Auglýsingar">
+      <div class="ad ad-mrec" role="complementary" aria-label="Auglýsing"></div>
+    </aside>
+  </div>
+</main>
+
+<div id="site-footer"></div>
+
+<script src="site.js"></script>
+<script>
+(function () {
+"use strict";
+AB.page({ page: "fasteignir" });
+
+// ---------- Stillingar ----------
+// Myndir birtast beint af vef fasteignasölunnar. false = engar myndir (aðeins grár rammi með húsatákni).
+var SHOW_IMAGES = true;
+var PAGE = 40;
+
+var $ = function (id) { return document.getElementById(id); };
+var TYPES = [["all", "Allt"], ["Fjölbýli", "Íbúðir"], ["Einbýli", "Einbýli"], ["Raðhús", "Raðhús"], ["Parhús", "Parhús"], ["Hæð", "Hæðir"],
+             ["Atvinnuhúsnæði", "Atvinnuhúsnæði"], ["Lóð", "Lóðir"], ["Sumarhús", "Sumarhús"]];
+var PNS = [600, 601, 602, 603, 604, 605, 606, 607];
+var MAXP = [0, 30, 40, 50, 60, 70, 80, 90, 100, 120, 150, 200];
+var MINS = [0, 40, 60, 80, 100, 120, 150, 200, 250];
+var NO_SQM = { "Lóð": 1, "Atvinnuhúsnæði": 1 };
+var HOUSE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg>';
+var E = [], SOLUR = {}, type = "all", pns = {}, maxp = 0, mins = 0, sort = "new", query = "", shown = PAGE;
+
+function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+function norm(s) { return String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[\s.\-]/g, ""); }
+// Íslenskt talnasnið óháð vafranum: 62900000 → „62,9 millj.“, 167000000 → „167 millj.“; 913 þús. með punkti sem þúsundaskil
+function mill(v) { return (Math.round(v / 1e5) / 10).toFixed(1).replace(/\.0$/, "").replace(".", ",") + " millj."; }
+function thus(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, "."); }
+function plur(n, one, many) { return n + " " + (n % 10 === 1 && n % 100 !== 11 ? one : many); }
+
+function filtered() {
+  var q = norm(query), anyPn = Object.keys(pns).length;
+  return E.filter(function (e) {
+    if (type !== "all" && e.teg !== type) return false;
+    if (anyPn && !pns[e.pn]) return false;
+    if (maxp && (e.leiga || !e.verd || e.verd > maxp * 1e6)) return false;
+    if (mins && (!e.m2 || e.m2 < mins)) return false;
+    if (q && norm(e.a).indexOf(q) < 0 && norm(e.gata).indexOf(q) < 0) return false;
+    return true;
+  });
+}
+function sorted(arr) {
+  var P = function (e) { return e.leiga || !e.verd ? null : e.verd; };
+  var byNull = function (a, b, f, dir) { var x = f(a), y = f(b); if (x == null && y == null) return 0; if (x == null) return 1; if (y == null) return -1; return dir * (x - y); };
+  var f = {
+    "new": function (a, b) { return b.nr - a.nr; },
+    pa: function (a, b) { return byNull(a, b, P, 1) || b.nr - a.nr; },
+    pd: function (a, b) { return byNull(a, b, P, -1) || b.nr - a.nr; },
+    sd: function (a, b) { return byNull(a, b, function (e) { return e.m2; }, -1) || b.nr - a.nr; },
+    sa: function (a, b) { return byNull(a, b, function (e) { return e.m2; }, 1) || b.nr - a.nr; },
+    ad: function (a, b) { return a.a.localeCompare(b.a, "is", { numeric: true }); }
+  }[sort];
+  return arr.slice().sort(f);
+}
+
+function imgHtml(e, href) {
+  var ph = '<span class="fph">' + HOUSE + "Mynd frá söluaðila</span>";
+  var img = SHOW_IMAGES && e.mynd && /^https:\/\//.test(e.mynd)
+    ? '<img src="' + esc(e.mynd) + '" alt="" loading="lazy" decoding="async" referrerpolicy="strict-origin-when-cross-origin" onerror="this.remove()">' : "";
+  return '<a class="fimg" href="' + esc(href) + '" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">' + ph + img + "</a>";
+}
+function cardHtml(e) {
+  var first = e.solur[0], href = first.url;
+  var meta = ["<b>" + esc(e.teg) + "</b>", esc(e.pn + " Akureyri")];
+  if (e.m2) meta.push(String(e.m2).replace(".", ",") + " m²");
+  if (e.herb) meta.push(plur(e.herb, "herbergi", "herbergi"));
+  var price;
+  if (e.leiga) price = "<strong>Til leigu</strong>" + (e.verd_txt && !/tilbo/i.test(e.verd_txt) ? "<span>" + esc(e.verd_txt) + "</span>" : "");
+  else if (e.verd_oll) price = "<strong>" + e.verd_oll.map(mill).join(" / ") + '</strong><span class="two">' +
+    e.solur.map(function (s) { return esc((SOLUR[s.s] || {}).nafn || s.s) + ": " + (s.verd ? mill(s.verd) : "Tilboð"); }).join(" · ") + "</span>";
+  else if (e.verd) price = "<strong>" + mill(e.verd) + "</strong>" + (e.m2 && !NO_SQM[e.teg] ? "<span>" + thus(Math.round(e.verd / e.m2 / 1000)) + " þús. kr./m²</span>" : "");
+  else price = "<strong>Tilboð</strong>";
+  var tags = e.solur.map(function (s) {
+    var n = (SOLUR[s.s] || {}).nafn || s.s;
+    return '<a class="ftag" href="' + esc(s.url) + '" target="_blank" rel="noopener" aria-label="Sjá eignina hjá ' + esc(n) + '">' + esc(n) + ' <span aria-hidden="true">↗</span></a>';
+  });
+  if (e.solur.length > 1) tags.push('<span class="ftag info">Auglýst hjá ' + e.solur.length + " sölum</span>");
+  if (e.leiga) tags.unshift('<span class="ftag rent">Til leigu</span>');
+  return '<li class="fe">' + imgHtml(e, href) +
+    '<div class="fbody"><h3><a href="' + esc(href) + '" target="_blank" rel="noopener">' + esc(e.a) + "</a></h3>" +
+    '<div class="fmeta">' + meta.join("<span aria-hidden=\"true\">·</span>") + "</div>" +
+    '<div class="fprice">' + price + "</div>" +
+    '<div class="ftags">' + tags.join("") + "</div></div></li>";
+}
+
+function render() {
+  var arr = sorted(filtered());
+  $("list").innerHTML = arr.length ? arr.slice(0, shown).map(cardHtml).join("") : '<li class="empty">Engin eign passar við leitina. Prófaðu að breyta síunum.</li>';
+  $("count").innerHTML = arr.length ? "<b>" + arr.length + "</b> " + (arr.length === 1 ? "eign passar" : "eignir passa") + " við leitina. Sýni " + Math.min(shown, arr.length) + "." : "";
+  $("more").hidden = arr.length <= shown;
+}
+function reset() { shown = PAGE; render(); }
+
+function chips() {
+  $("types").innerHTML = TYPES.map(function (t) { return '<button type="button" class="chip" data-k="' + t[0] + '" aria-pressed="' + (type === t[0]) + '">' + t[1] + "</button>"; }).join("");
+  var none = !Object.keys(pns).length;
+  $("pns").innerHTML = '<button type="button" class="chip" data-k="all" aria-pressed="' + none + '">Öll póstnúmer</button>' +
+    PNS.map(function (p) { return '<button type="button" class="chip pn" data-k="' + p + '" aria-pressed="' + !!pns[p] + '">' + p + "</button>"; }).join("");
+}
+
+AB.getJSON("fasteignir.json").then(function (d) {
+  SOLUR = d.solur || {};
+  E = (d.eignir || []).filter(function (e) { return e && e.a && e.solur && e.solur.length; });
+  var sale = E.filter(function (e) { return !e.leiga; }).length;
+  $("sub").innerHTML = "<b>" + sale + "</b> eignir til sölu á Akureyri";
+  $("src").innerHTML = "Eignirnar koma úr söluskrám " + Object.keys(SOLUR).map(function (k) {
+    return '<a href="' + esc(SOLUR[k].url) + '" target="_blank" rel="noopener">' + esc(SOLUR[k].nafn) + "</a>"; }).join(", ").replace(/, ([^,]*)$/, " og $1") +
+    ". Smelltu á eign til að sjá hana hjá fasteignasölunni. Verð og upplýsingar geta hafa breyst, og fasteignasalan veitir allar nánari upplýsingar.";
+  $("maxp").innerHTML = MAXP.map(function (v) { return '<option value="' + v + '">' + (v ? v + " millj." : "Ekkert hámark") + "</option>"; }).join("");
+  $("mins").innerHTML = MINS.map(function (v) { return '<option value="' + v + '">' + (v ? v + " m²" : "Engin") + "</option>"; }).join("");
+  chips();
+  $("types").onclick = function (ev) { var b = ev.target.closest("button"); if (!b) return; type = b.dataset.k; chips(); reset(); };
+  $("pns").onclick = function (ev) {
+    var b = ev.target.closest("button"); if (!b) return;
+    if (b.dataset.k === "all") pns = {}; else if (pns[b.dataset.k]) delete pns[b.dataset.k]; else pns[b.dataset.k] = 1;
+    chips(); reset();
+  };
+  $("q").oninput = function (ev) { query = ev.target.value; reset(); };
+  $("maxp").onchange = function (ev) { maxp = +ev.target.value; reset(); };
+  $("mins").onchange = function (ev) { mins = +ev.target.value; reset(); };
+  $("sort").onchange = function (ev) { sort = ev.target.value; reset(); };
+  $("more").onclick = function () { shown += PAGE; render(); };
+  render();
+}).catch(function () { AB.fail($("list"), "Gat ekki sótt eignalistann. Athugaðu netið og reyndu aftur."); $("count").textContent = ""; });
+})();
+</script>
+</body>
+</html>

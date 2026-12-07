@@ -1,0 +1,460 @@
+#!/usr/bin/env python3
+"""Fasteignir: eignir til sölu á Akureyri (póstnúmer 600–607) úr söluskrám þriggja fasteignasala.
+
+Keyrt tvisvar á dag í GitHub Actions („Uppfæra fasteignir“, .github/workflows/fasteignir.yml).
+
+Heimildir (aðeins þessar þrjár; ekki Vísir, mbl.is eða aðrir samsafnsvefir):
+  Byggð          https://www.byggd.is/soluskra
+  Kasa           https://www.kasafasteignir.is/soluskra
+  FS fasteignir  https://www.fsfasteignir.is/soluskra
+Allir þrír keyra á sama kerfi (WebEd Pro). Forsíða söluskrárinnar sýnir aðeins nýjustu eignirnar (30 / 120), svo listinn er
+sóttur með leitarformi söluskrárinnar (póstnúmer 600–607; eitt POST → ein niðurstöðusíða). Byggð sýnir mest 100 í einni leit:
+ef leitin finnur fleiri er henni skipt eftir póstnúmerum.
+
+Virðir robots.txt, skýrt User-Agent, ein beiðni í einu og bil á milli beiðna (SLEEP sek.).
+Eignasíður (/soluskra/eign/<nr>) eru aðeins sóttar fyrir NÝJAR eignir, til að finna forsíðumyndina (slóðin ein er vistuð,
+myndin sjálf er aldrei sótt eða afrituð; vefurinn sýnir hana beint af vef söluaðilans).
+
+Öryggi: ef sókn frá einum vef bilar eða skilar færri en helmingi eigna miðað við síðast, haldast fyrri eignir þess vefs og villa
+fer í loggið. Ef allir vefir bila er fasteignir.json ekki skrifuð.
+
+Skrár (rót repo-sins): fasteignir.json (vefurinn les hana), fasteignir_stada.json (innri staða: eignir hvers vefs, myndaslóðir).
+Prófun án nets: python3 fasteignir.py --prof
+"""
+import html, json, os, re, sys, time
+import http.cookiejar, urllib.error, urllib.parse, urllib.request, urllib.robotparser
+
+UA = "Mozilla/5.0 (compatible; Akureyrarbladid-fasteignir/1.0; +https://hermannhelgi4.github.io/akureyri-frettir/)"
+SLEEP = 3.0                      # sekúndur á milli beiðna á sama vef
+POSTNR = range(600, 608)         # 600–607
+F_DATA, F_STADA = "fasteignir.json", "fasteignir_stada.json"
+MYNDIR = True                    # False = engar myndaslóðir sóttar (vefurinn hefur líka sína eigin stillingu)
+MYND_STAERD = {"byggd": "870x534", "kasa": "560x420", "fs": "560x420"}  # stærðir sem vefirnir nota sjálfir
+
+SITES = {
+    "byggd": {"nafn": "Byggð", "host": "https://www.byggd.is", "snid": "byggd"},
+    "kasa": {"nafn": "Kasa", "host": "https://www.kasafasteignir.is", "snid": "card"},
+    "fs": {"nafn": "FS fasteignir", "host": "https://www.fsfasteignir.is", "snid": "card"},
+}
+
+TEGUNDIR = {  # tegund á söluvef → tegund á okkar vef
+    "fjölbýli": "Fjölbýli", "fjölbýlishús": "Fjölbýli", "íbúð": "Fjölbýli", "nýbygging": "Fjölbýli",
+    "einbýli": "Einbýli", "einbýlishús": "Einbýli",
+    "raðhús": "Raðhús", "parhús": "Parhús",
+    "hæð": "Hæð", "sérhæð": "Hæð", "tvíbýli": "Hæð", "hæðir": "Hæð",
+    "sumarhús": "Sumarhús", "sumarbústaður": "Sumarhús",
+    "atvinnuhús": "Atvinnuhúsnæði", "atvinn.": "Atvinnuhúsnæði", "atvinn": "Atvinnuhúsnæði", "atvinnuhúsnæði": "Atvinnuhúsnæði", "lager - iðnaðarhúsnæði": "Atvinnuhúsnæði",
+    "verslunarhúsnæði": "Atvinnuhúsnæði", "skrifstofuhúsnæði": "Atvinnuhúsnæði", "hesthús": "Atvinnuhúsnæði",
+    "lóð": "Lóð", "lóðir": "Lóð", "jörð": "Lóð",
+}
+
+
+def log(*a):
+    print(*a, flush=True)
+
+
+# =====================================================================================
+# Net: robots.txt, ein beiðni í einu, bil á milli
+# =====================================================================================
+class Net:
+    def __init__(self):
+        self.robots, self.last = {}, {}
+        self.op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
+        self.n = 0
+
+    def allowed(self, url):
+        p = urllib.parse.urlparse(url)
+        base = p.scheme + "://" + p.netloc
+        if base not in self.robots:
+            rp = urllib.robotparser.RobotFileParser()
+            try:
+                txt = self._open(base + "/robots.txt").read().decode("utf-8", "replace")
+                rp.parse(txt.splitlines())
+            except urllib.error.HTTPError as e:
+                rp.parse([] if e.code in (404, 410) else ["User-agent: *", "Disallow: /"])
+            except Exception:
+                rp = None
+            self.robots[base] = rp
+        rp = self.robots[base]
+        return rp is not None and rp.can_fetch(UA, url)
+
+    def _wait(self, url):
+        host = urllib.parse.urlparse(url).netloc
+        rp = self.robots.get(urllib.parse.urlparse(url).scheme + "://" + host)
+        delay = max(SLEEP, float((rp and rp.crawl_delay(UA)) or 0))
+        w = self.last.get(host, 0) + delay - time.time()
+        if w > 0:
+            time.sleep(w)
+        self.last[host] = time.time()
+
+    def _open(self, url, data=None):
+        self._wait(url)
+        self.n += 1
+        req = urllib.request.Request(url, data=data, headers={"User-Agent": UA})
+        return self.op.open(req, timeout=40)
+
+    def get(self, url, data=None):
+        """Skilar (texti, lokaslóð) eða (None, villa)."""
+        if not self.allowed(url):
+            base = urllib.parse.urlparse(url)
+            return None, ("náði ekki í robots.txt (netvilla)" if self.robots.get(base.scheme + "://" + base.netloc) is None else "bannað í robots.txt")
+        try:
+            r = self._open(url, urllib.parse.urlencode(data, doseq=True).encode() if data else None)
+            return r.read().decode(r.headers.get_content_charset() or "utf-8", "replace"), r.geturl()
+        except urllib.error.HTTPError as e:
+            return None, "HTTP %s" % e.code
+        except Exception as e:
+            return None, str(e)[:120]
+
+
+# =====================================================================================
+# Lestur
+# =====================================================================================
+def txt(s):
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()
+
+
+def kr(s):
+    """„62.900.000Kr.“ → 62900000; „Tilboð“ → None."""
+    d = re.sub(r"[^\d]", "", (s or "").split(",")[0])
+    return int(d) if d and int(d) >= 1000 else None
+
+
+def m2(s):
+    m = re.search(r"(\d+(?:[.,]\d+)?)\s*m", s or "")
+    return round(float(m.group(1).replace(",", ".")), 1) if m else None
+
+
+def form_info(page):
+    """stage_module_id og innri auðkenni póstnúmera 600–607 úr leitarformi söluskrárinnar."""
+    i = page.find('action="/soluskra/leitarnidurstodur"')
+    form = page[i:page.find("</form>", i)] if i >= 0 else ""
+    mid = re.search(r'name="stage_module_id"\s+value="(\d+)"', form)
+    zips = {}
+    for m in re.finditer(r'<input[^>]*name="zip\[\]"[^>]*>', form):
+        val = re.search(r'value="(\d+)"', m.group(0))
+        dt = re.search(r'data-type="([^"]*)"', m.group(0))
+        label = form[m.end():m.end() + 250].split("<input", 1)[0]  # merkimiðinn á eftir reitnum (Byggð)
+        pn = re.search(r"\b(60[0-7])\b", (dt.group(1) if dt else "") + " " + txt(label))
+        if val and pn and int(pn.group(1)) not in zips:
+            zips[int(pn.group(1))] = val.group(1)
+    return (mid.group(1) if mid else None), zips
+
+
+def heildarfjoldi(page):
+    m = re.search(r"(\d+)\s*(?:<[^>]+>\s*)*eignir\s+fundust|(\d+)\s*(?:<[^>]+>\s*)*eignir", page)
+    return int(m.group(1) or m.group(2)) if m else None
+
+
+def parse_cards(page, site):
+    """Spjöld á niðurstöðusíðu → listi af hráum færslum."""
+    out = []
+    if SITES[site]["snid"] == "byggd":
+        for b in page.split('class="top-properties__block"')[1:]:
+            idm = re.search(r'href="/soluskra/eign/(\d+)"', b)
+            if not idm:
+                continue
+            g = lambda c: (re.search(r'class="top-properties__%s"[^>]*>(.*?)</(?:span|div)>' % c, b, re.S) or [None, ""])[1]
+            herb = re.search(r"(\d+)", txt(g("rooms")))
+            img = re.search(r'src="(/thumb\.php\?file=[^"]+)"', b)
+            out.append({"id": int(idm.group(1)), "titill": txt(g("street")), "bær": txt(g("town")), "teg": txt(g("type")),
+                        "herb": int(herb.group(1)) if herb else None, "m2": m2(txt(g("size"))), "verd_txt": txt(g("price")),
+                        "texti": txt(g("text"))[:300], "listamynd": img.group(1) if img else None})
+    else:
+        for b in page.split('<article class="object-card"')[1:]:
+            idm = re.search(r'href="/soluskra/eign/(\d+)"', b)
+            if not idm:
+                continue
+            title = re.search(r'class="object-card__title"[^>]*>(.*?)</a>', b, re.S)
+            sub = re.search(r'class="object-card__subtitle"[^>]*>(.*?)</span>', b, re.S)
+            price = re.search(r'class="object-card__price"[^>]*>(.*?)</div>', b, re.S)
+            props = {m.group(1): txt(m.group(2)) for m in re.finditer(r'icon-([a-z\-]+)"></i>\s*<div class="object-card__propertie-value">(.*?)</div>', b, re.S)}
+            st = txt(sub.group(1)) if sub else ""
+            img = re.search(r'src="(/thumb\.php\?file=[^"]+)"', b)
+            out.append({"id": int(idm.group(1)), "titill": txt(title.group(1)) if title else "", "bær": st.split(",")[-1].strip(),
+                        "teg": st.split(",")[0].strip() if "," in st else "", "herb": None, "m2": m2(props.get("expand", "")),
+                        "verd_txt": txt(price.group(1)) if price else "", "texti": "", "listamynd": img.group(1) if img else None})
+    return out
+
+
+LEIGA_RE = re.compile(r"\s*[-–]?\s*\b(?:til\s+leigu|leiga|leigu)\b.*$", re.I)
+
+
+def address(titill):
+    """„Skútagil 3 - 101“, „Lautarmói 3 305“, „Hulduholt 2B 105“, „Keilusíða 9 - i 0“ → (gata, númer, stafur, íbúð, birting)."""
+    t = LEIGA_RE.sub("", titill).strip()
+    t = re.sub(r"\s+0$", "", t).strip(" -–")
+    m = re.match(r"^(.*?[^\d\s])\s*(\d+)\s*([a-zA-Z])?\b\s*(?:[-–]\s*)?(.*)$", t)
+    if not m:
+        return t, "", "", "", t
+    gata, nr, staf, rest = m.group(1).strip(" ,"), m.group(2), (m.group(3) or "").lower(), m.group(4).strip(" -–,")
+    ib = ""
+    if re.fullmatch(r"[a-zA-Z]", rest) and not staf:
+        staf, rest = rest.lower(), ""
+    if re.fullmatch(r"(?:íb\.?\s*|íbúð\s*)?\d{1,4}", rest, re.I):
+        ib = re.sub(r"\D", "", rest)
+    elif rest:
+        ib = rest  # t.d. „efri hæð“ – birt eins og það er
+    birt = "%s %s%s" % (gata, nr, staf)
+    if ib:
+        birt += (", íb. " + ib) if re.fullmatch(r"\d+(?:\s*(?:og|&|,|-)\s*\d+)*", ib) else (", " + ib)
+    return gata, nr, staf, ib, birt
+
+
+def norm(s):
+    return re.sub(r"[\s\-–.,/]", "", (s or "").lower())
+
+
+def teg(s):
+    return TEGUNDIR.get((s or "").strip().lower(), (s or "").strip() or "Annað")
+
+
+def build(site, raw, leiga_ids):
+    """Hrá færsla → okkar færsla (eða None ef utan 600–607)."""
+    pn = re.search(r"\b(\d{3})\b", raw["bær"] or "")
+    if not pn or int(pn.group(1)) not in POSTNR:
+        return None
+    gata, nr, staf, ib, birt = address(raw["titill"])
+    leiga = raw["id"] in leiga_ids or bool(re.search(r"\b(til\s+leigu|leiga)\b", raw["titill"], re.I))
+    verd = None if leiga else kr(raw["verd_txt"])
+    return {"site": site, "id": raw["id"], "url": SITES[site]["host"] + "/soluskra/eign/%d" % raw["id"],
+            "a": birt, "gata": gata, "nr": nr, "staf": staf, "ib": ib, "pn": int(pn.group(1)), "teg": teg(raw["teg"]),
+            "m2": raw["m2"], "herb": raw["herb"] if site == "byggd" else None, "verd": verd,
+            "verd_txt": raw["verd_txt"] if leiga else None, "leiga": leiga, "listamynd": raw.get("listamynd")}
+
+
+# =====================================================================================
+# Sókn á einn vef
+# =====================================================================================
+def leit(net, site, mid, zip_ids, rent=False):
+    host = SITES[site]["host"]
+    data = {"stage_module_id": mid, "stage": "1", "request": "1", "B1": "1", "rent": "true" if rent else "false",
+            "zip[]": zip_ids, "price_from": "0", "price_to": "", "size_from": "0", "size_to": "", "rooms_from": "0", "rooms_to": "", "street": ""}
+    page, info = net.get(host + "/soluskra/leitarnidurstodur", data)
+    if page is None:
+        return None, "leit: " + info
+    cards = parse_cards(page, site)
+    total = heildarfjoldi(page)
+    return (cards, total), None
+
+
+def fetch_site(net, site):
+    host = SITES[site]["host"]
+    front, info = net.get(host + "/soluskra")
+    if front is None:
+        return None, "söluskrá: " + info
+    mid, zips = form_info(front)
+    if not mid or not zips:
+        return None, "leitarform fannst ekki (stage_module_id=%s, póstnúmer=%s)" % (mid, sorted(zips))
+    found, total_all = {}, 0
+    queue = [sorted(zips.values())]
+    while queue:
+        z = queue.pop(0)
+        res, err = leit(net, site, mid, z)
+        if err:
+            return None, err
+        cards, total = res
+        if total and len(cards) < total:
+            if len(z) > 1:  # of margar í einni leit (Byggð sýnir mest 100) → skipta eftir póstnúmerum
+                queue += [z[:len(z) // 2], z[len(z) // 2:]]
+                continue
+            return None, "leit sýnir %d af %d eignum í póstnúmeri %s – vantar síðuskiptingu" % (len(cards), total, z)
+        for c in cards:
+            found[c["id"]] = c
+        total_all += total or len(cards)
+    leiga_ids = set()
+    res, err = leit(net, site, mid, sorted(zips.values()), rent=True)
+    if not err:
+        for c in res[0]:
+            leiga_ids.add(c["id"])
+            found.setdefault(c["id"], c)
+    else:
+        log("  ! %s: leiguleit brást (%s) – held áfram án hennar" % (site, err))
+    items = [x for x in (build(site, c, leiga_ids) for c in found.values()) if x]
+    return {"items": items, "alls": len(found), "zips": zips}, None
+
+
+def cover_image(net, site, item):
+    """Forsíðumynd af eignasíðunni (og:image-skráin, sótt sem https í stærð sem vefurinn notar sjálfur)."""
+    page, info = net.get(item["url"])
+    f = None
+    if page:
+        og = re.search(r'property="og:image"\s+content="[^"]*thumb\.php\?file=([^"&]+)', page)
+        f = og.group(1) if og else None
+        if not f:
+            m = re.search(r'thumb\.php\?file=([^"&]+)', page)
+            f = m.group(1) if m else None
+    if not f and item.get("listamynd"):
+        m = re.search(r"file=([^&\"]+)", item["listamynd"])
+        f = m.group(1) if m else None
+    return (SITES[site]["host"] + "/thumb.php?file=" + f + "&size=" + MYND_STAERD[site]) if f else ""
+
+
+# =====================================================================================
+# Sameining
+# =====================================================================================
+def merge(items):
+    """Ein færsla á eign. Sami lykill (gata+númer+stafur+íbúð+fermetrar) = sama eign.
+    Sama gata, númer, íbúð og fermetrar en ólíkur stafur (t.d. 2B / 2) = „líklega sama eign“."""
+    groups = {}
+    for x in sorted(items, key=lambda x: (x["site"], x["id"])):
+        k = (norm(x["gata"]), x["nr"], x["staf"], norm(x["ib"]), round(x["m2"] or 0), x["leiga"])
+        groups.setdefault(k, []).append(x)
+    # líklega sama: sameina hópa sem eru eins nema stafurinn (aðeins ef annar er án stafs og hjá ólíkum sölum)
+    keys = list(groups)
+    likleg = set()
+    for k in keys:
+        if k not in groups or not k[2]:
+            continue
+        k0 = (k[0], k[1], "", k[3], k[4], k[5])
+        if k0 in groups and k[3] and k[4] and not ({x["site"] for x in groups[k]} & {x["site"] for x in groups[k0]}):
+            groups[k0] += groups.pop(k)
+            likleg.add(k0)
+    out = []
+    for k, xs in groups.items():
+        # sama sala má ekki birtast tvisvar í einni færslu – þá eru þetta tvær eignir (t.d. tvær íbúðir án íbúðarnúmers)
+        if len({x["site"] for x in xs}) < len(xs):
+            for x in xs:
+                out.append(record([x], False))
+            continue
+        out.append(record(xs, k in likleg))
+    return out
+
+
+def record(xs, likleg):
+    xs = sorted(xs, key=lambda x: -x["id"])
+    best = next((x for x in xs if x["site"] == "byggd"), xs[0])  # Byggð hefur herbergjafjölda
+    verd = sorted({x["verd"] for x in xs if x["verd"]})
+    mynd = next((x.get("mynd") for x in xs if x.get("mynd")), "")
+    r = {"a": best["a"], "gata": best["gata"], "pn": best["pn"], "teg": best["teg"], "m2": best["m2"],
+         "herb": next((x["herb"] for x in xs if x["herb"]), None), "verd": verd[0] if verd else None,
+         "nr": max(x["id"] for x in xs), "mynd": mynd,
+         "solur": [{"s": x["site"], "id": x["id"], "url": x["url"], "verd": x["verd"]} for x in xs]}
+    if len(verd) > 1:
+        r["verd_oll"] = verd
+    if likleg:
+        r["likleg"] = True
+    if xs[0]["leiga"]:
+        r["leiga"] = True
+        r["verd_txt"] = next((x["verd_txt"] for x in xs if x["verd_txt"]), "")
+    return r
+
+
+# =====================================================================================
+# Aðalkeyrsla
+# =====================================================================================
+def load(fn, default):
+    try:
+        with open(fn, encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return default
+
+
+def save(fn, data):
+    tmp = fn + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=1)
+    os.replace(tmp, fn)
+
+
+def run(net):
+    stada = load(F_STADA, {}) or {}
+    stada.setdefault("vefir", {})
+    myndir = stada.setdefault("myndir", {})
+    ok_sites, rows, villur = 0, [], []
+    for site in SITES:
+        log("== %s" % SITES[site]["nafn"])
+        res, err = fetch_site(net, site)
+        old = stada["vefir"].get(site, {}).get("items", [])
+        if err:
+            villur.append("%s: %s" % (SITES[site]["nafn"], err))
+            log("  X VILLA: %s – held %d eignum frá síðustu keyrslu" % (err, len(old)))
+            rows += old
+            continue
+        items = res["items"]
+        if old and len(items) < len(old) / 2:
+            villur.append("%s: aðeins %d eignir (voru %d) – gömlu gögnin haldast" % (SITES[site]["nafn"], len(items), len(old)))
+            log("  X VILLA: aðeins %d eignir en %d síðast – held gömlu gögnunum" % (len(items), len(old)))
+            rows += old
+            continue
+        ok_sites += 1
+        nyjar = 0
+        for x in items:
+            k = "%s:%d" % (site, x["id"])
+            if MYNDIR and k not in myndir:
+                myndir[k] = cover_image(net, site, x)
+                nyjar += 1
+            x["mynd"] = myndir.get(k, "") if MYNDIR else ""
+        stada["vefir"][site] = {"items": items, "alls": res["alls"]}
+        log("  %d eignir í 600–607 (af %d í leit), %d nýjar eignasíður sóttar" % (len(items), res["alls"], nyjar))
+        rows += items
+    if ok_sites == 0:
+        log("X  Allir vefir brugðust – fasteignir.json ekki uppfærð")
+        for v in villur:
+            log("   " + v)
+        return 1
+    # myndaslóðir eigna sem eru horfnar eru hreinsaðar
+    live = {"%s:%d" % (x["site"], x["id"]) for x in rows}
+    for k in list(myndir):
+        if k not in live:
+            del myndir[k]
+    eignir = merge(rows)
+    eignir.sort(key=lambda r: -r["nr"])
+    data = {"solur": {k: {"nafn": v["nafn"], "url": v["host"] + "/soluskra"} for k, v in SITES.items()}, "eignir": eignir}
+    save(F_DATA, data)
+    save(F_STADA, stada)
+    sam = [r for r in eignir if len(r["solur"]) > 1]
+    log("\nSkráningar: %d · eignir eftir sameiningu: %d · sameinaðar: %d (þar af „líklega sama“: %d) · beiðnir: %d"
+        % (len(rows), len(eignir), len(sam), sum(1 for r in sam if r.get("likleg")), net.n))
+    for r in sam:
+        log("  %s %s (%s m²): %s%s" % (r["a"], r["pn"], r["m2"], " + ".join("%s %s" % (SITES[s["s"]]["nafn"], s["verd"] or "Tilboð") for s in r["solur"]),
+                                        "  [líklega sama eign]" if r.get("likleg") else ""))
+    for v in villur:
+        log("VILLA " + v)
+    if os.environ.get("GITHUB_STEP_SUMMARY"):
+        with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
+            f.write("# Fasteignir\n\n" + "\n".join("- %s: %d eignir" % (SITES[s]["nafn"], sum(1 for x in rows if x["site"] == s)) for s in SITES)
+                    + "\n- Eftir sameiningu: %d\n" % len(eignir) + "".join("\n**VILLA:** " + v + "\n" for v in villur))
+    return 0
+
+
+def selftest():
+    bad = 0
+    cases = {
+        "Skútagil 3 - 101": ("Skútagil", "3", "", "101", "Skútagil 3, íb. 101"),
+        "Lautarmói 3 305": ("Lautarmói", "3", "", "305", "Lautarmói 3, íb. 305"),
+        "Hulduholt 2B 105": ("Hulduholt", "2", "b", "105", "Hulduholt 2b, íb. 105"),
+        "Hulduholt 2 - 105": ("Hulduholt", "2", "", "105", "Hulduholt 2, íb. 105"),
+        "Keilusíða 9 - i 0": ("Keilusíða", "9", "i", "", "Keilusíða 9i"),
+        "Austursíða 2 - til leigu 0": ("Austursíða", "2", "", "", "Austursíða 2"),
+        "Borgarsíða 37": ("Borgarsíða", "37", "", "", "Borgarsíða 37"),
+        "Byggðavegur 98 - leiga 0": ("Byggðavegur", "98", "", "", "Byggðavegur 98"),
+        "Gudmannshagi 1 403": ("Gudmannshagi", "1", "", "403", "Gudmannshagi 1, íb. 403"),
+    }
+    for t, want in cases.items():
+        got = address(t)
+        if got != want:
+            bad += 1
+            print("VILLA address %r: %r != %r" % (t, got, want))
+    if kr("62.900.000Kr.") != 62900000 or kr("Tilboð") is not None or m2("83 m<sup>2</sup>") != 83:
+        bad += 1
+        print("VILLA kr/m2")
+    a = {"site": "kasa", "id": 5, "url": "k", "a": "Hulduholt 2b, íb. 105", "gata": "Hulduholt", "nr": "2", "staf": "b", "ib": "105", "pn": 603,
+         "teg": "Fjölbýli", "m2": 131, "herb": None, "verd": 79900000, "verd_txt": None, "leiga": False}
+    b = dict(a, site="byggd", id=7, staf="", a="Hulduholt 2, íb. 105", herb=4, verd=79815000)
+    c = dict(a, site="fs", id=9, gata="Gudmannshagi", nr="1", staf="", ib="403", m2=90, verd=60000000)
+    d = dict(c, site="kasa", id=3)
+    m = merge([a, b, c, d])
+    if len(m) != 2 or not any(r.get("likleg") and len(r["solur"]) == 2 and r["herb"] == 4 and r["verd_oll"] == [79815000, 79900000] for r in m) \
+            or not any(not r.get("likleg") and len(r["solur"]) == 2 and r["nr"] == 9 for r in m):
+        bad += 1
+        print("VILLA merge", json.dumps(m, ensure_ascii=False))
+    print("Sjálfprófanir: %d villur af %d" % (bad, len(cases) + 2))
+    return 1 if bad else 0
+
+
+if __name__ == "__main__":
+    if "--prof" in sys.argv:
+        sys.exit(selftest())
+    sys.exit(run(Net()))

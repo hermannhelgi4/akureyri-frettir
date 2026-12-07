@@ -1,0 +1,4441 @@
+{
+ "solur": {
+  "byggd": {
+   "nafn": "Byggð",
+   "url": "https://www.byggd.is/soluskra"
+  },
+  "kasa": {
+   "nafn": "Kasa",
+   "url": "https://www.kasafasteignir.is/soluskra"
+  },
+  "fs": {
+   "nafn": "FS fasteignir",
+   "url": "https://www.fsfasteignir.is/soluskra"
+  }
+ },
+ "eignir": [
+  {
+   "a": "Lautarmói 3, íb. 305",
+   "gata": "Lautarmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 104.0,
+   "herb": null,
+   "verd": 94900000,
+   "nr": 949309,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/949309/949309_22546_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 949309,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/949309",
+     "verd": 94900000
+    }
+   ]
+  },
+  {
+   "a": "Lautarmói 3, íb. 205",
+   "gata": "Lautarmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 108.0,
+   "herb": null,
+   "verd": 93900000,
+   "nr": 949308,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/949308/949308_172043_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 949308,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/949308",
+     "verd": 93900000
+    }
+   ]
+  },
+  {
+   "a": "Lautarmói 3, íb. 105",
+   "gata": "Lautarmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 105.0,
+   "herb": null,
+   "verd": 92900000,
+   "nr": 949307,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/949307/949307_369931_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 949307,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/949307",
+     "verd": 92900000
+    }
+   ]
+  },
+  {
+   "a": "Lautarmói 3, íb. 201",
+   "gata": "Lautarmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 97.0,
+   "herb": null,
+   "verd": 85900000,
+   "nr": 949305,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/949305/949305_577949_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 949305,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/949305",
+     "verd": 85900000
+    }
+   ]
+  },
+  {
+   "a": "Lautarmói 3, íb. 101",
+   "gata": "Lautarmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 97.0,
+   "herb": null,
+   "verd": 84900000,
+   "nr": 949304,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/949304/949304_939370_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 949304,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/949304",
+     "verd": 84900000
+    }
+   ]
+  },
+  {
+   "a": "Margrétarhagi 3",
+   "gata": "Margrétarhagi",
+   "pn": 600,
+   "teg": "Parhús",
+   "m2": 156.0,
+   "herb": null,
+   "verd": 124900000,
+   "nr": 949048,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/949048/949048_282523_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 949048,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/949048",
+     "verd": 124900000
+    }
+   ]
+  },
+  {
+   "a": "Lerkilundur 38",
+   "gata": "Lerkilundur",
+   "pn": 600,
+   "teg": "Einbýli",
+   "m2": 199.0,
+   "herb": null,
+   "verd": 136900000,
+   "nr": 948669,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/948669/948669_66210_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 948669,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/948669",
+     "verd": 136900000
+    }
+   ]
+  },
+  {
+   "a": "Skútagil 3, íb. 101",
+   "gata": "Skútagil",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 83.0,
+   "herb": 3,
+   "verd": 62900000,
+   "nr": 948520,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/948520/948520_214948_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 948520,
+     "url": "https://www.byggd.is/soluskra/eign/948520",
+     "verd": 62900000
+    }
+   ]
+  },
+  {
+   "a": "Jóninnuhagi 2, íb. 203",
+   "gata": "Jóninnuhagi",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 86.0,
+   "herb": null,
+   "verd": 69900000,
+   "nr": 948462,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/948462/948462_884255_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 948462,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/948462",
+     "verd": 69900000
+    }
+   ]
+  },
+  {
+   "a": "Geirþrúðarhagi 2, íb. 104",
+   "gata": "Geirþrúðarhagi",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 68.0,
+   "herb": null,
+   "verd": 59900000,
+   "nr": 948460,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/948460/948460_598687_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 948460,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/948460",
+     "verd": 59900000
+    }
+   ]
+  },
+  {
+   "a": "Fornagil 5",
+   "gata": "Fornagil",
+   "pn": 603,
+   "teg": "Parhús",
+   "m2": 188.0,
+   "herb": null,
+   "verd": 139500000,
+   "nr": 948459,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/948459/948459_819661_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 948459,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/948459",
+     "verd": 139500000
+    }
+   ]
+  },
+  {
+   "a": "Dvergagil 32",
+   "gata": "Dvergagil",
+   "pn": 603,
+   "teg": "Einbýli",
+   "m2": 182.0,
+   "herb": null,
+   "verd": 132000000,
+   "nr": 948457,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/948457/948457_466120_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 948457,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/948457",
+     "verd": 132000000
+    }
+   ]
+  },
+  {
+   "a": "Davíðshagi 8, íb. 301",
+   "gata": "Davíðshagi",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 91.0,
+   "herb": null,
+   "verd": 69500000,
+   "nr": 948451,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/948451/948451_223836_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 948451,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/948451",
+     "verd": 69500000
+    }
+   ]
+  },
+  {
+   "a": "Davíðshagi 12, íb. 304",
+   "gata": "Davíðshagi",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 48.0,
+   "herb": null,
+   "verd": 44900000,
+   "nr": 948449,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/948449/948449_956003_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 948449,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/948449",
+     "verd": 44900000
+    }
+   ]
+  },
+  {
+   "a": "Borgarsíða 37",
+   "gata": "Borgarsíða",
+   "pn": 603,
+   "teg": "Einbýli",
+   "m2": 180.0,
+   "herb": null,
+   "verd": 119900000,
+   "nr": 948448,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/948448/948448_392972_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 948448,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/948448",
+     "verd": 119900000
+    }
+   ]
+  },
+  {
+   "a": "Bjarmastígur 3",
+   "gata": "Bjarmastígur",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 101.0,
+   "herb": null,
+   "verd": 59900000,
+   "nr": 948446,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/948446/948446_910966_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 948446,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/948446",
+     "verd": 59900000
+    }
+   ]
+  },
+  {
+   "a": "Freyjunes 10, íb. 108 og 110",
+   "gata": "Freyjunes",
+   "pn": 603,
+   "teg": "Atvinnuhúsnæði",
+   "m2": 138.0,
+   "herb": null,
+   "verd": 65000000,
+   "nr": 948338,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/948338/948338_821962_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 948338,
+     "url": "https://www.byggd.is/soluskra/eign/948338",
+     "verd": 65000000
+    }
+   ]
+  },
+  {
+   "a": "Krókeyrarnöf 10",
+   "gata": "Krókeyrarnöf",
+   "pn": 600,
+   "teg": "Einbýli",
+   "m2": 246.0,
+   "herb": 5,
+   "verd": 167000000,
+   "nr": 948337,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/948337/948337_667464_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 948337,
+     "url": "https://www.byggd.is/soluskra/eign/948337",
+     "verd": 167000000
+    },
+    {
+     "s": "kasa",
+     "id": 939506,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/939506",
+     "verd": 167000000
+    }
+   ]
+  },
+  {
+   "a": "Norðurgata 45, íb. 201",
+   "gata": "Norðurgata",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 188.0,
+   "herb": 4,
+   "verd": 73490000,
+   "nr": 948336,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/948336/948336_328546_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 948336,
+     "url": "https://www.byggd.is/soluskra/eign/948336",
+     "verd": 73490000
+    }
+   ]
+  },
+  {
+   "a": "Huldugil 1",
+   "gata": "Huldugil",
+   "pn": 603,
+   "teg": "Raðhús",
+   "m2": 165.0,
+   "herb": 5,
+   "verd": 118900000,
+   "nr": 948271,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/948271/948271_266964_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 948271,
+     "url": "https://www.byggd.is/soluskra/eign/948271",
+     "verd": 118900000
+    }
+   ]
+  },
+  {
+   "a": "Brekkugata 14, íb. 001",
+   "gata": "Brekkugata",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 77.0,
+   "herb": 3,
+   "verd": 49500000,
+   "nr": 948269,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/948269/948269_122177_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 948269,
+     "url": "https://www.byggd.is/soluskra/eign/948269",
+     "verd": 49500000
+    }
+   ]
+  },
+  {
+   "a": "Smárahlíð 14, íb. 301",
+   "gata": "Smárahlíð",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 92.0,
+   "herb": 3,
+   "verd": 51900000,
+   "nr": 948268,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/948268/948268_526267_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 948268,
+     "url": "https://www.byggd.is/soluskra/eign/948268",
+     "verd": 51900000
+    }
+   ]
+  },
+  {
+   "a": "Norðurgata 48, íb. 201",
+   "gata": "Norðurgata",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 103.0,
+   "herb": 4,
+   "verd": 55900000,
+   "nr": 948136,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/948136/948136_955559_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 948136,
+     "url": "https://www.byggd.is/soluskra/eign/948136",
+     "verd": 55900000
+    }
+   ]
+  },
+  {
+   "a": "Hulduholt 2, íb. 103",
+   "gata": "Hulduholt",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 140.0,
+   "herb": 4,
+   "verd": 119680000,
+   "nr": 948121,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/948121/948121_38813_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 948121,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/948121",
+     "verd": 119680000
+    },
+    {
+     "s": "byggd",
+     "id": 890503,
+     "url": "https://www.byggd.is/soluskra/eign/890503",
+     "verd": 119680000
+    }
+   ]
+  },
+  {
+   "a": "Hulduholt 2, íb. 105",
+   "gata": "Hulduholt",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 131.0,
+   "herb": 3,
+   "verd": 110500000,
+   "nr": 948120,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/948120/948120_49863_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 948120,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/948120",
+     "verd": 110585000
+    },
+    {
+     "s": "byggd",
+     "id": 944357,
+     "url": "https://www.byggd.is/soluskra/eign/944357",
+     "verd": 110500000
+    }
+   ],
+   "verd_oll": [
+    110500000,
+    110585000
+   ],
+   "likleg": true
+  },
+  {
+   "a": "Sporatún 19",
+   "gata": "Sporatún",
+   "pn": 600,
+   "teg": "Raðhús",
+   "m2": 144.0,
+   "herb": 4,
+   "verd": 116700000,
+   "nr": 947952,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/947952/947952_693540_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 947952,
+     "url": "https://www.byggd.is/soluskra/eign/947952",
+     "verd": 116700000
+    }
+   ]
+  },
+  {
+   "a": "Akursíða 10, íb. 203",
+   "gata": "Akursíða",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 88.0,
+   "herb": null,
+   "verd": 59900000,
+   "nr": 947915,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/947915/947915_122694_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 947915,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/947915",
+     "verd": 59900000
+    }
+   ]
+  },
+  {
+   "a": "Grænagata 10, íb. 101",
+   "gata": "Grænagata",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 155.0,
+   "herb": null,
+   "verd": 59900000,
+   "nr": 947812,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/947812/947812_59521_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 947812,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/947812",
+     "verd": 59900000
+    }
+   ]
+  },
+  {
+   "a": "Halldóruhagi 12, íb. 102",
+   "gata": "Halldóruhagi",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 93.0,
+   "herb": 3,
+   "verd": 69900000,
+   "nr": 947484,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/947484/947484_267582_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 947484,
+     "url": "https://www.byggd.is/soluskra/eign/947484",
+     "verd": 69900000
+    }
+   ]
+  },
+  {
+   "a": "Furulundur 10n",
+   "gata": "Furulundur",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 55.0,
+   "herb": null,
+   "verd": 43500000,
+   "nr": 947451,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/947451/947451_302790_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 947451,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/947451",
+     "verd": 43500000
+    }
+   ]
+  },
+  {
+   "a": "Vættagil 2",
+   "gata": "Vættagil",
+   "pn": 603,
+   "teg": "Parhús",
+   "m2": 161.0,
+   "herb": 5,
+   "verd": 112900000,
+   "nr": 947413,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/947413/947413_596053_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 947413,
+     "url": "https://www.byggd.is/soluskra/eign/947413",
+     "verd": 112900000
+    }
+   ]
+  },
+  {
+   "a": "Mýrarvegur 111, íb. 403",
+   "gata": "Mýrarvegur",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 95.0,
+   "herb": 3,
+   "verd": 78900000,
+   "nr": 947412,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/947412/947412_151261_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 947412,
+     "url": "https://www.byggd.is/soluskra/eign/947412",
+     "verd": 78900000
+    }
+   ]
+  },
+  {
+   "a": "Keilusíða 9i",
+   "gata": "Keilusíða",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 88.0,
+   "herb": 4,
+   "verd": 53900000,
+   "nr": 947410,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/947410/947410_383038_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 947410,
+     "url": "https://www.byggd.is/soluskra/eign/947410",
+     "verd": 53900000
+    }
+   ]
+  },
+  {
+   "a": "Miðteigur 1",
+   "gata": "Miðteigur",
+   "pn": 600,
+   "teg": "Einbýli",
+   "m2": 163.0,
+   "herb": 4,
+   "verd": 132000000,
+   "nr": 947409,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/947409/947409_536772_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 947409,
+     "url": "https://www.byggd.is/soluskra/eign/947409",
+     "verd": 132000000
+    }
+   ]
+  },
+  {
+   "a": "Nonnahagi 7",
+   "gata": "Nonnahagi",
+   "pn": 600,
+   "teg": "Einbýli",
+   "m2": 270.0,
+   "herb": null,
+   "verd": 189900000,
+   "nr": 947140,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/947140/947140_60429_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 947140,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/947140",
+     "verd": 189900000
+    }
+   ]
+  },
+  {
+   "a": "Davíðshagi 6, íb. 101",
+   "gata": "Davíðshagi",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 94.0,
+   "herb": 4,
+   "verd": 71900000,
+   "nr": 947131,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/947131/947131_561471_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 947131,
+     "url": "https://www.byggd.is/soluskra/eign/947131",
+     "verd": 71900000
+    }
+   ]
+  },
+  {
+   "a": "Vestursíða 20, íb. 101",
+   "gata": "Vestursíða",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 74.0,
+   "herb": null,
+   "verd": 48900000,
+   "nr": 947032,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/947032/947032_301399_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 947032,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/947032",
+     "verd": 48900000
+    }
+   ]
+  },
+  {
+   "a": "Gudmannshagi 1, íb. 403",
+   "gata": "Gudmannshagi",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 79.0,
+   "herb": null,
+   "verd": 69900000,
+   "nr": 946974,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/946974/946974_958036_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 946974,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/946974",
+     "verd": 69900000
+    },
+    {
+     "s": "kasa",
+     "id": 946950,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/946950",
+     "verd": 69900000
+    }
+   ]
+  },
+  {
+   "a": "Klettagerði 2",
+   "gata": "Klettagerði",
+   "pn": 600,
+   "teg": "Einbýli",
+   "m2": 193.0,
+   "herb": null,
+   "verd": 137900000,
+   "nr": 946939,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/946939/946939_588639_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 946939,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/946939",
+     "verd": 137900000
+    }
+   ]
+  },
+  {
+   "a": "Núpasíða 2d",
+   "gata": "Núpasíða",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 128.0,
+   "herb": null,
+   "verd": 89600000,
+   "nr": 946930,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/946930/946930_779509_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 946930,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/946930",
+     "verd": 89600000
+    }
+   ]
+  },
+  {
+   "a": "Skólastígur 9",
+   "gata": "Skólastígur",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 120.0,
+   "herb": null,
+   "verd": 87900000,
+   "nr": 946300,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/946300/946300_276513_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 946300,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/946300",
+     "verd": 87900000
+    }
+   ]
+  },
+  {
+   "a": "Ránargata 18, íb. 101",
+   "gata": "Ránargata",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 85.0,
+   "herb": null,
+   "verd": 47900000,
+   "nr": 945919,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/945919/945919_854068_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 945919,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/945919",
+     "verd": 47900000
+    }
+   ]
+  },
+  {
+   "a": "Skarðshlíð 15, íb. 303",
+   "gata": "Skarðshlíð",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 115.0,
+   "herb": null,
+   "verd": 61500000,
+   "nr": 945797,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/945797/945797_133350_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 945797,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/945797",
+     "verd": 61500000
+    }
+   ]
+  },
+  {
+   "a": "Borgarhlíð 4c",
+   "gata": "Borgarhlíð",
+   "pn": 603,
+   "teg": "Raðhús",
+   "m2": 134.0,
+   "herb": 4,
+   "verd": 87900000,
+   "nr": 945772,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/945772/945772_386237_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 945772,
+     "url": "https://www.byggd.is/soluskra/eign/945772",
+     "verd": 87900000
+    }
+   ]
+  },
+  {
+   "a": "Sjafnargata 1b",
+   "gata": "Sjafnargata",
+   "pn": 603,
+   "teg": "Atvinnuhúsnæði",
+   "m2": 250.0,
+   "herb": null,
+   "verd": null,
+   "nr": 945526,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/945526/945526_695896_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 945526,
+     "url": "https://www.byggd.is/soluskra/eign/945526",
+     "verd": null
+    }
+   ],
+   "leiga": true,
+   "verd_txt": "Tilboð"
+  },
+  {
+   "a": "Snægil 11, íb. 202",
+   "gata": "Snægil",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 90.0,
+   "herb": null,
+   "verd": 62900000,
+   "nr": 945510,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/945510/945510_887775_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 945510,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/945510",
+     "verd": 62900000
+    }
+   ]
+  },
+  {
+   "a": "Borgarhlíð 5a",
+   "gata": "Borgarhlíð",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 92.0,
+   "herb": null,
+   "verd": 54900000,
+   "nr": 945404,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/945404/945404_776815_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 945404,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/945404",
+     "verd": 54900000
+    }
+   ]
+  },
+  {
+   "a": "Týsnes 8, íb. 108",
+   "gata": "Týsnes",
+   "pn": 603,
+   "teg": "Atvinnuhúsnæði",
+   "m2": 207.0,
+   "herb": null,
+   "verd": 64400000,
+   "nr": 945164,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/945164/945164_653617_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 945164,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/945164",
+     "verd": 64400000
+    }
+   ]
+  },
+  {
+   "a": "Mýrartún 16, íb. 202",
+   "gata": "Mýrartún",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 97.0,
+   "herb": null,
+   "verd": 69900000,
+   "nr": 945162,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/945162/945162_803516_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 945162,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/945162",
+     "verd": 69900000
+    }
+   ]
+  },
+  {
+   "a": "Lækjarmói 8, íb. 303",
+   "gata": "Lækjarmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 71.0,
+   "herb": null,
+   "verd": 57900000,
+   "nr": 945161,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/945161/945161_772672_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 945161,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/945161",
+     "verd": 57900000
+    }
+   ]
+  },
+  {
+   "a": "Lækjarmói 6, íb. 501",
+   "gata": "Lækjarmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 147.0,
+   "herb": null,
+   "verd": 143900000,
+   "nr": 945159,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/945159/945159_726781_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 945159,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/945159",
+     "verd": 143900000
+    }
+   ]
+  },
+  {
+   "a": "Keilusíða 4, íb. 201",
+   "gata": "Keilusíða",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 94.0,
+   "herb": null,
+   "verd": 49500000,
+   "nr": 945158,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/945158/945158_763232_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 945158,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/945158",
+     "verd": 49500000
+    }
+   ]
+  },
+  {
+   "a": "Álfabyggð 20, íb. 101",
+   "gata": "Álfabyggð",
+   "pn": 600,
+   "teg": "Hæð",
+   "m2": 103.0,
+   "herb": null,
+   "verd": 59900000,
+   "nr": 945155,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/945155/945155_473617_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 945155,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/945155",
+     "verd": 59900000
+    }
+   ]
+  },
+  {
+   "a": "Fornagil 7",
+   "gata": "Fornagil",
+   "pn": 603,
+   "teg": "Parhús",
+   "m2": 188.0,
+   "herb": 6,
+   "verd": 130000000,
+   "nr": 945074,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/945074/945074_574369_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 945074,
+     "url": "https://www.byggd.is/soluskra/eign/945074",
+     "verd": 130000000
+    }
+   ]
+  },
+  {
+   "a": "Skarðshlíð 14, íb. 301",
+   "gata": "Skarðshlíð",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 94.0,
+   "herb": 4,
+   "verd": 50900000,
+   "nr": 944671,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/944671/944671_724358_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 944671,
+     "url": "https://www.byggd.is/soluskra/eign/944671",
+     "verd": 50900000
+    }
+   ]
+  },
+  {
+   "a": "Pílutún 7",
+   "gata": "Pílutún",
+   "pn": 600,
+   "teg": "Raðhús",
+   "m2": 138.0,
+   "herb": null,
+   "verd": 102900000,
+   "nr": 944623,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/944623/944623_209179_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 944623,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/944623",
+     "verd": 102900000
+    }
+   ]
+  },
+  {
+   "a": "Lautarmói 1, íb. 101",
+   "gata": "Lautarmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 112.0,
+   "herb": null,
+   "verd": 97900000,
+   "nr": 944621,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/944621/944621_633440_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 944621,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/944621",
+     "verd": 97900000
+    }
+   ]
+  },
+  {
+   "a": "Halldóruhagi 8, íb. 202",
+   "gata": "Halldóruhagi",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 101.0,
+   "herb": null,
+   "verd": 74900000,
+   "nr": 944619,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/944619/944619_328201_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 944619,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/944619",
+     "verd": 74900000
+    }
+   ]
+  },
+  {
+   "a": "Hraunholt 2",
+   "gata": "Hraunholt",
+   "pn": 603,
+   "teg": "Einbýli",
+   "m2": 171.0,
+   "herb": null,
+   "verd": 109900000,
+   "nr": 944618,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/944618/944618_427494_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 944618,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/944618",
+     "verd": 109900000
+    }
+   ]
+  },
+  {
+   "a": "Grenivellir 16, íb. 202",
+   "gata": "Grenivellir",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 87.0,
+   "herb": null,
+   "verd": 49900000,
+   "nr": 944616,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/944616/944616_72618_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 944616,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/944616",
+     "verd": 49900000
+    }
+   ]
+  },
+  {
+   "a": "Furulundur 2b",
+   "gata": "Furulundur",
+   "pn": 600,
+   "teg": "Raðhús",
+   "m2": 122.0,
+   "herb": 5,
+   "verd": 81900000,
+   "nr": 944530,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/944530/944530_815067_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 944530,
+     "url": "https://www.byggd.is/soluskra/eign/944530",
+     "verd": 81900000
+    }
+   ]
+  },
+  {
+   "a": "Tryggvabraut 24, íb. 207",
+   "gata": "Tryggvabraut",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 51.0,
+   "herb": null,
+   "verd": 38800000,
+   "nr": 944461,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/944461/944461_292212_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 944461,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/944461",
+     "verd": 38800000
+    }
+   ]
+  },
+  {
+   "a": "Lyngmói 1, íb. 303",
+   "gata": "Lyngmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 67.0,
+   "herb": 2,
+   "verd": 67000000,
+   "nr": 944360,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/944360/944360_24115_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 944360,
+     "url": "https://www.byggd.is/soluskra/eign/944360",
+     "verd": 67000000
+    }
+   ]
+  },
+  {
+   "a": "Lyngmói 1, íb. 201",
+   "gata": "Lyngmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 117.0,
+   "herb": 4,
+   "verd": 95500000,
+   "nr": 944359,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/944359/944359_148182_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 944359,
+     "url": "https://www.byggd.is/soluskra/eign/944359",
+     "verd": 95500000
+    }
+   ]
+  },
+  {
+   "a": "Lyngmói 3, íb. 405",
+   "gata": "Lyngmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 120.0,
+   "herb": 4,
+   "verd": 109500000,
+   "nr": 944358,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/944358/944358_593235_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 944358,
+     "url": "https://www.byggd.is/soluskra/eign/944358",
+     "verd": 109500000
+    }
+   ]
+  },
+  {
+   "a": "Þórunnarstræti 110, íb. 101",
+   "gata": "Þórunnarstræti",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 160.0,
+   "herb": 5,
+   "verd": 77900000,
+   "nr": 944304,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/944304/944304_86117_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 944304,
+     "url": "https://www.byggd.is/soluskra/eign/944304",
+     "verd": 77900000
+    }
+   ]
+  },
+  {
+   "a": "Tröllagil 14, íb. 202",
+   "gata": "Tröllagil",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 82.0,
+   "herb": 3,
+   "verd": 59900000,
+   "nr": 944303,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/944303/944303_659660_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 944303,
+     "url": "https://www.byggd.is/soluskra/eign/944303",
+     "verd": 59900000
+    }
+   ]
+  },
+  {
+   "a": "Rauðhús nr. 9",
+   "gata": "Rauðhús nr.",
+   "pn": 605,
+   "teg": "Sumarhús",
+   "m2": 84.0,
+   "herb": 4,
+   "verd": 39900000,
+   "nr": 944287,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/944287/944287_456825_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 944287,
+     "url": "https://www.byggd.is/soluskra/eign/944287",
+     "verd": 39900000
+    }
+   ]
+  },
+  {
+   "a": "Hofsbót 2, íb. 204",
+   "gata": "Hofsbót",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 120.0,
+   "herb": 3,
+   "verd": 89900000,
+   "nr": 944281,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/944281/944281_374750_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 944281,
+     "url": "https://www.byggd.is/soluskra/eign/944281",
+     "verd": 89900000
+    },
+    {
+     "s": "kasa",
+     "id": 926625,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/926625",
+     "verd": 89900000
+    }
+   ]
+  },
+  {
+   "a": "Dalsgerði 2d",
+   "gata": "Dalsgerði",
+   "pn": 600,
+   "teg": "Raðhús",
+   "m2": 151.0,
+   "herb": 6,
+   "verd": 93900000,
+   "nr": 944262,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/944262/944262_606425_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 944262,
+     "url": "https://www.byggd.is/soluskra/eign/944262",
+     "verd": 93900000
+    }
+   ]
+  },
+  {
+   "a": "Lækjarmói 6, íb. 306",
+   "gata": "Lækjarmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 101.0,
+   "herb": null,
+   "verd": 90900000,
+   "nr": 944150,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/944150/944150_11257_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 944150,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/944150",
+     "verd": 90900000
+    }
+   ]
+  },
+  {
+   "a": "Lækjarmói 6, íb. 109",
+   "gata": "Lækjarmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 81.0,
+   "herb": null,
+   "verd": 72500000,
+   "nr": 944149,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/944149/944149_840911_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 944149,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/944149",
+     "verd": 72500000
+    }
+   ]
+  },
+  {
+   "a": "Lækjarmói 6, íb. 407",
+   "gata": "Lækjarmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 78.0,
+   "herb": null,
+   "verd": 73900000,
+   "nr": 944147,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/944147/944147_618731_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 944147,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/944147",
+     "verd": 73900000
+    }
+   ]
+  },
+  {
+   "a": "Undirhlíð 3, íb. 201",
+   "gata": "Undirhlíð",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 118.0,
+   "herb": null,
+   "verd": 89800000,
+   "nr": 944120,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/944120/944120_356947_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 944120,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/944120",
+     "verd": 89800000
+    }
+   ]
+  },
+  {
+   "a": "Hulduholt 11",
+   "gata": "Hulduholt",
+   "pn": 603,
+   "teg": "Raðhús",
+   "m2": 150.0,
+   "herb": null,
+   "verd": 113900000,
+   "nr": 944104,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/944104/944104_824310_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 944104,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/944104",
+     "verd": 113900000
+    }
+   ]
+  },
+  {
+   "a": "Álfabyggð 24, íb. 201",
+   "gata": "Álfabyggð",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 125.0,
+   "herb": null,
+   "verd": 76900000,
+   "nr": 944053,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/944053/944053_949646_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 944053,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/944053",
+     "verd": 76900000
+    }
+   ]
+  },
+  {
+   "a": "Lækjarmói 8, íb. 201",
+   "gata": "Lækjarmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 106.0,
+   "herb": null,
+   "verd": 92900000,
+   "nr": 944051,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/944051/944051_939570_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 944051,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/944051",
+     "verd": 92900000
+    }
+   ]
+  },
+  {
+   "a": "Lautarmói 1, íb. 301",
+   "gata": "Lautarmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 113.0,
+   "herb": null,
+   "verd": 102900000,
+   "nr": 943583,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/943583/943583_654315_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 943583,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/943583",
+     "verd": 102900000
+    }
+   ]
+  },
+  {
+   "a": "Lækjarmói 6, íb. 408",
+   "gata": "Lækjarmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 94.0,
+   "herb": null,
+   "verd": 84900000,
+   "nr": 943066,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/943066/943066_645039_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 943066,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/943066",
+     "verd": 84900000
+    }
+   ]
+  },
+  {
+   "a": "Lækjarmói 6, íb. 308",
+   "gata": "Lækjarmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 78.0,
+   "herb": null,
+   "verd": 71900000,
+   "nr": 943065,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/943065/943065_414235_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 943065,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/943065",
+     "verd": 71900000
+    }
+   ]
+  },
+  {
+   "a": "Lækjarmói 6, íb. 106",
+   "gata": "Lækjarmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 193.0,
+   "herb": null,
+   "verd": 84900000,
+   "nr": 943064,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/943064/943064_107507_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 943064,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/943064",
+     "verd": 84900000
+    }
+   ]
+  },
+  {
+   "a": "Margrétarhagi 18",
+   "gata": "Margrétarhagi",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 167.0,
+   "herb": null,
+   "verd": 121900000,
+   "nr": 943059,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/943059/943059_405655_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 943059,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/943059",
+     "verd": 121900000
+    }
+   ]
+  },
+  {
+   "a": "Jörvabyggð 11",
+   "gata": "Jörvabyggð",
+   "pn": 600,
+   "teg": "Einbýli",
+   "m2": 235.0,
+   "herb": null,
+   "verd": 156000000,
+   "nr": 943043,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/943043/943043_313990_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 943043,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/943043",
+     "verd": 156000000
+    }
+   ]
+  },
+  {
+   "a": "Lækjarmói 8, íb. 101",
+   "gata": "Lækjarmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 104.0,
+   "herb": null,
+   "verd": 90900000,
+   "nr": 943038,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/943038/943038_847437_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 943038,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/943038",
+     "verd": 90900000
+    }
+   ]
+  },
+  {
+   "a": "Lækjarmói 8, íb. 402",
+   "gata": "Lækjarmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 101.0,
+   "herb": null,
+   "verd": 97900000,
+   "nr": 943037,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/943037/943037_146307_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 943037,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/943037",
+     "verd": 97900000
+    }
+   ]
+  },
+  {
+   "a": "Skarðshlíð 4f",
+   "gata": "Skarðshlíð",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 60.0,
+   "herb": null,
+   "verd": 43900000,
+   "nr": 943036,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/943036/943036_917196_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 943036,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/943036",
+     "verd": 43900000
+    }
+   ]
+  },
+  {
+   "a": "Hulduholt 5",
+   "gata": "Hulduholt",
+   "pn": 603,
+   "teg": "Raðhús",
+   "m2": 150.0,
+   "herb": null,
+   "verd": null,
+   "nr": 943035,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/943035/943035_246543_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 943035,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/943035",
+     "verd": null
+    }
+   ]
+  },
+  {
+   "a": "Klettaborg 64",
+   "gata": "Klettaborg",
+   "pn": 600,
+   "teg": "Raðhús",
+   "m2": 149.0,
+   "herb": null,
+   "verd": 104900000,
+   "nr": 943006,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/943006/943006_118107_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 943006,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/943006",
+     "verd": 104900000
+    }
+   ]
+  },
+  {
+   "a": "Mýrartún 22",
+   "gata": "Mýrartún",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 97.0,
+   "herb": null,
+   "verd": 69900000,
+   "nr": 942719,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/942719/942719_636057_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 942719,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/942719",
+     "verd": 69900000
+    }
+   ]
+  },
+  {
+   "a": "Lækjarmói 8, íb. 404",
+   "gata": "Lækjarmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 155.0,
+   "herb": null,
+   "verd": 144900000,
+   "nr": 942527,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/942527/942527_97764_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 942527,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/942527",
+     "verd": 144900000
+    }
+   ]
+  },
+  {
+   "a": "Snægil 30, íb. 201",
+   "gata": "Snægil",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 70.0,
+   "herb": 2,
+   "verd": 49900000,
+   "nr": 941799,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/941799/941799_103077_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 941799,
+     "url": "https://www.byggd.is/soluskra/eign/941799",
+     "verd": 49900000
+    }
+   ]
+  },
+  {
+   "a": "Fannagil 10",
+   "gata": "Fannagil",
+   "pn": 603,
+   "teg": "Einbýli",
+   "m2": 227.0,
+   "herb": null,
+   "verd": 154900000,
+   "nr": 941781,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/941781/941781_978880_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 941781,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/941781",
+     "verd": 154900000
+    }
+   ]
+  },
+  {
+   "a": "Brekkugata 36, íb. 701",
+   "gata": "Brekkugata",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 210.0,
+   "herb": null,
+   "verd": 176000000,
+   "nr": 941663,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/941663/941663_455732_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 941663,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/941663",
+     "verd": 176000000
+    }
+   ]
+  },
+  {
+   "a": "Stekkjartún 22, íb. 101",
+   "gata": "Stekkjartún",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 87.0,
+   "herb": 3,
+   "verd": 59900000,
+   "nr": 941639,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/941639/941639_683723_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 941639,
+     "url": "https://www.byggd.is/soluskra/eign/941639",
+     "verd": 59900000
+    }
+   ]
+  },
+  {
+   "a": "Lækjarmói 6, íb. 208",
+   "gata": "Lækjarmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 77.0,
+   "herb": null,
+   "verd": 69900000,
+   "nr": 941516,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/941516/941516_878164_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 941516,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/941516",
+     "verd": 69900000
+    }
+   ]
+  },
+  {
+   "a": "Lækjarmói 8, íb. 403",
+   "gata": "Lækjarmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 126.0,
+   "herb": null,
+   "verd": 121900000,
+   "nr": 941514,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/941514/941514_609174_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 941514,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/941514",
+     "verd": 121900000
+    }
+   ]
+  },
+  {
+   "a": "Lækjarmói 6, íb. 405",
+   "gata": "Lækjarmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 102.0,
+   "herb": null,
+   "verd": 93400000,
+   "nr": 941513,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/941513/941513_828123_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 941513,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/941513",
+     "verd": 93400000
+    }
+   ]
+  },
+  {
+   "a": "Týsnes 8, íb. 102",
+   "gata": "Týsnes",
+   "pn": 603,
+   "teg": "Atvinnuhúsnæði",
+   "m2": 201.0,
+   "herb": null,
+   "verd": 65500000,
+   "nr": 941498,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/941498/941498_734579_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 941498,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/941498",
+     "verd": 65500000
+    }
+   ]
+  },
+  {
+   "a": "Hulduholt 9",
+   "gata": "Hulduholt",
+   "pn": 603,
+   "teg": "Raðhús",
+   "m2": 180.0,
+   "herb": null,
+   "verd": null,
+   "nr": 941496,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/941496/941496_482127_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 941496,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/941496",
+     "verd": null
+    }
+   ]
+  },
+  {
+   "a": "Davíðshagi 2, íb. 303",
+   "gata": "Davíðshagi",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 36.0,
+   "herb": null,
+   "verd": 37900000,
+   "nr": 941494,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/941494/941494_498357_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 941494,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/941494",
+     "verd": 37900000
+    }
+   ]
+  },
+  {
+   "a": "Skarðshlíð 4h",
+   "gata": "Skarðshlíð",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 76.0,
+   "herb": null,
+   "verd": 47900000,
+   "nr": 941437,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/941437/941437_295391_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 941437,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/941437",
+     "verd": 47900000
+    }
+   ]
+  },
+  {
+   "a": "Hulduholt 7",
+   "gata": "Hulduholt",
+   "pn": 603,
+   "teg": "Raðhús",
+   "m2": 180.0,
+   "herb": null,
+   "verd": null,
+   "nr": 941435,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/941435/941435_45503_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 941435,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/941435",
+     "verd": null
+    }
+   ]
+  },
+  {
+   "a": "Álfabyggð 24, íb. 101",
+   "gata": "Álfabyggð",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 115.0,
+   "herb": null,
+   "verd": 69900000,
+   "nr": 941432,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/941432/941432_608682_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 941432,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/941432",
+     "verd": 69900000
+    }
+   ]
+  },
+  {
+   "a": "Lækjarmói 6, íb. 206",
+   "gata": "Lækjarmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 100.0,
+   "herb": null,
+   "verd": 88900000,
+   "nr": 941390,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/941390/941390_828618_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 941390,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/941390",
+     "verd": 88900000
+    }
+   ]
+  },
+  {
+   "a": "Lækjarmói 6, íb. 309",
+   "gata": "Lækjarmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 97.0,
+   "herb": null,
+   "verd": 83900000,
+   "nr": 941389,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/941389/941389_141736_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 941389,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/941389",
+     "verd": 83900000
+    }
+   ]
+  },
+  {
+   "a": "Lækjarmói 6, íb. 502",
+   "gata": "Lækjarmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 95.0,
+   "herb": null,
+   "verd": 94900000,
+   "nr": 941388,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/941388/941388_757532_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 941388,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/941388",
+     "verd": 94900000
+    }
+   ]
+  },
+  {
+   "a": "Skarðshlíð 30b",
+   "gata": "Skarðshlíð",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 96.0,
+   "herb": 3,
+   "verd": 49900000,
+   "nr": 941236,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/941236/941236_500969_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 941236,
+     "url": "https://www.byggd.is/soluskra/eign/941236",
+     "verd": 49900000
+    }
+   ]
+  },
+  {
+   "a": "Huldugil 10, íb. 101",
+   "gata": "Huldugil",
+   "pn": 603,
+   "teg": "Raðhús",
+   "m2": 111.0,
+   "herb": 3,
+   "verd": 79900000,
+   "nr": 941155,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/941155/941155_504046_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 941155,
+     "url": "https://www.byggd.is/soluskra/eign/941155",
+     "verd": 79900000
+    }
+   ]
+  },
+  {
+   "a": "Ásvegur 15, íb. 201",
+   "gata": "Ásvegur",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 125.0,
+   "herb": 5,
+   "verd": 75900000,
+   "nr": 940753,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/940753/940753_992735_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 940753,
+     "url": "https://www.byggd.is/soluskra/eign/940753",
+     "verd": 75900000
+    }
+   ]
+  },
+  {
+   "a": "Spónsgerði 3",
+   "gata": "Spónsgerði",
+   "pn": 600,
+   "teg": "Einbýli",
+   "m2": 173.0,
+   "herb": null,
+   "verd": 124900000,
+   "nr": 940202,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/940202/940202_734384_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 940202,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/940202",
+     "verd": 124900000
+    }
+   ]
+  },
+  {
+   "a": "Hofsbót 4, íb. 202",
+   "gata": "Hofsbót",
+   "pn": 600,
+   "teg": "Atvinnuhúsnæði",
+   "m2": 167.0,
+   "herb": null,
+   "verd": 65900000,
+   "nr": 940199,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/940199/940199_656184_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 940199,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/940199",
+     "verd": 65900000
+    }
+   ]
+  },
+  {
+   "a": "Austurbyggð 16",
+   "gata": "Austurbyggð",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 180.0,
+   "herb": null,
+   "verd": 89900000,
+   "nr": 940196,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/940196/940196_89115_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 940196,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/940196",
+     "verd": 89900000
+    }
+   ]
+  },
+  {
+   "a": "Hjallalundur 9, íb. 401",
+   "gata": "Hjallalundur",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 82.0,
+   "herb": 4,
+   "verd": 51900000,
+   "nr": 939264,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/939264/939264_333054_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 939264,
+     "url": "https://www.byggd.is/soluskra/eign/939264",
+     "verd": 51900000
+    }
+   ]
+  },
+  {
+   "a": "Lækjarmói 6, íb. 503",
+   "gata": "Lækjarmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 94.0,
+   "herb": null,
+   "verd": 92900000,
+   "nr": 939195,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/939195/939195_56716_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 939195,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/939195",
+     "verd": 92900000
+    }
+   ]
+  },
+  {
+   "a": "Mýrartún 14",
+   "gata": "Mýrartún",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 97.0,
+   "herb": null,
+   "verd": 69900000,
+   "nr": 939030,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/939030/939030_739564_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 939030,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/939030",
+     "verd": 69900000
+    }
+   ]
+  },
+  {
+   "a": "Hrísalundur 6b",
+   "gata": "Hrísalundur",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 85.0,
+   "herb": 3,
+   "verd": 48800000,
+   "nr": 938979,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/938979/938979_288708_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 938979,
+     "url": "https://www.byggd.is/soluskra/eign/938979",
+     "verd": 48800000
+    }
+   ]
+  },
+  {
+   "a": "Lyngmói 5, íb. 107",
+   "gata": "Lyngmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 76.0,
+   "herb": 2,
+   "verd": 67000000,
+   "nr": 937885,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/937885/937885_295748_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 937885,
+     "url": "https://www.byggd.is/soluskra/eign/937885",
+     "verd": 67000000
+    }
+   ]
+  },
+  {
+   "a": "Lyngmói 5, íb. 408",
+   "gata": "Lyngmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 66.0,
+   "herb": 2,
+   "verd": 69000000,
+   "nr": 937883,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/937883/937883_156588_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 937883,
+     "url": "https://www.byggd.is/soluskra/eign/937883",
+     "verd": 69000000
+    }
+   ]
+  },
+  {
+   "a": "Lyngmói 5",
+   "gata": "Lyngmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 90.0,
+   "herb": 3,
+   "verd": 83900000,
+   "nr": 937882,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/937882/937882_585259_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 937882,
+     "url": "https://www.byggd.is/soluskra/eign/937882",
+     "verd": 83900000
+    }
+   ]
+  },
+  {
+   "a": "Lyngmói 5, íb. 109",
+   "gata": "Lyngmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 134.0,
+   "herb": 4,
+   "verd": 103900000,
+   "nr": 937881,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/937881/937881_717374_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 937881,
+     "url": "https://www.byggd.is/soluskra/eign/937881",
+     "verd": 103900000
+    }
+   ]
+  },
+  {
+   "a": "Þórunnarstræti 108b",
+   "gata": "Þórunnarstræti",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 285.0,
+   "herb": 6,
+   "verd": 114500000,
+   "nr": 937807,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/937807/937807_30485_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 937807,
+     "url": "https://www.byggd.is/soluskra/eign/937807",
+     "verd": 114500000
+    }
+   ]
+  },
+  {
+   "a": "Þórunnarstræti 108a",
+   "gata": "Þórunnarstræti",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 154.0,
+   "herb": 5,
+   "verd": 69900000,
+   "nr": 937806,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/937806/937806_967825_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 937806,
+     "url": "https://www.byggd.is/soluskra/eign/937806",
+     "verd": 69900000
+    }
+   ]
+  },
+  {
+   "a": "Kristjánshagi 2, íb. 307",
+   "gata": "Kristjánshagi",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 81.0,
+   "herb": null,
+   "verd": 66900000,
+   "nr": 937757,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/937757/937757_571308_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 937757,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/937757",
+     "verd": 66900000
+    }
+   ]
+  },
+  {
+   "a": "Lautarmói 3, íb. 301",
+   "gata": "Lautarmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 98.0,
+   "herb": null,
+   "verd": 86900000,
+   "nr": 937050,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/937050/937050_365672_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 937050,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/937050",
+     "verd": 86900000
+    }
+   ]
+  },
+  {
+   "a": "Lautarmói 1, íb. 201",
+   "gata": "Lautarmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 113.0,
+   "herb": null,
+   "verd": 99900000,
+   "nr": 937046,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/937046/937046_226858_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 937046,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/937046",
+     "verd": 99900000
+    }
+   ]
+  },
+  {
+   "a": "Áshlíð 17, íb. 101",
+   "gata": "Áshlíð",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 146.0,
+   "herb": 5,
+   "verd": 87900000,
+   "nr": 936904,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/936904/936904_489300_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 936904,
+     "url": "https://www.byggd.is/soluskra/eign/936904",
+     "verd": 87900000
+    }
+   ]
+  },
+  {
+   "a": "Akursíða 4, íb. 206",
+   "gata": "Akursíða",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 64.0,
+   "herb": 2,
+   "verd": 54500000,
+   "nr": 936161,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/936161/936161_743199_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 936161,
+     "url": "https://www.byggd.is/soluskra/eign/936161",
+     "verd": 54500000
+    }
+   ]
+  },
+  {
+   "a": "Dvergaholt 5, íb. 301",
+   "gata": "Dvergaholt",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 119.0,
+   "herb": 4,
+   "verd": 93000000,
+   "nr": 935784,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/935784/935784_352018_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 935784,
+     "url": "https://www.byggd.is/soluskra/eign/935784",
+     "verd": 93000000
+    }
+   ]
+  },
+  {
+   "a": "Lyngmói 3, íb. 206",
+   "gata": "Lyngmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 120.0,
+   "herb": 4,
+   "verd": 95900000,
+   "nr": 935780,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/935780/935780_284857_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 935780,
+     "url": "https://www.byggd.is/soluskra/eign/935780",
+     "verd": 95900000
+    }
+   ]
+  },
+  {
+   "a": "Lyngmói 1, íb. 102",
+   "gata": "Lyngmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 85.0,
+   "herb": 3,
+   "verd": 71000000,
+   "nr": 935778,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/935778/935778_115916_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 935778,
+     "url": "https://www.byggd.is/soluskra/eign/935778",
+     "verd": 71000000
+    }
+   ]
+  },
+  {
+   "a": "Skipagata 7",
+   "gata": "Skipagata",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 104.0,
+   "herb": null,
+   "verd": 70900000,
+   "nr": 935639,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/935639/935639_39241_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 935639,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/935639",
+     "verd": 70900000
+    }
+   ]
+  },
+  {
+   "a": "Norðurgata 3, íb. 202",
+   "gata": "Norðurgata",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 165.0,
+   "herb": null,
+   "verd": 119900000,
+   "nr": 935637,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/935637/935637_160080_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 935637,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/935637",
+     "verd": 119900000
+    }
+   ]
+  },
+  {
+   "a": "Norðurgata 3, íb. 102",
+   "gata": "Norðurgata",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 105.0,
+   "herb": null,
+   "verd": 89900000,
+   "nr": 935636,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/935636/935636_940854_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 935636,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/935636",
+     "verd": 89900000
+    }
+   ]
+  },
+  {
+   "a": "Lautarmói 1, íb. 102",
+   "gata": "Lautarmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 112.0,
+   "herb": null,
+   "verd": 97900000,
+   "nr": 935624,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/935624/935624_131020_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 935624,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/935624",
+     "verd": 97900000
+    }
+   ]
+  },
+  {
+   "a": "Norðurgata 3, íb. 201",
+   "gata": "Norðurgata",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 165.0,
+   "herb": null,
+   "verd": 119900000,
+   "nr": 934361,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/934361/934361_868654_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 934361,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/934361",
+     "verd": 119900000
+    }
+   ]
+  },
+  {
+   "a": "Norðurgata 3, íb. 101",
+   "gata": "Norðurgata",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 106.0,
+   "herb": null,
+   "verd": 89900000,
+   "nr": 934359,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/934359/934359_368059_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 934359,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/934359",
+     "verd": 89900000
+    }
+   ]
+  },
+  {
+   "a": "Goðanes 3d, íb. 104",
+   "gata": "Goðanes",
+   "pn": 603,
+   "teg": "Atvinnuhúsnæði",
+   "m2": 68.0,
+   "herb": null,
+   "verd": 31900000,
+   "nr": 933910,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/933910/933910_465597_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 933910,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/933910",
+     "verd": 31900000
+    }
+   ]
+  },
+  {
+   "a": "Goðanes 3l, íb. 203",
+   "gata": "Goðanes",
+   "pn": 603,
+   "teg": "Atvinnuhúsnæði",
+   "m2": 418.0,
+   "herb": null,
+   "verd": 147200000,
+   "nr": 933909,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/933909/933909_358952_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 933909,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/933909",
+     "verd": 147200000
+    }
+   ]
+  },
+  {
+   "a": "Goðanes 3k, íb. 202",
+   "gata": "Goðanes",
+   "pn": 603,
+   "teg": "Atvinnuhúsnæði",
+   "m2": 418.0,
+   "herb": null,
+   "verd": 147200000,
+   "nr": 933908,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/933908/933908_296543_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 933908,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/933908",
+     "verd": 147200000
+    }
+   ]
+  },
+  {
+   "a": "Tryggvabraut 24, íb. 308",
+   "gata": "Tryggvabraut",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 51.0,
+   "herb": 2,
+   "verd": 38200000,
+   "nr": 933049,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/933049/933049_68771_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 933049,
+     "url": "https://www.byggd.is/soluskra/eign/933049",
+     "verd": 38200000
+    }
+   ]
+  },
+  {
+   "a": "Stekkjartún 32, íb. 401",
+   "gata": "Stekkjartún",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 103.0,
+   "herb": null,
+   "verd": 83500000,
+   "nr": 932700,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/932700/932700_882834_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 932700,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/932700",
+     "verd": 83500000
+    }
+   ]
+  },
+  {
+   "a": "Hafnarstræti 100, íb. 204",
+   "gata": "Hafnarstræti",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 53.0,
+   "herb": null,
+   "verd": 38900000,
+   "nr": 932538,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/932538/932538_759965_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 932538,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/932538",
+     "verd": 38900000
+    }
+   ]
+  },
+  {
+   "a": "Goðanes 16",
+   "gata": "Goðanes",
+   "pn": 603,
+   "teg": "Atvinnuhúsnæði",
+   "m2": 212.0,
+   "herb": null,
+   "verd": 99900000,
+   "nr": 932501,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/932501/932501_126893_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 932501,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/932501",
+     "verd": 99900000
+    }
+   ]
+  },
+  {
+   "a": "Óseyri 4",
+   "gata": "Óseyri",
+   "pn": 603,
+   "teg": "Atvinnuhúsnæði",
+   "m2": 90.0,
+   "herb": 2,
+   "verd": 34900000,
+   "nr": 932413,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/932413/932413_397213_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 932413,
+     "url": "https://www.byggd.is/soluskra/eign/932413",
+     "verd": 34900000
+    }
+   ]
+  },
+  {
+   "a": "Grenilundur 4, íb. 202",
+   "gata": "Grenilundur",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 103.0,
+   "herb": 4,
+   "verd": 70000000,
+   "nr": 932377,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/932377/932377_97319_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 932377,
+     "url": "https://www.byggd.is/soluskra/eign/932377",
+     "verd": 70000000
+    }
+   ]
+  },
+  {
+   "a": "Hafnarstræti 34, íb. 101",
+   "gata": "Hafnarstræti",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 60.0,
+   "herb": 2,
+   "verd": null,
+   "nr": 932094,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/932094/932094_24373_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 932094,
+     "url": "https://www.byggd.is/soluskra/eign/932094",
+     "verd": null
+    }
+   ]
+  },
+  {
+   "a": "Langamýri 24",
+   "gata": "Langamýri",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 67.0,
+   "herb": null,
+   "verd": 47900000,
+   "nr": 931736,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/931736/931736_439768_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 931736,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/931736",
+     "verd": 47900000
+    }
+   ]
+  },
+  {
+   "a": "Lindasíða 4, íb. 503",
+   "gata": "Lindasíða",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 89.0,
+   "herb": null,
+   "verd": 59990000,
+   "nr": 930922,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/930922/930922_917204_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 930922,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/930922",
+     "verd": 59990000
+    }
+   ]
+  },
+  {
+   "a": "Vaðlatún 6, íb. 103",
+   "gata": "Vaðlatún",
+   "pn": 600,
+   "teg": "Raðhús",
+   "m2": 122.0,
+   "herb": 3,
+   "verd": null,
+   "nr": 930486,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/930486/930486_774025_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 930486,
+     "url": "https://www.byggd.is/soluskra/eign/930486",
+     "verd": null
+    }
+   ]
+  },
+  {
+   "a": "Lautarmói 1, íb. 202",
+   "gata": "Lautarmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 113.0,
+   "herb": null,
+   "verd": 99900000,
+   "nr": 929216,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/929216/929216_320199_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 929216,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/929216",
+     "verd": 99900000
+    }
+   ]
+  },
+  {
+   "a": "Skottugil 1, íb. 101",
+   "gata": "Skottugil",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 87.0,
+   "herb": null,
+   "verd": 64900000,
+   "nr": 926850,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/926850/926850_234382_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 926850,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/926850",
+     "verd": 64900000
+    }
+   ]
+  },
+  {
+   "a": "Goðanes 3g",
+   "gata": "Goðanes",
+   "pn": 603,
+   "teg": "Atvinnuhúsnæði",
+   "m2": 68.0,
+   "herb": null,
+   "verd": 31900000,
+   "nr": 924614,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/924614/924614_934545_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 924614,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/924614",
+     "verd": 31900000
+    }
+   ]
+  },
+  {
+   "a": "Goðanes 3f, íb. 106",
+   "gata": "Goðanes",
+   "pn": 603,
+   "teg": "Atvinnuhúsnæði",
+   "m2": 68.0,
+   "herb": null,
+   "verd": 31900000,
+   "nr": 924613,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/924613/924613_237065_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 924613,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/924613",
+     "verd": 31900000
+    }
+   ]
+  },
+  {
+   "a": "Goðanes 3c, íb. 103",
+   "gata": "Goðanes",
+   "pn": 603,
+   "teg": "Atvinnuhúsnæði",
+   "m2": 136.0,
+   "herb": null,
+   "verd": 58250000,
+   "nr": 924612,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/924612/924612_473439_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 924612,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/924612",
+     "verd": 58250000
+    }
+   ]
+  },
+  {
+   "a": "Njarðarnes 4, íb. 109",
+   "gata": "Njarðarnes",
+   "pn": 603,
+   "teg": "Atvinnuhúsnæði",
+   "m2": 79.0,
+   "herb": null,
+   "verd": 34900000,
+   "nr": 924194,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/924194/924194_258592_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 924194,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/924194",
+     "verd": 34900000
+    }
+   ]
+  },
+  {
+   "a": "Hlíðargata 8",
+   "gata": "Hlíðargata",
+   "pn": 600,
+   "teg": "Einbýli",
+   "m2": 142.0,
+   "herb": 6,
+   "verd": 78900000,
+   "nr": 921675,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/921675/921675_460899_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 921675,
+     "url": "https://www.byggd.is/soluskra/eign/921675",
+     "verd": 78900000
+    }
+   ]
+  },
+  {
+   "a": "Hamragerði 19",
+   "gata": "Hamragerði",
+   "pn": 600,
+   "teg": "Einbýli",
+   "m2": 149.0,
+   "herb": null,
+   "verd": null,
+   "nr": 921062,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/921062/921062_105308_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 921062,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/921062",
+     "verd": null
+    }
+   ]
+  },
+  {
+   "a": "Njarðarnes 10, íb. 101 og 102",
+   "gata": "Njarðarnes",
+   "pn": 603,
+   "teg": "Atvinnuhúsnæði",
+   "m2": 268.0,
+   "herb": 1,
+   "verd": 100000000,
+   "nr": 918960,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/918960/918960_498672_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 918960,
+     "url": "https://www.byggd.is/soluskra/eign/918960",
+     "verd": 100000000
+    }
+   ]
+  },
+  {
+   "a": "Brúnagerði - daladýrð",
+   "gata": "Brúnagerði - daladýrð",
+   "pn": 607,
+   "teg": "Lóð",
+   "m2": 153684.0,
+   "herb": null,
+   "verd": 248000000,
+   "nr": 917233,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/917233/917233_192263_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 917233,
+     "url": "https://www.byggd.is/soluskra/eign/917233",
+     "verd": 248000000
+    }
+   ]
+  },
+  {
+   "a": "Hagaflöt 3d",
+   "gata": "Hagaflöt",
+   "pn": 604,
+   "teg": "Raðhús",
+   "m2": 145.0,
+   "herb": 4,
+   "verd": 98900000,
+   "nr": 917048,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/917048/917048_370673_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 917048,
+     "url": "https://www.byggd.is/soluskra/eign/917048",
+     "verd": 98900000
+    }
+   ]
+  },
+  {
+   "a": "Hagaflöt 1d",
+   "gata": "Hagaflöt",
+   "pn": 604,
+   "teg": "Raðhús",
+   "m2": 145.0,
+   "herb": 4,
+   "verd": 98900000,
+   "nr": 917044,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/917044/917044_446972_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 917044,
+     "url": "https://www.byggd.is/soluskra/eign/917044",
+     "verd": 98900000
+    }
+   ]
+  },
+  {
+   "a": "Goðanes 1, íb. 101",
+   "gata": "Goðanes",
+   "pn": 603,
+   "teg": "Atvinnuhúsnæði",
+   "m2": 143.0,
+   "herb": null,
+   "verd": 63900000,
+   "nr": 911238,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/911238/911238_78345_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 911238,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/911238",
+     "verd": 63900000
+    }
+   ]
+  },
+  {
+   "a": "Austurbrú 18, íb. 118",
+   "gata": "Austurbrú",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 105.0,
+   "herb": 3,
+   "verd": 103100000,
+   "nr": 909926,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/909926/909926_212577_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 909926,
+     "url": "https://www.byggd.is/soluskra/eign/909926",
+     "verd": 103100000
+    }
+   ]
+  },
+  {
+   "a": "Austurbrú 18, íb. 115",
+   "gata": "Austurbrú",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 225.0,
+   "herb": 3,
+   "verd": 105200000,
+   "nr": 909925,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/909925/909925_623567_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 909925,
+     "url": "https://www.byggd.is/soluskra/eign/909925",
+     "verd": 105200000
+    }
+   ]
+  },
+  {
+   "a": "Austurbrú 18, íb. 215",
+   "gata": "Austurbrú",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 139.0,
+   "herb": 4,
+   "verd": 123500000,
+   "nr": 909924,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/909924/909924_144185_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 909924,
+     "url": "https://www.byggd.is/soluskra/eign/909924",
+     "verd": 123500000
+    }
+   ]
+  },
+  {
+   "a": "Austurbrú 18, íb. 314",
+   "gata": "Austurbrú",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 139.0,
+   "herb": 4,
+   "verd": 132500000,
+   "nr": 909923,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/909923/909923_245616_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 909923,
+     "url": "https://www.byggd.is/soluskra/eign/909923",
+     "verd": 132500000
+    }
+   ]
+  },
+  {
+   "a": "Austurbrú 18, íb. 410",
+   "gata": "Austurbrú",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 187.0,
+   "herb": 4,
+   "verd": 157300000,
+   "nr": 909922,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/909922/909922_813086_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 909922,
+     "url": "https://www.byggd.is/soluskra/eign/909922",
+     "verd": 157300000
+    }
+   ]
+  },
+  {
+   "a": "Austurbrú 14, íb. 405",
+   "gata": "Austurbrú",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 96.0,
+   "herb": 2,
+   "verd": 108200000,
+   "nr": 909921,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/909921/909921_141579_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 909921,
+     "url": "https://www.byggd.is/soluskra/eign/909921",
+     "verd": 108200000
+    }
+   ]
+  },
+  {
+   "a": "Austurbrú 14, íb. 404",
+   "gata": "Austurbrú",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 164.0,
+   "herb": 3,
+   "verd": 145300000,
+   "nr": 909920,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/909920/909920_143757_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 909920,
+     "url": "https://www.byggd.is/soluskra/eign/909920",
+     "verd": 145300000
+    }
+   ]
+  },
+  {
+   "a": "Austurbrú 12, íb. 403",
+   "gata": "Austurbrú",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 163.0,
+   "herb": 3,
+   "verd": 121000000,
+   "nr": 909919,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/909919/909919_465810_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 909919,
+     "url": "https://www.byggd.is/soluskra/eign/909919",
+     "verd": 121000000
+    }
+   ]
+  },
+  {
+   "a": "Austurbrú 14, íb. 309",
+   "gata": "Austurbrú",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 230.0,
+   "herb": 3,
+   "verd": 121000000,
+   "nr": 909918,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/909918/909918_591457_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 909918,
+     "url": "https://www.byggd.is/soluskra/eign/909918",
+     "verd": 121000000
+    }
+   ]
+  },
+  {
+   "a": "Austurbrú 14, íb. 308",
+   "gata": "Austurbrú",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 65.0,
+   "herb": 2,
+   "verd": 71200000,
+   "nr": 909917,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/909917/909917_926621_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 909917,
+     "url": "https://www.byggd.is/soluskra/eign/909917",
+     "verd": 71200000
+    }
+   ]
+  },
+  {
+   "a": "Austurbrú 12, íb. 302",
+   "gata": "Austurbrú",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 206.0,
+   "herb": 3,
+   "verd": 110750000,
+   "nr": 909916,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/909916/909916_856152_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 909916,
+     "url": "https://www.byggd.is/soluskra/eign/909916",
+     "verd": 110750000
+    }
+   ]
+  },
+  {
+   "a": "Austurbrú 14, íb. 210",
+   "gata": "Austurbrú",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 231.0,
+   "herb": 3,
+   "verd": 109900000,
+   "nr": 909915,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/909915/909915_175430_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 909915,
+     "url": "https://www.byggd.is/soluskra/eign/909915",
+     "verd": 109900000
+    }
+   ]
+  },
+  {
+   "a": "Austurbrú 14, íb. 209",
+   "gata": "Austurbrú",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 65.0,
+   "herb": 2,
+   "verd": 64700000,
+   "nr": 909914,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/909914/909914_334795_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 909914,
+     "url": "https://www.byggd.is/soluskra/eign/909914",
+     "verd": 64700000
+    }
+   ]
+  },
+  {
+   "a": "Austurbrú 12, íb. 203",
+   "gata": "Austurbrú",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 102.0,
+   "herb": 3,
+   "verd": 104000000,
+   "nr": 909913,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/909913/909913_398500_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 909913,
+     "url": "https://www.byggd.is/soluskra/eign/909913",
+     "verd": 104000000
+    }
+   ]
+  },
+  {
+   "a": "Austurbrú 14, íb. 110",
+   "gata": "Austurbrú",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 230.0,
+   "herb": 3,
+   "verd": 108300000,
+   "nr": 909912,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/909912/909912_423691_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 909912,
+     "url": "https://www.byggd.is/soluskra/eign/909912",
+     "verd": 108300000
+    }
+   ]
+  },
+  {
+   "a": "Austurbrú 14, íb. 107",
+   "gata": "Austurbrú",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 77.0,
+   "herb": 2,
+   "verd": 71100000,
+   "nr": 909911,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/909911/909911_856590_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 909911,
+     "url": "https://www.byggd.is/soluskra/eign/909911",
+     "verd": 71100000
+    }
+   ]
+  },
+  {
+   "a": "Austurbrú 12, íb. 106",
+   "gata": "Austurbrú",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 77.0,
+   "herb": 2,
+   "verd": 71100000,
+   "nr": 909910,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/909910/909910_911911_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 909910,
+     "url": "https://www.byggd.is/soluskra/eign/909910",
+     "verd": 71100000
+    }
+   ]
+  },
+  {
+   "a": "Austurbrú 12, íb. 103",
+   "gata": "Austurbrú",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 103.0,
+   "herb": 3,
+   "verd": 99000000,
+   "nr": 909909,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/909909/909909_34463_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 909909,
+     "url": "https://www.byggd.is/soluskra/eign/909909",
+     "verd": 99000000
+    }
+   ]
+  },
+  {
+   "a": "Austurbrú 10, íb. 102",
+   "gata": "Austurbrú",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 69.0,
+   "herb": 2,
+   "verd": 65200000,
+   "nr": 909908,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/909908/909908_506758_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 909908,
+     "url": "https://www.byggd.is/soluskra/eign/909908",
+     "verd": 65200000
+    }
+   ]
+  },
+  {
+   "a": "Mýrarvegur - kaupangur",
+   "gata": "Mýrarvegur - kaupangur",
+   "pn": 600,
+   "teg": "Atvinnuhúsnæði",
+   "m2": 283.0,
+   "herb": 2,
+   "verd": 92900000,
+   "nr": 909490,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/909490/909490_853531_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 909490,
+     "url": "https://www.byggd.is/soluskra/eign/909490",
+     "verd": 92900000
+    },
+    {
+     "s": "kasa",
+     "id": 878466,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/878466",
+     "verd": 92900000
+    }
+   ]
+  },
+  {
+   "a": "Tryggvabraut 24, íb. 306",
+   "gata": "Tryggvabraut",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 53.0,
+   "herb": 2,
+   "verd": 38200000,
+   "nr": 907562,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/907562/907562_63919_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 907562,
+     "url": "https://www.byggd.is/soluskra/eign/907562",
+     "verd": 38200000
+    }
+   ]
+  },
+  {
+   "a": "Skarðshlíð 28, íb. 101",
+   "gata": "Skarðshlíð",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 66.0,
+   "herb": 3,
+   "verd": 46800000,
+   "nr": 906230,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/906230/906230_282081_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 906230,
+     "url": "https://www.byggd.is/soluskra/eign/906230",
+     "verd": 46800000
+    }
+   ]
+  },
+  {
+   "a": "Lyngmói 5, íb. 307",
+   "gata": "Lyngmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 88.0,
+   "herb": 3,
+   "verd": 78900000,
+   "nr": 896179,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/896179/896179_586691_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 896179,
+     "url": "https://www.byggd.is/soluskra/eign/896179",
+     "verd": 78900000
+    }
+   ]
+  },
+  {
+   "a": "Lyngmói 3, íb. 205",
+   "gata": "Lyngmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 117.0,
+   "herb": 4,
+   "verd": 93900000,
+   "nr": 896178,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/896178/896178_895040_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 896178,
+     "url": "https://www.byggd.is/soluskra/eign/896178",
+     "verd": 93900000
+    }
+   ]
+  },
+  {
+   "a": "Lyngmói 1, íb. 203",
+   "gata": "Lyngmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 67.0,
+   "herb": 2,
+   "verd": 59500000,
+   "nr": 896177,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/896177/896177_578933_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 896177,
+     "url": "https://www.byggd.is/soluskra/eign/896177",
+     "verd": 59500000
+    }
+   ]
+  },
+  {
+   "a": "Lyngmói 1, íb. 104",
+   "gata": "Lyngmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 77.0,
+   "herb": 2,
+   "verd": 67500000,
+   "nr": 896173,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/896173/896173_727514_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 896173,
+     "url": "https://www.byggd.is/soluskra/eign/896173",
+     "verd": 67500000
+    }
+   ]
+  },
+  {
+   "a": "Grenilundur 4",
+   "gata": "Grenilundur",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 90.0,
+   "herb": null,
+   "verd": 62900000,
+   "nr": 893869,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/893869/893869_266178_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 893869,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/893869",
+     "verd": 62900000
+    }
+   ]
+  },
+  {
+   "a": "Þórunnarstræti 103, íb. 201",
+   "gata": "Þórunnarstræti",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 144.0,
+   "herb": 5,
+   "verd": 64500000,
+   "nr": 893563,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/893563/893563_446606_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 893563,
+     "url": "https://www.byggd.is/soluskra/eign/893563",
+     "verd": 64500000
+    }
+   ]
+  },
+  {
+   "a": "Hrísmói 2",
+   "gata": "Hrísmói",
+   "pn": 603,
+   "teg": "Parhús",
+   "m2": 179.0,
+   "herb": 4,
+   "verd": 138500000,
+   "nr": 888340,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/888340/888340_416206_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 888340,
+     "url": "https://www.byggd.is/soluskra/eign/888340",
+     "verd": 138500000
+    }
+   ]
+  },
+  {
+   "a": "Lyngmói 5, íb. 308",
+   "gata": "Lyngmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 65.0,
+   "herb": 2,
+   "verd": 66900000,
+   "nr": 884422,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/884422/884422_967789_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 884422,
+     "url": "https://www.byggd.is/soluskra/eign/884422",
+     "verd": 66900000
+    }
+   ]
+  },
+  {
+   "a": "Lyngmói 1, íb. 103",
+   "gata": "Lyngmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 68.0,
+   "herb": 2,
+   "verd": 58500000,
+   "nr": 884420,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/884420/884420_196809_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 884420,
+     "url": "https://www.byggd.is/soluskra/eign/884420",
+     "verd": 58500000
+    }
+   ]
+  },
+  {
+   "a": "Óseyri 18",
+   "gata": "Óseyri",
+   "pn": 603,
+   "teg": "Atvinnuhúsnæði",
+   "m2": 735.0,
+   "herb": null,
+   "verd": 198000000,
+   "nr": 883249,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/883249/883249_625093_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 883249,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/883249",
+     "verd": 198000000
+    }
+   ]
+  },
+  {
+   "a": "Lyngmói 1, íb. 403",
+   "gata": "Lyngmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 67.0,
+   "herb": 2,
+   "verd": 69000000,
+   "nr": 876924,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/876924/876924_881774_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 876924,
+     "url": "https://www.byggd.is/soluskra/eign/876924",
+     "verd": 69000000
+    }
+   ]
+  },
+  {
+   "a": "Lyngmói 3, íb. 106",
+   "gata": "Lyngmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 96.0,
+   "herb": 3,
+   "verd": 79000000,
+   "nr": 874726,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/874726/874726_826044_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 874726,
+     "url": "https://www.byggd.is/soluskra/eign/874726",
+     "verd": 79000000
+    }
+   ]
+  },
+  {
+   "a": "Lyngmói 1, íb. 402",
+   "gata": "Lyngmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 95.0,
+   "herb": 3,
+   "verd": 84900000,
+   "nr": 874724,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/874724/874724_448572_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 874724,
+     "url": "https://www.byggd.is/soluskra/eign/874724",
+     "verd": 84900000
+    }
+   ]
+  },
+  {
+   "a": "Kaupangur",
+   "gata": "Kaupangur",
+   "pn": 600,
+   "teg": "Atvinnuhúsnæði",
+   "m2": 134.0,
+   "herb": null,
+   "verd": null,
+   "nr": 873482,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/873482/873482_468830_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 873482,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/873482",
+     "verd": null
+    }
+   ],
+   "leiga": true,
+   "verd_txt": "Tilboð"
+  },
+  {
+   "a": "Lækjargata 3",
+   "gata": "Lækjargata",
+   "pn": 600,
+   "teg": "Einbýli",
+   "m2": 274.0,
+   "herb": 9,
+   "verd": 190000000,
+   "nr": 873271,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/873271/873271_820367_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 873271,
+     "url": "https://www.byggd.is/soluskra/eign/873271",
+     "verd": 190000000
+    }
+   ]
+  },
+  {
+   "a": "Sjafnargata 1b",
+   "gata": "Sjafnargata",
+   "pn": 603,
+   "teg": "Atvinnuhúsnæði",
+   "m2": 0.0,
+   "herb": null,
+   "verd": null,
+   "nr": 872841,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/872841/872841_851855_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 872841,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/872841",
+     "verd": null
+    }
+   ],
+   "leiga": true,
+   "verd_txt": "Tilboð"
+  },
+  {
+   "a": "Lyngmói 3, íb. 305",
+   "gata": "Lyngmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 117.0,
+   "herb": 4,
+   "verd": 99600000,
+   "nr": 871270,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/871270/871270_905702_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 871270,
+     "url": "https://www.byggd.is/soluskra/eign/871270",
+     "verd": 99600000
+    }
+   ]
+  },
+  {
+   "a": "Hrísmói 4",
+   "gata": "Hrísmói",
+   "pn": 603,
+   "teg": "Parhús",
+   "m2": 179.0,
+   "herb": 4,
+   "verd": 138500000,
+   "nr": 871263,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/871263/871263_480150_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 871263,
+     "url": "https://www.byggd.is/soluskra/eign/871263",
+     "verd": 138500000
+    }
+   ]
+  },
+  {
+   "a": "Lækjarvellir 1",
+   "gata": "Lækjarvellir",
+   "pn": 604,
+   "teg": "Atvinnuhúsnæði",
+   "m2": 45.0,
+   "herb": null,
+   "verd": 19700000,
+   "nr": 867555,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/867555/867555_218001_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 867555,
+     "url": "https://www.byggd.is/soluskra/eign/867555",
+     "verd": 19700000
+    }
+   ]
+  },
+  {
+   "a": "Lyngmói 1, íb. 302",
+   "gata": "Lyngmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 92.0,
+   "herb": 3,
+   "verd": 78900000,
+   "nr": 865139,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/865139/865139_154816_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 865139,
+     "url": "https://www.byggd.is/soluskra/eign/865139",
+     "verd": 78900000
+    }
+   ]
+  },
+  {
+   "a": "Lyngmói 1, íb. 101",
+   "gata": "Lyngmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 118.0,
+   "herb": 4,
+   "verd": 94200000,
+   "nr": 865109,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/865109/865109_102390_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 865109,
+     "url": "https://www.byggd.is/soluskra/eign/865109",
+     "verd": 94200000
+    }
+   ]
+  },
+  {
+   "a": "Lyngmói 1, íb. 202",
+   "gata": "Lyngmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 91.0,
+   "herb": 3,
+   "verd": 76500000,
+   "nr": 865103,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/865103/865103_212001_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 865103,
+     "url": "https://www.byggd.is/soluskra/eign/865103",
+     "verd": 76500000
+    }
+   ]
+  },
+  {
+   "a": "Lyngmói 3, íb. 105",
+   "gata": "Lyngmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 114.0,
+   "herb": 4,
+   "verd": 89500000,
+   "nr": 865080,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/865080/865080_701974_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 865080,
+     "url": "https://www.byggd.is/soluskra/eign/865080",
+     "verd": 89500000
+    }
+   ]
+  },
+  {
+   "a": "Aðalstræti 6",
+   "gata": "Aðalstræti",
+   "pn": 600,
+   "teg": "Einbýli",
+   "m2": 159.0,
+   "herb": 7,
+   "verd": 64900000,
+   "nr": 859510,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/859510/859510_249652_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 859510,
+     "url": "https://www.byggd.is/soluskra/eign/859510",
+     "verd": 64900000
+    }
+   ]
+  },
+  {
+   "a": "Munkaþverárstræti 33, nh.",
+   "gata": "Munkaþverárstræti",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 90.0,
+   "herb": 3,
+   "verd": 49700000,
+   "nr": 856697,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/856697/856697_338971_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 856697,
+     "url": "https://www.byggd.is/soluskra/eign/856697",
+     "verd": 49700000
+    }
+   ]
+  },
+  {
+   "a": "Frostagata 4",
+   "gata": "Frostagata",
+   "pn": 603,
+   "teg": "Atvinnuhúsnæði",
+   "m2": 115.0,
+   "herb": null,
+   "verd": null,
+   "nr": 851545,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/851545/851545_68392_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 851545,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/851545",
+     "verd": null
+    }
+   ]
+  },
+  {
+   "a": "Goðanes 1, íb. 107",
+   "gata": "Goðanes",
+   "pn": 603,
+   "teg": "Atvinnuhúsnæði",
+   "m2": 143.0,
+   "herb": null,
+   "verd": 51000000,
+   "nr": 846553,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/846553/846553_643739_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 846553,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/846553",
+     "verd": 51000000
+    }
+   ]
+  },
+  {
+   "a": "Vaðlabyggð 14",
+   "gata": "Vaðlabyggð",
+   "pn": 606,
+   "teg": "Lóð",
+   "m2": 0.0,
+   "herb": null,
+   "verd": 17500000,
+   "nr": 843401,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/843401/.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 843401,
+     "url": "https://www.byggd.is/soluskra/eign/843401",
+     "verd": 17500000
+    }
+   ]
+  },
+  {
+   "a": "Vaðlabyggð 13",
+   "gata": "Vaðlabyggð",
+   "pn": 606,
+   "teg": "Lóð",
+   "m2": 0.0,
+   "herb": null,
+   "verd": 17500000,
+   "nr": 843400,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/843400/.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 843400,
+     "url": "https://www.byggd.is/soluskra/eign/843400",
+     "verd": 17500000
+    }
+   ]
+  },
+  {
+   "a": "Vaðlabyggð 12",
+   "gata": "Vaðlabyggð",
+   "pn": 606,
+   "teg": "Lóð",
+   "m2": 0.0,
+   "herb": null,
+   "verd": 17500000,
+   "nr": 843399,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/843399/.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 843399,
+     "url": "https://www.byggd.is/soluskra/eign/843399",
+     "verd": 17500000
+    }
+   ]
+  },
+  {
+   "a": "Vaðlabyggð 11",
+   "gata": "Vaðlabyggð",
+   "pn": 606,
+   "teg": "Lóð",
+   "m2": 0.0,
+   "herb": null,
+   "verd": 17500000,
+   "nr": 843398,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/843398/.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 843398,
+     "url": "https://www.byggd.is/soluskra/eign/843398",
+     "verd": 17500000
+    }
+   ]
+  },
+  {
+   "a": "Draupnisgata 7, 206 (endabil)",
+   "gata": "Draupnisgata",
+   "pn": 603,
+   "teg": "Atvinnuhúsnæði",
+   "m2": 278.0,
+   "herb": null,
+   "verd": null,
+   "nr": 841138,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/841138/841138_536748_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 841138,
+     "url": "https://www.byggd.is/soluskra/eign/841138",
+     "verd": null
+    }
+   ]
+  },
+  {
+   "a": "Perlugata 8",
+   "gata": "Perlugata",
+   "pn": 600,
+   "teg": "Atvinnuhúsnæði",
+   "m2": 64.0,
+   "herb": null,
+   "verd": 12000000,
+   "nr": 837224,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/837224/837224_524414_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 837224,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/837224",
+     "verd": 12000000
+    }
+   ]
+  },
+  {
+   "a": "Hrísalundur 3",
+   "gata": "Hrísalundur",
+   "pn": 600,
+   "teg": "Atvinnuhúsnæði",
+   "m2": 1912.0,
+   "herb": null,
+   "verd": null,
+   "nr": 832297,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/832297/832297_633451_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 832297,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/832297",
+     "verd": null
+    }
+   ]
+  },
+  {
+   "a": "Byggðavegur 98",
+   "gata": "Byggðavegur",
+   "pn": 600,
+   "teg": "Atvinnuhúsnæði",
+   "m2": 536.0,
+   "herb": null,
+   "verd": null,
+   "nr": 827869,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/827869/827869_492453_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 827869,
+     "url": "https://www.byggd.is/soluskra/eign/827869",
+     "verd": null
+    }
+   ],
+   "leiga": true,
+   "verd_txt": "Tilboð"
+  },
+  {
+   "a": "Hafnarstræti 97",
+   "gata": "Hafnarstræti",
+   "pn": 600,
+   "teg": "Atvinnuhúsnæði",
+   "m2": 108.0,
+   "herb": null,
+   "verd": 29900000,
+   "nr": 822029,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/822029/822029_37678_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 822029,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/822029",
+     "verd": 29900000
+    }
+   ]
+  },
+  {
+   "a": "Óseyri 16",
+   "gata": "Óseyri",
+   "pn": 603,
+   "teg": "Atvinnuhúsnæði",
+   "m2": 145.0,
+   "herb": null,
+   "verd": null,
+   "nr": 821569,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/821569/821569_625226_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 821569,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/821569",
+     "verd": null
+    }
+   ]
+  },
+  {
+   "a": "Óseyri 2",
+   "gata": "Óseyri",
+   "pn": 603,
+   "teg": "Atvinnuhúsnæði",
+   "m2": 366.0,
+   "herb": 4,
+   "verd": null,
+   "nr": 820234,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/820234/820234_247772_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 820234,
+     "url": "https://www.byggd.is/soluskra/eign/820234",
+     "verd": null
+    }
+   ]
+  },
+  {
+   "a": "Norðurtorg - lager/geymsla",
+   "gata": "Norðurtorg - lager/geymsla",
+   "pn": 603,
+   "teg": "Atvinnuhúsnæði",
+   "m2": 339.0,
+   "herb": null,
+   "verd": null,
+   "nr": 811745,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/811745/811745_563440_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 811745,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/811745",
+     "verd": null
+    }
+   ],
+   "leiga": true,
+   "verd_txt": "Tilboð"
+  },
+  {
+   "a": "Lækjargata 4",
+   "gata": "Lækjargata",
+   "pn": 600,
+   "teg": "Einbýli",
+   "m2": 247.0,
+   "herb": null,
+   "verd": 105000000,
+   "nr": 805941,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/805941/805941_82990_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 805941,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/805941",
+     "verd": 105000000
+    }
+   ]
+  },
+  {
+   "a": "Ísgerðin - rekstur til sölu",
+   "gata": "Ísgerðin - rekstur til sölu",
+   "pn": 600,
+   "teg": "Atvinnuhúsnæði",
+   "m2": 0.0,
+   "herb": null,
+   "verd": null,
+   "nr": 803317,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/803317/803317_485873_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 803317,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/803317",
+     "verd": null
+    }
+   ]
+  },
+  {
+   "a": "Austursíða 2",
+   "gata": "Austursíða",
+   "pn": 603,
+   "teg": "Atvinnuhúsnæði",
+   "m2": 423.0,
+   "herb": 7,
+   "verd": null,
+   "nr": 786960,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/786960/786960_31246_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 786960,
+     "url": "https://www.byggd.is/soluskra/eign/786960",
+     "verd": null
+    }
+   ],
+   "leiga": true,
+   "verd_txt": "Tilboð"
+  },
+  {
+   "a": "Goðanes 4",
+   "gata": "Goðanes",
+   "pn": 603,
+   "teg": "Atvinnuhúsnæði",
+   "m2": 78.0,
+   "herb": null,
+   "verd": 37000000,
+   "nr": 732603,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/732603/732603_27978_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 732603,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/732603",
+     "verd": 37000000
+    }
+   ]
+  },
+  {
+   "a": "Strandgata 4",
+   "gata": "Strandgata",
+   "pn": 600,
+   "teg": "Atvinnuhúsnæði",
+   "m2": 616.0,
+   "herb": null,
+   "verd": 280000000,
+   "nr": 712181,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/712181/712181_604584_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 712181,
+     "url": "https://www.byggd.is/soluskra/eign/712181",
+     "verd": 280000000
+    }
+   ]
+  },
+  {
+   "a": "Lónsbakki verslun",
+   "gata": "Lónsbakki verslun",
+   "pn": 604,
+   "teg": "Atvinnuhúsnæði",
+   "m2": 3332.0,
+   "herb": null,
+   "verd": 470000000,
+   "nr": 582196,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/582196/582196_593199_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 582196,
+     "url": "https://www.byggd.is/soluskra/eign/582196",
+     "verd": 470000000
+    }
+   ]
+  },
+  {
+   "a": "Lónsbakki",
+   "gata": "Lónsbakki",
+   "pn": 604,
+   "teg": "Atvinnuhúsnæði",
+   "m2": 3423.0,
+   "herb": 4,
+   "verd": 350000000,
+   "nr": 582195,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/582195/582195_807289_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 582195,
+     "url": "https://www.byggd.is/soluskra/eign/582195",
+     "verd": 350000000
+    }
+   ]
+  }
+ ]
+}

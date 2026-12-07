@@ -111,3 +111,17 @@ Svona skráirðu tíma fyrir ákveðinn dag:
 - Tvö tímabil sama dag eru skrifuð `"11:30-14&17-21"`.
 - Lína sem byrjar á `_` er hunsuð.
 - Vika fyrir jól, áramót og páska segir skýrslan hve marga staði vantar hátíðartíma.
+
+## Fasteignir-síðan (`fasteignir.html`)
+
+Eignir til sölu á Akureyri (póstnúmer 600–607) úr söluskrám **Byggðar**, **Kasa** og **FS fasteigna**. Ekkert annað er notað (ekki Vísir eða mbl.is).
+Keyrslan **„Uppfæra fasteignir“** (`fasteignir.py`) uppfærir `fasteignir.json` tvisvar á dag, kl. 06:41 og 16:41.
+
+- Sama eign hjá fleiri en einni sölu birtist einu sinni, með merki fyrir hverja sölu.
+- Eign sem er horfin úr söluskránni dettur út (seld eða tekin úr sölu).
+- Ef einn vefur bilar, eða skilar færri en helmingi eigna miðað við síðast, haldast fyrri eignir hans og villa birtist í keyrslunni
+  (Actions → Uppfæra fasteignir → nýjasta keyrslan). Ef allir vefir bila er skráin ekki uppfærð.
+- Myndirnar eru ekki afritaðar. Vefurinn sýnir þær beint af vef fasteignasölunnar.
+
+**Slökkva á myndum:** opnaðu `fasteignir.html` og breyttu `var SHOW_IMAGES = true;` í `var SHOW_IMAGES = false;`.
+Þá sést grár rammi með húsatákni í stað myndar.
