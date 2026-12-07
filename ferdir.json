@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T19:53:59+00:00",
+ "updated": "2026-12-07T23:43:46+00:00",
  "trips": [
   {
    "kind": "trip",
@@ -223,6 +223,6 @@
   "Úrval Útsýn": "ok",
   "Kompaníferðir": "ok",
   "Tripical": "ok",
-  "Atlantis Travel": "ok"
+  "Atlantis Travel": "villa"
  }
 }
