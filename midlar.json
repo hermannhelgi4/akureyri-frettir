@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-07T09:51:00+00:00",
+ "uppfaert": "2026-12-07T10:20:52+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -86,9 +86,9 @@
    "midill": "Svalbarðsstrandarhreppur",
    "straumur_virkar": true,
    "villa": null,
-   "nyjast": "2026-12-02",
-   "dagar": 5,
-   "vidvorun": true
+   "nyjast": "2026-12-07",
+   "dagar": 0,
+   "vidvorun": false
   },
   {
    "midill": "Akureyrarbær",
