@@ -1,5 +1,7 @@
 {
- "villur": {},
+ "villur": {
+  "lyst-penninn": 1
+ },
  "va_listi": "2026-12-06",
  "va_skodad": {
   "va:braudgerdahus-akureyrar-bakery": "líklega sami og staður sem er þegar inni",
@@ -13,5 +15,5 @@
   "va:veganesti": "tillaga",
   "va:sjanghae": "lokaður – tekinn út 2026-12-06 (kemur ekki aftur sem tillaga)"
  },
- "keyrt": "2026-12-06"
+ "keyrt": "2026-12-07"
 }
