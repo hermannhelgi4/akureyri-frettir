@@ -76,7 +76,7 @@ AB.page = function (opt) {
     var hd = el("header", "wrap mast");
     var top = el("div", "mast-top"); top.appendChild(el("span")); top.appendChild(el("span"));
     var btns = el("span"); btns.style.display = "flex"; btns.style.gap = "8px";
-    var tb = el("button", "btn", "Mín lið"); tb.type = "button"; tb.id = "teamsBtn"; btns.appendChild(tb);
+    // „Mín lið“-hnappurinn er ekki lengur í hausnum (Hermann 2026-12-08) – liðaval er á íþróttasíðunni
     var ab = el("a", "btn solid", "Sækja appið"); ab.id = "appBtn"; ab.href = APP_STORE_URL || "#"; ab.hidden = !APP_STORE_URL; btns.appendChild(ab);
     top.appendChild(btns); hd.appendChild(top);
     var name = el("a", "", AB.NAME); name.href = "index.html";
@@ -87,7 +87,6 @@ AB.page = function (opt) {
     AB.NAV.forEach(function (n) { var a = el("a", "", n[1]); a.href = n[0] + ".html"; if (n[0] === page) a.setAttribute("aria-current", "page"); nav.appendChild(a); });
     hd.appendChild(nav);
     h.replaceWith(hd);
-    tb.addEventListener("click", function () { AB.openTeams(); });
   }
   if (f) {
     var ft = el("footer", "wrap"); ft.id = "fotur";

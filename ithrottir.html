@@ -95,7 +95,15 @@ function render() {
 }
 $("sport").addEventListener("change", function () { state.sport = this.value; shownNext = shownRes = STEP; render(); });
 $("gender").addEventListener("change", function () { state.gender = this.value; shownNext = shownRes = STEP; render(); });
-$("mine").addEventListener("click", function () { state.mine = !state.mine; this.setAttribute("aria-pressed", state.mine ? "true" : "false"); render(); });
+// „Mín lið“: af → liðavalið opnast og eftir „Vista“ sjást aðeins leikir valinna liða; á → allir leikir aftur
+var pickPending = false;
+function setMine(on) { state.mine = on; $("mine").setAttribute("aria-pressed", on ? "true" : "false"); shownNext = shownRes = STEP; render(); }
+$("mine").addEventListener("click", function () {
+  if (state.mine) { setMine(false); return; }
+  pickPending = true; AB.openTeams();
+});
+AB.onTeams(function () { if (pickPending) { pickPending = false; setMine(AB.myTeams().length > 0); } });
+if ($("teamsDlg")) $("teamsDlg").addEventListener("close", function () { setTimeout(function () { pickPending = false; }, 0); }); // „Hætta við“
 $("moreNext").addEventListener("click", function () { shownNext += STEP; render(); });
 $("moreRes").addEventListener("click", function () { shownRes += STEP; render(); });
 AB.onTeams(function () { render(); if (renderStand) renderStand(); });
