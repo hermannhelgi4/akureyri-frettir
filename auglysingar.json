@@ -1,11 +1,11 @@
 {
- "_lesa": "Auglýsingar á vefnum. Hver auglýsing birtist aðeins frá \"fra\" til og með \"til\" (íslenskur dagur). Til að taka auglýsingu út: eyddu færslunni, eða settu \"til\" á dag sem er liðinn. \"stadur\": \"allt\" = hægri dálkurinn á öllum síðum, \"forsida\" = aðeins forsíðan, eða listi af síðum, t.d. [\"matur\", \"storf\"]. Myndin er í möppunni auglysingar/.",
+ "_lesa": "Auglýsingar á vefnum. Hver auglýsing birtist aðeins frá \"fra\" til og með \"til\" (íslenskur dagur). Til að taka auglýsingu út: eyddu færslunni, eða settu \"til\" á dag sem er liðinn. \"stadur\": \"allt\" = hægri dálkurinn á öllum síðum, \"forsida\" = aðeins forsíðan, eða listi af síðum, t.d. [\"matur\", \"storf\"]. Myndin er efst í repo-inu (verdi-anfield-840.jpg).",
  "auglysingar": [
   {
    "id": "verdi-anfield",
    "stadur": "allt",
    "auglysandi": "Verdi Travel",
-   "mynd": "auglysingar/verdi-anfield-840.jpg",
+   "mynd": "verdi-anfield-840.jpg",
    "breidd": 840,
    "haed": 840,
    "tengill": "https://www.verditravel.is/is/ferdir#fra-akureyri|enski-boltinn-fra-akureyri",
