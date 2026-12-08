@@ -194,10 +194,22 @@ table.fltab tr.next td:first-child{box-shadow:inset 3px 0 0 var(--green)}
 .media-list li{break-inside:avoid;padding:8px 0;border-bottom:1px solid var(--hair)}
 .media-list a{text-decoration:underline;text-underline-offset:3px;color:var(--ink)}
 .media-list small{display:block;color:var(--mute);font-size:13px}
+/* Auglýsing (auglysingar.json) – kemur í stað .ad-mrec reitsins í hægri dálki */
+.spons{width:100%;max-width:420px}
+.spons-l{margin:0 0 6px;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.spons a{display:block;border-radius:10px;overflow:hidden;background:var(--ad)}
+.spons img{display:block;width:100%;height:auto}
+.spons a:focus-visible{outline-offset:3px}
+@media (min-width:1024px){
+  /* Fylgir með við skrun: dálkurinn teygist niður alla síðuna og auglýsingin límist efst */
+  .side.has-ad,.c-adside.has-ad{align-self:stretch}
+  .spons.stick{position:sticky;top:16px}
+}
 @media (max-width:1023px){
   .layout,.layout.wide{grid-template-columns:minmax(0,1fr)}
   .side{flex-direction:row;flex-wrap:wrap}
   .side .ad-half{display:none}
+  .side .spons{flex:1 1 300px}
 }
 @media (max-width:767px){
   .nav{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
@@ -205,6 +217,7 @@ table.fltab tr.next td:first-child{box-shadow:inset 3px 0 0 var(--green)}
   .nav a{flex:none}
   .side .ad{display:none}
   .side{flex-direction:column}
+  .spons{max-width:none}
   .games-grid{grid-template-columns:minmax(0,1fr)}
   .ev.big{grid-template-columns:52px 72px minmax(0,1fr);gap:12px}
   .ev.big .pic{width:72px;height:72px}

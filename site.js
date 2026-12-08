@@ -102,7 +102,40 @@ AB.page = function (opt) {
   }
   mountTeamsDialog();
   visit(opt.view || "news");
+  sponsor(page);
 };
+
+// ================= Auglýsing í hægri dálki (gögn í auglysingar.json) =================
+// "stadur": "allt" = allar síður, "forsida" = aðeins forsíðan, eða listi af síðum (t.d. ["matur", "storf"]).
+// Birtist aðeins frá "fra" til og með "til" (íslenskur dagur = UTC). Kemur í stað auða auglýsingareitsins (.ad-mrec) í hægri dálkinum.
+// Á tölvu fylgir hún með þegar skrunað er (neðst í dálkinum). Engin rakning, engin kex, engar utanaðkomandi skriftur.
+function sponsor(page) {
+  var slot = document.querySelector("#adside .ad-mrec") || document.querySelector(".side .ad-mrec");
+  if (!slot) return;
+  getJSON("auglysingar.json").then(function (d) {
+    var dag = new Date(nowUTC()).toISOString().slice(0, 10);
+    var a = ((d && d.auglysingar) || []).filter(function (x) {
+      if (!x || !x.mynd || !x.tengill || (x.fra && x.fra > dag) || (x.til && dag > x.til)) return false;
+      var st = x.stadur || "allt";
+      return st === "allt" || st === page || (st === "forsida" && page === "index") || (Array.isArray(st) && st.indexOf(page) >= 0);
+    })[0];
+    if (!a) return; // engin auglýsing í gildi → auði reiturinn helst
+    var box = el("aside", "spons"); box.setAttribute("aria-label", "Auglýsing");
+    box.appendChild(el("p", "spons-l", "Auglýsing"));
+    var link = el("a"); link.href = a.tengill; link.target = "_blank"; link.rel = "sponsored noopener noreferrer";
+    var img = el("img"); img.src = a.mynd; img.alt = a.alt || ("Auglýsing frá " + (a.auglysandi || "")); img.loading = "lazy"; img.decoding = "async";
+    if (a.breidd && a.haed) { img.width = a.breidd; img.height = a.haed; }
+    link.appendChild(img); box.appendChild(link);
+    var col = slot.closest(".side, .c-adside");
+    var inSticky = !!slot.closest(".wheelbox"); // Matur: lukkuhjólsdálkurinn fylgir þegar með við skrun
+    var parent = slot.parentNode, next = slot.nextSibling;
+    if (col && col.classList.contains("side") && !inSticky) { slot.remove(); col.appendChild(box); } // neðst í dálkinum, svo hún skyggi ekki á annað efni
+    else slot.replaceWith(box);
+    if (col) col.classList.add("has-ad");
+    if (!inSticky) box.classList.add("stick");
+    img.onerror = function () { box.remove(); parent.insertBefore(slot, next && next.parentNode === parent ? next : null); if (col) col.classList.remove("has-ad"); };
+  }).catch(function () {});
+}
 
 // Sama nafnlausa heimsóknatalning og áður (tilviljanakennt auðkenni í vafranum, engin IP-tala vistuð)
 function visit(view) {

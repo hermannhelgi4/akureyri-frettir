@@ -69,11 +69,12 @@
   .wx .fc b{font-size:18px}
   .wx .fc .fw{display:none}
   .wx .meta{left:16px;right:16px}
-  .grid{grid-template-columns:minmax(0,1fr);grid-template-rows:none;grid-template-areas:"main" "games" "events" "stand"}
+  .grid{grid-template-columns:minmax(0,1fr);grid-template-rows:none;grid-template-areas:"main" "games" "events" "adside" "stand"}
   .c-main{border-right:0;padding-right:0}
   .c-games{padding-right:0}
   .c-adside{display:none}
   .bottom{grid-template-columns:minmax(0,1fr)}
+  .c-adside.has-ad{display:block;padding-top:0;margin-bottom:24px}
   .bottom .ad{display:none}
 }
 </style>
@@ -94,7 +95,8 @@
     <button class="toggle" id="wxToggle" type="button" hidden>Beint frá Akureyri</button>
   </section>
 
-  <div class="ad ad-top" role="complementary" aria-label="Auglýsing"></div>
+  <!-- Auði borðinn efst er falinn á forsíðunni (Hermann 2026-12-08). Til að sýna hann aftur: fjarlægðu „hidden“. -->
+  <div class="ad ad-top" role="complementary" aria-label="Auglýsing" hidden></div>
 
   <div class="grid">
     <section class="c-main sec" id="frettir" aria-labelledby="h-frettir">
@@ -119,7 +121,7 @@
       <div class="st-box" id="stBox" tabindex="0" aria-label="Stöðutafla"></div>
     </section>
 
-    <div class="c-adside"><div class="ad ad-mrec" role="complementary" aria-label="Auglýsing"></div></div>
+    <div class="c-adside" id="adside"><div class="ad ad-mrec" role="complementary" aria-label="Auglýsing"></div></div>
   </div>
 
   <div class="bottom">
