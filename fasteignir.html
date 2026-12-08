@@ -206,8 +206,8 @@ function chips() {
 AB.getJSON("fasteignir.json").then(function (d) {
   SOLUR = d.solur || {};
   E = (d.eignir || []).filter(function (e) { return e && e.a && e.solur && e.solur.length; });
-  var sale = E.filter(function (e) { return !e.leiga; }).length;
-  $("sub").innerHTML = "<b>" + sale + "</b> eignir til sölu á Akureyri";
+  // Heildarfjöldi úr sama lista og listinn sjálfur (eignir eftir sameiningu); breytist ekki með síunum
+  $("sub").innerHTML = "<b>" + E.length + "</b> eignir til sölu á Akureyri";
   $("src").innerHTML = "Eignirnar koma úr söluskrám " + Object.keys(SOLUR).map(function (k) {
     return '<a href="' + esc(SOLUR[k].url) + '" target="_blank" rel="noopener">' + esc(SOLUR[k].nafn) + "</a>"; }).join(", ").replace(/, ([^,]*)$/, " og $1") +
     ". Smelltu á eign til að sjá hana hjá fasteignasölunni. Verð og upplýsingar geta hafa breyst, og fasteignasalan veitir allar nánari upplýsingar.";
