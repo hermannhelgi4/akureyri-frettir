@@ -327,15 +327,17 @@ function renderWeather(w) {
   src.appendChild(document.createTextNode("Spá: ")); src.appendChild(a);
 }
 
-// ---- Bein útsending (aðeins breiður skjár, án „dregið úr hreyfingu“; hleðst eftir á, teikningin er alltaf undir) ----
-// Spjaldtölvur í lóðréttri stöðu fá bara teikninguna (sparar gagnamagn)
-var liveAllowed = (window.matchMedia("(min-width:1025px) and (orientation:landscape)").matches && !window.matchMedia("(prefers-reduced-motion:reduce)").matches)
+// ---- Bein útsending (hleðst eftir á, teikningin er alltaf undir; ekki ef „dregið úr hreyfingu“ er valið) ----
+// Breiður skjár: byrjar sjálf (nema 18–08). Sími/spjaldtölva: teikningin fyrst og hnappurinn „Beint frá Akureyri“ ræsir útsendinguna
+// (sparar gagnamagn); valið er munað í vafranum (wxMode).
+var wideScreen = window.matchMedia("(min-width:1025px) and (orientation:landscape)").matches;
+var liveAllowed = !window.matchMedia("(prefers-reduced-motion:reduce)").matches
   || /^(force|img)$/.test(new URLSearchParams(location.search).get("live") || ""); // aðeins til prófunar
 var liveTimer = null, liveOK = false;
 function nightHours() { var h = nowUTC().getUTCHours(); return h >= 18 || h < 8; }
 function wantLive() {
   if (/^(1|force|img)$/.test(new URLSearchParams(location.search).get("live") || "")) return true; // aðeins til prófunar
-  var m = store("wxMode"); return m ? m === "live" : !nightHours();
+  var m = store("wxMode"); return m ? m === "live" : (wideScreen && !nightHours());
 }
 function setToggle(live) { var t = $("wxToggle"); t.hidden = !liveAllowed; t.textContent = live ? "Teikning" : "Beint frá Akureyri"; t.setAttribute("aria-pressed", live ? "true" : "false"); }
 function stopLive() {
