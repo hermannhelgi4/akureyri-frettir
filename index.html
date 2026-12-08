@@ -30,8 +30,15 @@
 .wx .ph-i{position:absolute;right:7%;top:50%;width:clamp(72px,9vw,112px);aspect-ratio:1;transform:translateY(-62%);color:#fff;opacity:.92}
 .wx .ph-i svg{width:100%;height:100%;display:block;overflow:visible}
 .wx.live-on .ph{opacity:0}
-.wx .live{position:absolute;inset:0;z-index:1;opacity:0;transition:opacity .5s ease;pointer-events:none}
+/* opacity .01 (ekki 0): Safari á iPhone stöðvar stundum myndband sem er alveg ósýnilegt */
+.wx .live{position:absolute;inset:0;z-index:1;opacity:.01;transition:opacity .5s ease;pointer-events:none}
 .wx .live.on{opacity:1}
+/* Ef sími leyfir ekki sjálfvirka spilun: hógvær hnappur, og eftir smell má ýta beint á spilarann */
+.wx .live.tap{opacity:1;pointer-events:auto;z-index:5}
+.wx .live.tap .media{pointer-events:auto}
+.wx .play{position:absolute;top:12px;right:12px;z-index:4;display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 13px;border-radius:999px;border:1px solid rgba(255,255,255,.75);background:rgba(10,16,22,.45);color:#fff;font:600 13px var(--sans);cursor:pointer}
+.wx .play[hidden]{display:none}
+.wx .play svg{width:12px;height:12px}
 /* Útsneið útsendingarinnar (eins og object-position): --live-x / --live-y 0–100 %, --live-zoom ≥ 1.
    Myndin er alltaf a.m.k. jafnbreið glugganum og jafnhá honum (16:9), svo engin svört svæði sjást. */
 .wx .live .media{position:absolute;left:var(--live-x);top:var(--live-y);width:calc(max(100%, var(--wx-h) * 16 / 9) * var(--live-zoom));aspect-ratio:16/9;height:auto;transform:translate(calc(var(--live-x) * -1),calc(var(--live-y) * -1));border:0;pointer-events:none;object-fit:cover}
@@ -101,6 +108,7 @@
       <div class="now" id="wxNow"><div class="lab">Akureyri núna</div><div class="t">&nbsp;</div></div>
       <div class="fc" id="wxFc"></div>
     </div>
+    <button class="play" id="wxPlay" type="button" hidden><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z" fill="currentColor"/></svg>Beint frá Akureyri</button>
     <div class="meta"><span id="wxSrc">Veðurstofa Íslands</span><span id="liveCredit" hidden>Bein útsending: <a href="https://www.youtube.com/@Akureyri_official" target="_blank" rel="noopener">Akureyrarbær</a></span></div>
   </section>
 
@@ -270,6 +278,7 @@ var liveAllowed = !window.matchMedia("(prefers-reduced-motion:reduce)").matches
 var liveOK = false, liveT0 = performance.now();
 function liveOn() {
   if (liveOK) return; liveOK = true;
+  $("wxPlay").hidden = true; $("live").classList.remove("tap");
   $("live").classList.add("on"); $("vedur").classList.add("live-on"); $("liveCredit").hidden = false;
   try { console.log("Bein útsending spilar eftir " + Math.round(performance.now() - liveT0) + " ms"); } catch (e) {}
 }
@@ -296,6 +305,16 @@ window.addEventListener("message", function (ev) {
 });
 (function () { var q = new URLSearchParams(location.search); if (q.get("ly")) $("vedur").style.setProperty("--live-y", q.get("ly") + "%"); })(); // aðeins til prófunar
 startLive(); // strax, áður en fréttir, leikir o.fl. eru sótt
+// iPhone o.fl. leyfa oft ekki að YouTube byrji sjálft (t.d. í orkusparnaði). Ef ekkert spilar eftir 5 sek. birtist hnappur;
+// smellur biður spilarann að spila, og ef það dugar ekki sést spilarinn sjálfur svo hægt sé að ýta á hann. Engin villuboð.
+setTimeout(function () { if (!liveOK && $("live").querySelector("iframe")) $("wxPlay").hidden = false; }, 5000);
+$("wxPlay").addEventListener("click", function () {
+  var f = $("live").querySelector("iframe");
+  if (!f) { startLive(); return; }
+  try { f.contentWindow.postMessage(JSON.stringify({ event: "command", func: "playVideo", args: [] }), "*"); } catch (e) {}
+  $("wxPlay").hidden = true;
+  setTimeout(function () { if (!liveOK) $("live").classList.add("tap"); }, 1200); // spilarinn sjálfur sýndur – ýtt á hann til að spila
+});
 
 // ================= Forsíðan: fréttir, leikir, viðburðir, staðan, flug, mest lesið =================
 var GAMES = [], NEWS = [];
