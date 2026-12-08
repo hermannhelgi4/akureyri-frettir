@@ -53,6 +53,23 @@ a.ftag:hover{background:var(--green-soft)}
 .fbtn{border:2px solid var(--ink);background:var(--ink);color:var(--paper);border-radius:999px;padding:0 22px;font:700 14px var(--sans);cursor:pointer;min-height:44px}
 .fsrc{font-size:13px;color:var(--mute);margin-top:26px;max-width:70ch}
 .fsrc a{color:var(--green);font-weight:650;text-decoration:underline;text-underline-offset:3px}
+/* Tölva og spjald (breiðari en 700 px): tveir dálkar, lóðrétt spjöld */
+@media (min-width:701px){
+  .flist{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:8px}
+  .flist>li{min-width:0}
+  .flist>.empty{grid-column:1/-1}
+  .fe{display:flex;flex-direction:column;gap:0;padding:10px;border:1px solid var(--hair);border-radius:12px;background:var(--paper)}
+  .fe .fimg{aspect-ratio:16/10;border-radius:8px}
+  .fe .fph{border-radius:8px}
+  .fbody{display:grid;grid-template-columns:minmax(0,1fr) fit-content(50%);grid-template-rows:auto auto auto 1fr;grid-template-areas:"h price" "meta sub" "two two" "tags tags";column-gap:14px;align-items:start;padding:12px 4px 2px;flex:1}
+  .fbody h3{grid-area:h;font-size:19px;overflow-wrap:anywhere}
+  .fmeta{grid-area:meta;font-size:13.5px;gap:1px 10px}
+  .fprice{display:contents}
+  .fprice strong{grid-area:price;font-size:20px;text-align:right;margin-top:1px}
+  .fprice span{grid-area:sub;text-align:right;white-space:nowrap;margin-top:3px}
+  .fprice .two{grid-area:two;text-align:left;white-space:normal;margin-top:8px;font-size:13px}
+  .ftags{grid-area:tags;align-self:end}
+}
 @media (max-width:640px){
   .fe{grid-template-columns:minmax(0,1fr);gap:12px}
   .flab{min-width:0;width:100%}
