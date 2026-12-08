@@ -9,7 +9,7 @@ var AB = window.AB = {};
 var API = AB.API = "https://akureyri-smellir.hermannh2000.workers.dev"; // teljari (Mest lesið, heimsóknir) og bein staða leikja
 var APP_STORE_URL = AB.APP_STORE_URL = "";  // sett þegar appið er komið í App Store; þá birtist „Sækja appið“
 AB.NAME = "Akureyrarblaðið";
-AB.NAV = [["frettir", "Fréttir"], ["vidburdir", "Viðburðir"], ["ithrottir", "Íþróttir"], ["flug", "Flug"], ["matur", "Matur"], ["fasteignir", "Fasteignir"], ["meira", "Meira"]];
+AB.NAV = [["frettir", "Fréttir"], ["vidburdir", "Viðburðir"], ["ithrottir", "Íþróttir"], ["flug", "Flug"], ["matur", "Matur"], ["fasteignir", "Fasteignir"], ["storf", "Störf"], ["meira", "Meira"]];
 
 // ---- Hjálparföll ----
 var $ = AB.$ = function (id) { return document.getElementById(id); };

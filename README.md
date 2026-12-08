@@ -125,3 +125,15 @@ Keyrslan **„Uppfæra fasteignir“** (`fasteignir.py`) uppfærir `fasteignir.j
 
 **Slökkva á myndum:** opnaðu `fasteignir.html` og breyttu `var SHOW_IMAGES = true;` í `var SHOW_IMAGES = false;`.
 Þá sést grár rammi með húsatákni í stað myndar.
+
+## Störf-síðan (`storf.html`)
+
+Laus störf á Akureyri (póstnúmer 600–607) af **Alfreð** (alfred.is). Keyrslan **„Uppfæra störf“** (`storf.py`) uppfærir `storf.json` tvisvar á dag, kl. 06:53 og 16:53.
+
+- robots.txt hjá Alfreð bannar síun í slóð (t.d. `?zips=`) og `/api/`, svo keyrslan notar aðeins lista Alfreðs yfir öll störf
+  (`sitemap-jobs.xml`) og síðu hvers starfs. Aðeins ný eða breytt störf eru skoðuð.
+- Störf sem hverfa af lista Alfreðs, eða þar sem umsóknarfresturinn er liðinn, detta út. „Almennar umsóknir“ eru ekki sýndar.
+- Störf sem hafa enga staðsetningu hjá Alfreð sjást ekki (ekki er hægt að vita hvort þau eru á Akureyri).
+- Ef listinn næst ekki er ekkert uppfært.
+
+**Slökkva á merkjum fyrirtækja:** opnaðu `storf.html` og breyttu `var SHOW_LOGOS = true;` í `var SHOW_LOGOS = false;`.
