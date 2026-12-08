@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-08T09:40:53+00:00",
+ "uppfaert": "2026-12-08T09:50:51+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -230,9 +230,9 @@
    "midill": "Glerártorg",
    "straumur_virkar": true,
    "villa": null,
-   "nyjast": "2026-11-26",
-   "dagar": 12,
-   "vidvorun": true
+   "nyjast": "2026-12-08",
+   "dagar": 0,
+   "vidvorun": false
   }
  ]
 }
