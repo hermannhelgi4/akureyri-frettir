@@ -23,6 +23,25 @@
  },
  "eignir": [
   {
+   "a": "Brekkugata 36, íb. 502",
+   "gata": "Brekkugata",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 74.0,
+   "herb": null,
+   "verd": 60500000,
+   "nr": 949540,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/949540/949540_463446_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 949540,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/949540",
+     "verd": 60500000
+    }
+   ]
+  },
+  {
    "a": "Lautarmói 3, íb. 305",
    "gata": "Lautarmói",
    "pn": 603,
@@ -1210,7 +1229,7 @@
    "pn": 600,
    "teg": "Fjölbýli",
    "m2": 103.0,
-   "herb": 4,
+   "herb": null,
    "verd": 70000000,
    "nr": 947509,
    "mynd": "https://www.kaupa.is/thumb.php?file=fasteignir/947509/947509_556784_1.jpg&size=560x420",
@@ -1219,12 +1238,6 @@
      "s": "kaupa",
      "id": 947509,
      "url": "https://www.kaupa.is/soluskra/eign/947509",
-     "verd": 70000000
-    },
-    {
-     "s": "byggd",
-     "id": 932377,
-     "url": "https://www.byggd.is/soluskra/eign/932377",
      "verd": 70000000
     }
    ]
@@ -1504,7 +1517,7 @@
    "teg": "Fjölbýli",
    "m2": 94.0,
    "herb": 4,
-   "verd": 71900000,
+   "verd": 69900000,
    "nr": 947131,
    "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/947131/947131_561471_1.jpg&size=870x534",
    "solur": [
@@ -1512,7 +1525,7 @@
      "s": "byggd",
      "id": 947131,
      "url": "https://www.byggd.is/soluskra/eign/947131",
-     "verd": 71900000
+     "verd": 69900000
     }
    ]
   },
@@ -4525,7 +4538,7 @@
    ]
   },
   {
-   "a": "Lyngmói 5",
+   "a": "Lyngmói 5, íb. 407",
    "gata": "Lyngmói",
    "pn": 603,
    "teg": "Fjölbýli",
