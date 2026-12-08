@@ -1,5 +1,17 @@
 [
   {
+    "title": "Ævintýraheimur Narníu lifnaði við í Hofi",
+    "link": "https://www.akureyri.net/is/moya/news/aevintyraheimur-narniu-lifnadi-vid-i-hofi",
+    "summary": "Ævintýraheimur Narníu tók á móti gestum í Hofi sunnudaginn 6. desember þegar nemendur listdansskólans STEPS Dancecenter stigu á svið með sýningu sem byggð var á hinni þekktu sögu um heiminn handan fataskápsins. Áhorfendur fengu að fylgja sögupersónun...",
+    "date": "2026-12-08T11:30:00+00:00",
+    "image": "https://www.akureyri.net/static/news/sm/narnia_1.jpg",
+    "source": "Akureyri.net",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
     "title": "Jóhann Valur, Ragnheiður Alís og Zuzanna Emilia verðlaunahafar í smásagnasamkeppni",
     "link": "https://www.ma.is/is/frettir/johann-valur-ragnheidur-alis-og-zuzanna-emilia-verdlaunahafar-i-smasagnasamkeppni",
     "summary": "Árlega blæs Félag enskukennara á Íslandi til smásögusamkeppni á landsvísu. Enskudeild MA hefur hvatt nemendur skólans óspart til að senda inn sögur og verðlaunað þær bestu. Þemað í ár var Home og fengu þrjár af þeim sögum sem sendar voru inn verðlaun...",
@@ -18,6 +30,18 @@
     "date": "2026-12-08T11:10:00+00:00",
     "image": "https://www.vikubladid.is/static/news/sm/1796728422_hollvinir.jpg",
     "source": "Vikudagur",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
+    "title": "„Þar sem Rögnvaldur kom var glatt á hjalla“",
+    "link": "https://www.akureyri.net/is/moya/news/thar-sem-rognvaldur-kom-var-glatt-a-hjalla",
+    "summary": "Sýning um Rögnvald Rögnvaldsson, sem kallaður var kammerráð, var opnuð á Skáld hóteli við Hafnarstræti á laugardaginn að viðstöddu fjölmenni. Eldri kynslóðir Akureyringa muna eftir Rögnvaldi, lífskúnstner, hagyrðingi og goðsögn í lifanda lífi í skáld...",
+    "date": "2026-12-08T11:00:00+00:00",
+    "image": "https://www.akureyri.net/static/news/sm/ragnar-ingi-adalsteinsson_bj5a0013.jpg",
+    "source": "Akureyri.net",
     "category": "Fréttamiðlar",
     "cats": [
       "Fréttir"
@@ -1282,32 +1306,6 @@
     "source": "Fótbolti.net",
     "category": "Íþróttir",
     "cats": [
-      "Íþróttir"
-    ]
-  },
-  {
-    "title": "Körfubolti: Enn vantar herslumuninn hjá Þór",
-    "link": "https://www.akureyri.net/is/moya/news/korfubolti-enn-vantar-herslumuninn-hja-thor",
-    "summary": "Átta stiga tap varð niðurstaðan í jöfnum og spennandi leik Þórs og Skallagríms í næstefstu deild Íslandsmótsins í körfubolta, Bæjarins beztu deild karla, þegar liðin mættust í Íþróttahöllinni á Akureyri í gær. Lokatölur 89-97. Leikurinn var hnífjafn...",
-    "date": "2026-12-04T10:00:00+00:00",
-    "image": "https://www.akureyri.net/static/news/sm/ia-heima-kk-5608.jpg",
-    "source": "Akureyri.net",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir",
-      "Íþróttir"
-    ]
-  },
-  {
-    "title": "Fjórði sigurinn í röð og KA-menn í öðru sæti",
-    "link": "https://www.akureyri.net/is/moya/news/fjordi-sigurinn-i-rod-og-ka-menn-i-odru-saeti",
-    "summary": "KA fór upp í annað sæti Olísdeildarinnar í handbolta, efstu deildar Íslandsmótsins, með sigri á Víkingi á heimavelli í gærkvöldi. Eftir að tveimur mörkum munaði í hálfleik, 13:11, endaði leikurinn með öruggum sigri KA, 31:25. Þetta var fjórði sigur ...",
-    "date": "2026-12-04T10:00:00+00:00",
-    "image": "https://www.akureyri.net/static/news/sm/dagur-gautason-arm_1672.jpg",
-    "source": "Akureyri.net",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir",
       "Íþróttir"
     ]
   },
