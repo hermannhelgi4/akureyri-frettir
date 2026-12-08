@@ -1,0 +1,730 @@
+[
+ {
+  "vika": 1,
+  "erfidleiki": "erfið",
+  "spurning": "Í hvaða ári er Akureyrar fyrst getið í rituðum heimildum?",
+  "valkostir": [
+   "1402",
+   "1602",
+   "1562",
+   "1778"
+  ],
+  "rett": 2,
+  "skyring": "Akureyri er fyrst nefnd í dómsskjali frá 1562.",
+  "stadfest": true
+ },
+ {
+  "vika": 2,
+  "erfidleiki": "erfið",
+  "spurning": "Hvaða ár var fyrsta íbúðarhúsið reist á Akureyri?",
+  "valkostir": [
+   "1702",
+   "1778",
+   "1744",
+   "1802"
+  ],
+  "rett": 1,
+  "skyring": "Föst búseta hófst 1778 þegar fyrsta íbúðarhúsið var byggt.",
+  "stadfest": true
+ },
+ {
+  "vika": 3,
+  "erfidleiki": "erfið",
+  "spurning": "Hvaða konungur veitti Akureyri kaupstaðarréttindi árið 1786?",
+  "valkostir": [
+   "Friðrik 6.",
+   "Kristján 9.",
+   "Kristján 7.",
+   "Friðrik 3."
+  ],
+  "rett": 2,
+  "skyring": "Kristján 7. Danakonungur veitti Akureyri og fimm öðrum bæjum réttindi árið 1786.",
+  "stadfest": true
+ },
+ {
+  "vika": 4,
+  "erfidleiki": "erfið",
+  "spurning": "Hvaða ár missti Akureyri kaupstaðarréttindin tímabundið, áður en þau fengust aftur 1862?",
+  "valkostir": [
+   "1802",
+   "1818",
+   "1850",
+   "1836"
+  ],
+  "rett": 3,
+  "skyring": "Bærinn missti réttindin 1836 en fékk þau aftur 1862.",
+  "stadfest": true
+ },
+ {
+  "vika": 5,
+  "erfidleiki": "miðlungs",
+  "spurning": "Hver nam land í Eyjafirði á 9. öld og var kenndur við vaxtarlag sitt?",
+  "valkostir": [
+   "Ketill hængur",
+   "Þórólfur mostrarskegg",
+   "Helgi magri",
+   "Hrafna-Flóki"
+  ],
+  "rett": 2,
+  "skyring": "Helgi magri Eyvindarson nam land í Eyjafirði.",
+  "stadfest": true
+ },
+ {
+  "vika": 6,
+  "erfidleiki": "erfið",
+  "spurning": "Hvað var óvenjulegt við félagið sem stóð að stofnun Lystigarðsins árið 1910?",
+  "valkostir": [
+   "Það var eingöngu skipað dönskum kaupmönnum",
+   "Það var eingöngu skipað nemendum",
+   "Það var eingöngu skipað konum",
+   "Það var rekið af KEA"
+  ],
+  "rett": 2,
+  "skyring": "Lystigarðsfélagið var skipað konum eingöngu, sem var óvenjulegt á þeim tíma.",
+  "stadfest": true
+ },
+ {
+  "vika": 7,
+  "erfidleiki": "erfið",
+  "spurning": "Hvaða ár var Lystigarðurinn formlega gerður að grasagarði?",
+  "valkostir": [
+   "1957",
+   "1912",
+   "1935",
+   "1975"
+  ],
+  "rett": 0,
+  "skyring": "Garðurinn opnaði sem almenningsgarður 1912 og varð grasagarður 1957.",
+  "stadfest": true
+ },
+ {
+  "vika": 8,
+  "erfidleiki": "miðlungs",
+  "spurning": "Hvað var Lystigarðurinn þegar hann opnaði árið 1912?",
+  "valkostir": [
+   "Fyrsti grasagarður landsins",
+   "Fyrsti skrúðgarður í eigu ríkisins",
+   "Fyrsta trjáræktarstöð landsins",
+   "Fyrsti almenningsgarður landsins"
+  ],
+  "rett": 3,
+  "skyring": "Lystigarðurinn var fyrsti almenningsgarður á Íslandi.",
+  "stadfest": true
+ },
+ {
+  "vika": 9,
+  "erfidleiki": "erfið",
+  "spurning": "Um það bil hversu margar innfluttar tegundir (taxa) vaxa í Lystigarðinum?",
+  "valkostir": [
+   "1.600",
+   "3.600",
+   "6.600",
+   "9.600"
+  ],
+  "rett": 2,
+  "skyring": "Samkvæmt Visit Akureyri vaxa þar um 6.600 innfluttar tegundir og 430 íslenskar.",
+  "stadfest": true
+ },
+ {
+  "vika": 10,
+  "erfidleiki": "miðlungs",
+  "spurning": "Hversu langt sunnan við heimskautsbauginn er Lystigarðurinn, um það bil?",
+  "valkostir": [
+   "10 km",
+   "150 km",
+   "300 km",
+   "50 km"
+  ],
+  "rett": 3,
+  "skyring": "Garðurinn er um 50 km sunnan við heimskautsbaug.",
+  "stadfest": true
+ },
+ {
+  "vika": 11,
+  "erfidleiki": "miðlungs",
+  "spurning": "Hvað eru þrepin upp að Akureyrarkirkju mörg?",
+  "valkostir": [
+   "72",
+   "92",
+   "112",
+   "132"
+  ],
+  "rett": 2,
+  "skyring": "Þrepin upp að kirkjunni eru 112.",
+  "stadfest": true
+ },
+ {
+  "vika": 12,
+  "erfidleiki": "erfið",
+  "spurning": "Hve margar pípur hefur orgelið í Akureyrarkirkju, um það bil?",
+  "valkostir": [
+   "1.200",
+   "3.200",
+   "2.200",
+   "4.200"
+  ],
+  "rett": 1,
+  "skyring": "Orgelið er með um 3.200 pípur.",
+  "stadfest": true
+ },
+ {
+  "vika": 13,
+  "erfidleiki": "erfið",
+  "spurning": "Úr hvaða erlendri dómkirkju er miðgluggi Akureyrarkirkju sagður kominn?",
+  "valkostir": [
+   "Notre-Dame í París",
+   "Kantaraborg",
+   "Niðarósi",
+   "Coventry"
+  ],
+  "rett": 3,
+  "skyring": "Miðglugginn er sagður úr Coventry-dómkirkju á Englandi, sem skemmdist í seinni heimsstyrjöld.",
+  "stadfest": true
+ },
+ {
+  "vika": 14,
+  "erfidleiki": "miðlungs",
+  "spurning": "Hvaða ár var Akureyrarkirkja vígð?",
+  "valkostir": [
+   "1940",
+   "1927",
+   "1952",
+   "1963"
+  ],
+  "rett": 0,
+  "skyring": "Guðjón Samúelsson teiknaði kirkjuna og hún var vígð 1940.",
+  "stadfest": true
+ },
+ {
+  "vika": 15,
+  "erfidleiki": "erfið",
+  "spurning": "Í hvaða hæð yfir sjó ná efstu skíðalyfturnar í Hlíðarfjalli?",
+  "valkostir": [
+   "814 m",
+   "914 m",
+   "1.014 m",
+   "1.114 m"
+  ],
+  "rett": 2,
+  "skyring": "Efsta lyftan nær 1.014 m hæð.",
+  "stadfest": true
+ },
+ {
+  "vika": 16,
+  "erfidleiki": "erfið",
+  "spurning": "Í hvaða hæð yfir sjó er neðsti hluti skíðasvæðisins í Hlíðarfjalli?",
+  "valkostir": [
+   "500 m",
+   "100 m",
+   "300 m",
+   "700 m"
+  ],
+  "rett": 0,
+  "skyring": "Skíðasvæðið er frá 500 m upp í 1.014 m.",
+  "stadfest": true
+ },
+ {
+  "vika": 17,
+  "erfidleiki": "miðlungs",
+  "spurning": "Hvað tekur það um það bil langan tíma að aka úr miðbænum í Hlíðarfjall?",
+  "valkostir": [
+   "8 mínútur",
+   "3 mínútur",
+   "20 mínútur",
+   "35 mínútur"
+  ],
+  "rett": 0,
+  "skyring": "Hlíðarfjall er um 8 mínútna akstur frá miðbænum.",
+  "stadfest": true
+ },
+ {
+  "vika": 18,
+  "erfidleiki": "miðlungs",
+  "spurning": "Hvað er Akureyrarflugvöllur langt frá miðbænum?",
+  "valkostir": [
+   "1,5 km",
+   "7 km",
+   "12 km",
+   "3,5 km"
+  ],
+  "rett": 3,
+  "skyring": "Flugvöllurinn er um 3,5 km frá miðbænum.",
+  "stadfest": true
+ },
+ {
+  "vika": 19,
+  "erfidleiki": "erfið",
+  "spurning": "Hvaða ár sameinaðist Grímsey Akureyri?",
+  "valkostir": [
+   "2001",
+   "2004",
+   "2013",
+   "2009"
+  ],
+  "rett": 3,
+  "skyring": "Íbúar Grímseyjar og Akureyrar samþykktu sameiningu vorið 2009.",
+  "stadfest": true
+ },
+ {
+  "vika": 20,
+  "erfidleiki": "erfið",
+  "spurning": "Hvaða póstnúmer hefur Hrísey?",
+  "valkostir": [
+   "611",
+   "620",
+   "640",
+   "630"
+  ],
+  "rett": 3,
+  "skyring": "Hrísey er með póstnúmerið 630.",
+  "stadfest": true
+ },
+ {
+  "vika": 21,
+  "erfidleiki": "miðlungs",
+  "spurning": "Hvaða ár var Kaupfélag Eyfirðinga (KEA) stofnað?",
+  "valkostir": [
+   "1886",
+   "1856",
+   "1902",
+   "1918"
+  ],
+  "rett": 0,
+  "skyring": "Bændur í Eyjafirði stofnuðu KEA 1886.",
+  "stadfest": true
+ },
+ {
+  "vika": 22,
+  "erfidleiki": "miðlungs",
+  "spurning": "Hvaða ár var Háskólinn á Akureyri stofnaður?",
+  "valkostir": [
+   "1969",
+   "1987",
+   "1995",
+   "2004"
+  ],
+  "rett": 1,
+  "skyring": "Háskólinn á Akureyri var stofnaður 1987.",
+  "stadfest": true
+ },
+ {
+  "vika": 23,
+  "erfidleiki": "erfið",
+  "spurning": "Hvaða ár var Knattspyrnufélag Akureyrar (KA) stofnað?",
+  "valkostir": [
+   "1915",
+   "1936",
+   "1928",
+   "1946"
+  ],
+  "rett": 2,
+  "skyring": "KA var stofnað 1928.",
+  "stadfest": true
+ },
+ {
+  "vika": 24,
+  "erfidleiki": "miðlungs",
+  "spurning": "Hvaða á rennur í gegnum Akureyri?",
+  "valkostir": [
+   "Fnjóská",
+   "Glerá",
+   "Hörgá",
+   "Eyjafjarðará"
+  ],
+  "rett": 1,
+  "skyring": "Glerá rennur gegnum bæinn.",
+  "stadfest": true
+ },
+ {
+  "vika": 25,
+  "erfidleiki": "miðlungs",
+  "spurning": "Hvaða ár opnuðu Vaðlaheiðargöng fyrir umferð?",
+  "valkostir": [
+   "2014",
+   "2018",
+   "2016",
+   "2020"
+  ],
+  "rett": 1,
+  "skyring": "Göngin opnuðu fyrir umferð 21. desember 2018.",
+  "stadfest": true
+ },
+ {
+  "vika": 26,
+  "erfidleiki": "erfið",
+  "spurning": "Hvað eru Vaðlaheiðargöng löng, um það bil?",
+  "valkostir": [
+   "3,2 km",
+   "7,4 km",
+   "5,4 km",
+   "9,8 km"
+  ],
+  "rett": 1,
+  "skyring": "Göngin eru um 7,4 km löng.",
+  "stadfest": true
+ },
+ {
+  "vika": 27,
+  "erfidleiki": "erfið",
+  "spurning": "Vaðlaheiðargöng tengja Eyjafjörð við hvaða dal?",
+  "valkostir": [
+   "Öxnadal",
+   "Hörgárdal",
+   "Svarfaðardal",
+   "Fnjóskadal"
+  ],
+  "rett": 3,
+  "skyring": "Göngin liggja undir Vaðlaheiði yfir í Fnjóskadal.",
+  "stadfest": true
+ },
+ {
+  "vika": 28,
+  "erfidleiki": "erfið",
+  "spurning": "Hvaða fjallveg leystu Vaðlaheiðargöng að mestu af hólmi?",
+  "valkostir": [
+   "Öxnadalsheiði",
+   "Moldhaugnaháls",
+   "Ólafsfjarðarmúla",
+   "Víkurskarð"
+  ],
+  "rett": 3,
+  "skyring": "Áður fór umferðin yfir Víkurskarð.",
+  "stadfest": true
+ },
+ {
+  "vika": 29,
+  "erfidleiki": "miðlungs",
+  "spurning": "Hvaða heiði liggur milli Eyjafjarðar og Skagafjarðar?",
+  "valkostir": [
+   "Holtavörðuheiði",
+   "Öxnadalsheiði",
+   "Fljótsheiði",
+   "Mývatnsheiði"
+  ],
+  "rett": 1,
+  "skyring": "Öxnadalsheiði liggur á hringveginum milli Akureyrar og Skagafjarðar.",
+  "stadfest": true
+ },
+ {
+  "vika": 30,
+  "erfidleiki": "miðlungs",
+  "spurning": "Hvenær opnaði menningarhúsið Hof?",
+  "valkostir": [
+   "2007",
+   "2010",
+   "2013",
+   "2015"
+  ],
+  "rett": 1,
+  "skyring": "Hof opnaði sumarið 2010.",
+  "stadfest": true
+ },
+ {
+  "vika": 31,
+  "erfidleiki": "erfið",
+  "spurning": "Hvaða ár var Möðruvallaskóli stofnaður, forveri Menntaskólans á Akureyri?",
+  "valkostir": [
+   "1830",
+   "1902",
+   "1930",
+   "1880"
+  ],
+  "rett": 3,
+  "skyring": "Möðruvallaskóli var stofnaður 1880.",
+  "stadfest": true
+ },
+ {
+  "vika": 32,
+  "erfidleiki": "erfið",
+  "spurning": "Hvar var Möðruvallaskóli áður en skólinn fluttist til Akureyrar?",
+  "valkostir": [
+   "Á Möðruvöllum í Hörgárdal",
+   "Á Hólum í Hjaltadal",
+   "Á Laufási",
+   "Á Grund í Eyjafirði"
+  ],
+  "rett": 0,
+  "skyring": "Skólinn var á Möðruvöllum og fluttist til Akureyrar 1902.",
+  "stadfest": true
+ },
+ {
+  "vika": 33,
+  "erfidleiki": "erfið",
+  "spurning": "Hvaða ár fékk Menntaskólinn á Akureyri nafn sitt?",
+  "valkostir": [
+   "1930",
+   "1902",
+   "1920",
+   "1946"
+  ],
+  "rett": 0,
+  "skyring": "Skólinn varð Menntaskólinn á Akureyri 1930.",
+  "stadfest": true
+ },
+ {
+  "vika": 34,
+  "erfidleiki": "erfið",
+  "spurning": "Hvaða hús er elsta íbúðarhúsið á Akureyri, byggt 1795?",
+  "valkostir": [
+   "Nonnahús",
+   "Laxdalshús",
+   "Davíðshús",
+   "Sigurhæðir"
+  ],
+  "rett": 1,
+  "skyring": "Laxdalshús er talið elsta hús bæjarins.",
+  "stadfest": true
+ },
+ {
+  "vika": 35,
+  "erfidleiki": "miðlungs",
+  "spurning": "Hver bjó í Sigurhæðum og orti texta þjóðsöngsins?",
+  "valkostir": [
+   "Davíð Stefánsson",
+   "Matthías Jochumsson",
+   "Jónas Hallgrímsson",
+   "Steingrímur Thorsteinsson"
+  ],
+  "rett": 1,
+  "skyring": "Matthías Jochumsson samdi „Ó Guð vors lands“ og bjó í Sigurhæðum.",
+  "stadfest": true
+ },
+ {
+  "vika": 36,
+  "erfidleiki": "erfið",
+  "spurning": "Á hvaða tungumáli skrifaði Nonni (Jón Sveinsson) bækur sínar?",
+  "valkostir": [
+   "Dönsku",
+   "Frönsku",
+   "Þýsku",
+   "Ensku"
+  ],
+  "rett": 2,
+  "skyring": "Nonni skrifaði Nonnabækurnar á þýsku.",
+  "stadfest": true
+ },
+ {
+  "vika": 37,
+  "erfidleiki": "erfið",
+  "spurning": "Á hvaða bæ í Öxnadal fæddist Jónas Hallgrímsson?",
+  "valkostir": [
+   "Bakka",
+   "Steinsstöðum",
+   "Þverá",
+   "Hrauni"
+  ],
+  "rett": 3,
+  "skyring": "Jónas fæddist á Hrauni í Öxnadal 1807.",
+  "stadfest": true
+ },
+ {
+  "vika": 38,
+  "erfidleiki": "erfið",
+  "spurning": "Hvaða fjall, 1.213 m hátt, rís yfir Akureyri?",
+  "valkostir": [
+   "Kerling",
+   "Súlur",
+   "Kaldbakur",
+   "Vaðlaheiði"
+  ],
+  "rett": 1,
+  "skyring": "Súlur eru 1.213 m.",
+  "stadfest": true
+ },
+ {
+  "vika": 39,
+  "erfidleiki": "miðlungs",
+  "spurning": "Hvað er Goðafoss langt frá Akureyri, um það bil?",
+  "valkostir": [
+   "15 km",
+   "35 km",
+   "90 km",
+   "130 km"
+  ],
+  "rett": 1,
+  "skyring": "Goðafoss er um 35 km austan við Akureyri, um Vaðlaheiðargöng.",
+  "stadfest": true
+ },
+ {
+  "vika": 40,
+  "erfidleiki": "miðlungs",
+  "spurning": "Hvað er Dalvík langt frá Akureyri, um það bil?",
+  "valkostir": [
+   "45 km",
+   "20 km",
+   "80 km",
+   "110 km"
+  ],
+  "rett": 0,
+  "skyring": "Dalvík er um 40–45 km norðan við Akureyri.",
+  "stadfest": true
+ },
+ {
+  "vika": 41,
+  "erfidleiki": "miðlungs",
+  "spurning": "Hvað er Húsavík langt frá Akureyri, um það bil?",
+  "valkostir": [
+   "40 km",
+   "75 km",
+   "120 km",
+   "160 km"
+  ],
+  "rett": 1,
+  "skyring": "Húsavík er um 75 km frá Akureyri, um Vaðlaheiðargöng.",
+  "stadfest": true
+ },
+ {
+  "vika": 42,
+  "erfidleiki": "miðlungs",
+  "spurning": "Hvað er Mývatn langt frá Akureyri, um það bil?",
+  "valkostir": [
+   "50 km",
+   "150 km",
+   "200 km",
+   "100 km"
+  ],
+  "rett": 3,
+  "skyring": "Mývatn er um 80–100 km frá Akureyri, eftir því hvert við vatnið er farið.",
+  "stadfest": true
+ },
+ {
+  "vika": 43,
+  "erfidleiki": "erfið",
+  "spurning": "Hrísey er næststærsta eyja við strendur Íslands. Hver er stærst?",
+  "valkostir": [
+   "Grímsey",
+   "Flatey",
+   "Viðey",
+   "Heimaey"
+  ],
+  "rett": 3,
+  "skyring": "Heimaey í Vestmannaeyjum er stærst og Hrísey (um 8 km²) er almennt talin næststærst.",
+  "stadfest": true
+ },
+ {
+  "vika": 44,
+  "erfidleiki": "erfið",
+  "spurning": "Frá hvaða stað fer farþegaferjan Sævar til Hríseyjar?",
+  "valkostir": [
+   "Dalvík",
+   "Árskógssandi",
+   "Hjalteyri",
+   "Hauganesi"
+  ],
+  "rett": 1,
+  "skyring": "Ferjan til Hríseyjar fer frá Árskógssandi.",
+  "stadfest": true
+ },
+ {
+  "vika": 45,
+  "erfidleiki": "erfið",
+  "spurning": "Frá hvaða höfn fer ferjan Sæfari til Grímseyjar?",
+  "valkostir": [
+   "Akureyri",
+   "Siglufirði",
+   "Dalvík",
+   "Húsavík"
+  ],
+  "rett": 2,
+  "skyring": "Sæfari siglir frá Dalvík.",
+  "stadfest": true
+ },
+ {
+  "vika": 46,
+  "erfidleiki": "miðlungs",
+  "spurning": "Hvaða ár opnuðu Skógarböðin í Vaðlaskógi?",
+  "valkostir": [
+   "2016",
+   "2019",
+   "2024",
+   "2022"
+  ],
+  "rett": 3,
+  "skyring": "Skógarböðin í Vaðlaskógi opnuðu vorið 2022.",
+  "stadfest": true
+ },
+ {
+  "vika": 47,
+  "erfidleiki": "erfið",
+  "spurning": "Hvaða ár var Amtsbókasafnið á Akureyri stofnað?",
+  "valkostir": [
+   "1790",
+   "1862",
+   "1827",
+   "1890"
+  ],
+  "rett": 2,
+  "skyring": "Amtsbókasafnið var stofnað 1827.",
+  "stadfest": true
+ },
+ {
+  "vika": 48,
+  "erfidleiki": "erfið",
+  "spurning": "Hvaða ár var Útgerðarfélag Akureyringa (ÚA) stofnað?",
+  "valkostir": [
+   "1945",
+   "1925",
+   "1935",
+   "1955"
+  ],
+  "rett": 0,
+  "skyring": "ÚA var formlega stofnað 26. maí 1945.",
+  "stadfest": true
+ },
+ {
+  "vika": 49,
+  "erfidleiki": "erfið",
+  "spurning": "Hvaða ár var Íþróttafélagið Þór stofnað?",
+  "valkostir": [
+   "1905",
+   "1925",
+   "1915",
+   "1935"
+  ],
+  "rett": 2,
+  "skyring": "Þór var stofnað 6. júní 1915.",
+  "stadfest": true
+ },
+ {
+  "vika": 50,
+  "erfidleiki": "erfið",
+  "spurning": "Hvaða ár var fyrsta stólalyftan í Hlíðarfjalli vígð?",
+  "valkostir": [
+   "1967",
+   "1947",
+   "1957",
+   "1977"
+  ],
+  "rett": 0,
+  "skyring": "Fyrsta stólalyftan í Hlíðarfjalli var vígð í desember 1967, ein sú fyrsta á Íslandi.",
+  "stadfest": true
+ },
+ {
+  "vika": 51,
+  "erfidleiki": "miðlungs",
+  "spurning": "Á hvaða breiddargráðu liggur heimskautsbaugur, um það bil?",
+  "valkostir": [
+   "64°33′ N",
+   "65°33′ N",
+   "66°33′ N",
+   "67°33′ N"
+  ],
+  "rett": 2,
+  "skyring": "Heimskautsbaugur er á 66°33′ N.",
+  "stadfest": true
+ },
+ {
+  "vika": 52,
+  "erfidleiki": "miðlungs",
+  "spurning": "Hvað er vegalengdin frá Reykjavík til Akureyrar eftir hringveginum, um það bil?",
+  "valkostir": [
+   "290 km",
+   "390 km",
+   "340 km",
+   "440 km"
+  ],
+  "rett": 1,
+  "skyring": "Leiðin er um 388 km og tekur um 4½–5 klukkustundir í akstri án stoppa.",
+  "stadfest": true
+ }
+]
