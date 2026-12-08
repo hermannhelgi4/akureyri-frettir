@@ -1,4 +1,4 @@
-# Matur – skýrsla 2026-12-07
+# Matur – skýrsla 2026-12-08
 
 ## Yfirlit
 
