@@ -12,13 +12,25 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!-- Beina útsendingin (YouTube): tengjast strax svo hún komi sem fyrst -->
+<link rel="preconnect" href="https://www.youtube-nocookie.com">
+<link rel="preconnect" href="https://www.youtube.com">
+<link rel="preconnect" href="https://i.ytimg.com">
+<link rel="preconnect" href="https://www.google.com">
+<link rel="dns-prefetch" href="https://rr1---sn-4g5e6nzz.googlevideo.com">
+<link rel="dns-prefetch" href="https://jnn-pa.googleapis.com">
 <link rel="stylesheet" href="site.css">
 <style>
 /* Aðeins á forsíðunni: veðurgluggi, dálkar og neðri röð */
 /* Veðurgluggi */
 .wx{--wx-h:250px;--live-x:60%;--live-y:75%;--live-zoom:1;position:relative;height:var(--wx-h);margin-top:20px;overflow:hidden;background:#3c5568;color:#fff;isolation:isolate}
-.wx svg.scene{position:absolute;inset:0;width:100%;height:100%;z-index:0}
-.wx .live{position:absolute;inset:0;z-index:1;opacity:0;transition:opacity .8s ease;pointer-events:none}
+/* Bakgrunnur á meðan útsendingin hleðst (og ef hún spilast ekki): himinlitur + hógvært veðurtákn, engin myndskrá */
+.wx .ph{position:absolute;inset:0;z-index:0;background:linear-gradient(180deg,#16324d 0%,#2d5a80 52%,#7aa7c9 100%);transition:opacity .5s ease}
+.wx .ph.night{background:linear-gradient(180deg,#0a1626 0%,#183453 55%,#3d6489 100%)}
+.wx .ph-i{position:absolute;right:7%;top:50%;width:clamp(72px,9vw,112px);aspect-ratio:1;transform:translateY(-62%);color:#fff;opacity:.92}
+.wx .ph-i svg{width:100%;height:100%;display:block;overflow:visible}
+.wx.live-on .ph{opacity:0}
+.wx .live{position:absolute;inset:0;z-index:1;opacity:0;transition:opacity .5s ease;pointer-events:none}
 .wx .live.on{opacity:1}
 /* Útsneið útsendingarinnar (eins og object-position): --live-x / --live-y 0–100 %, --live-zoom ≥ 1.
    Myndin er alltaf a.m.k. jafnbreið glugganum og jafnhá honum (16:9), svo engin svört svæði sjást. */
@@ -43,8 +55,6 @@
 .wx .fc b{display:block;font:700 22px var(--serif)}
 .wx .meta{position:absolute;left:24px;right:24px;bottom:8px;z-index:3;display:flex;justify-content:flex-start;gap:18px;flex-wrap:wrap;font-size:12px;opacity:.9;text-shadow:0 1px 2px rgba(0,0,0,.6)}
 .wx .meta a{text-decoration:underline;text-underline-offset:2px}
-.wx .toggle{position:absolute;top:12px;right:12px;z-index:4;min-height:36px;padding:0 12px;border-radius:999px;border:1px solid rgba(255,255,255,.75);background:rgba(10,16,22,.45);color:#fff;font:600 13px var(--sans);cursor:pointer}
-.wx .toggle[hidden]{display:none}
 
 /* Dálkar */
 .grid{display:grid;grid-template-columns:270px minmax(0,1fr) 300px;grid-template-rows:auto 1fr;grid-template-areas:"games main events" "stand main adside";column-gap:32px;margin-top:28px;align-items:start}
@@ -84,7 +94,7 @@
 
 <main class="wrap">
   <section class="wx" id="vedur" aria-label="Veðrið á Akureyri">
-    <svg class="scene" id="scene" viewBox="0 0 1200 250" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Teikning af Akureyri"></svg>
+    <div class="ph" id="wxPh" aria-hidden="true"><span class="ph-i" id="wxIcon"></span></div>
     <div class="live" id="live"></div>
     <div class="scrim"></div>
     <div class="txt">
@@ -92,7 +102,6 @@
       <div class="fc" id="wxFc"></div>
     </div>
     <div class="meta"><span id="wxSrc">Veðurstofa Íslands</span><span id="liveCredit" hidden>Bein útsending: <a href="https://www.youtube.com/@Akureyri_official" target="_blank" rel="noopener">Akureyrarbær</a></span></div>
-    <button class="toggle" id="wxToggle" type="button" hidden>Beint frá Akureyri</button>
   </section>
 
   <!-- Auði borðinn efst er falinn á forsíðunni (Hermann 2026-12-08). Til að sýna hann aftur: fjarlægðu „hidden“. -->
@@ -147,7 +156,6 @@
 var $ = AB.$, el = AB.el, store = AB.store, getJSON = AB.getJSON, nowUTC = AB.nowUTC, pd = AB.pd, ymd = AB.ymd;
 var WDS = AB.WDS, MON = AB.MON, MONS = AB.MONS;
 var YT_ID = "6U3WSsDAtEY";   // „Rósenborg“, rás Akureyrarbæjar
-var LIVE_TIMEOUT = 8000;     // ef útsendingin byrjar ekki innan 8 sek. er teikningin sýnd áfram
 AB.page({ page: "index", view: "news" });
 
 // ================= Veðurgluggi =================
@@ -201,108 +209,35 @@ function wxKind(desc, t) {
   if (/heiðskír|léttskýj|bjart|sól/.test(d)) return "clear";
   return "cloud";
 }
-function rnd(seed) { return function () { seed = (seed * 9301 + 49297) % 233280; return seed / 233280; }; }
-
-// Handteiknuð mynd af Akureyri: Vaðlaheiði handan Eyjafjarðar, fjörðurinn með speglun, bærinn í brekkunni og Akureyrarkirkja á hólnum.
-function scene(kind, elev, winter) {
-  var night = elev < -6, dusk = elev >= -6 && elev < 6;
-  var sky = night ? ["#0B1426", "#16294A", "#22406A"] : dusk ? ["#2E3F66", "#C46E5A", "#F2B27A"] :
-    kind === "clear" ? ["#6FA6D6", "#A9CBE8", "#DCEAF4"] : kind === "fog" ? ["#B9C2C8", "#CBD2D6", "#DDE1E3"] :
-    kind === "snow" ? ["#8E9CA8", "#B3BEC7", "#D3DAE0"] : ["#7A8C9C", "#9FAFBD", "#C3CDD6"];
-  if (night && kind !== "clear") sky = ["#121A26", "#1C2736", "#2A3646"];
-  // Á nóttunni lýsir snjórinn landið upp (tunglskin), svo það greinist frá himninum
-  var hill = night ? (winter ? "#3A4860" : "#26344A") : dusk ? "#5A5468" : winter ? "#EEF2F5" : "#6E8A5E";
-  var heath = night ? (winter ? "#4A5A76" : "#2E3D58") : dusk ? "#7A6E82" : winter ? "#E2E9EE" : "#7D9473";
-  var heathShade = night ? (winter ? "#3B4A64" : "#24324A") : dusk ? "#665B70" : winter ? "#C3CFD8" : "#657D5C";
-  var water = night ? "#0F1C30" : dusk ? "#7A5E6E" : kind === "clear" ? "#4E7FA6" : "#5D7484";
-  var houseLit = night || dusk;
-  var s = [];
-  s.push('<defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="' + sky[0] + '"/><stop offset=".6" stop-color="' + sky[1] + '"/><stop offset="1" stop-color="' + sky[2] + '"/></linearGradient>' +
-    '<linearGradient id="wa" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="' + water + '"/><stop offset="1" stop-color="' + water + '" stop-opacity=".85"/></linearGradient>' +
-    '<linearGradient id="au" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7CFFB2" stop-opacity="0"/><stop offset=".45" stop-color="#5BF0A0" stop-opacity=".55"/><stop offset="1" stop-color="#3AD08A" stop-opacity="0"/></linearGradient>' +
-    '<linearGradient id="fg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E6E9EB" stop-opacity="0"/><stop offset=".55" stop-color="#E6E9EB" stop-opacity=".85"/><stop offset="1" stop-color="#E6E9EB" stop-opacity=".4"/></linearGradient></defs>');
-  s.push('<rect width="1200" height="250" fill="url(#sk)"/>');
-  var r = rnd(7);
-  if (night && (kind === "clear" || kind === "cloud")) { // stjörnur
-    for (var i = 0; i < 70; i++) s.push('<circle cx="' + (r() * 1200).toFixed(0) + '" cy="' + (r() * 110).toFixed(0) + '" r="' + (r() * 1.1 + .3).toFixed(1) + '" fill="#fff" opacity="' + (r() * .6 + .3).toFixed(2) + '"/>');
-  }
-  if (night && kind === "clear") { // norðurljós
-    s.push('<g class="aurora"><path d="M-20 70 C200 20 360 95 560 50 S900 15 1220 60 L1220 120 C900 70 760 125 560 105 S200 80 -20 125Z" fill="url(#au)"/>' +
-      '<path d="M100 40 C300 0 520 60 720 30 S1000 10 1220 30 L1220 70 C1000 50 860 90 720 72 S320 50 100 85Z" fill="url(#au)" opacity=".6"/></g>');
-    s.push('<circle cx="1020" cy="48" r="13" fill="#F4F1E4"/><circle cx="1026" cy="44" r="12" fill="' + sky[0] + '"/>');
-  }
-  if (!night && kind === "clear") s.push('<circle cx="' + (dusk ? 930 : 960) + '" cy="' + (dusk ? 128 : 58) + '" r="' + (dusk ? 26 : 22) + '" fill="' + (dusk ? "#FFD08A" : "#FFF3C4") + '" opacity=".95"/>');
-  // Vaðlaheiði: löng, flöt heiði handan fjarðar
-  var ridge = "M0 140 C80 128 150 118 240 116 C330 113 420 104 520 100 C600 97 680 101 760 98 C850 95 940 104 1030 110 C1100 114 1160 122 1200 126 L1200 172 L0 172Z";
-  s.push('<path d="' + ridge + '" fill="' + heath + '"/>');
-  s.push('<path d="M240 116 C330 113 420 104 520 100 L560 118 C470 122 380 128 300 134Z" fill="' + heathShade + '" opacity=".7"/>');
-  s.push('<path d="M760 98 C850 95 940 104 1030 110 L1000 126 C920 120 840 116 780 118Z" fill="' + heathShade + '" opacity=".6"/>');
-  // Eyjafjörður og speglun heiðarinnar
-  s.push('<rect y="168" width="1200" height="82" fill="url(#wa)"/>');
-  s.push('<path d="M0 168 C80 176 150 182 240 184 C330 186 420 192 520 194 C600 196 680 194 760 195 C850 197 940 190 1030 186 C1100 183 1160 178 1200 176 L1200 168Z" fill="' + heath + '" opacity=".35"/>');
-  for (var k = 0; k < 14; k++) { var y = 176 + k * 5; s.push('<line x1="' + (r() * 1100).toFixed(0) + '" y1="' + y + '" x2="' + (r() * 1100 + 60).toFixed(0) + '" y2="' + y + '" stroke="#fff" stroke-opacity="' + (night ? .08 : .18) + '" stroke-width="1"/>'); }
-  // Brekkan (bærinn) vinstra megin, hóllinn undir kirkjunni og strandlína við fjörðinn
-  var hillY = function (x) { return x < 330 ? 150 - x * 0.085 : x < 470 ? 122 + (x - 330) * 0.1 : 136 + (x - 470) * 0.2; };
-  // Strandlínan sveigir frá höfninni (720,171) niður í fjörðinn, svo bærinn liggur að Pollinum
-  var shoreY = function (x) { return x < 380 ? 260 : 171 + (720 - x) * 79 / 340; };
-  s.push('<path d="M0 150 C120 140 230 132 330 122 C390 116 430 120 470 136 C560 158 650 168 720 171 C640 196 500 232 380 250 L0 250Z" fill="' + hill + '"/>');
-  s.push('<path d="M720 171 C640 196 500 232 380 250" fill="none" stroke="' + (night ? "#8FA3C0" : "#FFFFFF") + '" stroke-opacity=".3" stroke-width="1.5"/>');
-  s.push('<path d="M0 150 C120 140 230 132 330 122 C390 116 430 120 470 136 C560 158 650 168 720 171" fill="none" stroke="' + (night ? "#6C7D99" : "#FFFFFF") + '" stroke-opacity="' + (night ? .35 : .25) + '" stroke-width="1.5"/>');
-  s.push('<ellipse cx="360" cy="134" rx="58" ry="14" fill="' + hill + '"/>');
-  // Hús í röðum (götum) niður brekkuna, þéttast neðst við Pollinn
-  var hr = rnd(3), cols = ["#C9533F", "#E7E1D3", "#3E5A6E", "#D8B65A", "#F2EFE8", "#8C3B2E", "#6F8FA6"];
-  for (var row = 0; row < 6; row++) {
-    for (var hx = 14 + row * 6; hx < 680; hx += 26 + hr() * 14) {
-      if (hx > 300 && hx < 420 && row < 2) continue; // kirkjuhóllinn
-      var top = hillY(hx) + 12 + row * 17 + hr() * 4, w = 12 + hr() * 9, hh = 7 + hr() * 5;
-      if (top + hh > 246 || top + hh > shoreY(hx + w) - 3) continue;
-      var col = cols[Math.floor(hr() * cols.length)];
-      s.push('<rect x="' + hx.toFixed(0) + '" y="' + top.toFixed(0) + '" width="' + w.toFixed(0) + '" height="' + hh.toFixed(0) + '" fill="' + col + '" opacity="' + (night ? .7 : .95) + '"/>');
-      s.push('<path d="M' + (hx - 1).toFixed(0) + ' ' + top.toFixed(0) + ' L' + (hx + w / 2).toFixed(0) + ' ' + (top - 5).toFixed(0) + ' L' + (hx + w + 1).toFixed(0) + ' ' + top.toFixed(0) + 'Z" fill="' + (winter ? (night ? "#B9C4D4" : "#FFFFFF") : "#3A3A3A") + '" opacity="' + (night ? .7 : .9) + '"/>');
-      if (houseLit && hr() > .3) s.push('<rect x="' + (hx + 3).toFixed(0) + '" y="' + (top + 2).toFixed(0) + '" width="3" height="3" fill="#FFD27A"/><rect x="' + (hx + w - 6).toFixed(0) + '" y="' + (top + 2).toFixed(0) + '" width="3" height="3" fill="#FFD27A" opacity=".8"/>');
-    }
-  }
-  // Ljós við höfnina og speglun þeirra í Pollinum
-  if (houseLit) for (var L = 0; L < 9; L++) { var lx = 420 + L * 34, ly = shoreY(lx) - 4; s.push('<circle cx="' + lx + '" cy="' + ly.toFixed(0) + '" r="1.6" fill="#FFD27A"/><rect x="' + (lx - .8) + '" y="' + (ly + 6).toFixed(0) + '" width="1.6" height="16" fill="#FFD27A" opacity=".25"/>'); }
-  // Akureyrarkirkja á hólnum: tvíturna, ljós, með tröppunum niður brekkuna
-  var cx = 360, cy = 118, wall = night ? "#C9CCD2" : "#F4F2EC", roof = night ? "#3B4252" : "#2F3A46";
-  s.push('<g aria-hidden="true">' +
-    '<path d="M' + (cx - 6) + ' ' + (cy + 14) + ' L' + (cx - 14) + ' ' + (cy + 52) + ' L' + (cx + 14) + ' ' + (cy + 52) + ' L' + (cx + 6) + ' ' + (cy + 14) + 'Z" fill="' + (night ? "#5A6272" : "#CFCBC0") + '" opacity=".8"/>' +
-    '<rect x="' + (cx - 22) + '" y="' + (cy - 6) + '" width="44" height="20" fill="' + wall + '"/>' +
-    '<path d="M' + (cx - 24) + ' ' + (cy - 6) + ' L' + cx + ' ' + (cy - 18) + ' L' + (cx + 24) + ' ' + (cy - 6) + 'Z" fill="' + roof + '"/>' +
-    '<rect x="' + (cx - 20) + '" y="' + (cy - 40) + '" width="11" height="54" fill="' + wall + '"/><rect x="' + (cx + 9) + '" y="' + (cy - 40) + '" width="11" height="54" fill="' + wall + '"/>' +
-    '<path d="M' + (cx - 21) + ' ' + (cy - 40) + ' L' + (cx - 14.5) + ' ' + (cy - 54) + ' L' + (cx - 8) + ' ' + (cy - 40) + 'Z" fill="' + roof + '"/>' +
-    '<path d="M' + (cx + 8) + ' ' + (cy - 40) + ' L' + (cx + 14.5) + ' ' + (cy - 54) + ' L' + (cx + 21) + ' ' + (cy - 40) + 'Z" fill="' + roof + '"/>' +
-    '<rect x="' + (cx - 4) + '" y="' + (cy - 2) + '" width="8" height="16" fill="' + (houseLit ? "#FFD27A" : "#6E7883") + '"/>' +
-    '<rect x="' + (cx - 16) + '" y="' + (cy - 30) + '" width="3" height="8" fill="' + (houseLit ? "#FFD27A" : "#6E7883") + '"/><rect x="' + (cx + 13) + '" y="' + (cy - 30) + '" width="3" height="8" fill="' + (houseLit ? "#FFD27A" : "#6E7883") + '"/>' +
-    '</g>');
-  // Veður
-  if (kind === "cloud" || kind === "rain" || kind === "snow") {
-    var cr = rnd(11), cc = night ? "#2E3A4C" : (kind === "cloud" ? "#EEF1F4" : "#D5DBE1");
-    for (var c = 0; c < 6; c++) {
-      var x = cr() * 1150, y2 = 20 + cr() * 50, sc = .8 + cr() * .8;
-      s.push('<g class="cloud" style="animation-delay:-' + (c * 7) + 's" opacity="' + (kind === "cloud" ? .9 : .8) + '"><ellipse cx="' + x.toFixed(0) + '" cy="' + y2.toFixed(0) + '" rx="' + (70 * sc).toFixed(0) + '" ry="' + (16 * sc).toFixed(0) + '" fill="' + cc + '"/><ellipse cx="' + (x + 30 * sc).toFixed(0) + '" cy="' + (y2 - 12 * sc).toFixed(0) + '" rx="' + (38 * sc).toFixed(0) + '" ry="' + (16 * sc).toFixed(0) + '" fill="' + cc + '"/></g>');
-    }
-  }
-  if (kind === "snow") { var sr = rnd(5); s.push('<g class="snow">'); for (var f = 0; f < 120; f++) s.push('<circle cx="' + (sr() * 1200).toFixed(0) + '" cy="' + (sr() * 250 - 250).toFixed(0) + '" r="' + (sr() * 1.6 + .8).toFixed(1) + '" fill="#fff" opacity=".9"/>'); s.push('</g><g class="snow s2">'); for (f = 0; f < 120; f++) s.push('<circle cx="' + (sr() * 1200).toFixed(0) + '" cy="' + (sr() * 250).toFixed(0) + '" r="' + (sr() * 1.6 + .8).toFixed(1) + '" fill="#fff" opacity=".9"/>'); s.push('</g>'); }
-  if (kind === "rain") { var rr = rnd(9); s.push('<g class="rain" stroke="#E4EDF4" stroke-opacity=".55" stroke-width="1.2">'); for (var q = 0; q < 140; q++) { var rx = rr() * 1250, ry = rr() * 500 - 250; s.push('<line x1="' + rx.toFixed(0) + '" y1="' + ry.toFixed(0) + '" x2="' + (rx - 6).toFixed(0) + '" y2="' + (ry + 16).toFixed(0) + '"/>'); } s.push('</g>'); }
-  if (kind === "fog") s.push('<rect y="80" width="1200" height="170" fill="url(#fg)"/>');
-  s.push('<style>.cloud{animation:drift 60s linear infinite alternate}@keyframes drift{to{transform:translateX(60px)}}.snow{animation:fall 14s linear infinite}.snow.s2{animation-duration:20s}@keyframes fall{to{transform:translateY(250px)}}.rain{animation:rain .9s linear infinite}@keyframes rain{to{transform:translate(-12px,250px)}}.aurora{animation:glow 9s ease-in-out infinite alternate;transform-origin:center}@keyframes glow{from{opacity:.55;transform:translateX(0)}to{opacity:1;transform:translateX(-40px)}}@media (prefers-reduced-motion:reduce){.cloud,.snow,.rain,.aurora{animation:none}}</style>');
-  return s.join("");
+// Veðurtákn (inline SVG, sama línustíll og sólartáknið): sól/tungl, sól bak við ský, ský, rigning, snjór, þoka
+function wxIcon(kind, desc, night) {
+  var sunOrMoon = night
+    ? '<path d="M41 12a17 17 0 1 0 15 25A14 14 0 0 1 41 12z"/>'
+    : '<circle cx="34" cy="30" r="11"/><path d="M34 9v5M34 46v5M13 30h5M50 30h5M19 15l3.5 3.5M45.5 41.5 49 45M19 45l3.5-3.5M45.5 18.5 49 15"/>';
+  var cloud = '<path d="M20 52h28a10 10 0 0 0 0-20 14 14 0 0 0-27-3A11 11 0 0 0 20 52z" fill="rgba(255,255,255,.14)"/>';
+  var small = night
+    ? '<path d="M36 10a12 12 0 1 0 11 17A10 10 0 0 1 36 10z"/>'
+    : '<circle cx="24" cy="22" r="8"/><path d="M24 7v4M9 22h4M13.5 11.5l2.8 2.8M34.5 11.5l-2.8 2.8"/>';
+  var body;
+  if (kind === "clear" && /léttskýj/.test((desc || "").toLowerCase())) body = small + cloud;
+  else if (kind === "clear") body = sunOrMoon;
+  else if (kind === "rain") body = cloud + '<path d="M24 57l-3 6M34 57l-3 6M44 57l-3 6"/>';
+  else if (kind === "snow") body = cloud + '<path stroke-width="1.8" d="M22 57v8M18.5 59l7 4M18.5 63l7-4 M34 57v8M30.5 59l7 4M30.5 63l7-4 M46 57v8M42.5 59l7 4M42.5 63l7-4"/>';
+  else if (kind === "fog") body = '<path d="M12 26h40M8 36h48M14 46h36"/>';
+  else body = cloud;
+  return '<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + body + "</svg>";
 }
 
 function renderWeather(w) {
   WX = w;
   var n = (w && w.now) || {}, d = nowUTC(), elev = SUN.altitude(d);
-  var kind = wxKind(n.W, n.T), winter = [10, 11, 0, 1, 2, 3].indexOf(d.getUTCMonth()) >= 0;
+  var kind = wxKind(n.W, n.T);
   var q = new URLSearchParams(location.search); // aðeins til prófunar: ?wx=snow&t=night
   if (q.get("wx")) kind = q.get("wx");
   var tq = { day: 20, dusk: 0, night: -20 }; if (q.get("t") in tq) elev = tq[q.get("t")];
-  $("scene").innerHTML = scene(kind, elev, winter);
-  // Í mjóum glugga sést vinstri hlutinn (bærinn og kirkjan) í stað miðjunnar
-  // Sími: vinstri hlutinn (bærinn og kirkjan). Breiður skjár (hærri gluggi): kirkjan lendir hægra megin við veðurtextann.
-  $("scene").setAttribute("preserveAspectRatio", window.matchMedia("(max-width:767px)").matches ? "xMinYMid slice"
-    : window.matchMedia("(min-width:1025px)").matches ? "xMinYMax slice" : "xMidYMid slice");
+  var night = elev < -6; // sól meira en 6° undir sjóndeildarhring = myrkur
+  $("wxPh").classList.toggle("night", night);
+  $("wxIcon").innerHTML = wxIcon(kind, n.W, night);
   var now = $("wxNow"); now.innerHTML = "";
   now.appendChild(el("div", "lab", "Akureyri núna"));
   now.appendChild(el("div", "t", n.T != null ? Math.round(n.T) + "°" : "–"));
@@ -327,55 +262,40 @@ function renderWeather(w) {
   src.appendChild(document.createTextNode("Spá: ")); src.appendChild(a);
 }
 
-// ---- Bein útsending (hleðst eftir á, teikningin er alltaf undir; ekki ef „dregið úr hreyfingu“ er valið) ----
-// Breiður skjár: byrjar sjálf (nema 18–08). Sími/spjaldtölva: teikningin fyrst og hnappurinn „Beint frá Akureyri“ ræsir útsendinguna
-// (sparar gagnamagn); valið er munað í vafranum (wxMode).
-var wideScreen = window.matchMedia("(min-width:1025px) and (orientation:landscape)").matches;
+// ---- Bein útsending: ræst strax þegar síðan opnast (sími og tölva), hljóðlaus. Himinliturinn og veðurtáknið eru undir og
+// dofna út (0,5 sek.) þegar spilarinn segist spila. Ef hún spilast ekki (orkusparnaður, ekki í loftinu) stendur bakgrunnurinn eftir;
+// engin villuboð. Ekki ef „dregið úr hreyfingu“ er valið í stýrikerfinu.
 var liveAllowed = !window.matchMedia("(prefers-reduced-motion:reduce)").matches
   || /^(force|img)$/.test(new URLSearchParams(location.search).get("live") || ""); // aðeins til prófunar
-var liveTimer = null, liveOK = false;
-function nightHours() { var h = nowUTC().getUTCHours(); return h >= 18 || h < 8; }
-function wantLive() {
-  if (/^(1|force|img)$/.test(new URLSearchParams(location.search).get("live") || "")) return true; // aðeins til prófunar
-  var m = store("wxMode"); return m ? m === "live" : (wideScreen && !nightHours());
-}
-function setToggle(live) { var t = $("wxToggle"); t.hidden = !liveAllowed; t.textContent = live ? "Teikning" : "Beint frá Akureyri"; t.setAttribute("aria-pressed", live ? "true" : "false"); }
-function stopLive() {
-  clearTimeout(liveTimer); liveOK = false; $("live").classList.remove("on"); $("liveCredit").hidden = true;
-  setTimeout(function () { if (!$("live").classList.contains("on")) $("live").innerHTML = ""; }, 900);
+var liveOK = false, liveT0 = performance.now();
+function liveOn() {
+  if (liveOK) return; liveOK = true;
+  $("live").classList.add("on"); $("vedur").classList.add("live-on"); $("liveCredit").hidden = false;
+  try { console.log("Bein útsending spilar eftir " + Math.round(performance.now() - liveT0) + " ms"); } catch (e) {}
 }
 function startLive() {
-  if (!liveAllowed) return;
+  if (!liveAllowed || new URLSearchParams(location.search).get("live") === "0") return;
   var box = $("live"); box.innerHTML = "";
   if (new URLSearchParams(location.search).get("live") === "img") { // aðeins til prófunar á útsneiðinni
     var im = el("img", "media"); im.alt = ""; im.src = "https://i.ytimg.com/vi/" + YT_ID + "/maxresdefault_live.jpg";
-    box.appendChild(im); liveOK = true; box.classList.add("on"); $("liveCredit").hidden = false; return;
+    im.onload = liveOn; box.appendChild(im); return;
   }
   var f = document.createElement("iframe"); f.className = "media";
   f.title = "Bein útsending frá Akureyri (Akureyrarbær)"; f.tabIndex = -1; f.setAttribute("aria-hidden", "true");
-  f.allow = "autoplay; encrypted-media; picture-in-picture";
+  f.allow = "autoplay; encrypted-media; picture-in-picture"; f.setAttribute("fetchpriority", "high"); f.loading = "eager";
   f.src = "https://www.youtube-nocookie.com/embed/" + YT_ID + "?autoplay=1&mute=1&controls=0&playsinline=1&modestbranding=1&rel=0&iv_load_policy=3&disablekb=1&enablejsapi=1&origin=" + encodeURIComponent(location.origin);
   // Spilarinn segir frá stöðu sinni með postMessage; fyrst þegar hann spilar er myndin sýnd
   f.onload = function () { try { f.contentWindow.postMessage(JSON.stringify({ event: "listening", id: 1 }), "*"); } catch (e) {} };
   box.appendChild(f);
-  clearTimeout(liveTimer);
-  liveTimer = setTimeout(function () { if (!liveOK) { stopLive(); setToggle(false); } }, LIVE_TIMEOUT); // engin villuboð
 }
 window.addEventListener("message", function (ev) {
   if (!/youtube(-nocookie)?\.com$/.test((ev.origin || "").replace(/^https?:\/\/(www\.)?/, ""))) return;
   var d; try { d = typeof ev.data === "string" ? JSON.parse(ev.data) : ev.data; } catch (e) { return; }
   var st = d && d.info && (d.info.playerState != null ? d.info.playerState : null);
-  if (st === 1 && !liveOK) { liveOK = true; clearTimeout(liveTimer); $("live").classList.add("on"); $("liveCredit").hidden = false; }
-  if (d && d.event === "onError") { stopLive(); setToggle(false); }
+  if (st === 1) liveOn();
 });
-$("wxToggle").addEventListener("click", function () {
-  var live = !$("live").classList.contains("on") && !$("live").firstChild;
-  store("wxMode", live ? "live" : "draw"); setToggle(live);
-  if (live) startLive(); else stopLive();
-});
-setToggle(liveAllowed && wantLive());
 (function () { var q = new URLSearchParams(location.search); if (q.get("ly")) $("vedur").style.setProperty("--live-y", q.get("ly") + "%"); })(); // aðeins til prófunar
-if (liveAllowed && wantLive()) window.addEventListener("load", function () { setTimeout(startLive, 600); });
+startLive(); // strax, áður en fréttir, leikir o.fl. eru sótt
 
 // ================= Forsíðan: fréttir, leikir, viðburðir, staðan, flug, mest lesið =================
 var GAMES = [], NEWS = [];
