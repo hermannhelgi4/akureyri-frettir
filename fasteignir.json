@@ -23,6 +23,101 @@
  },
  "eignir": [
   {
+   "a": "Kjarnagata 61, íb. 209",
+   "gata": "Kjarnagata",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 84.0,
+   "herb": null,
+   "verd": 71900000,
+   "nr": 949948,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/949948/949948_228021_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 949948,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/949948",
+     "verd": 71900000
+    }
+   ]
+  },
+  {
+   "a": "Snægil 30, íb. 201",
+   "gata": "Snægil",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 70.0,
+   "herb": 2,
+   "verd": 49900000,
+   "nr": 949885,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/949885/949885_560935_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 949885,
+     "url": "https://www.byggd.is/soluskra/eign/949885",
+     "verd": 49900000
+    }
+   ]
+  },
+  {
+   "a": "Kjarnagata 43, íb. 102",
+   "gata": "Kjarnagata",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 55.0,
+   "herb": null,
+   "verd": 48900000,
+   "nr": 949883,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/949883/949883_142539_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 949883,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/949883",
+     "verd": 48900000
+    }
+   ]
+  },
+  {
+   "a": "Skottugil 1, íb. 101",
+   "gata": "Skottugil",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 87.0,
+   "herb": null,
+   "verd": 64900000,
+   "nr": 949739,
+   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/949739/949739_207328_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "kasa",
+     "id": 949739,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/949739",
+     "verd": 64900000
+    }
+   ]
+  },
+  {
+   "a": "Kjarnagata 50, íb. 102",
+   "gata": "Kjarnagata",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 86.0,
+   "herb": 3,
+   "verd": 59500000,
+   "nr": 949683,
+   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/949683/949683_494059_1.jpg&size=870x534",
+   "solur": [
+    {
+     "s": "byggd",
+     "id": 949683,
+     "url": "https://www.byggd.is/soluskra/eign/949683",
+     "verd": 59500000
+    }
+   ]
+  },
+  {
    "a": "Brekkugata 36, íb. 502",
    "gata": "Brekkugata",
    "pn": 600,
@@ -3294,25 +3389,6 @@
    ]
   },
   {
-   "a": "Skarðshlíð 4f",
-   "gata": "Skarðshlíð",
-   "pn": 603,
-   "teg": "Fjölbýli",
-   "m2": 60.0,
-   "herb": null,
-   "verd": 43900000,
-   "nr": 943036,
-   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/943036/943036_917196_1.jpg&size=560x420",
-   "solur": [
-    {
-     "s": "fs",
-     "id": 943036,
-     "url": "https://www.fsfasteignir.is/soluskra/eign/943036",
-     "verd": 43900000
-    }
-   ]
-  },
-  {
    "a": "Hulduholt 5",
    "gata": "Hulduholt",
    "pn": 603,
@@ -3521,44 +3597,6 @@
    ]
   },
   {
-   "a": "Snægil 30, íb. 201",
-   "gata": "Snægil",
-   "pn": 603,
-   "teg": "Fjölbýli",
-   "m2": 70.0,
-   "herb": 2,
-   "verd": 49900000,
-   "nr": 941799,
-   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/941799/941799_103077_1.jpg&size=870x534",
-   "solur": [
-    {
-     "s": "byggd",
-     "id": 941799,
-     "url": "https://www.byggd.is/soluskra/eign/941799",
-     "verd": 49900000
-    }
-   ]
-  },
-  {
-   "a": "Fannagil 10",
-   "gata": "Fannagil",
-   "pn": 603,
-   "teg": "Einbýli",
-   "m2": 227.0,
-   "herb": null,
-   "verd": 154900000,
-   "nr": 941781,
-   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/941781/941781_978880_1.jpg&size=560x420",
-   "solur": [
-    {
-     "s": "fs",
-     "id": 941781,
-     "url": "https://www.fsfasteignir.is/soluskra/eign/941781",
-     "verd": 154900000
-    }
-   ]
-  },
-  {
    "a": "Brekkugata 36, íb. 701",
    "gata": "Brekkugata",
    "pn": 600,
@@ -3580,25 +3618,6 @@
      "id": 848347,
      "url": "https://www.eignaver.is/soluskra/eign/848347",
      "verd": 176000000
-    }
-   ]
-  },
-  {
-   "a": "Stekkjartún 22, íb. 101",
-   "gata": "Stekkjartún",
-   "pn": 600,
-   "teg": "Fjölbýli",
-   "m2": 87.0,
-   "herb": 3,
-   "verd": 59900000,
-   "nr": 941639,
-   "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/941639/941639_683723_1.jpg&size=870x534",
-   "solur": [
-    {
-     "s": "byggd",
-     "id": 941639,
-     "url": "https://www.byggd.is/soluskra/eign/941639",
-     "verd": 59900000
     }
    ]
   },
@@ -5600,7 +5619,7 @@
    ]
   },
   {
-   "a": "Vaðlatún 6, íb. 103",
+   "a": "Vaðlatún 6, 103 - Búseturé",
    "gata": "Vaðlatún",
    "pn": 600,
    "teg": "Raðhús",
@@ -5710,25 +5729,6 @@
      "id": 927113,
      "url": "https://www.kaupa.is/soluskra/eign/927113",
      "verd": 34000000
-    }
-   ]
-  },
-  {
-   "a": "Skottugil 1, íb. 101",
-   "gata": "Skottugil",
-   "pn": 603,
-   "teg": "Fjölbýli",
-   "m2": 87.0,
-   "herb": null,
-   "verd": 64900000,
-   "nr": 926850,
-   "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/926850/926850_234382_1.jpg&size=560x420",
-   "solur": [
-    {
-     "s": "kasa",
-     "id": 926850,
-     "url": "https://www.kasafasteignir.is/soluskra/eign/926850",
-     "verd": 64900000
     }
    ]
   },

@@ -4,6 +4,44 @@
    "items": [
     {
      "site": "byggd",
+     "id": 949885,
+     "url": "https://www.byggd.is/soluskra/eign/949885",
+     "a": "Snægil 30, íb. 201",
+     "gata": "Snægil",
+     "nr": "30",
+     "staf": "",
+     "ib": "201",
+     "pn": 603,
+     "teg": "Fjölbýli",
+     "m2": 70.0,
+     "herb": 2,
+     "verd": 49900000,
+     "verd_txt": null,
+     "leiga": false,
+     "listamynd": "/thumb.php?file=fasteignir/949885/949885_560935_1.jpg&size=458x281",
+     "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/949885/949885_560935_1.jpg&size=870x534"
+    },
+    {
+     "site": "byggd",
+     "id": 949683,
+     "url": "https://www.byggd.is/soluskra/eign/949683",
+     "a": "Kjarnagata 50, íb. 102",
+     "gata": "Kjarnagata",
+     "nr": "50",
+     "staf": "",
+     "ib": "102",
+     "pn": 600,
+     "teg": "Fjölbýli",
+     "m2": 86.0,
+     "herb": 3,
+     "verd": 59500000,
+     "verd_txt": null,
+     "leiga": false,
+     "listamynd": "/thumb.php?file=fasteignir/949683/949683_494059_1.jpg&size=458x281",
+     "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/949683/949683_494059_1.jpg&size=870x534"
+    },
+    {
+     "site": "byggd",
      "id": 948520,
      "url": "https://www.byggd.is/soluskra/eign/948520",
      "a": "Skútagil 3, íb. 101",
@@ -536,44 +574,6 @@
     },
     {
      "site": "byggd",
-     "id": 941799,
-     "url": "https://www.byggd.is/soluskra/eign/941799",
-     "a": "Snægil 30, íb. 201",
-     "gata": "Snægil",
-     "nr": "30",
-     "staf": "",
-     "ib": "201",
-     "pn": 603,
-     "teg": "Fjölbýli",
-     "m2": 70.0,
-     "herb": 2,
-     "verd": 49900000,
-     "verd_txt": null,
-     "leiga": false,
-     "listamynd": "/thumb.php?file=fasteignir/941799/941799_103077_1.jpg&size=458x281",
-     "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/941799/941799_103077_1.jpg&size=870x534"
-    },
-    {
-     "site": "byggd",
-     "id": 941639,
-     "url": "https://www.byggd.is/soluskra/eign/941639",
-     "a": "Stekkjartún 22, íb. 101",
-     "gata": "Stekkjartún",
-     "nr": "22",
-     "staf": "",
-     "ib": "101",
-     "pn": 600,
-     "teg": "Fjölbýli",
-     "m2": 87.0,
-     "herb": 3,
-     "verd": 59900000,
-     "verd_txt": null,
-     "leiga": false,
-     "listamynd": "/thumb.php?file=fasteignir/941639/941639_683723_1.jpg&size=458x281",
-     "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/941639/941639_683723_1.jpg&size=870x534"
-    },
-    {
-     "site": "byggd",
      "id": 941236,
      "url": "https://www.byggd.is/soluskra/eign/941236",
      "a": "Skarðshlíð 30b",
@@ -588,7 +588,7 @@
      "verd": 49900000,
      "verd_txt": null,
      "leiga": false,
-     "listamynd": "/thumb.php?file=fasteignir/941236/941236_500969_1.jpg&size=458x281",
+     "listamynd": "/thumb.php?file=fasteignir/941236/941236_506365_1.jpg&size=458x281",
      "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/941236/941236_500969_1.jpg&size=870x534"
     },
     {
@@ -937,11 +937,11 @@
      "site": "byggd",
      "id": 930486,
      "url": "https://www.byggd.is/soluskra/eign/930486",
-     "a": "Vaðlatún 6, íb. 103",
+     "a": "Vaðlatún 6, 103 - Búseturé",
      "gata": "Vaðlatún",
      "nr": "6",
      "staf": "",
-     "ib": "103",
+     "ib": "103 - Búseturé",
      "pn": 600,
      "teg": "Raðhús",
      "m2": 122.0,
@@ -949,7 +949,7 @@
      "verd": null,
      "verd_txt": null,
      "leiga": false,
-     "listamynd": "/thumb.php?file=fasteignir/930486/930486_774025_1.jpg&size=458x281",
+     "listamynd": "/thumb.php?file=fasteignir/930486/930486_652080_1.jpg&size=458x281",
      "mynd": "https://www.byggd.is/thumb.php?file=fasteignir/930486/930486_774025_1.jpg&size=870x534"
     },
     {
@@ -2118,6 +2118,44 @@
    "items": [
     {
      "site": "kasa",
+     "id": 949948,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/949948",
+     "a": "Kjarnagata 61, íb. 209",
+     "gata": "Kjarnagata",
+     "nr": "61",
+     "staf": "",
+     "ib": "209",
+     "pn": 600,
+     "teg": "Fjölbýli",
+     "m2": 84.0,
+     "herb": null,
+     "verd": 71900000,
+     "verd_txt": null,
+     "leiga": false,
+     "listamynd": "/thumb.php?file=fasteignir/949948/949948_228021_1.jpg&size=560x420",
+     "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/949948/949948_228021_1.jpg&size=560x420"
+    },
+    {
+     "site": "kasa",
+     "id": 949739,
+     "url": "https://www.kasafasteignir.is/soluskra/eign/949739",
+     "a": "Skottugil 1, íb. 101",
+     "gata": "Skottugil",
+     "nr": "1",
+     "staf": "",
+     "ib": "101",
+     "pn": 603,
+     "teg": "Fjölbýli",
+     "m2": 87.0,
+     "herb": null,
+     "verd": 64900000,
+     "verd_txt": null,
+     "leiga": false,
+     "listamynd": "/thumb.php?file=fasteignir/949739/949739_207328_1.jpg&size=560x420",
+     "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/949739/949739_207328_1.jpg&size=560x420"
+    },
+    {
+     "site": "kasa",
      "id": 949309,
      "url": "https://www.kasafasteignir.is/soluskra/eign/949309",
      "a": "Lautarmói 3, íb. 305",
@@ -3144,25 +3182,6 @@
     },
     {
      "site": "kasa",
-     "id": 926850,
-     "url": "https://www.kasafasteignir.is/soluskra/eign/926850",
-     "a": "Skottugil 1, íb. 101",
-     "gata": "Skottugil",
-     "nr": "1",
-     "staf": "",
-     "ib": "101",
-     "pn": 603,
-     "teg": "Fjölbýli",
-     "m2": 87.0,
-     "herb": null,
-     "verd": 64900000,
-     "verd_txt": null,
-     "leiga": false,
-     "listamynd": "/thumb.php?file=fasteignir/926850/926850_234382_1.jpg&size=560x420",
-     "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/926850/926850_234382_1.jpg&size=560x420"
-    },
-    {
-     "site": "kasa",
      "id": 926625,
      "url": "https://www.kasafasteignir.is/soluskra/eign/926625",
      "a": "Hofsbót 2, íb. 204",
@@ -3428,10 +3447,29 @@
      "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/811745/811745_563440_1.jpg&size=560x420"
     }
    ],
-   "alls": 69
+   "alls": 70
   },
   "fs": {
    "items": [
+    {
+     "site": "fs",
+     "id": 949883,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/949883",
+     "a": "Kjarnagata 43, íb. 102",
+     "gata": "Kjarnagata",
+     "nr": "43",
+     "staf": "",
+     "ib": "102",
+     "pn": 600,
+     "teg": "Fjölbýli",
+     "m2": 55.0,
+     "herb": null,
+     "verd": 48900000,
+     "verd_txt": null,
+     "leiga": false,
+     "listamynd": "/thumb.php?file=fasteignir/949883/949883_142539_1.jpg&size=560x420",
+     "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/949883/949883_142539_1.jpg&size=560x420"
+    },
     {
      "site": "fs",
      "id": 949540,
@@ -3928,25 +3966,6 @@
     },
     {
      "site": "fs",
-     "id": 943036,
-     "url": "https://www.fsfasteignir.is/soluskra/eign/943036",
-     "a": "Skarðshlíð 4f",
-     "gata": "Skarðshlíð",
-     "nr": "4",
-     "staf": "f",
-     "ib": "",
-     "pn": 603,
-     "teg": "Fjölbýli",
-     "m2": 60.0,
-     "herb": null,
-     "verd": 43900000,
-     "verd_txt": null,
-     "leiga": false,
-     "listamynd": "/thumb.php?file=fasteignir/943036/943036_917196_1.jpg&size=560x420",
-     "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/943036/943036_917196_1.jpg&size=560x420"
-    },
-    {
-     "site": "fs",
      "id": 943035,
      "url": "https://www.fsfasteignir.is/soluskra/eign/943035",
      "a": "Hulduholt 5",
@@ -3982,25 +4001,6 @@
      "leiga": false,
      "listamynd": "/thumb.php?file=fasteignir/942527/942527_97764_1.jpg&size=560x420",
      "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/942527/942527_97764_1.jpg&size=560x420"
-    },
-    {
-     "site": "fs",
-     "id": 941781,
-     "url": "https://www.fsfasteignir.is/soluskra/eign/941781",
-     "a": "Fannagil 10",
-     "gata": "Fannagil",
-     "nr": "10",
-     "staf": "",
-     "ib": "",
-     "pn": 603,
-     "teg": "Einbýli",
-     "m2": 227.0,
-     "herb": null,
-     "verd": 154900000,
-     "verd_txt": null,
-     "leiga": false,
-     "listamynd": "/thumb.php?file=fasteignir/941781/941781_978880_1.jpg&size=560x420",
-     "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/941781/941781_978880_1.jpg&size=560x420"
     },
     {
      "site": "fs",
@@ -4497,7 +4497,7 @@
      "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/732603/732603_27978_1.jpg&size=560x420"
     }
    ],
-   "alls": 56
+   "alls": 55
   },
   "eignaver": {
    "items": [
@@ -8943,7 +8943,6 @@
   "byggd:944304": "https://www.byggd.is/thumb.php?file=fasteignir/944304/944304_86117_1.jpg&size=870x534",
   "byggd:944281": "https://www.byggd.is/thumb.php?file=fasteignir/944281/944281_374750_1.jpg&size=870x534",
   "byggd:944262": "https://www.byggd.is/thumb.php?file=fasteignir/944262/944262_606425_1.jpg&size=870x534",
-  "byggd:941639": "https://www.byggd.is/thumb.php?file=fasteignir/941639/941639_683723_1.jpg&size=870x534",
   "byggd:940753": "https://www.byggd.is/thumb.php?file=fasteignir/940753/940753_992735_1.jpg&size=870x534",
   "byggd:939264": "https://www.byggd.is/thumb.php?file=fasteignir/939264/939264_333054_1.jpg&size=870x534",
   "byggd:938979": "https://www.byggd.is/thumb.php?file=fasteignir/938979/938979_288708_1.jpg&size=870x534",
@@ -8995,7 +8994,6 @@
   "byggd:944358": "https://www.byggd.is/thumb.php?file=fasteignir/944358/944358_593235_1.jpg&size=870x534",
   "byggd:944357": "https://www.byggd.is/thumb.php?file=fasteignir/944357/944357_425559_1.jpg&size=870x534",
   "byggd:944303": "https://www.byggd.is/thumb.php?file=fasteignir/944303/944303_659660_1.jpg&size=870x534",
-  "byggd:941799": "https://www.byggd.is/thumb.php?file=fasteignir/941799/941799_103077_1.jpg&size=870x534",
   "byggd:941236": "https://www.byggd.is/thumb.php?file=fasteignir/941236/941236_500969_1.jpg&size=870x534",
   "byggd:941155": "https://www.byggd.is/thumb.php?file=fasteignir/941155/941155_504046_1.jpg&size=870x534",
   "byggd:937885": "https://www.byggd.is/thumb.php?file=fasteignir/937885/937885_295748_1.jpg&size=870x534",
@@ -9084,7 +9082,6 @@
   "kasa:932501": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/932501/932501_126893_1.jpg&size=560x420",
   "kasa:931736": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/931736/931736_439768_1.jpg&size=560x420",
   "kasa:929216": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/929216/929216_320199_1.jpg&size=560x420",
-  "kasa:926850": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/926850/926850_234382_1.jpg&size=560x420",
   "kasa:926625": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/926625/926625_600019_1.jpg&size=560x420",
   "kasa:924614": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/924614/924614_934545_1.jpg&size=560x420",
   "kasa:924613": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/924613/924613_237065_1.jpg&size=560x420",
@@ -9124,10 +9121,8 @@
   "fs:943043": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/943043/943043_313990_1.jpg&size=560x420",
   "fs:943038": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/943038/943038_847437_1.jpg&size=560x420",
   "fs:943037": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/943037/943037_146307_1.jpg&size=560x420",
-  "fs:943036": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/943036/943036_917196_1.jpg&size=560x420",
   "fs:943035": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/943035/943035_246543_1.jpg&size=560x420",
   "fs:942527": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/942527/942527_97764_1.jpg&size=560x420",
-  "fs:941781": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/941781/941781_978880_1.jpg&size=560x420",
   "fs:941663": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/941663/941663_455732_1.jpg&size=560x420",
   "fs:941516": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/941516/941516_878164_1.jpg&size=560x420",
   "fs:941514": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/941514/941514_609174_1.jpg&size=560x420",
@@ -9386,6 +9381,11 @@
   "kaupa:844515": "https://www.kaupa.is/thumb.php?file=fasteignir/844515/844515_574916_1.jpg&size=560x420",
   "kaupa:841318": "https://www.kaupa.is/thumb.php?file=fasteignir/841318/841318_445565_1.jpg&size=560x420",
   "kaupa:908877": "https://www.kaupa.is/thumb.php?file=fasteignir/908877/908877_456326_1.jpg&size=560x420",
-  "fs:949540": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/949540/949540_463446_1.jpg&size=560x420"
+  "fs:949540": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/949540/949540_463446_1.jpg&size=560x420",
+  "byggd:949885": "https://www.byggd.is/thumb.php?file=fasteignir/949885/949885_560935_1.jpg&size=870x534",
+  "byggd:949683": "https://www.byggd.is/thumb.php?file=fasteignir/949683/949683_494059_1.jpg&size=870x534",
+  "kasa:949948": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/949948/949948_228021_1.jpg&size=560x420",
+  "kasa:949739": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/949739/949739_207328_1.jpg&size=560x420",
+  "fs:949883": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/949883/949883_142539_1.jpg&size=560x420"
  }
 }
