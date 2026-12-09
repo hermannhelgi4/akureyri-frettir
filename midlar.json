@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-09T09:30:50+00:00",
+ "uppfaert": "2026-12-09T09:40:55+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -150,9 +150,9 @@
    "midill": "Listasafnið á Akureyri",
    "straumur_virkar": true,
    "villa": null,
-   "nyjast": "2026-12-04",
-   "dagar": 5,
-   "vidvorun": true
+   "nyjast": "2026-12-09",
+   "dagar": 0,
+   "vidvorun": false
   },
   {
    "midill": "Minjasafnið á Akureyri",
