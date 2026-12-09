@@ -89,11 +89,22 @@ AB.page = function (opt) {
     var ab = el("a", "btn solid", "Sækja appið"); ab.id = "appBtn"; ab.href = APP_STORE_URL || "#"; ab.hidden = !APP_STORE_URL; right.appendChild(ab);
     right.appendChild(themeButton());
     row.appendChild(right); hd.appendChild(row);
-    var nw = el("div", "wrap nav-wrap");
+    var bar = el("div", "navbar"), nw = el("div", "wrap nav-wrap");
     var nav = el("nav", "nav"); nav.setAttribute("aria-label", "Efnisflokkar");
     AB.NAV.forEach(function (n) { var a = el("a", "", n[1]); a.href = n[0] + ".html"; if (n[0] === page) a.setAttribute("aria-current", "page"); nav.appendChild(a); });
-    nw.appendChild(nav); hd.appendChild(nw);
-    h.replaceWith(hd);
+    nw.appendChild(nav); bar.appendChild(nw);
+    h.replaceWith(hd, bar); // fliparöðin er utan hausins svo hún geti fest sig efst á allri síðunni
+    // Skuggi undir fliparöðinni þegar hún er föst (hausinn horfinn upp af skjánum)
+    var stuckTick = false;
+    var onScroll = function () { if (stuckTick) return; stuckTick = true; requestAnimationFrame(function () { stuckTick = false; bar.classList.toggle("stuck", hd.getBoundingClientRect().bottom <= 0); }); };
+    window.addEventListener("scroll", onScroll, { passive: true }); onScroll();
+    // Í síma: opni flipinn alltaf sýnilegur í röðinni sem rennur til hliðar (aftur þegar letrið hefur hlaðist, því breiddin breytist)
+    var showCur = function () {
+      var cur = nav.querySelector('[aria-current="page"]');
+      if (cur && nav.scrollWidth > nav.clientWidth) nav.scrollLeft = Math.max(0, cur.offsetLeft - (nav.clientWidth - cur.offsetWidth) / 2);
+    };
+    showCur(); window.addEventListener("load", showCur);
+    try { document.fonts.ready.then(showCur); } catch (e) {}
   }
   if (f) {
     var ft = el("footer", "wrap"); ft.id = "fotur";

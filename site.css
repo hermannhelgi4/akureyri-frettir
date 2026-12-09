@@ -31,7 +31,15 @@ img{max-width:100%;display:block}
 
 /* Haus */
 /* Haus (Hjarta Akureyrar): ljós stika, logo til vinstri, dagsetning til hægri, fliparnir undir */
-.mast{--mast-bg:#FFFFFF;--mast-line:#D9D7CF;--brand-red:#E3262F;--tl-box:#15171C;--tl-edge:#15171C;background:var(--mast-bg);border-bottom:1px solid var(--mast-line)}
+:root{--mast-bg:#FFFFFF;--mast-line:#D9D7CF;--brand-red:#E3262F;--tl-box:#15171C;--tl-edge:#15171C;--navbar-h:46px}
+.mast{background:var(--mast-bg)}
+/* Fliparöðin er sér stika undir hausnum og festist efst þegar skrunað er (logo og dagsetning skrunast burt) */
+.navbar{position:sticky;top:0;z-index:50;background:var(--mast-bg);border-bottom:1px solid var(--mast-line);transition:box-shadow .2s ease}
+.navbar.stuck{box-shadow:0 2px 10px rgba(0,0,0,.08)}
+:root.dark .navbar.stuck{box-shadow:0 2px 12px rgba(0,0,0,.55)}
+/* tenglar á #kafla lenda ekki undir fliparöðinni */
+html{scroll-padding-top:calc(var(--navbar-h) + 12px)}
+[id]{scroll-margin-top:calc(var(--navbar-h) + 12px)}
 .mast-row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:12px}
 .logo{display:flex;align-items:center;gap:12px;color:var(--ink)}
 .logo .tl{width:26px;height:64px;flex:none;overflow:visible}
@@ -43,7 +51,7 @@ img{max-width:100%;display:block}
 .logo .lt b{font:800 36px/1 var(--sans);letter-spacing:-.02em;color:var(--ink)}
 .logo .lt small{font:600 13px/1.2 var(--sans);letter-spacing:5px;color:#4A4D55;margin-top:4px}
 .mast-r{display:flex;align-items:center;gap:12px}
-:root.dark .mast{--mast-bg:#18191D;--mast-line:#2E3035;--brand-red:#FF4A55;--tl-box:#0A0B0E;--tl-edge:#3A3D45}
+:root.dark{--mast-bg:#18191D;--mast-line:#2E3035;--brand-red:#FF4A55;--tl-box:#0A0B0E;--tl-edge:#3A3D45}
 :root.dark .logo .lt small{color:#9A9DA6}
 .theme-btn{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;flex:none;border-radius:50%;border:1px solid var(--mast-line);background:transparent;color:var(--ink);cursor:pointer;padding:0}
 .theme-btn:hover{background:var(--ad)}
@@ -53,7 +61,7 @@ img{max-width:100%;display:block}
 :root.dark .theme-btn .moon{display:none}
 .mast .today{font:500 14px var(--sans);color:var(--ink2);white-space:nowrap}
 .nav-wrap{border-top:1px solid var(--mast-line)}
-.nav{display:flex;justify-content:flex-start;gap:4px;flex-wrap:wrap;margin-left:-14px}
+.nav{position:relative;display:flex;justify-content:flex-start;gap:4px;flex-wrap:wrap;margin-left:-14px}
 .nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;font:500 15px var(--sans)}
 .nav a:hover{color:var(--green)}
 
@@ -233,7 +241,7 @@ table.fltab tr.next td:first-child{box-shadow:inset 3px 0 0 var(--green)}
 @media (min-width:1024px){
   /* Fylgir með við skrun: dálkurinn teygist niður alla síðuna og auglýsingin límist efst */
   .side.has-ad,.c-adside.has-ad{align-self:stretch}
-  .spons.stick{position:sticky;top:16px}
+  .spons.stick{position:sticky;top:calc(var(--navbar-h) + 16px)}
 }
 @media (max-width:1023px){
   .layout,.layout.wide{grid-template-columns:minmax(0,1fr)}
