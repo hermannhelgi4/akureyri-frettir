@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-09T17:40:50+00:00",
+ "uppfaert": "2026-12-09T17:50:50+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -38,9 +38,9 @@
    "midill": "Dal.is",
    "straumur_virkar": true,
    "villa": null,
-   "nyjast": "2026-12-01",
-   "dagar": 8,
-   "vidvorun": true
+   "nyjast": "2026-12-09",
+   "dagar": 0,
+   "vidvorun": false
   },
   {
    "midill": "SBA-Norðurleið",
