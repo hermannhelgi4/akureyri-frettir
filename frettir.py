@@ -3963,6 +3963,12 @@ def main():
         print("X  Tilboð: villa (%s)" % e)
         offers = []
     try:
+        # Áætlunarflug (easyJet) uppfært sjálfvirkt í flug.json, mest á 3 klst. fresti (aaetlun.py). Ný leið er aldrei birt sjálfkrafa.
+        import aaetlun
+        aaetlun.run(datetime.now().date())
+    except Exception as e:
+        print("X  Áætlun: óvænt villa (%s) – flug.json óbreytt" % e)
+    try:
         flights = load_flights(datetime.now().date())
     except Exception as e:
         print("X  Flug: villa (%s)" % e)

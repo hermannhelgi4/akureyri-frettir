@@ -392,15 +392,20 @@ AB.standings = function (sel, box, stand) {
 var DAYS = ["sun", "mán", "þri", "mið", "fim", "fös", "lau"];
 AB.nextDep = function (f) {
   var t = pd(ymd(nowUTC())), from = pd(f.from), until = pd(f.until), d = t < from ? from : t;
-  for (var i = 0; i < 14; i++) { var x = new Date(d.getTime() + i * 864e5); if (x > until) return null; if ((f.days || []).indexOf(DAYS[x.getUTCDay()]) >= 0) return x; }
-  return null;
+  var ex = (f.extra || []).filter(function (e) { return e >= ymd(t); }).sort()[0];
+  for (var i = 0; i < 14; i++) { var x = new Date(d.getTime() + i * 864e5); if (x > until) break; if ((f.days || []).indexOf(DAYS[x.getUTCDay()]) >= 0 && (f.skip || []).indexOf(ymd(x)) < 0) return ex && pd(ex) < x ? pd(ex) : x; }
+  return ex ? pd(ex) : null;
 };
 AB.shortDate = function (d) { return d.getUTCDate() + ". " + MONS[d.getUTCMonth()] + (d.getUTCFullYear() !== nowUTC().getUTCFullYear() ? " " + d.getUTCFullYear() : ""); };
 // Allar skráðar ferðir sem eru ekki liðnar, raðaðar eftir næstu ferð
 AB.flightRows = function (list) {
   var t0 = ymd(nowUTC()), rows = [];
-  list.forEach(function (f) {
-    if (f.kind === "weekly" && f.until >= t0) { var nx = AB.nextDep(f); rows.push({ f: f, kind: "weekly", next: nx, sort: nx ? ymd(nx) : f.from }); }
+  var seen = {}; // sama leið með fleiri tímabil (t.d. vetur 2026/27 og 2027/28): aðeins sú sem flýgur næst
+  list.slice().sort(function (a, b) { return (a.from || "").localeCompare(b.from || ""); }).forEach(function (f) {
+    if (f.kind === "weekly" && f.until >= t0) {
+      var key = f.operator + "|" + (f.short || f.to); if (seen[key]) return; seen[key] = 1;
+      var nx = AB.nextDep(f); rows.push({ f: f, kind: "weekly", next: nx, sort: nx ? ymd(nx) : f.from });
+    }
     else if (f.kind === "trip" && f.start >= t0) rows.push({ f: f, kind: "trip", next: pd(f.start), sort: f.start });
   });
   return rows.sort(function (a, b) { return a.sort.localeCompare(b.sort); });

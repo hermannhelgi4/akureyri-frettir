@@ -114,10 +114,14 @@ function item(m) {
   if (!m || typeof m !== "object") return null;
   return { kind: m.kind || "", to: m.to || "", short: m.short || "", operator: m.operator || "", note: m.note || "", flag: m.flag || "",
     link: m.link || "", linkText: m.linkText || "", bookRT: m.bookRT || "", bookOW: m.bookOW || "", times: m.times || "", price: m.price || "",
-    days: (m.days || []).map(String), from: pday(m.from), until: pday(m.until), start: pday(m.start), end: pday(m.end), last: pday(m.last), soldout: m.soldout === true };
+    days: (m.days || []).map(String), from: pday(m.from), until: pday(m.until), start: pday(m.start), end: pday(m.end), last: pday(m.last), soldout: m.soldout === true,
+    extra: (m.extra || []).map(pday).filter(function (x) { return x != null; }),
+    skip: (m.skip || []).map(pday).filter(function (x) { return x != null; }) };
 }
 function label(f) { return f.short || f.to; }
 function onDay(f, t) {
+  if (f.extra && f.extra.indexOf(t) >= 0) return true; // stakt aukaflug utan vikudaganna
+  if (f.skip && f.skip.indexOf(t) >= 0) return false;  // ekkert flug þennan dag (t.d. jóladagur)
   if (f.from == null || f.until == null || t < f.from || t > f.until) return false;
   var wd = FL_ORDER[(dObj(t).getUTCDay() + 6) % 7];
   return f.days.indexOf(wd) >= 0;
