@@ -7,7 +7,7 @@ Heimildir (aðeins söluskrár fasteignasalanna sjálfra; ekki Vísir, mbl.is e�
   Byggð          https://www.byggd.is/soluskra
   Kasa           https://www.kasafasteignir.is/soluskra
   FS fasteignir  https://www.fsfasteignir.is/soluskra
-Eignaver (eignaver.is) og Kaupa (kaupa.is, áður Hvammur) bættust við 2026-12-07. Allir keyra á sama kerfi (WebEd Pro). Forsíða söluskrárinnar sýnir aðeins nýjustu eignirnar (30 / 120), svo listinn er
+Eignaver (eignaver.is) og Hvammur (vefurinn kaupa.is) bættust við 2026-12-07. Allir keyra á sama kerfi (WebEd Pro). Forsíða söluskrárinnar sýnir aðeins nýjustu eignirnar (30 / 120), svo listinn er
 sóttur með leitarformi söluskrárinnar (póstnúmer 600–607; eitt POST → ein niðurstöðusíða). Byggð sýnir mest 100 í einni leit:
 ef leitin finnur fleiri er henni skipt eftir póstnúmerum.
 
@@ -36,9 +36,9 @@ SITES = {
     "kasa": {"nafn": "Kasa", "host": "https://www.kasafasteignir.is", "snid": "card"},
     "fs": {"nafn": "FS fasteignir", "host": "https://www.fsfasteignir.is", "snid": "card"},
     "eignaver": {"nafn": "Eignaver", "host": "https://www.eignaver.is", "snid": "openhouse"},
-    "kaupa": {"nafn": "Kaupa", "host": "https://www.kaupa.is", "snid": "card"},  # áður Hvammur
+    "kaupa": {"nafn": "Hvammur", "host": "https://www.kaupa.is", "snid": "card"},  # fasteignasalan Hvammur, vefurinn heitir kaupa.is
 }
-HERB_SITES = {"byggd", "eignaver"}  # sölur sem merkja herbergjafjöldann skýrt (Kasa/FS/Kaupa sýna þrjár tölur með táknum)
+HERB_SITES = {"byggd", "eignaver"}  # sölur sem merkja herbergjafjöldann skýrt (Kasa/FS/Hvammur sýna þrjár tölur með táknum)
 
 TEGUNDIR = {  # tegund á söluvef → tegund á okkar vef
     "fjölbýli": "Fjölbýli", "fjölbýlishús": "Fjölbýli", "íbúð": "Fjölbýli", "nýbygging": "Fjölbýli",
