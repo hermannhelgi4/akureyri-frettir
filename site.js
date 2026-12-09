@@ -87,6 +87,7 @@ AB.page = function (opt) {
     var right = el("div", "mast-r");
     right.appendChild(el("span", "today", AB.longDate(nowUTC())));
     var ab = el("a", "btn solid", "Sækja appið"); ab.id = "appBtn"; ab.href = APP_STORE_URL || "#"; ab.hidden = !APP_STORE_URL; right.appendChild(ab);
+    right.appendChild(themeButton());
     row.appendChild(right); hd.appendChild(row);
     var nw = el("div", "wrap nav-wrap");
     var nav = el("nav", "nav"); nav.setAttribute("aria-label", "Efnisflokkar");
@@ -109,6 +110,28 @@ AB.page = function (opt) {
   visit(opt.view || "news");
   sponsor(page);
 };
+
+// ================= Ljóst / dökkt útlit =================
+// Klasinn .dark á <html> er settur strax í <head> hverrar síðu (svo hún blikki ekki ljós). Val notandans („light“/„dark“) er í
+// localStorage (theme) og gildir á öllum síðum; ef ekkert er valið fylgir síðan stillingu tækisins, líka ef hún breytist.
+function setTheme(dark) {
+  var r = document.documentElement; r.classList.toggle("dark", dark); r.style.colorScheme = dark ? "dark" : "light";
+  var b = document.getElementById("themeBtn");
+  if (b) { b.setAttribute("aria-label", dark ? "Skipta í ljóst útlit" : "Skipta í dökkt útlit"); b.setAttribute("aria-pressed", dark ? "true" : "false"); }
+}
+function themeButton() {
+  var b = el("button", "theme-btn"); b.type = "button"; b.id = "themeBtn";
+  b.innerHTML = '<svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>' +
+    '<svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>';
+  b.addEventListener("click", function () { var d = !document.documentElement.classList.contains("dark"); store("theme", d ? "dark" : "light"); setTheme(d); });
+  setTimeout(function () { setTheme(document.documentElement.classList.contains("dark")); }, 0);
+  return b;
+}
+try {
+  var mq = window.matchMedia("(prefers-color-scheme: dark)");
+  var onSys = function () { if (!store("theme")) setTheme(mq.matches); };
+  if (mq.addEventListener) mq.addEventListener("change", onSys); else if (mq.addListener) mq.addListener(onSys);
+} catch (e) {}
 
 // ================= Auglýsing í hægri dálki (gögn í auglysingar.json) =================
 // "stadur": "allt" = allar síður, "forsida" = aðeins forsíðan, eða listi af síðum (t.d. ["matur", "storf"]).

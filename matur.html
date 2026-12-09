@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<script>(function(){var t=null;try{t=localStorage.getItem("theme")}catch(e){}var d=t?t==="dark":!!(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches);var r=document.documentElement;if(d)r.classList.add("dark");r.style.colorScheme=d?"dark":"light"})()</script>
 <title>Matur – Hjarta Akureyrar</title>
 <meta name="description" content="Veitingastaðir, kaffihús, skyndibiti og ísbúðir á Akureyri með opnunartíma dagsins, og lukkuhjól fyrir þá sem geta ekki valið.">
 <meta property="og:title" content="Matur – Hjarta Akureyrar">
@@ -18,8 +19,8 @@
 .page-h.m p{margin:0;color:var(--mute);font-size:15px}
 .page-h.m p b{color:var(--green)}
 .layout.matur{grid-template-columns:minmax(0,1fr) 360px}
-.hol{margin-top:18px;padding:12px 16px;background:var(--amber-soft);border-left:4px solid var(--amber);color:#5C3606;font-size:15px}
-.hol b{color:#3F2504}
+.hol{margin-top:18px;padding:12px 16px;background:var(--amber-soft);border-left:4px solid var(--amber);color:var(--warn-ink);font-size:15px}
+.hol b{color:var(--warn-ink2)}
 .mfil{align-items:center}
 .mfil .search{flex:1 1 200px;min-width:160px;min-height:44px;padding:0 12px;font:500 15px var(--sans);color:var(--ink);background:var(--paper);border:1px solid var(--ink);border-radius:0}
 .chk{display:flex;align-items:center;gap:8px;font-weight:600;font-size:14px;cursor:pointer;min-height:44px}
@@ -42,12 +43,12 @@
 .s-open strong{color:var(--green)}
 .s-soon strong{color:var(--amber)}
 .s-later strong{color:var(--ink)}
-.s-closed strong,.s-unk strong,.s-hol strong{color:#77766F}
-.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:7px;vertical-align:1px;background:#8A8A84}
+.s-closed strong,.s-unk strong,.s-hol strong{color:var(--mute)}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:7px;vertical-align:1px;background:var(--mute)}
 .s-open .dot{background:var(--green)}
 .s-soon .dot{background:var(--amber)}
 .s-later .dot{background:transparent;border:2px solid var(--ink)}
-.s-unk .dot,.s-hol .dot{background:transparent;border:2px dashed #8A8A84}
+.s-unk .dot,.s-hol .dot{background:transparent;border:2px dashed var(--mute)}
 .mmore{grid-column:1/-1;font-size:13px;font-weight:650;color:var(--green);margin-top:4px}
 .mmore::before{content:"Sjá alla vikuna"}
 .mlist details[open] .mmore::before{content:"Fela"}
@@ -80,7 +81,7 @@
 .hub:hover{background:var(--amber-soft)}
 .hub:disabled{cursor:default;background:var(--paper);color:var(--mute)}
 .wbar{display:flex;gap:10px;justify-content:center;margin-top:14px;flex-wrap:wrap}
-.wbtn{border:2px solid var(--ink);background:var(--ink);color:#fff;border-radius:999px;padding:0 18px;font:700 14px var(--sans);cursor:pointer;min-height:44px}
+.wbtn{border:2px solid var(--ink);background:var(--ink);color:var(--paper);border-radius:999px;padding:0 18px;font:700 14px var(--sans);cursor:pointer;min-height:44px}
 .wbtn.alt{background:transparent;color:var(--ink)}
 .wbtn:disabled{opacity:.45;cursor:default}
 .wmeta{text-align:center;font-size:13px;color:var(--mute);margin-top:8px;min-height:32px}

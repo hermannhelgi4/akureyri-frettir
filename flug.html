@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<script>(function(){var t=null;try{t=localStorage.getItem("theme")}catch(e){}var d=t?t==="dark":!!(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches);var r=document.documentElement;if(d)r.classList.add("dark");r.style.colorScheme=d?"dark":"light"})()</script>
 <title>Flug – Hjarta Akureyrar</title>
 <meta name="description" content="Millilandaflug frá Akureyri: áætlunarflug með dagatali og bókun, leiguflug og pakkaferðir ferðaskrifstofa.">
 <meta property="og:title" content="Flug – Hjarta Akureyrar">
@@ -23,17 +24,17 @@
 .fcard .when{font:700 17px var(--serif);margin:6px 0}
 .fcard .meta{font-size:14px;color:var(--ink2);margin:4px 0}
 .fcard .src{font-size:12px;color:var(--mute);margin-top:8px}
-.pill{display:inline-block;font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;background:#EEEDE7;color:var(--ink2)}
-.pill.warm{background:var(--amber-soft);color:#7A4507}
-.pill.sold{background:#EEEDE7;color:var(--mute)}
-.fbtn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;margin-top:10px;border-radius:999px;font:600 14px var(--sans);cursor:pointer;border:1px solid var(--green);background:var(--green);color:#fff;text-align:center}
+.pill{display:inline-block;font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--chip-bg);color:var(--ink2)}
+.pill.warm{background:var(--amber-soft);color:var(--warn-ink)}
+.pill.sold{background:var(--chip-bg);color:var(--mute)}
+.fbtn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;margin-top:10px;border-radius:999px;font:600 14px var(--sans);cursor:pointer;border:1px solid var(--green);background:var(--green);color:var(--on-green);text-align:center}
 .fbtn.line{background:transparent;color:var(--green)}
 .fcard .fbtn{display:flex;width:fit-content}
 .legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--ink2);margin:8px 0}
 .legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:0}
 .wkrow{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin:10px 0}
-.wkrow span{text-align:center;padding:7px 0;font-size:13px;background:#EEEDE7;color:var(--mute)}
-.wkrow span.on{background:var(--green);color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.wkrow span{text-align:center;padding:7px 0;font-size:13px;background:var(--chip-bg);color:var(--mute)}
+.wkrow span.on{background:var(--green);color:var(--on-green);font-weight:700;text-decoration:underline;text-underline-offset:3px}
 /* Dagatal */
 .cal-nav{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px}
 .cal-nav b{font:700 17px var(--serif)}
@@ -43,7 +44,7 @@
 .cal-grid .wd{text-align:center;font-size:12px;font-weight:600;color:var(--mute);padding:4px 0}
 .cal-grid button,.cal-grid .blank{aspect-ratio:1;min-height:40px}
 .cal-grid button{position:relative;border:1px solid transparent;background:transparent;font:500 14px var(--sans);color:var(--ink);cursor:default;padding:0}
-.cal-grid button.past{color:#B5B3AA}
+.cal-grid button.past{color:var(--past)}
 .cal-grid button.fl{color:#fff;font-weight:700;cursor:pointer}
 /* Flugdagur: litur OG punktur undir tölunni (ekki aðeins litur) */
 .cal-grid button.fl::after{content:"";position:absolute;left:50%;bottom:5px;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:#fff}

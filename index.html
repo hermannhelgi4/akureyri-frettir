@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<script>(function(){var t=null;try{t=localStorage.getItem("theme")}catch(e){}var d=t?t==="dark":!!(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches);var r=document.documentElement;if(d)r.classList.add("dark");r.style.colorScheme=d?"dark":"light"})()</script>
 <title>Hjarta Akureyrar</title>
 <meta name="description" content="Hjarta Akureyrar: fréttir, viðburðir, íþróttir, flug og veður á Akureyri á einni síðu.">
 <meta property="og:title" content="Hjarta Akureyrar">
@@ -80,13 +81,13 @@
 .q-opt .q-bar{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--green-soft);z-index:0}
 .q-opt.is-right{border-color:var(--green);border-width:2px;background:var(--green-soft)}
 .q-opt.is-right .q-mark{color:var(--green)}
-.q-opt.is-wrong{border-color:#B3261E;border-width:2px}
-.q-opt.is-wrong .q-mark{color:#B3261E}
+.q-opt.is-wrong{border-color:var(--bad);border-width:2px}
+.q-opt.is-wrong .q-mark{color:var(--bad)}
 .q-opt.is-dim{opacity:.6}
 .q-res{margin-top:12px;font-size:15px}
 .q-res b{display:block;font-size:16px;margin-bottom:4px}
 .q-res b.ok{color:var(--green)}
-.q-res b.no{color:#B3261E}
+.q-res b.no{color:var(--bad)}
 .q-res p{margin:0;color:var(--ink2)}
 .bottom{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 300px;column-gap:32px;border-top:1px solid var(--hair);padding-top:8px;margin-top:8px;align-items:start}
 /* Meðalbreidd: aðalefni + hægri dálkur, leikir og staða undir */
