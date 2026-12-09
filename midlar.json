@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-09T06:30:54+00:00",
+ "uppfaert": "2026-12-09T07:00:50+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -134,8 +134,8 @@
    "midill": "VMA",
    "straumur_virkar": true,
    "villa": null,
-   "nyjast": "2026-12-08",
-   "dagar": 1,
+   "nyjast": "2026-12-09",
+   "dagar": 0,
    "vidvorun": false
   },
   {
@@ -212,8 +212,8 @@
   },
   {
    "midill": "Kjarnafæði Norðlenska",
-   "straumur_virkar": false,
-   "villa": "<urlopen error [SSL] record layer failure (_ssl.c:1011)> [https://www.kn.is/feed/rss2]",
+   "straumur_virkar": true,
+   "villa": null,
    "nyjast": "2026-11-27",
    "dagar": 12,
    "vidvorun": true
