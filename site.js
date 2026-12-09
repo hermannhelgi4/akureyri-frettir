@@ -221,11 +221,24 @@ AB.openTeams = function () {
 // ================= Fréttir =================
 AB.sortNews = function (news) { return news.filter(function (a) { return a.title; }).sort(function (a, b) { return (b.date || "").localeCompare(a.date || ""); }); };
 function byline(n) { var b = el("div", "by"); b.appendChild(el("b", "", n.source)); b.appendChild(document.createTextNode(" · " + agoTxt(n.date))); return b; }
-AB.newsLead = function (lead) {
+// Fyrsta setningin úr útdrætti fréttar (fréttaflipinn sýnir aðeins hana). Punktur telst setningarlok ef stór stafur, tala eða
+// gæsalappir koma á eftir og orðið á undan er ekki skammstöfun („kl.“, „t.d.“ …) eða raðtala („2. sæti“ – lágstafur á eftir).
+var ABBR = /(^|\s)(kl|t\.d|o\.fl|o\.s\.frv|þ\.e|þ\.á\.m|m\.a|u\.þ\.b|sbr|nr|ca|dr|hr|skv|ath|frh|o\.þ\.h|e\.t\.v|þ\.m\.t)\.$/i;
+AB.firstSentence = function (txt) {
+  txt = String(txt || "").replace(/\s+/g, " ").trim();
+  var re = /[.!?…]+["“”»']?(?=\s+["„“«]?[A-ZÁÐÉÍÓÚÝÞÆÖ0-9])/g, m;
+  while ((m = re.exec(txt))) {
+    var head = txt.slice(0, m.index + 1);
+    if (m[0] === "." && ABBR.test(head)) continue;
+    return txt.slice(0, m.index + m[0].length);
+  }
+  return txt.replace(/\s*(\.\.\.|…)$/, "…");
+};
+AB.newsLead = function (lead, oneSentence) {
   var a = el("a"); a.href = lead.link; a.target = "_blank"; a.rel = "noopener"; a.dataset.track = "1";
   if (lead.image) { var im = el("div", "img"), i = el("img"); i.src = lead.image; i.alt = lead.title; im.appendChild(i); a.appendChild(im); }
   a.appendChild(el("h3", "hl", lead.title));
-  if (lead.summary) a.appendChild(el("p", "", lead.summary));
+  if (lead.summary) a.appendChild(el("p", "", oneSentence ? AB.firstSentence(lead.summary) : lead.summary));
   a.appendChild(byline(lead));
   return a;
 };
@@ -233,7 +246,7 @@ AB.newsItem = function (n, withSummary) {
   var it = el("a", "item" + (n.image ? "" : " noimg")); it.href = n.link; it.target = "_blank"; it.rel = "noopener"; it.dataset.track = "1";
   var t = el("div"); t.appendChild(el("h4", "hl", n.title));
   // Útdráttur aðeins ef hann er raunverulegur texti (sumir miðlar setja bara veffangið sitt þar)
-  if (withSummary && n.summary && n.summary !== n.title && n.summary.trim().indexOf(" ") > 0) t.appendChild(el("p", "sum", n.summary));
+  if (withSummary && n.summary && n.summary !== n.title && n.summary.trim().indexOf(" ") > 0) t.appendChild(el("p", "sum", withSummary === "first" ? AB.firstSentence(n.summary) : n.summary));
   t.appendChild(byline(n)); it.appendChild(t);
   if (n.image) { var th = el("div", "th"), ti = el("img"); ti.src = n.image; ti.alt = n.title; ti.loading = "lazy"; th.appendChild(ti); it.appendChild(th); }
   return it;

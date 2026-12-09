@@ -58,10 +58,15 @@
 var $ = AB.$, el = AB.el;
 AB.page({ page: "frettir", view: "news" });
 var NEWS = [], STEP = 20, shown = STEP, state = { cat: "", src: "", q: "" };
-var CAT_ORDER = ["Fréttir", "Bærinn", "Íþróttir", "Nærsveitir"];
+// Síur á vefnum → flokkar í news.json. „Akureyri“ = allt sem var undir Fréttir og Bærinn. Frétt getur verið í fleiri en einum flokki.
+var FILTERS = [["", "Allt"], ["Akureyri", "Akureyri", ["Fréttir", "Bærinn"]], ["Nærsveitir", "Nærsveitir", ["Nærsveitir"]], ["Íþróttir", "Íþróttir", ["Íþróttir"]]];
+function catsOf(n) { return n.cats || [n.category]; }
 
 function matches(n) {
-  if (state.cat && (n.cats || [n.category]).indexOf(state.cat) < 0) return false;
+  if (state.cat) {
+    var want = (FILTERS.filter(function (f) { return f[0] === state.cat; })[0] || [])[2] || [state.cat];
+    if (!catsOf(n).some(function (c) { return want.indexOf(c) >= 0; })) return false;
+  }
   if (state.src && n.source !== state.src) return false;
   if (state.q && n.title.toLowerCase().indexOf(state.q.toLowerCase()) < 0) return false;
   return true;
@@ -70,17 +75,16 @@ function render() {
   var list = NEWS.filter(matches), lead = $("lead"), box = $("list");
   lead.innerHTML = ""; box.innerHTML = "";
   if (!list.length) { lead.appendChild(el("p", "empty", "Engar fréttir passa við valið. Prófaðu aðra síu eða leit.")); $("more").hidden = true; return; }
-  lead.appendChild(AB.newsLead(list[0]));
-  list.slice(1, shown).forEach(function (n) { box.appendChild(AB.newsItem(n, true)); });
+  // Aðeins fyrirsögn og fyrsta setningin; smellt á fréttina til að lesa meira hjá miðlinum
+  lead.appendChild(AB.newsLead(list[0], true));
+  list.slice(1, shown).forEach(function (n) { box.appendChild(AB.newsItem(n, "first")); });
   $("more").hidden = list.length <= shown;
 }
 function buildFilters() {
-  var cats = {}; NEWS.forEach(function (n) { (n.cats || [n.category]).forEach(function (c) { if (c) cats[c] = 1; }); });
-  var order = Object.keys(cats).sort(function (a, b) { return ((CAT_ORDER.indexOf(a) + 1 || 99) - (CAT_ORDER.indexOf(b) + 1 || 99)) || a.localeCompare(b, "is"); });
   var box = $("cats");
-  [""].concat(order).forEach(function (c) {
-    var b = el("button", "chip", c || "Allt"); b.type = "button"; b.setAttribute("aria-pressed", c === state.cat ? "true" : "false");
-    b.addEventListener("click", function () { state.cat = c; shown = STEP; [].forEach.call(box.children, function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); render(); });
+  FILTERS.forEach(function (f) {
+    var b = el("button", "chip", f[1]); b.type = "button"; b.setAttribute("aria-pressed", f[0] === state.cat ? "true" : "false");
+    b.addEventListener("click", function () { state.cat = f[0]; shown = STEP; [].forEach.call(box.children, function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); render(); });
     box.appendChild(b);
   });
   var srcs = {}; NEWS.forEach(function (n) { srcs[n.source] = 1; });
