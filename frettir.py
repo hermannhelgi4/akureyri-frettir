@@ -605,17 +605,60 @@ def load_weather():
         return _load("weather.json", None)
 
 
-CONTACT_EMAIL = "hermannh2000@gmail.com"  # netfang sem sýnt er í persónuverndartexta og í appinu (breyttu hér ef þú vilt annað)
-PRIVACY_HTML = """<!doctype html><html lang="is"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Persónuvernd – Hjarta Akureyrar</title>
-<style>:root{color-scheme:light dark}body{font-family:-apple-system,system-ui,sans-serif;max-width:680px;margin:0 auto;padding:20px 16px 60px;line-height:1.55;color:#14202b;background:#f5f7fa}h1{font-size:26px}h2{font-size:18px;margin-top:26px}a{color:#0b6e99}small{color:#64748b}@media(prefers-color-scheme:dark){body{color:#e8eef4;background:#0e1620}a{color:#5cc0e8}small{color:#94a3b8}}</style></head><body>
-<h1>Persónuvernd</h1><small>Hjarta Akureyrar, appið og vefsíðan</small>
-<h2>Í stuttu máli</h2><p>Hjarta Akureyrar safnar fréttum, viðburðum, íþróttaleikjum og flugum á Akureyri á einn stað. Við biðjum ekki um nafn, netfang, kennitölu eða aðgang og við sýnum engar auglýsingar frá þriðja aðila. Við rekjum þig ekki á milli appa eða vefsíðna.</p>
-<h2>Hvað er talið</h2><p>Til að vita hversu margir nota appið og hvaða flipar eru skoðaðir er tilviljanakennt auðkenni búið til í tækinu þínu (t.d. „app3k2…“). Það inniheldur engar persónuupplýsingar og tengist hvorki nafni þínu né Apple-aðgangi. Með hverri tengingu sendist auðkennið, hvaða flipi er opinn (Fréttir, Viðburðir, Íþróttir eða Flug) og tímasetning. Við vistum hvorki IP-tölu þína né staðsetningu. Þegar þú opnar frétt er talinn einn smellur á þá frétt, óháð því hver þú ert, svo við getum sýnt „Mest lesið“.</p>
-<h2>Hvað er ekki gert</h2><ul><li>Engin skráning eða innskráning.</li><li>Engin staðsetning, engir tengiliðir, engar myndir eða hljóðnemi.</li><li>Engin gögn seld eða afhent þriðja aðila.</li></ul>
-<h2>Tenglar á aðrar síður</h2><p>Fréttir, viðburðir og leikir opna síður þeirra miðla og fyrirtækja sem eiga efnið (t.d. Akureyri.net, Vikudagur, Tix, KKÍ, HSÍ). Þegar þú ferð þangað gilda persónuverndarreglur þeirra, ekki okkar. Við afritum ekki efni þeirra heldur vísum fólki á það.</p>
-<h2>Bein útsending á vefnum</h2><p>Í veðurglugganum á forsíðu vefsins getur birst bein útsending frá Akureyrarbæ á YouTube. Hún hleðst aðeins á tölvuskjám (ekki í símum eða appinu) og aðeins ef þú hefur ekki beðið um minni hreyfingu. Við notum youtube-nocookie.com, en Google (YouTube) getur samt sett kökur eða sambærilegt þegar útsendingin hleðst. Hnappurinn „Teikning“ slekkur á henni og valið er munað í vafranum.</p>
-<h2>Geymsla og réttindi</h2><p>Talningargögnin eru geymd nafnlaus og engin leið er að rekja þau til einstaklings. Ef þú vilt að auðkenni tækisins sé fjarlægt, eyddu appinu: þá hverfur auðkennið úr tækinu.</p>
-<h2 id="samband">Hafa samband</h2><p>Spurningar um persónuvernd eða ábendingar: <a href="mailto:__EMAIL__">__EMAIL__</a></p>
+CONTACT_EMAIL = "hjarta@hjartaakureyrar.is"  # netfang sem sýnt er í persónuverndartexta og í appinu (breyttu hér ef þú vilt annað)
+PRIVACY_HTML = """<!doctype html><html lang="is"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Persónuverndarstefna – Hjarta Akureyrar</title>
+<meta name="description" content="Persónuverndarstefna Hjarta Akureyrar: hvaða upplýsingar verða til þegar þú notar vefinn, í hvaða tilgangi og hver réttindi þín eru.">
+<meta property="og:title" content="Persónuverndarstefna – Hjarta Akureyrar"><meta property="og:site_name" content="Hjarta Akureyrar">
+<script>(function(){var t=null;try{t=localStorage.getItem("theme")}catch(e){}var d=t?t==="dark":!!(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches);var r=document.documentElement;if(d)r.classList.add("dark");r.style.colorScheme=d?"dark":"light"})()</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>.pp-date{color:var(--mute);font-size:14px;margin:6px 0 0}.prose ul{padding-left:20px}.pp-t{width:100%;border-collapse:collapse;font-size:15px;margin:10px 0 14px}.pp-t th,.pp-t td{text-align:left;vertical-align:top;padding:8px 10px 8px 0;border-bottom:1px solid var(--hair)}.pp-t th{font-size:13px;color:var(--mute);font-weight:600}.prose a{color:var(--green);text-decoration:underline;text-underline-offset:3px}.pp-wrap{overflow-x:auto}</style>
+</head><body>
+<div id="site-header"></div>
+<main class="wrap">
+<div class="page-h"><h1>Persónuverndarstefna Hjarta Akureyrar</h1><p class="pp-date">Síðast uppfært: 9. desember 2026</p></div>
+<article class="prose" style="margin-top:8px">
+<h2 id="stutt">Í stuttu máli</h2>
+<p>Hjarta Akureyrar safnar fréttum, viðburðum, íþróttaleikjum, flugi og öðru efni um Akureyri á einn stað. Við biðjum aldrei um nafn, netfang, kennitölu eða innskráningu, og við seljum hvorki né afhendum upplýsingar um notendur. Þessi stefna lýsir hvaða upplýsingar verða til þegar þú notar vefinn, í hvaða tilgangi og hver réttindi þín eru samkvæmt lögum nr. 90/2018 um persónuvernd og vinnslu persónuupplýsinga.</p>
+<p>Ábyrgðaraðili: Hjarta Akureyrar ehf., Akureyri.<br>Netfang: <a href="mailto:__EMAIL__">__EMAIL__</a>.</p>
+<h2 id="upplysingar">Hvaða upplýsingar verða til</h2>
+<p>Við teljum notkun nafnlaust, til að vita hversu margir nota vefinn og hvað er skoðað. Það er það eina sem er sent til okkar.</p>
+<div class="pp-wrap"><table class="pp-t"><thead><tr><th>Hvað</th><th>Til hvers</th><th>Hvar</th></tr></thead><tbody>
+<tr><td>Tilviljanakennt auðkenni vafra</td><td>Telja notendur og heimsóknir</td><td>Í vafranum þínum og í talningarkerfi okkar</td></tr>
+<tr><td>Hvaða síða er opin og hvenær</td><td>Sjá hvaða hlutar eru notaðir</td><td>Í talningarkerfi okkar</td></tr>
+<tr><td>Smellur á frétt eða tilboð</td><td>Sýna „Mest lesið“ og vita hvað er vinsælt</td><td>Í talningarkerfi okkar, án auðkennis</td></tr>
+</tbody></table></div>
+<p>Auðkennið er búið til af handahófi í vafranum og tengist hvorki nafni né netfangi. Við vistum hvorki IP-tölu né staðsetningu og búum ekki til persónusnið. Vefurinn safnar ekki staðsetningu, tengiliðum, myndum eða hljóði.</p>
+<h2 id="kokur">Vefkökur og geymsla í vafranum</h2>
+<p>Vefurinn notar engar auglýsinga- eða rakningarkökur. Hann geymir aðeins smáar stillingar í vafranum þínum (localStorage) svo vefurinn muni val þitt: ljóst eða dökkt útlit, liðin sem þú hefur valið („Mín lið“), svar þitt við spurningu vikunnar og nafnlausa auðkennið sem notað er við talningu. Þessar upplýsingar fara ekki frá tækinu nema auðkennið við talningu. Þú getur eytt þeim hvenær sem er með því að hreinsa gögn vefsins í vafranum.</p>
+<h2 id="thjonusta">Þjónusta annarra fyrirtækja</h2>
+<p>Vefurinn notar nokkrar þjónustur til að virka. Þegar síða hleðst sér tækið þitt þessar þjónustur, eins og á flestum vefsíðum: GitHub Pages (hýsir vefsíðuna), Cloudflare (rekur nafnlausu talninguna), Google Fonts (letrið á vefnum) og YouTube/Google (bein útsending Akureyrarbæjar í veðurglugganum á forsíðunni). Myndir með fréttum, fasteignum og störfum eru sóttar beint af vefjum miðlanna og fyrirtækjanna sem eiga þær.</p>
+<p>Við notum youtube-nocookie.com fyrir útsendinguna. Google getur samt sett kökur eða sambærilegt þegar hún hleðst. Hún hleðst þegar forsíðan er opnuð, nema stillingin „Draga úr hreyfingu“ sé virk í tækinu þínu.</p>
+<p>Tenglar á aðra vefi: fréttir, viðburðir, leikir, flug, störf og fasteignir opna síður þeirra miðla og fyrirtækja sem eiga efnið. Þar gilda persónuverndarreglur þeirra, ekki okkar.</p>
+<h2 id="efni">Efni frá öðrum og fyrirvari</h2>
+<p>Við skrifum ekki fréttirnar sjálf. Efnið kemur frá miðlunum, félögunum og fyrirtækjunum sem eiga það, og við birtum aðeins fyrirsögn, upphaf og mynd ásamt tengli á upprunann. Höfundarréttur er hjá eigendum efnisins.</p>
+<ul>
+<li>Upplýsingar um viðburði, leiki, flug, opnunartíma, störf og fasteignir eru sóttar sjálfkrafa af vefjum annarra og geta verið rangar, úreltar eða breyst án fyrirvara.</li>
+<li>Staðfestu alltaf tíma, verð og aðrar upplýsingar hjá viðkomandi aðila áður en þú bókar, kaupir eða mætir.</li>
+<li>Hjarta Akureyrar ehf. ber ekki ábyrgð á tjóni sem rekja má til rangra upplýsinga frá öðrum eða til þess að vefurinn liggi niðri.</li>
+<li>Eigandi efnis sem vill að það sé fjarlægt eða leiðrétt getur haft samband og við bregðumst við eins fljótt og hægt er.</li>
+</ul>
+<h2 id="auglysingar">Auglýsingar og tilboð</h2>
+<p>Auglýsingar og tilboð koma beint frá fyrirtækjum á Akureyri og eru merkt sem slík. Við notum engin auglýsinganet og birtum ekki auglýsingar sem byggja á því hvað þú hefur skoðað. Auglýsendur fá aldrei upplýsingar um einstaka notendur. Tilboðin sjálf eru á ábyrgð fyrirtækjanna sem bjóða þau.</p>
+<h2 id="rettindi">Geymsla, réttindi og ábendingar</h2>
+<ul>
+<li><b>Varðveisla:</b> talningargögn eru geymd nafnlaust og notuð í samantektir. Ítarlegum talningargögnum er eytt eftir 12 mánuði.</li>
+<li><b>Réttindi þín:</b> þú átt rétt á að vita hvaða upplýsingar eru unnar um þig, fá þær leiðréttar eða þeim eytt og andmæla vinnslu. Þar sem við vitum ekki hver þú ert getum við yfirleitt ekki tengt gögn við þig, en hafðu samband á <a href="mailto:__EMAIL__">__EMAIL__</a> og við hjálpum eins og hægt er.</li>
+<li><b>Börn:</b> vefurinn er fyrir almenning og safnar engum upplýsingum sem gera kleift að bera kennsl á notendur, börn sem fullorðna.</li>
+<li><b>Breytingar:</b> ef stefnan breytist birtum við nýja útgáfu hér með dagsetningu.</li>
+<li><b>Ábendingar:</b> sendu ábendingar og spurningar á <a href="mailto:__EMAIL__">__EMAIL__</a>. Þú átt einnig rétt á að leita til Persónuverndar (<a href="https://www.personuvernd.is" target="_blank" rel="noopener">personuvernd.is</a>).</li>
+</ul>
+</article>
+</main>
+<div id="site-footer"></div>
+<script src="site.js"></script>
+<script>AB.page({ page: "personuvernd", view: "more" });</script>
 </body></html>"""
 
 

@@ -9,7 +9,7 @@ var AB = window.AB = {};
 var API = AB.API = "https://akureyri-smellir.hermannh2000.workers.dev"; // teljari (Mest lesið, heimsóknir) og bein staða leikja
 var APP_STORE_URL = AB.APP_STORE_URL = "";  // sett þegar appið er komið í App Store; þá birtist „Sækja appið“
 AB.NAME = "Hjarta Akureyrar";
-AB.NAV = [["index", "Forsíða"], ["frettir", "Fréttir"], ["vidburdir", "Viðburðir"], ["ithrottir", "Íþróttir"], ["flug", "Flug"], ["matur", "Matur"], ["fasteignir", "Fasteignir"], ["storf", "Störf"], ["meira", "Meira"]];
+AB.NAV = [["index", "Forsíða"], ["frettir", "Fréttir"], ["vidburdir", "Viðburðir"], ["ithrottir", "Íþróttir"], ["flug", "Flug"], ["matur", "Matur"], ["fasteignir", "Fasteignir"], ["storf", "Störf"]];
 
 // ---- Hjálparföll ----
 var $ = AB.$ = function (id) { return document.getElementById(id); };
@@ -108,19 +108,72 @@ AB.page = function (opt) {
   }
   if (f) {
     var ft = el("footer", "wrap"); ft.id = "fotur";
-    var cols = el("div", "cols"), about = el("div");
-    about.appendChild(el("h2", "", "Um vefinn"));
+    // Fótur í þremur dálkum: um vefinn · tenglar · hafa samband (í síma hver undir öðrum)
+    var cols = el("div", "fcols"), about = el("div", "fabout");
+    about.appendChild(el("h2", "", AB.NAME));
     about.appendChild(el("p", "", AB.NAME + " safnar fréttum, viðburðum, íþróttaleikjum og flugi á Akureyri á einn stað. Efnið kemur frá miðlunum og félögunum sjálfum og við vísum á það, en afritum það ekki."));
     cols.appendChild(about);
-    var fn = el("nav"); fn.setAttribute("aria-label", "Annað");
-    [["personuvernd.html", "Persónuvernd"], ["meira.html#samband", "Hafa samband"], ["meira.html#auglysa", "Auglýsa á vefnum"], ["meira.html", "Um Hjarta Akureyrar"]].forEach(function (x) { var a = el("a", "", x[1]); a.href = x[0]; fn.appendChild(a); });
-    if (APP_STORE_URL) { var al = el("a", "", "Sækja appið"); al.href = APP_STORE_URL; fn.appendChild(al); }
-    cols.appendChild(fn); ft.appendChild(cols); f.replaceWith(ft);
+    // Tenglar í miðjunni: Um / Auglýsa / Hafa samband opna sinn texta undir fætinum (einn í einu); #um, #auglysa, #samband í slóð opnar hann beint.
+    var fn = el("nav", "flinks"); fn.setAttribute("aria-label", "Um vefinn");
+    var panel = el("div", "fpanel"); panel.hidden = true; panel.setAttribute("role", "region");
+    var openKey = null, btns = {};
+    var showInfo = function (k, scroll) {
+      if (openKey === k || !INFO[k]) { openKey = null; panel.hidden = true; panel.innerHTML = ""; panel.removeAttribute("id"); }
+      else {
+        openKey = k; panel.innerHTML = INFO[k][1]; panel.id = k; panel.hidden = false;
+        if (k === "midlar") { var ul = panel.querySelector("ul"); MEDIA.forEach(function (m) { var li = el("li"), a = el("a", "", m[0]); a.href = m[1]; a.target = "_blank"; a.rel = "noopener"; li.appendChild(a); li.appendChild(el("small", "", m[2])); ul.appendChild(li); }); }
+        if (scroll) panel.scrollIntoView({ block: "start", behavior: scroll === "now" ? "auto" : "smooth" });
+      }
+      Object.keys(btns).forEach(function (x) { btns[x].setAttribute("aria-expanded", x === openKey ? "true" : "false"); });
+    };
+    [["um"], ["auglysa"], ["personuvernd.html", "Persónuvernd"], ["samband"], ["fyrirvari"], ["midlar"], ["app", "Sækja appið"]].forEach(function (x) {
+      var a;
+      if (INFO[x[0]]) {
+        a = el("a", "", INFO[x[0]][0]); a.href = "#" + x[0]; a.setAttribute("aria-expanded", "false"); btns[x[0]] = a;
+        a.onclick = function (ev) { ev.preventDefault(); showInfo(x[0], true); };
+      } else if (x[0] === "app") {
+        a = el("a", "", x[1]); a.href = APP_STORE_URL || "#"; a.hidden = !APP_STORE_URL;
+      } else { a = el("a", "", x[1]); a.href = x[0]; }
+      fn.appendChild(a);
+    });
+    cols.appendChild(fn);
+    var con = el("div", "fcontact");
+    con.appendChild(el("h2", "", "Hafa samband"));
+    var cp = el("p"), ml = el("a", "", EMAIL); ml.href = "mailto:" + EMAIL; cp.appendChild(ml); con.appendChild(cp);
+    cols.appendChild(con);
+    ft.appendChild(cols); ft.appendChild(panel); f.replaceWith(ft);
+    var fromHash = function (scroll) { var k = (location.hash || "").slice(1); if (k === "appid") k = "um"; if (INFO[k] && openKey !== k) showInfo(k, scroll); };
+    fromHash("now"); window.addEventListener("hashchange", function () { fromHash(true); });
   }
   mountTeamsDialog();
   visit(opt.view || "news");
   sponsor(page);
 };
+
+// ================= Textar í fætinum (áður meira.html) =================
+var EMAIL = AB.EMAIL = "hjarta@hjartaakureyrar.is";
+var MAIL = '<a href="mailto:' + EMAIL + '">' + EMAIL + '</a>';
+var INFO = {
+  um: ["Um Hjarta Akureyrar", '<h3>Um Hjarta Akureyrar</h3><p>Hjarta Akureyrar safnar á einn stað fréttum, viðburðum, íþróttaleikjum, flugi, veðri, mat, lausum störfum og fasteignum á Akureyri og nágrenni. Efnið kemur frá staðbundnum miðlum, sveitarfélögum, félögum og fyrirtækjum, og frá landsmiðlum þegar frétt fjallar um Akureyri. Hver frétt vísar á upprunalegu greinina hjá miðlinum sem birti hana. Við afritum ekki efnið. Vefurinn er rekinn af Hjarta Akureyrar ehf.</p>' +
+    '<h3>Appið</h3><p>App Hjarta Akureyrar fyrir iPhone er væntanlegt í App Store. Þar verður sama efni og hér, auk tilkynninga á leikdögum þinna liða.</p>'],
+  samband: ["Hafa samband", '<h3>Hafa samband</h3><p>Ábendingar, leiðréttingar og spurningar: ' + MAIL + '</p><p>Ef þú átt efni sem birtist hér og vilt að það sé leiðrétt eða fjarlægt, sendu okkur línu og við bregðumst fljótt við.</p>'],
+  personuvernd: ["Persónuvernd", '<h3>Persónuvernd</h3><p>Við biðjum ekki um nafn, netfang eða innskráningu, vistum ekki IP-tölur og notum engar auglýsinga- eða rakningarkökur.</p><p><a href="personuvernd.html">Lesa alla persónuverndarstefnuna ›</a></p>'],
+  auglysa: ["Auglýsa á vefnum", '<h3>Auglýsa á vefnum</h3><p>Auglýsingar á Hjarta Akureyrar koma beint frá fyrirtækjum, eru merktar sem auglýsingar og byggja ekki á því hvað notendur hafa skoðað.</p><p>Auglýsingapláss eru í þremur stöðluðum stærðum: <b>970×90</b> (borði efst; 728×90 á spjaldtölvum og 320×100 í símum), <b>300×250</b> og <b>300×600</b> (hliðardálkur). Sendu fyrirspurn á <a href="mailto:' + EMAIL + '?subject=Augl%C3%BDsing%20%C3%A1%20Hjarta%20Akureyrar">' + EMAIL + '</a>.</p>'],
+  fyrirvari: ["Fyrirvari", '<h3>Fyrirvari</h3><p>Upplýsingar um viðburði, leiki, flug, opnunartíma, störf og fasteignir eru sóttar sjálfkrafa af vefjum annarra og geta breyst án fyrirvara. Staðfestu alltaf tíma og verð hjá viðkomandi áður en þú bókar, kaupir eða mætir.</p>'],
+  midlar: ["Miðlarnir", '<h3>Miðlarnir sem eru lesnir</h3><ul class="media-list"></ul>']
+};
+// Miðlarnir sem gagnavélin les (úr FEEDS í frettir.py, desember 2026) – uppfæra ef FEEDS breytist
+var MEDIA = [
+  ["Akureyri.net", "https://www.akureyri.net/", "Fréttamiðill"], ["Kaffið", "https://www.kaffid.is/", "Fréttamiðill"], ["Vikudagur", "https://www.vikudagur.is/", "Fréttamiðill"],
+  ["Trölli.is", "https://trolli.is/", "Fréttamiðill"], ["Dal.is", "https://dal.is/", "Fréttamiðill"],
+  ["RÚV", "https://www.ruv.is/", "Landsmiðill (fréttir um Akureyri)"], ["mbl.is", "https://www.mbl.is/", "Landsmiðill (fréttir um Akureyri)"], ["Vísir", "https://www.visir.is/", "Landsmiðill (fréttir um Akureyri)"],
+  ["Fótbolti.net", "https://fotbolti.net/", "Íþróttir"], ["KA", "https://www.ka.is/", "Íþróttir"], ["Þór", "https://www.thorsport.is/", "Íþróttir"], ["Skautafélag Akureyrar", "https://www.sasport.is/", "Íþróttir"], ["Hlíðarfjall", "https://www.hlidarfjall.is/", "Íþróttir"],
+  ["Akureyrarbær", "https://www.akureyri.is/", "Bærinn"], ["Norðurorka", "https://www.no.is/", "Bærinn"], ["Vistorka", "https://www.vistorka.is/", "Bærinn"],
+  ["Fjallabyggð", "https://www.fjallabyggd.is/", "Nærsveitir"], ["Eyjafjarðarsveit", "https://www.esveit.is/", "Nærsveitir"], ["Hörgársveit", "https://www.horgarsveit.is/", "Nærsveitir"], ["Grýtubakkahreppur", "https://www.grenivik.is/", "Nærsveitir"], ["Svalbarðsstrandarhreppur", "https://www.svalbardsstrond.is/", "Nærsveitir"],
+  ["Háskólinn á Akureyri", "https://www.unak.is/", "Menntun"], ["Menntaskólinn á Akureyri", "https://www.ma.is/", "Menntun"], ["VMA", "https://www.vma.is/", "Menntun"],
+  ["Menningarfélag Akureyrar", "https://www.mak.is/", "Menning"], ["Listasafnið á Akureyri", "https://www.listak.is/", "Menning"], ["Minjasafnið á Akureyri", "https://www.minjasafnid.is/", "Menning"], ["Visit Akureyri", "https://www.visitakureyri.is/", "Menning"],
+  ["Samherji", "https://www.samherji.is/", "Fyrirtæki"], ["Kjarnafæði Norðlenska", "https://www.kn.is/", "Fyrirtæki"], ["Norlandair", "https://www.norlandair.is/", "Fyrirtæki"], ["SBA-Norðurleið", "https://www.sba.is/", "Fyrirtæki"], ["Glerártorg", "https://www.glerartorg.is/", "Fyrirtæki"]
+];
 
 // ================= Ljóst / dökkt útlit =================
 // Klasinn .dark á <html> er settur strax í <head> hverrar síðu (svo hún blikki ekki ljós). Val notandans („light“/„dark“) er í

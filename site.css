@@ -157,6 +157,19 @@ footer .cols{display:flex;gap:32px;flex-wrap:wrap;justify-content:space-between}
 footer h2{font:700 18px var(--serif);margin:0 0 6px;color:var(--ink)}
 footer p{margin:0;max-width:52ch}
 footer nav a{display:inline-flex;align-items:center;min-height:44px;margin-right:18px;text-decoration:underline;text-underline-offset:3px}
+footer .fcols{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:32px 48px;align-items:start}
+footer .fabout p{max-width:46ch}
+footer .flinks{display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+footer .flinks a{display:inline-flex;align-items:center;min-height:40px;margin:0;font-weight:700;font-size:15px;color:var(--ink);text-decoration:none}
+footer .flinks a:hover,footer .flinks a:focus-visible{text-decoration:underline;text-underline-offset:3px}
+footer .flinks a[aria-expanded="true"]{color:var(--brand-red)}
+footer .fcontact p a{font-weight:600;color:var(--ink);text-decoration:underline;text-underline-offset:3px;word-break:break-word}
+@media (max-width:759px){footer .fcols{grid-template-columns:1fr;gap:22px}}
+footer .fpanel{margin-top:14px;padding:4px 20px 18px;border:1px solid var(--hair);border-radius:10px;font-size:15px;line-height:1.6;color:var(--ink2)}
+footer .fpanel h3{font:700 19px var(--serif);color:var(--ink);margin:16px 0 4px}
+footer .fpanel p{max-width:72ch;margin:0 0 8px}
+footer .fpanel a{text-decoration:underline;text-underline-offset:3px;color:var(--ink)}
+footer .fpanel .media-list{margin:8px 0 0}
 
 /* Liðaval */
 dialog{border:0;padding:0;max-width:440px;width:calc(100% - 32px);background:var(--paper);color:var(--ink)}
