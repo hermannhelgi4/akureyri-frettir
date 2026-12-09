@@ -1,4 +1,4 @@
-/* Akureyrarblaðið – sameiginlegur kóði allra síðna:
+/* Hjarta Akureyrar – sameiginlegur kóði allra síðna:
    haus, valstika, fótur, liðaval, hjálparföll fyrir gögn og dagsetningar, og einingar (fréttir, viðburðir, leikir, staðan, flug, mest lesið).
    Hver síða kallar á AB.page({ page: "frettir", view: "news" }) og notar svo einingarnar. Engin rakning umfram þá talningu sem fyrir var. */
 (function () {
@@ -8,7 +8,7 @@ var AB = window.AB = {};
 // ---- Stillingar ----
 var API = AB.API = "https://akureyri-smellir.hermannh2000.workers.dev"; // teljari (Mest lesið, heimsóknir) og bein staða leikja
 var APP_STORE_URL = AB.APP_STORE_URL = "";  // sett þegar appið er komið í App Store; þá birtist „Sækja appið“
-AB.NAME = "Akureyrarblaðið";
+AB.NAME = "Hjarta Akureyrar";
 AB.NAV = [["index", "Forsíða"], ["frettir", "Fréttir"], ["vidburdir", "Viðburðir"], ["ithrottir", "Íþróttir"], ["flug", "Flug"], ["matur", "Matur"], ["fasteignir", "Fasteignir"], ["storf", "Störf"], ["meira", "Meira"]];
 
 // ---- Hjálparföll ----
@@ -73,19 +73,25 @@ var crest = AB.crest = function (n) {
 AB.page = function (opt) {
   var page = opt.page || "index", h = $("site-header"), f = $("site-footer");
   if (h) {
-    var hd = el("header", "wrap mast");
-    var top = el("div", "mast-top"); top.appendChild(el("span")); top.appendChild(el("span"));
-    var btns = el("span"); btns.style.display = "flex"; btns.style.gap = "8px";
-    // „Mín lið“-hnappurinn er ekki lengur í hausnum (Hermann 2026-12-08) – liðaval er á íþróttasíðunni
-    var ab = el("a", "btn solid", "Sækja appið"); ab.id = "appBtn"; ab.href = APP_STORE_URL || "#"; ab.hidden = !APP_STORE_URL; btns.appendChild(ab);
-    top.appendChild(btns); hd.appendChild(top);
-    var name = el("a", "", AB.NAME); name.href = "index.html";
-    if (page === "index") { var h1 = el("h1"); h1.appendChild(name); hd.appendChild(h1); }
-    else { var nm = el("p", "name"); nm.style.margin = "6px 0 4px"; nm.appendChild(name); hd.appendChild(nm); }
-    hd.appendChild(el("p", "today", AB.longDate(nowUTC())));
+    // Haus: ljós stika með logoi (umferðarljós með hjarta) til vinstri, dagsetning til hægri, fliparnir í línu undir
+    var hd = el("header", "mast");
+    var row = el("div", "wrap mast-row");
+    var logo = el("a", "logo"); logo.href = "index.html"; logo.setAttribute("aria-label", AB.NAME + " – forsíða");
+    logo.innerHTML = '<svg class="tl" viewBox="0 0 26 64" aria-hidden="true" focusable="false">' +
+      '<rect class="tl-box" x="0.75" y="0.75" width="24.5" height="62.5" rx="12.25"/>' +
+      '<path class="tl-heart" d="M13 20.2c-.3 0-.6-.1-.8-.3-3.6-3-6.1-5.3-6.1-8.1 0-2.1 1.6-3.7 3.6-3.7 1.4 0 2.6.8 3.3 1.9.7-1.1 1.9-1.9 3.3-1.9 2 0 3.6 1.6 3.6 3.7 0 2.8-2.5 5.1-6.1 8.1-.2.2-.5.3-.8.3z"/>' +
+      '<circle class="tl-y" cx="13" cy="32" r="6.2"/><circle class="tl-g" cx="13" cy="50.5" r="6.2"/></svg>';
+    var lt = el(page === "index" ? "h1" : "span", "lt");
+    lt.appendChild(el("b", "", "Hjarta")); lt.appendChild(el("small", "", "AKUREYRAR"));
+    logo.appendChild(lt); row.appendChild(logo);
+    var right = el("div", "mast-r");
+    right.appendChild(el("span", "today", AB.longDate(nowUTC())));
+    var ab = el("a", "btn solid", "Sækja appið"); ab.id = "appBtn"; ab.href = APP_STORE_URL || "#"; ab.hidden = !APP_STORE_URL; right.appendChild(ab);
+    row.appendChild(right); hd.appendChild(row);
+    var nw = el("div", "wrap nav-wrap");
     var nav = el("nav", "nav"); nav.setAttribute("aria-label", "Efnisflokkar");
     AB.NAV.forEach(function (n) { var a = el("a", "", n[1]); a.href = n[0] + ".html"; if (n[0] === page) a.setAttribute("aria-current", "page"); nav.appendChild(a); });
-    hd.appendChild(nav);
+    nw.appendChild(nav); hd.appendChild(nw);
     h.replaceWith(hd);
   }
   if (f) {
@@ -95,7 +101,7 @@ AB.page = function (opt) {
     about.appendChild(el("p", "", AB.NAME + " safnar fréttum, viðburðum, íþróttaleikjum og flugi á Akureyri á einn stað. Efnið kemur frá miðlunum og félögunum sjálfum og við vísum á það, en afritum það ekki."));
     cols.appendChild(about);
     var fn = el("nav"); fn.setAttribute("aria-label", "Annað");
-    [["personuvernd.html", "Persónuvernd"], ["meira.html#samband", "Hafa samband"], ["meira.html#auglysa", "Auglýsa á vefnum"], ["meira.html", "Um Akureyrarblaðið"]].forEach(function (x) { var a = el("a", "", x[1]); a.href = x[0]; fn.appendChild(a); });
+    [["personuvernd.html", "Persónuvernd"], ["meira.html#samband", "Hafa samband"], ["meira.html#auglysa", "Auglýsa á vefnum"], ["meira.html", "Um Hjarta Akureyrar"]].forEach(function (x) { var a = el("a", "", x[1]); a.href = x[0]; fn.appendChild(a); });
     if (APP_STORE_URL) { var al = el("a", "", "Sækja appið"); al.href = APP_STORE_URL; fn.appendChild(al); }
     cols.appendChild(fn); ft.appendChild(cols); f.replaceWith(ft);
   }

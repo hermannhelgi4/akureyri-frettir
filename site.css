@@ -1,4 +1,4 @@
-/* Akureyrarblaðið – sameiginlegt útlit allra síðna (hönnun B: nútímalegt dagblað) */
+/* Hjarta Akureyrar – sameiginlegt útlit allra síðna (hönnun B: nútímalegt dagblað) */
 /* Hönnun B – nútímalegt dagblað. Litir: pappír, blek, grenigrænt; gulbrúnt aðeins fyrir „Mitt lið“ og leiki í gangi. */
 :root{
   --paper:#FBFBF9; --ink:#141414; --ink2:#4A4A46; --mute:#6B6A64; --rule:#141414; --hair:#D9D7CF;
@@ -20,11 +20,22 @@ img{max-width:100%;display:block}
 .btn.solid{background:var(--green);border-color:var(--green);color:#fff}
 
 /* Haus */
-.mast{padding-top:18px;text-align:center;position:relative}
-.mast-top{display:flex;justify-content:space-between;align-items:center;min-height:44px}
-.mast h1{font:700 clamp(36px,6vw,64px)/1.05 var(--serif);margin:6px 0 4px;letter-spacing:-.5px}
-.mast .today{font:italic 17px var(--serif);color:var(--ink2);margin:0 0 12px}
-.nav{border-top:3px solid var(--rule);border-bottom:1px solid var(--rule);display:flex;justify-content:center;gap:4px;flex-wrap:wrap}
+/* Haus (Hjarta Akureyrar): ljós stika, logo til vinstri, dagsetning til hægri, fliparnir undir */
+.mast{--mast-bg:#FFFFFF;--mast-line:#D9D7CF;--brand-red:#E3262F;--tl-box:#15171C;--tl-edge:#15171C;background:var(--mast-bg);border-bottom:1px solid var(--mast-line)}
+.mast-row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:12px}
+.logo{display:flex;align-items:center;gap:12px;color:var(--ink)}
+.logo .tl{width:26px;height:64px;flex:none;overflow:visible}
+.tl-box{fill:var(--tl-box);stroke:var(--tl-edge);stroke-width:1.5}
+.tl-heart{fill:#E3262F;filter:drop-shadow(0 0 3px rgba(227,38,47,.85)) drop-shadow(0 0 7px rgba(227,38,47,.45))}
+.tl-y{fill:#F2B705;opacity:.3}
+.tl-g{fill:#1FB35A;opacity:.3}
+.logo .lt{display:flex;flex-direction:column;margin:0;font-weight:400}
+.logo .lt b{font:800 36px/1 var(--sans);letter-spacing:-.02em;color:var(--ink)}
+.logo .lt small{font:600 13px/1.2 var(--sans);letter-spacing:5px;color:#4A4D55;margin-top:4px}
+.mast-r{display:flex;align-items:center;gap:12px}
+.mast .today{font:500 14px var(--sans);color:var(--ink2);white-space:nowrap}
+.nav-wrap{border-top:1px solid var(--mast-line)}
+.nav{display:flex;justify-content:flex-start;gap:4px;flex-wrap:wrap;margin-left:-14px}
 .nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;font:500 15px var(--sans)}
 .nav a:hover{color:var(--green)}
 
@@ -144,8 +155,7 @@ dialog::backdrop{background:rgba(20,20,20,.45)}
 @media (prefers-reduced-motion:reduce){ *{animation:none!important;transition:none!important} }
 
 /* ===== Sameiginlegt fyrir allar síður (valstika, síðuheiti, síur, undirsíður) ===== */
-.mast .name{display:block;font:700 clamp(36px,6vw,64px)/1.05 var(--serif);margin:6px 0 4px;letter-spacing:-.5px}
-.nav a[aria-current="page"]{font-weight:700;box-shadow:inset 0 -3px 0 var(--ink)}
+.nav a[aria-current="page"]{font-weight:700;color:var(--brand-red);box-shadow:inset 0 -3px 0 var(--brand-red)}
 .page-h{border-bottom:3px solid var(--rule);margin-top:22px;padding-bottom:6px}
 .page-h h1{font:700 clamp(30px,4vw,40px)/1.15 var(--serif);margin:0}
 .loading{color:var(--mute);font-size:15px;padding:16px 0}
@@ -223,4 +233,17 @@ table.fltab tr.next td:first-child{box-shadow:inset 3px 0 0 var(--green)}
   .ev.big .pic{width:72px;height:72px}
   .media-list{columns:1}
   table.fltab .hide-s{display:none}
+}
+
+/* Haus í síma (undir 700 px): minna logo, dagsetningin falin, fliparnir renna til hliðar */
+@media (max-width:699px){
+  .mast-row{padding-top:10px;padding-bottom:8px}
+  .logo{gap:9px}
+  .logo .tl{width:18px;height:44px}
+  .logo .lt b{font-size:24px}
+  .logo .lt small{font-size:10px;letter-spacing:3.5px;margin-top:2px}
+  .mast .today{display:none}
+  .nav{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .nav::-webkit-scrollbar{display:none}
+  .nav a{flex:none}
 }
