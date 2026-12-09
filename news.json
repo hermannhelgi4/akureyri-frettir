@@ -1,5 +1,41 @@
 [
   {
+    "title": "Rafmagnslaust á Akureyri",
+    "link": "https://www.visir.is/g/20262974968d/rafmagnslaust-a-akureyri",
+    "summary": "Víðtækt rafmagnsrof er á Akureyri þessa stundina. Íbúar í Síðuhverfi og Eyrinni greina frá rafmagnsleysi á samfélagsmiðlum. Norðurorka segist meðvituð um þjónusturof og að rafvirkjar fyrirtækisins séu að kanna orsakir.",
+    "date": "2026-12-09T12:30:35+00:00",
+    "image": "https://www.visir.is/i/9C98F2B7C962834D013E1DD3F46384867C4B953F7DD8E4A413F98B0028E15E82_1600x900.jpg",
+    "source": "Vísir",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
+    "title": "Rafmagnsleysi í Þorpinu og á hluta af Eyrinni",
+    "link": "https://www.no.is/is/um-no/frettir/rafmagnsleysi-i-thorpinu-og-a-hluta-af-eyrinni",
+    "summary": "Víðtæk bilun er í dreifikerfi rafveitu á Akureyri. Bilunin er aðveitustöðinni í Kollugerði, með þeim afleiðingum að rafmagnslaust er í öllu Þorpinu og á hluta af Eyrinni. Unnið er að greiningu á biluninni og viðgerð í framhaldinu.",
+    "date": "2026-12-09T12:27:00+00:00",
+    "image": "https://www.no.is/static/news/sm/dji_0882.jpg",
+    "source": "Norðurorka",
+    "category": "Bærinn",
+    "cats": [
+      "Bærinn"
+    ]
+  },
+  {
+    "title": "Rafmagnslaust í Þorpinu og hluta Oddeyrar",
+    "link": "https://www.akureyri.net/is/moya/news/rafmagnslaust-i-thorpinu-og-hluta-oddeyrar",
+    "summary": "Rafmagn fór af hluta Akureyrar fyrir nokkrum mínútum. Ekki er vitað hvað veldur en starfsmenn Norðurorku hafa verið sendir út af örkinni til að reyna að komast að því. Norðurorka hefur fengið ábendingar um að rafmagnslaust sé í Hlíða-, Gilja- og Síð...",
+    "date": "2026-12-09T12:18:00+00:00",
+    "image": "https://www.akureyri.net/static/news/sm/glerarhverfi.jpg",
+    "source": "Akureyri.net",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
     "title": "Alþjóðasamtök um félagsvísindi á norðurslóðum eiga sterk tengsl við Akureyri",
     "link": "https://www.unak.is/is/samfelagid/frettasafn/frettir/althjodasamtok-um-felagsvisindi-a-nordurslodum-eiga-sterk-tengsl-vid-akureyri",
     "summary": "12. Alþjóðaþing félagsvísinda norðurslóða framundan og kallað eftir ágripum",
@@ -1412,18 +1448,6 @@
     "summary": "Pétur Blöndal",
     "date": "2026-12-05T06:00:00+00:00",
     "image": "https://www.akureyri.net/static/news/sm/roggi-img_0288.jpg",
-    "source": "Akureyri.net",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
-    ]
-  },
-  {
-    "title": "Kóræfingar og kótelettur fyrir tónleikana í dag",
-    "link": "https://www.akureyri.net/is/moya/news/koraefingar-og-kotelettur-fyrir-tonleikana-i-dag",
-    "summary": "Árlegir jólatónleikar Karlakórs Akureyrar-Geysis fara fram í Akureyrarkirkju í dag, laugardaginn 5. desember, og hefjast kl. 17:00. Þetta er í fyrsta skipti sem karlarnir koma fram á tónleikum með nýjum kórstjóra, Eyþóri Inga Jónssyni sem lengi starf...",
-    "date": "2026-12-05T06:00:00+00:00",
-    "image": "https://www.akureyri.net/static/news/sm/kotelettur_8m1a5119.jpg",
     "source": "Akureyri.net",
     "category": "Fréttamiðlar",
     "cats": [
@@ -4727,19 +4751,6 @@
     "category": "Menntun",
     "cats": [
       "Bærinn"
-    ]
-  },
-  {
-    "title": "Skarphéðinn Ívar magnaður og allt upp á tíu hjá Haukum",
-    "link": "https://www.visir.is/g/20262962492d/skarphedinn-ivar-magnadur-og-allt-upp-a-tiu-hja-haukum",
-    "summary": "Akureyringurinn Skarphéðinn Ívar Einarsson fór á kostum þegar Haukar unnu tíunda leik sinn í Olís-deildinni í handbolta í kvöld.",
-    "date": "2026-11-12T20:30:09+00:00",
-    "image": "https://www.visir.is/i/531D703C4E0FC4545A8AA83FC987E4B354627306A5F67ECE4A8E584CC86071C0_1600x900.jpg",
-    "source": "Vísir",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir",
-      "Íþróttir"
     ]
   },
   {
