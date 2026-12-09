@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-09T12:00:58+00:00",
+ "uppfaert": "2026-12-09T12:20:54+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -118,8 +118,8 @@
    "midill": "Háskólinn á Akureyri",
    "straumur_virkar": true,
    "villa": null,
-   "nyjast": "2026-12-07",
-   "dagar": 2,
+   "nyjast": "2026-12-09",
+   "dagar": 0,
    "vidvorun": false
   },
   {
