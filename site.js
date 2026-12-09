@@ -422,13 +422,17 @@ AB.standings = function (sel, box, stand) {
     if (!g) { box.appendChild(el("p", "empty", "Engar stöðutöflur tiltækar.")); return; }
     var draws = g.rows.some(function (r) { return r.d > 0; }), goals = g.rows.some(function (r) { return r.g; });
     var diff = function (v) { var m = String(v || "").match(/(\d+)\s*[-–:]\s*(\d+)/); if (!m) return ""; var d = +m[1] - +m[2]; return (d > 0 ? "+" : "") + d; };
-    var t = el("table", "st"); t.appendChild(el("caption", "sr", g.comp));
-    var th = el("tr"); ["#", "Lið", "L", "U"].concat(draws ? ["J"] : []).concat(["T"]).concat(goals ? ["+/−"] : []).concat(["Stig"]).forEach(function (h) { var c = el("th", "", h); c.scope = "col"; th.appendChild(c); });
+    // Dálkar: sæti, lið, leikir, unnir, (jafnt), töp, (markamunur), stig. Í mjóum kassa eru U/J/T faldir (CSS), nema enginn markamunur sé til.
+    var cls = ["c-n", "c-t", "c-p", "c-w"].concat(draws ? ["c-d"] : []).concat(["c-l"]).concat(goals ? ["c-g"] : []).concat(["c-pts"]);
+    var t = el("table", "st" + (goals ? "" : " nog")); t.appendChild(el("caption", "sr", g.comp));
+    var th = el("tr"); ["#", "Lið", "L", "U"].concat(draws ? ["J"] : []).concat(["T"]).concat(goals ? ["+/−"] : []).concat(["Stig"]).forEach(function (h, i) { var c = el("th", cls[i], h); c.scope = "col"; th.appendChild(c); });
     var thead = el("thead"); thead.appendChild(th); t.appendChild(thead);
     var tb = el("tbody");
     g.rows.forEach(function (r) {
       var mine = isMine(teamName(r.t), g.sport, g.gender), tr = el("tr", (r.me ? "me" : "") + (mine ? " mine" : ""));
-      [r.n, teamName(r.t), r.p, r.w].concat(draws ? [r.d] : []).concat([r.l]).concat(goals ? [diff(r.g)] : []).concat([r.pts]).forEach(function (v) { tr.appendChild(el("td", "", v)); });
+      [r.n, teamName(r.t), r.p, r.w].concat(draws ? [r.d] : []).concat([r.l]).concat(goals ? [diff(r.g)] : []).concat([r.pts]).forEach(function (v, i) {
+        var td = el("td", cls[i], v); if (cls[i] === "c-t") td.title = teamName(r.t); tr.appendChild(td);
+      });
       tb.appendChild(tr);
     });
     t.appendChild(tb); box.appendChild(t); box.scrollTop = 0;
