@@ -1,5 +1,17 @@
 [
   {
+    "title": "Jólatónleikar í Möðruvallakirkju",
+    "link": "https://kaffid.is/jolatonleikar-i-modruvallakirkju",
+    "summary": "\"Þann 22. desember kl. 19:00 heldur Bjöllubandið hátíðlega jólatónleika í Möðruvallakirkju í Hörgársveit. Boðið verður uppá léttar veitingar og kakó að lokinni…",
+    "date": "2026-12-10T20:35:35+00:00",
+    "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/1000037278-1600x900.webp",
+    "source": "Kaffið",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
     "title": "Kjarnafæðismótið: 27 mörk koma jólunum í gang",
     "link": "https://fotbolti.net/news/10-12-2026/kjarnafaedismotid-27-mork-koma-jolunum-i-gang",
     "summary": "Kjarnafæðismótið er farið af stað á Akureyri og voru 27 mörk skoruð í þremur fyrstu leikjum mótsins, þar af litu þrettán mörk dagsins ljós í opnunarleiknum.",
@@ -9,6 +21,18 @@
     "category": "Íþróttir",
     "cats": [
       "Íþróttir"
+    ]
+  },
+  {
+    "title": "Páll Óskar heimsótti skóla á Norðurlandi",
+    "link": "https://kaffid.is/pall-oskar-heimsotti-skola-a-nordurlandi",
+    "summary": "Það var heldur betur líf og fjör í Þelamerkurskóla þegar sjálfur poppkóngur Íslands, Páll Óskar mætti í heimsókn og hélt uppi stuðinu á alvöru Pallaballi í…",
+    "date": "2026-12-10T20:24:37+00:00",
+    "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/IMG_20261203_130035-1600x900.webp",
+    "source": "Kaffið",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
     ]
   },
   {
@@ -1945,30 +1969,6 @@
     "date": "2026-12-05T16:53:10+00:00",
     "image": "https://myndir.ruv.is/eyJidWNrZXQiOiAicnV2LXByb2QtcnV2aXMtcHVibGljIiwgImtleSI6ICJtZWRpYS9wdWJsaWMvb3JpZ2luYWxfaW1hZ2VzL0JTT19mbHl0dXJfb2dfaGFldHRpci04LmpwZyIsICJlZGl0cyI6IHsidG9Gb3JtYXQiOiAid2VicCIsICJ3ZWJwIjogeyJxdWFsaXR5IjogNjB9LCAicmVzaXplIjogeyJ3aWR0aCI6ICIxNjAwIiwgImZpdCI6ICJjb3ZlciIsICJoZWlnaHQiOiAiOTAwIn19fQ==",
     "source": "RÚV",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
-    ]
-  },
-  {
-    "title": "„Ég nýt þess að fá fólk til að hlæja“",
-    "link": "https://kaffid.is/eg-nyt-thess-ad-fa-folk-til-ad-hlaeja",
-    "summary": "Svava Björk Ólafsdóttir er grínisti frá Akureyri og einn af sex meðlimum uppistandshópsins Heimamenn. Svava prófaði uppistand í fyrsta sinn í mars á þessu ári,…",
-    "date": "2026-12-05T15:58:31+00:00",
-    "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/IMG_1017-1600x900.webp",
-    "source": "Kaffið",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
-    ]
-  },
-  {
-    "title": "Söfnun Ýtars framlengd til janúar",
-    "link": "https://kaffid.is/sofnun-ytars-framlengd-til-januar",
-    "summary": "Kristín, stofnandi Ýtar bókaforlags, hefur framlengt hópfjármögnunarsöfnun forlagsins á Karolina Fund til 10. janúar 2027. Á sama tíma er útgáfa…",
-    "date": "2026-12-05T15:50:08+00:00",
-    "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/Logo-fyrir-Karolina-fund-1600x900.webp",
-    "source": "Kaffið",
     "category": "Fréttamiðlar",
     "cats": [
       "Fréttir"
