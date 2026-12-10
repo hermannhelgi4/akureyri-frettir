@@ -1,12 +1,12 @@
 {
- "upd": "10.12 11:22",
+ "upd": "10.12 12:22",
  "now": {
   "T": -7.2,
   "F": 2.0,
-  "D": "SSV",
+  "D": "SSA",
   "W": "Heiðskírt",
   "R": 0.0,
-  "night": true
+  "night": false
  },
  "days": [
   {
