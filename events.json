@@ -341,6 +341,23 @@
     "kind": "Íþróttir"
   },
   {
+    "title": "KA – Fram",
+    "source": "Íþróttir",
+    "sport": "Handbolti",
+    "gender": "Karlar",
+    "link": "https://www.hsi.is/match/111495",
+    "start": "2026-12-08",
+    "end": "2026-12-08",
+    "time": "19:00",
+    "image": null,
+    "note": "Heimaleikur · Olís deild karla · KA heimilið",
+    "teams": [
+      "KA"
+    ],
+    "res": "39–31",
+    "kind": "Íþróttir"
+  },
+  {
     "title": "Þór – Selfoss",
     "source": "Íþróttir",
     "sport": "Handbolti",
@@ -2817,7 +2834,7 @@
     "end": "2027-03-27",
     "time": "21:00",
     "image": "https://www.graenihatturinn.is/storage/event/poster/main/368x430/PsxlKH09gDnbbgjEb1Co0YAHs8tJon-metaSsOzbmFzIHDDoXNrYXIgMjcucG5n-.webp",
-    "note": "Nýtt · Frá 8.900 kr.",
+    "note": "Frá 8.900 kr.",
     "venue": "",
     "kind": "Tónlist"
   },
