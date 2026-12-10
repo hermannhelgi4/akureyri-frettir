@@ -1,22 +1,5 @@
 [
   {
-    "title": "Fjölnir – KA/Þór",
-    "source": "Íþróttir",
-    "sport": "Handbolti",
-    "gender": "Konur",
-    "link": "https://www.hsi.is/match/113399",
-    "start": "2026-11-18",
-    "end": "2026-11-18",
-    "time": "19:00",
-    "image": null,
-    "note": "Útileikur · Powerade bikar kvenna 2027 · Fjölnishöll",
-    "teams": [
-      "KA/Þór"
-    ],
-    "res": "24–37",
-    "kind": "Íþróttir"
-  },
-  {
     "title": "Afturelding – KA",
     "source": "Íþróttir",
     "sport": "Blak",
@@ -371,7 +354,6 @@
     "teams": [
       "Þór"
     ],
-    "live": "https://www.hbstatz.is/?live=13117",
     "res": "29–29",
     "kind": "Íþróttir"
   },
