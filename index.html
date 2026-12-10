@@ -65,9 +65,35 @@
 .wx .meta a{text-decoration:underline;text-underline-offset:2px}
 
 /* Dálkar */
-.grid{display:grid;grid-template-columns:270px minmax(0,1fr) 300px;grid-template-rows:auto auto 1fr;grid-template-areas:"games main events" "quiz main adside" "stand main adside";column-gap:32px;margin-top:28px;align-items:start}
-.c-games{grid-area:games}.c-quiz{grid-area:quiz}.c-main{grid-area:main}.c-events{grid-area:events}.c-stand{grid-area:stand}.c-adside{grid-area:adside;padding-top:24px}
+.grid{display:grid;grid-template-columns:270px minmax(0,1fr) 300px;grid-template-rows:auto auto 1fr auto;grid-template-areas:"games main events" "quiz main adside" "stand main adside" "fast fast rest";column-gap:32px;margin-top:28px;align-items:start}
+.c-games{grid-area:games}.c-quiz{grid-area:quiz}.c-fast{grid-area:fast;container-type:inline-size}.c-rest{grid-area:rest}.c-main{grid-area:main}.c-events{grid-area:events}.c-stand{grid-area:stand}.c-adside{grid-area:adside;padding-top:24px}
 .c-main{border-left:1px solid var(--hair);border-right:1px solid var(--hair);padding-inline:32px}
+/* Nýjustu fasteignir (fasteignir.json) */
+.fa-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+@container (max-width:560px){.fa-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 12px}}
+.fa a{display:block;color:inherit}
+.fa .im{aspect-ratio:4/3;background:var(--chip-bg);border-radius:8px;overflow:hidden}
+.fa .im img{width:100%;height:100%;object-fit:cover;display:block}
+.fa .pr{font:700 18px/1.2 var(--serif);margin:9px 0 2px}
+.fa .ad1{font-weight:600;font-size:14px;line-height:1.3}
+.fa .mt{font-size:13px;color:var(--mute);margin-top:2px}
+.fa .sl{font-size:12px;color:var(--green);font-weight:700;margin-top:4px}
+.fa a:hover .ad1{text-decoration:underline;text-underline-offset:3px}
+/* Veitingastaður vikunnar (matur.json + veitingastadur_vikunnar.json) */
+.vv{border:1px solid var(--hair);border-radius:12px;padding:16px 18px 6px}
+.vv .sp{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--mute);margin:0 0 10px}
+.vv .vim{display:block;aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:var(--chip-bg);margin:0 0 12px}
+.vv .vim img{width:100%;height:100%;object-fit:cover;display:block}
+.vv h3{font:700 21px/1.2 var(--serif);margin:0}
+.vv h3 a{color:inherit}
+.vv h3 a:hover{text-decoration:underline;text-underline-offset:3px}
+.vv .vc{font-size:13px;font-weight:700;color:var(--green);margin:3px 0 8px}
+.vv .vd{margin:0 0 10px;color:var(--ink2);font-size:15px}
+.vv dl{margin:0;font-size:14px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 10px}
+.vv dt{color:var(--mute)}
+.vv dd{margin:0}
+.vv dd a{text-decoration:underline;text-underline-offset:3px}
+.vv .more{display:inline-flex;align-items:center;min-height:44px;font-size:14px;font-weight:600;color:var(--green);margin-top:4px}
 /* Neðri röð */
 /* Spurning vikunnar (spurningar-vikunnar.json). Hver valkostur hefur pláss fyrir hlutfall (% sem völdu hann) síðar: .q-bar og .q-pct. */
 .q-text{font:700 17px/1.35 var(--serif);margin:0 0 12px}
@@ -92,7 +118,7 @@
 .bottom{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 300px;column-gap:32px;border-top:1px solid var(--hair);padding-top:8px;margin-top:8px;align-items:start}
 /* Meðalbreidd: aðalefni + hægri dálkur, leikir og staða undir */
 @media (max-width:1179px){
-  .grid{grid-template-columns:minmax(0,1fr) 300px;grid-template-rows:auto auto 1fr auto;grid-template-areas:"main events" "main quiz" "main adside" "games stand"}
+  .grid{grid-template-columns:minmax(0,1fr) 300px;grid-template-rows:auto auto 1fr auto auto;grid-template-areas:"main events" "main quiz" "main adside" "games stand" "fast rest"}
   .c-main{border-left:0;padding-left:0}
   .c-games{padding-right:32px}
 }
@@ -107,7 +133,7 @@
   .wx .fc b{font-size:18px}
   .wx .fc .fw{display:none}
   .wx .meta{left:16px;right:16px}
-  .grid{grid-template-columns:minmax(0,1fr);grid-template-rows:none;grid-template-areas:"main" "games" "events" "quiz" "adside" "stand"}
+  .grid{grid-template-columns:minmax(0,1fr);grid-template-rows:none;grid-template-areas:"main" "games" "events" "quiz" "fast" "rest" "adside" "stand"}
   .c-main{border-right:0;padding-right:0}
   .c-games{padding-right:0}
   .c-adside{display:none}
@@ -162,6 +188,16 @@
       <div class="sec-h"><h2 id="h-st">Staðan</h2></div>
       <div class="st-pick"><label for="stSel">Veldu deild</label><select id="stSel"></select></div>
       <div class="st-box" id="stBox" tabindex="0" aria-label="Stöðutafla"></div>
+    </section>
+
+    <section class="c-fast sec" id="nyjar-eignir" aria-labelledby="h-fa" hidden>
+      <div class="sec-h"><h2 id="h-fa">Nýjustu fasteignir</h2><a class="more" href="fasteignir.html">Sjá allar</a></div>
+      <ul class="fa-grid" id="faList"></ul>
+    </section>
+
+    <section class="c-rest sec" id="veitingastadur" aria-labelledby="h-vv" hidden>
+      <div class="sec-h"><h2 id="h-vv">Veitingastaður vikunnar</h2></div>
+      <div id="vv"></div>
     </section>
 
     <div class="c-adside" id="adside"><div class="ad ad-mrec" role="complementary" aria-label="Auglýsing"></div></div>
@@ -457,6 +493,102 @@ getJSON("events.json").then(function (ev) {
 }).catch(function () { $("games").innerHTML = '<p class="empty">Gat ekki sótt leiki.</p>'; $("events").innerHTML = '<p class="empty">Gat ekki sótt viðburði.</p>'; });
 getJSON("standings.json").then(function (s) { renderStand = AB.standings($("stSel"), $("stBox"), s || []); }).catch(function () { renderStand = AB.standings($("stSel"), $("stBox"), []); });
 getJSON("spurningar-vikunnar.json").then(renderQuiz).catch(function () {});
+getJSON("fasteignir.json").then(renderFast).catch(function () {});
+Promise.all([getJSON("matur.json"), getJSON("veitingastadur_vikunnar.json").catch(function () { return {}; })]).then(function (r) { renderVV(r[0], r[1]); }).catch(function () {});
+
+// ================= Nýjustu fasteignir =================
+function escH(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+function renderFast(d) {
+  var SOL = (d && d.solur) || {}, E = ((d && d.eignir) || []).filter(function (e) { return e && e.a && !e.leiga && e.solur && e.solur.length; });
+  E.sort(function (a, b) { return a.o != null && b.o != null ? a.o - b.o : b.nr - a.nr; });
+  E = E.slice(0, 4);
+  if (!E.length) return;
+  var mkr = function (v) { return v ? (Math.round(v / 1e5) / 10).toFixed(1).replace(".", ",").replace(/,0$/, "") + " m.kr." : "Tilboð"; };
+  $("faList").innerHTML = E.map(function (e) {
+    var url = e.solur[0].url, sal = e.solur.map(function (s) { return (SOL[s.s] || {}).nafn || s.s; }).join(" · ");
+    var meta = [e.m2 ? String(Math.round(e.m2 * 10) / 10).replace(".", ",") + " m²" : "", e.teg || "", e.pn || ""].filter(Boolean).join(" · ");
+    var img = e.mynd && /^https:\/\//.test(e.mynd) ? '<img src="' + escH(e.mynd) + '" alt="" loading="lazy" decoding="async" onerror="this.remove()">' : "";
+    return '<li class="fa"><a href="' + escH(url) + '" target="_blank" rel="noopener"><div class="im">' + img + '</div><div class="pr">' + mkr(e.verd) +
+      '</div><div class="ad1">' + escH(e.a) + '</div><div class="mt">' + escH(meta) + '</div><div class="sl">' + escH(sal) + "</div></a></li>";
+  }).join("");
+  $("nyjar-eignir").hidden = false;
+}
+
+// ================= Veitingastaður vikunnar =================
+// Keypt vika (veitingastadur_vikunnar.json: {"keypt":[{"id","fra","til","mynd","texti"}]}) gengur fyrir.
+// Annars handahóf sem er eins fyrir alla: nýr staður hvern mánudag (íslenskur tími = UTC), enginn tvisvar fyrr en allir hafa komið.
+var VV_DAYS = ["Mán", "Þri", "Mið", "Fim", "Fös", "Lau", "Sun"];
+function vvParse(str) {
+  if (!str) return null;
+  var days = [[], [], [], [], [], [], []];
+  try {
+    str.split(",").forEach(function (part) {
+      var mm = part.trim().match(/^([^\d]+?)\s+(.+)$/); if (!mm) throw 0;
+      var dp = mm[1].trim(), list = [];
+      if (dp.indexOf("-") >= 0) { var ab = dp.split("-"), i = VV_DAYS.indexOf(ab[0]), j = VV_DAYS.indexOf(ab[1]); if (i < 0 || j < 0) throw 0; for (var k = i; ; k = (k + 1) % 7) { list.push(k); if (k === j) break; } }
+      else { var x = VV_DAYS.indexOf(dp); if (x < 0) throw 0; list = [x]; }
+      var iv = /^lokað$/i.test(mm[2].trim()) ? [] : mm[2].split("&").map(function (s) { var p = s.trim().split("-"); return [p[0], p[1] || ""]; });
+      list.forEach(function (dd) { days[dd] = days[dd].concat(iv); });
+    });
+  } catch (e) { return null; }
+  return days;
+}
+function vvTime(s) { if (!s) return ""; var p = s.split(":"); return ("0" + p[0]).slice(-2) + ":" + (p[1] || "00"); }
+function vvEaster(y) {
+  var a = y % 19, b = Math.floor(y / 100), c = y % 100, d = Math.floor(b / 4), e = b % 4, f = Math.floor((b + 8) / 25), g = Math.floor((b - f + 1) / 3);
+  var h = (19 * a + b - d - g + 15) % 30, i = Math.floor(c / 4), k = c % 4, l = (32 + 2 * e + 2 * i - h - k) % 7, m = Math.floor((a + 11 * h + 22 * l) / 451);
+  var mo = Math.floor((h + l - 7 * m + 114) / 31), da = ((h + l - 7 * m + 114) % 31) + 1;
+  return Date.UTC(y, mo - 1, da);
+}
+function vvHoliday(t) { // sömu frídagar og á matur.html (þá er opnunartíminn óviss)
+  var y = new Date(t).getUTCFullYear(), E = vvEaster(y), D = 864e5, md = ymd(new Date(t)).slice(5);
+  if (["01-01", "05-01", "06-17", "12-23", "12-24", "12-25", "12-26", "12-30", "12-31"].indexOf(md) >= 0) return true;
+  if ([-3, -2, 0, 1, 39, 49, 50].some(function (o) { return E + o * D === t; })) return true;
+  var fw = function (m, wd, from) { var x = Date.UTC(y, m - 1, from || 1); while ((new Date(x).getUTCDay() + 6) % 7 !== wd) x += D; return x; };
+  var sjo = fw(6, 6); if (sjo === E + 49 * D) sjo += 7 * D;
+  return t === fw(4, 3, 19) || t === sjo || t === fw(8, 0);
+}
+function vvRand(seed) { return function () { seed |= 0; seed = seed + 0x6D2B79F5 | 0; var t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+function renderVV(m, kaup) {
+  var S = (m && m.stadir) || [], staleDays = +(m && m.ostadfest_dagar) || 120;
+  var now = nowUTC(), today = ymd(now), t0 = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate());
+  var by = {}; S.forEach(function (v) { by[v.id] = v; });
+  var k = ((kaup && kaup.keypt) || []).find(function (x) { return x && by[x.id] && x.fra <= today && today <= x.til; });
+  var v = k ? by[k.id] : null;
+  if (!v) {
+    var ok = S.filter(function (x) { return x.d && vvParse(x.h) && x.verified && (t0 - Date.parse(x.verified + "T00:00:00Z")) / 864e5 <= staleDays; })
+      .sort(function (a, b) { return a.id < b.id ? -1 : 1; });
+    if (!ok.length) return;
+    var week = Math.floor((Math.floor(t0 / 864e5) + 3) / 7); // vika sem byrjar á mánudegi (1.1.1970 var fimmtudagur)
+    var n = ok.length, cyc = Math.floor(week / n);
+    var shuffle = function (c) { // sama röð fyrir alla; ný röð þegar allir hafa komið
+      var rnd = vvRand(c * 7919 + 17), o = ok.slice();
+      for (var i = n - 1; i > 0; i--) { var j = Math.floor(rnd() * (i + 1)), tmp = o[i]; o[i] = o[j]; o[j] = tmp; }
+      return o;
+    };
+    var ord = shuffle(cyc), prev = shuffle(cyc - 1);
+    if (n > 1 && ord[0] === prev[n - 1]) { var sw = ord[0]; ord[0] = ord[1]; ord[1] = sw; } // ekki sami staður tvær vikur í röð
+    v = ord[week % n];
+  }
+  var days = vvParse(v.h), wd = (now.getUTCDay() + 6) % 7, hours = "";
+  if (days) {
+    if (vvHoliday(t0)) hours = "Óvíst í dag (frídagur)";
+    else hours = days[wd].length ? "Í dag " + days[wd].map(function (iv) { return iv[1] ? vvTime(iv[0]) + "–" + vvTime(iv[1]) : "frá " + vvTime(iv[0]); }).join(" og ") : "Lokað í dag";
+  }
+  var link = v.site || ("matur.html#" + v.id), ext = !!v.site;
+  var tgt = ext ? ' target="_blank" rel="noopener"' : "";
+  var h = '<div class="vv">' + (k ? '<p class="sp">Í samstarfi við ' + escH(v.n) + "</p>" : "") +
+    (k && k.mynd ? '<a class="vim" href="' + escH(link) + '"' + tgt + ' data-track="1" tabindex="-1" aria-hidden="true"><img src="' + escH(k.mynd) + '" alt="" loading="lazy" onerror="this.parentNode.remove()"></a>' : "") +
+    '<h3><a href="' + escH(link) + '"' + tgt + ' data-track="1">' + escH(v.n) + "</a></h3>" +
+    '<div class="vc">' + escH(v.c || "") + "</div>" +
+    '<p class="vd">' + escH((k && k.texti) || v.d || "") + "</p><dl>" +
+    (hours ? "<dt>Opið</dt><dd>" + escH(hours) + "</dd>" : "") +
+    (v.a ? "<dt>Staður</dt><dd>" + escH(v.a) + "</dd>" : "") +
+    (v.p ? '<dt>Sími</dt><dd><a href="tel:' + escH(v.p.replace(/\s/g, "")) + '">' + escH(v.p) + "</a></dd>" : "") +
+    '</dl><a class="more" href="matur.html">Sjá alla veitingastaði ›</a></div>';
+  $("vv").innerHTML = h;
+  $("veitingastadur").hidden = false;
+}
 AB.loadFlights().then(renderFlights).catch(function () { $("flights").innerHTML = '<p class="empty">Gat ekki sótt flug.</p>'; });
 })();
 </script>

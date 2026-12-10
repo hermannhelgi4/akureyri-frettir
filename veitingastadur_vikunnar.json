@@ -1,0 +1,4 @@
+{
+ "_skyring": "Keyptar vikur fyrir „Veitingastaður vikunnar“ á forsíðunni. id = id staðarins í matur.json; fra/til = fyrsti og síðasti dagur (mánudagur–sunnudagur); mynd = slóð á mynd (valfrjálst, t.d. mynd í rót repo-sins); texti = eigin texti í stað lýsingar (valfrjálst). Utan keyptra vikna velur síðan stað af handahófi.",
+ "keypt": []
+}
