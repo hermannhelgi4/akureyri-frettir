@@ -1,10 +1,22 @@
 [
   {
+    "title": "Eyjafjarðarsveit Kallað eftir einni stórri sveitahátíð",
+    "link": "https://www.vikubladid.is/is/moya/news/eyjafjardarsveit-kallad-eftir-einni-storri-sveitahatid",
+    "summary": "Mikill áhugi er á því að halda eina stóra hátíð í Eyjafjarðarsveit að sumarlagi. Fjölmennt var á fundi þar sem fjallað var um viðburðahald í sveitarfélaginu. Fundargestir töldu jafnframt mikilvægt að efla þá viðburði sem þegar eru á dagskrá.",
+    "date": "2026-12-10T13:46:00+00:00",
+    "image": "https://www.vikubladid.is/static/news/sm/esveit-vidburdafundur.jpg",
+    "source": "Vikudagur",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
     "title": "Sjúkrapróf í fjarnámi",
     "link": "https://www.vma.is/is/skolinn/frettir/sjukraprof-i-fjarnami",
     "summary": "Sjúkrapróftafla í fjarnámi er birt hér. Prófin fara fram 11. desember kl.9:00 og kl. 13:00",
     "date": "2026-12-10T13:33:00+00:00",
-    "image": null,
+    "image": "https://www.vma.is/static/news/sm/c139bcdd-a26b-4f02-b9ba-520a20426076.png",
     "source": "VMA",
     "category": "Menntun",
     "cats": [
@@ -1752,18 +1764,6 @@
     "category": "Íþróttir",
     "cats": [
       "Íþróttir"
-    ]
-  },
-  {
-    "title": "Vilja tryggja raforkutengingu við Dettifoss",
-    "link": "https://www.vikubladid.is/is/moya/news/vilja-tryggja-raforkutengingu-vid-dettifoss",
-    "summary": "Norðurþing og Þingeyjarsveit hafa tekið undir mikilvægi þess að raforkustrengur verði lagður að þjónustusvæðinu vestan Dettifoss",
-    "date": "2026-12-05T18:02:00+00:00",
-    "image": "https://www.vikubladid.is/static/news/sm/1796493822_1464790888_dettifoss.jpg",
-    "source": "Vikudagur",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
     ]
   },
   {
