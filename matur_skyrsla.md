@@ -1,14 +1,14 @@
-# Matur – skýrsla 2026-12-09
+# Matur – skýrsla 2026-12-10
 
 ## Yfirlit
 
 - Staðfestir opnunartímar síðustu 120 daga: **46 af 46**
 - Heimasíða staðarins: 19 · handvirk skráning (Google o.fl.): 25 · engin heimild í dag: 2
-- Breytingar í dag: 0 · Stórar breytingar sem bíða: 0 · Tillögur sem bíða samþykkis: 8
+- Breytingar í dag: 0 · Stórar breytingar sem bíða: 0 · Tillögur sem bíða samþykkis: 11
 
 ## Ekki tókst að lesa nokkra daga í röð
 
-- LYST í Pennanum Eymundsson: 3 dagar (tími án vikudags)
+- LYST í Pennanum Eymundsson: 4 dagar (tími án vikudags)
 
 ## Tillögur sem bíða samþykkis (matur_tillogur.json)
 
@@ -20,6 +20,11 @@
 - nýr: Kurdo Kebab (nýr á lista Visit Akureyri)
 - nýr: Leyni (nýr á lista Visit Akureyri)
 - nýr: Veganesti (nýr á lista Visit Akureyri)
+- hátíð: Bautinn: hátíðartímar á heimasíðu
+- hátíð: Rub23: hátíðartímar á heimasíðu
+- hátíð: Pizzasmiðjan: hátíðartímar á heimasíðu
+
+Nýjar tillögur í dag: Hátíðartímar á heimasíðu Bautinn; Hátíðartímar á heimasíðu Rub23; Hátíðartímar á heimasíðu Pizzasmiðjan
 
 ## Upptök hvers staðar
 

@@ -194,6 +194,66 @@
    "athugasemd": "Lýsingin er drög úr enska textanum hjá Visit Akureyri – þýddu og lagaðu hana í \"drog\" áður en þú svarar já.",
    "hvad_gerist": "já = staðurinn birtist á vefnum með drögunum. nei = hann kemur ekki aftur.",
    "svar": ""
+  },
+  {
+   "lykill": "hatid:bautinn:abe2082f",
+   "tegund": "hátíð",
+   "stadur": "bautinn",
+   "lysing": "Bautinn: hátíðartímar á heimasíðu",
+   "texti": [
+    "24. til 25. desember (Aðfangadagur og jóladagur): lokað",
+    "26. desember (Annar í jólum): 16:00-22:00",
+    "31. desember (Gamlársdagur): lokað"
+   ],
+   "slod": "https://bautinn.is/stadurinn/",
+   "tillaga": {
+    "2026-12-24": "lokað",
+    "2026-12-25": "lokað",
+    "2026-12-26": "16-22",
+    "2026-12-31": "lokað"
+   },
+   "hvad_gerist": "já = dagarnir í \"tillaga\" fara í matur_sersok.json og birtast á vefnum. Lagaðu \"tillaga\" fyrst ef lesturinn er rangur. nei = ekkert gerist.",
+   "svar": ""
+  },
+  {
+   "lykill": "hatid:rub23:948d80de",
+   "tegund": "hátíð",
+   "stadur": "rub23",
+   "lysing": "Rub23: hátíðartímar á heimasíðu",
+   "texti": [
+    "24. til 25. desember (Aðfangadagur og jóladagur): lokað",
+    "26. desember (Annar í jólum): 17:00-23:00",
+    "31. desember (Gamlársdagur): 17:00-22:00"
+   ],
+   "slod": "https://rub23.is/stadurinn/",
+   "tillaga": {
+    "2026-12-24": "lokað",
+    "2026-12-25": "lokað",
+    "2026-12-26": "17-23",
+    "2026-12-31": "17-22"
+   },
+   "hvad_gerist": "já = dagarnir í \"tillaga\" fara í matur_sersok.json og birtast á vefnum. Lagaðu \"tillaga\" fyrst ef lesturinn er rangur. nei = ekkert gerist.",
+   "svar": ""
+  },
+  {
+   "lykill": "hatid:pizzasmidjan:abe2082f",
+   "tegund": "hátíð",
+   "stadur": "pizzasmidjan",
+   "lysing": "Pizzasmiðjan: hátíðartímar á heimasíðu",
+   "texti": [
+    "24. til 25. desember (Aðfangadagur og jóladagur): lokað",
+    "26. desember (Annar í jólum): 16:00-22:00",
+    "31. desember (Gamlársdagur): lokað"
+   ],
+   "slod": "https://pizzasmidjan.is/stadurinn/",
+   "tillaga": {
+    "2026-12-24": "lokað",
+    "2026-12-25": "lokað",
+    "2026-12-26": "16-22",
+    "2026-12-31": "lokað"
+   },
+   "hvad_gerist": "já = dagarnir í \"tillaga\" fara í matur_sersok.json og birtast á vefnum. Lagaðu \"tillaga\" fyrst ef lesturinn er rangur. nei = ekkert gerist.",
+   "svar": ""
   }
  ],
  "hafnad": [
