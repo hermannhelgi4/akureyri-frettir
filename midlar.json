@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-10T15:50:58+00:00",
+ "uppfaert": "2026-12-10T16:00:58+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -190,9 +190,9 @@
    "midill": "Skautafélag Akureyrar",
    "straumur_virkar": true,
    "villa": null,
-   "nyjast": "2026-12-03",
-   "dagar": 7,
-   "vidvorun": true
+   "nyjast": "2026-12-10",
+   "dagar": 0,
+   "vidvorun": false
   },
   {
    "midill": "Hlíðarfjall",
