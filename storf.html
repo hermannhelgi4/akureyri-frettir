@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <script>(function(){var t=null;try{t=localStorage.getItem("theme")}catch(e){}var d=t?t==="dark":!!(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches);var r=document.documentElement;if(d)r.classList.add("dark");r.style.colorScheme=d?"dark":"light"})()</script>
 <title>Störf – Hjarta Akureyrar</title>
-<meta name="description" content="Laus störf á Akureyri af Alfreð á einum stað, með tengli á auglýsinguna.">
+<meta name="description" content="Laus störf á Akureyri á einum stað: af Alfreð, Starfatorgi, Akureyrarbæ og Vinnumálastofnun, með tengli á auglýsinguna.">
 <meta property="og:title" content="Störf – Hjarta Akureyrar">
 <meta property="og:site_name" content="Hjarta Akureyrar">
 <meta property="og:type" content="website">
@@ -31,7 +31,7 @@
 .slist{list-style:none;margin:0;padding:0}
 .sj{display:grid;grid-template-columns:64px minmax(0,1fr);gap:4px 18px;padding:16px 0;border-bottom:1px solid var(--hair)}
 .slogo{width:64px;height:64px;border:1px solid var(--hair);background:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative}
-.slogo img{position:absolute;inset:6px;width:calc(100% - 12px);height:calc(100% - 12px);object-fit:contain}
+.slogo img{position:absolute;inset:0;width:100%;height:100%;padding:6px;box-sizing:border-box;background:#fff;object-fit:contain}
 .slogo span{font:700 20px var(--serif);color:var(--green)}
 .sbody{min-width:0}
 .sbody h3{font:700 20px/1.25 var(--serif);margin:0;letter-spacing:-.01em}
@@ -39,6 +39,8 @@
 .sco{font-size:15px;color:var(--ink2);margin-top:2px;font-weight:600}
 .smeta{display:flex;flex-wrap:wrap;gap:2px 14px;font-size:14px;color:var(--mute);margin-top:4px}
 .smeta .soon{color:var(--amber);font-weight:650}
+.slinks{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.slinks .slink{margin-top:0}
 .slink{display:inline-flex;align-items:center;gap:4px;min-height:32px;margin-top:8px;padding:0 11px;border:1px solid var(--green);color:var(--green);border-radius:999px;font-size:13px;font-weight:650}
 .slink:hover{background:var(--green-soft)}
 .fmore{display:flex;justify-content:center;padding:22px 0 8px}
@@ -48,7 +50,7 @@
 @media (max-width:640px){
   .sj{grid-template-columns:48px minmax(0,1fr);gap:4px 14px}
   .slogo{width:48px;height:48px}
-  .slogo img{inset:4px;width:calc(100% - 8px);height:calc(100% - 8px)}
+  .slogo img{padding:4px}
   .flab{min-width:0;width:100%}
   .fsl{flex:1 1 160px}
   .fsel{width:100%}
@@ -98,12 +100,12 @@
 AB.page({ page: "storf" });
 
 // ---------- Stillingar ----------
-// Merki fyrirtækja birtast beint af vef Alfreðs. false = aðeins upphafsstafur fyrirtækisins.
+// Merki fyrirtækja birtast beint af vef heimildarinnar (Alfreð, Starfatorg). false = aðeins upphafsstafur fyrirtækisins.
 var SHOW_LOGOS = true;
 var PAGE = 40;
 
 var $ = function (id) { return document.getElementById(id); };
-var S = [], SRC = {}, type = "all", sort = "new", query = "", shown = PAGE, TYPES = [];
+var S = [], SRC = {}, HEIM = { alfred: { nafn: "Alfreð", url: "https://alfred.is" } }, type = "all", sort = "new", query = "", shown = PAGE, TYPES = [];
 var DAY = 864e5;
 
 function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
@@ -134,6 +136,8 @@ function logoHtml(s) {
   var img = SHOW_LOGOS && s.logo && /^https:\/\//.test(s.logo) ? '<img src="' + esc(s.logo) + '" alt="" loading="lazy" decoding="async" onerror="this.remove()">' : "";
   return '<div class="slogo">' + init + img + "</div>";
 }
+// Auglýsingar starfsins (sama starf getur verið auglýst á fleiri stöðum); eldri gögn: aðeins Alfreð
+function augs(s) { return s.aug && s.aug.length ? s.aug : [{ h: "alfred", url: s.url }]; }
 function cardHtml(s) {
   var meta = [];
   if (s.a) meta.push(esc(s.a));
@@ -146,7 +150,10 @@ function cardHtml(s) {
     '<div class="sbody"><h3><a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.t) + "</a></h3>" +
     '<div class="sco">' + esc(s.f) + "</div>" +
     '<div class="smeta">' + meta.join("<span aria-hidden=\"true\">·</span>") + "</div>" +
-    '<a class="slink" href="' + esc(s.url) + '" target="_blank" rel="noopener" aria-label="Sjá auglýsinguna um ' + esc(s.t) + ' á Alfreð">Sjá auglýsingu á Alfreð <span aria-hidden="true">↗</span></a></div></li>';
+    '<div class="slinks">' + augs(s).map(function (a) {
+      var n = (HEIM[a.h] || {}).nafn || a.h;
+      return '<a class="slink" href="' + esc(a.url) + '" target="_blank" rel="noopener" aria-label="Sjá auglýsinguna um ' + esc(s.t) + " hjá " + esc(n) + '">' + esc(n) + ' <span aria-hidden="true">↗</span></a>';
+    }).join("") + "</div></div></li>";
 }
 function render() {
   var arr = sorted(filtered());
@@ -162,14 +169,16 @@ function chips() {
 
 AB.getJSON("storf.json").then(function (d) {
   SRC = d.heimild || {};
+  if (d.heimildir) HEIM = d.heimildir;
   S = (d.storf || []).filter(function (s) { return s && s.t && s.url; }).map(function (s) { s.teg = s.teg || []; s.f = s.f || ""; s.a = s.a || ""; return s; });
   // tegundir eftir fjölda (algengast fyrst)
   var cnt = {}; S.forEach(function (s) { s.teg.forEach(function (t) { cnt[t] = (cnt[t] || 0) + 1; }); });
   TYPES = Object.keys(cnt).sort(function (a, b) { return cnt[b] - cnt[a] || a.localeCompare(b, "is"); });
   var n = filtered().length;
   $("sub").innerHTML = "<b>" + n + "</b> laus " + (n % 10 === 1 && n % 100 !== 11 ? "starf" : "störf") + " á Akureyri";
-  $("src").innerHTML = 'Störfin koma af <a href="' + esc(SRC.url || "https://alfred.is") + '" target="_blank" rel="noopener">' + esc(SRC.nafn || "Alfreð") + "</a>. " +
-    "Smelltu á starf til að sjá auglýsinguna og sækja um þar.";
+  $("src").innerHTML = "Störfin koma af " + Object.keys(HEIM).map(function (k) {
+    return '<a href="' + esc(HEIM[k].url) + '" target="_blank" rel="noopener">' + esc(HEIM[k].nafn) + "</a>"; }).join(", ").replace(/, ([^,]*)$/, " og $1") +
+    ". Sama starf sem er auglýst á fleiri stöðum birtist einu sinni. Smelltu á starf til að sjá auglýsinguna og sækja um þar.";
   chips();
   $("types").onclick = function (ev) { var b = ev.target.closest("button"); if (!b) return; type = b.dataset.k; chips(); reset(); };
   $("q").oninput = function (ev) { query = ev.target.value; reset(); };

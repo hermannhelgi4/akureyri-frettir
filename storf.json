@@ -3,9 +3,26 @@
   "nafn": "Alfreð",
   "url": "https://alfred.is"
  },
+ "heimildir": {
+  "alfred": {
+   "nafn": "Alfreð",
+   "url": "https://alfred.is"
+  },
+  "starfatorg": {
+   "nafn": "Starfatorg",
+   "url": "https://island.is/starfatorg"
+  },
+  "akureyri": {
+   "nafn": "Akureyrarbær",
+   "url": "https://www.akureyri.is/atvinna-og-mannaudur/storf-i-bodi"
+  },
+  "vmst": {
+   "nafn": "Vinnumálastofnun",
+   "url": "https://island.is/s/vinnumalastofnun/laus-storf"
+  }
+ },
  "storf": [
   {
-   "slug": "verkefnastjori-framkvmda",
    "t": "Verkefnastjóri framkvæmda",
    "f": "atNorth",
    "logo": "https://images.alfred.is/logo/is-8e894d56-533e-4cde-bea3-dc4547bdff05.png",
@@ -15,10 +32,15 @@
    ],
    "birt": "2026-12-09",
    "frestur": "2026-12-28",
-   "url": "https://alfred.is/starf/verkefnastjori-framkvmda"
+   "url": "https://alfred.is/starf/verkefnastjori-framkvmda",
+   "aug": [
+    {
+     "h": "alfred",
+     "url": "https://alfred.is/starf/verkefnastjori-framkvmda"
+    }
+   ]
   },
   {
-   "slug": "serfrdingur-i-stjorn-og-eftirlitskerfum-control-sme",
    "t": "Sérfræðingur í stjórn- og eftirlitskerfum / Control SME",
    "f": "atNorth",
    "logo": "https://images.alfred.is/logo/is-8e894d56-533e-4cde-bea3-dc4547bdff05.png",
@@ -28,10 +50,15 @@
    ],
    "birt": "2026-12-09",
    "frestur": "2026-12-28",
-   "url": "https://alfred.is/starf/serfrdingur-i-stjorn-og-eftirlitskerfum-control-sme"
+   "url": "https://alfred.is/starf/serfrdingur-i-stjorn-og-eftirlitskerfum-control-sme",
+   "aug": [
+    {
+     "h": "alfred",
+     "url": "https://alfred.is/starf/serfrdingur-i-stjorn-og-eftirlitskerfum-control-sme"
+    }
+   ]
   },
   {
-   "slug": "apotekarinn-glerartorgi-akureyri-framtidarstarf",
    "t": "Apótekarinn Glerártorgi Akureyri - Framtíðarstarf",
    "f": "Apótekarinn",
    "logo": "https://images.alfred.is/logo/is-65c32ad6-791f-4c08-ac33-4d65beec4cd9.jpeg",
@@ -42,10 +69,63 @@
    ],
    "birt": "2026-12-09",
    "frestur": null,
-   "url": "https://alfred.is/starf/apotekarinn-glerartorgi-akureyri-framtidarstarf"
+   "url": "https://alfred.is/starf/apotekarinn-glerartorgi-akureyri-framtidarstarf",
+   "aug": [
+    {
+     "h": "alfred",
+     "url": "https://alfred.is/starf/apotekarinn-glerartorgi-akureyri-framtidarstarf"
+    }
+   ]
   },
   {
-   "slug": "solumadur-serefna-a-akureyri",
+   "t": "Deildarritari á fæðingadeild Sjúkrahússins á Akureyri",
+   "f": "Sjúkrahúsið á Akureyri",
+   "logo": "https://images.ctfassets.net/8k0h54kbe6bj/71K3eubkLHBLeGsmKHtoQY/c6d526618c95acb8328ab19eb27ac455/SAk_lit.svg",
+   "a": "v/Eyrarlandsveg, 600 Akureyri",
+   "teg": [],
+   "birt": "2026-12-08",
+   "frestur": "2027-01-04",
+   "url": "https://island.is/starfatorg/x-efd867ff-5001-45f9-8a66-173eeb56b5a5",
+   "aug": [
+    {
+     "h": "starfatorg",
+     "url": "https://island.is/starfatorg/x-efd867ff-5001-45f9-8a66-173eeb56b5a5"
+    }
+   ]
+  },
+  {
+   "t": "Iðjuþjálfi við Sjúkrahúsið á Akureyri",
+   "f": "Sjúkrahúsið á Akureyri",
+   "logo": "https://images.ctfassets.net/8k0h54kbe6bj/71K3eubkLHBLeGsmKHtoQY/c6d526618c95acb8328ab19eb27ac455/SAk_lit.svg",
+   "a": "v/Eyrarlandsveg, 600 Akureyri",
+   "teg": [],
+   "birt": "2026-12-08",
+   "frestur": "2026-12-18",
+   "url": "https://island.is/starfatorg/x-4247559f-7c11-4bcd-bc1a-87a7a20c6ee4",
+   "aug": [
+    {
+     "h": "starfatorg",
+     "url": "https://island.is/starfatorg/x-4247559f-7c11-4bcd-bc1a-87a7a20c6ee4"
+    }
+   ]
+  },
+  {
+   "t": "Aðstoðardeildarstjóri á legudeild geðdeildar við Sjúkrahúsið á Akureyri",
+   "f": "Sjúkrahúsið á Akureyri",
+   "logo": "https://images.ctfassets.net/8k0h54kbe6bj/71K3eubkLHBLeGsmKHtoQY/c6d526618c95acb8328ab19eb27ac455/SAk_lit.svg",
+   "a": "Eyrarlandsvegi, 600 Akureyri",
+   "teg": [],
+   "birt": "2026-12-08",
+   "frestur": "2026-12-18",
+   "url": "https://island.is/starfatorg/x-42136d20-7457-4223-ac37-00eb0daf9a17",
+   "aug": [
+    {
+     "h": "starfatorg",
+     "url": "https://island.is/starfatorg/x-42136d20-7457-4223-ac37-00eb0daf9a17"
+    }
+   ]
+  },
+  {
    "t": "Sölumaður Sérefna á Akureyri",
    "f": "Sérefni ehf.",
    "logo": "https://images.alfred.is/logo/is-0bf260a0-c16f-411e-87c7-8ab2941e93eb.jpeg",
@@ -55,10 +135,15 @@
    ],
    "birt": "2026-12-08",
    "frestur": "2026-12-15",
-   "url": "https://alfred.is/starf/solumadur-serefna-a-akureyri"
+   "url": "https://alfred.is/starf/solumadur-serefna-a-akureyri",
+   "aug": [
+    {
+     "h": "alfred",
+     "url": "https://alfred.is/starf/solumadur-serefna-a-akureyri"
+    }
+   ]
   },
   {
-   "slug": "starfsmadur-i-bokhaldi-a-akureyri",
    "t": "Starfsmaður í bókhaldi á Akureyri",
    "f": "Frost",
    "logo": "https://images.alfred.is/logo/is-077b00e5-0dd1-4823-8528-8a128c145cfa.jpeg",
@@ -68,10 +153,47 @@
    ],
    "birt": "2026-12-07",
    "frestur": "2026-12-21",
-   "url": "https://alfred.is/starf/starfsmadur-i-bokhaldi-a-akureyri"
+   "url": "https://alfred.is/starf/starfsmadur-i-bokhaldi-a-akureyri",
+   "aug": [
+    {
+     "h": "alfred",
+     "url": "https://alfred.is/starf/starfsmadur-i-bokhaldi-a-akureyri"
+    }
+   ]
   },
   {
-   "slug": "vertu-med-okkur-i-lidi-serfrdingur-kerfisvarna-2",
+   "t": "Hjúkrunarfræðingur á Göngudeild lyflækninga",
+   "f": "Sjúkrahúsið á Akureyri",
+   "logo": "https://images.ctfassets.net/8k0h54kbe6bj/71K3eubkLHBLeGsmKHtoQY/c6d526618c95acb8328ab19eb27ac455/SAk_lit.svg",
+   "a": "Eyrarlandsvegi, 600 Akureyri",
+   "teg": [],
+   "birt": "2026-12-04",
+   "frestur": "2026-12-18",
+   "url": "https://island.is/starfatorg/x-bc5b2c35-2133-4cf3-9e4e-185d38718a29",
+   "aug": [
+    {
+     "h": "starfatorg",
+     "url": "https://island.is/starfatorg/x-bc5b2c35-2133-4cf3-9e4e-185d38718a29"
+    }
+   ]
+  },
+  {
+   "t": "Deildarstjóri lyflækningadeildar Sjúkrahússins á Akureyri",
+   "f": "Sjúkrahúsið á Akureyri",
+   "logo": "https://images.ctfassets.net/8k0h54kbe6bj/71K3eubkLHBLeGsmKHtoQY/c6d526618c95acb8328ab19eb27ac455/SAk_lit.svg",
+   "a": "v/Eyrarlandsveg, 600 Akureyri",
+   "teg": [],
+   "birt": "2026-12-04",
+   "frestur": "2026-12-14",
+   "url": "https://island.is/starfatorg/x-103fdc27-b2a7-47ed-991c-11f11ee1222a",
+   "aug": [
+    {
+     "h": "starfatorg",
+     "url": "https://island.is/starfatorg/x-103fdc27-b2a7-47ed-991c-11f11ee1222a"
+    }
+   ]
+  },
+  {
    "t": "Vertu með okkur í liði - sérfræðingur kerfisvarna",
    "f": "Rarik ohf.",
    "logo": "https://images.alfred.is/logo/is-1427b544-2a89-4dd6-9d70-40b6b122aff1.jpeg",
@@ -81,10 +203,15 @@
    ],
    "birt": "2026-12-04",
    "frestur": "2026-12-20",
-   "url": "https://alfred.is/starf/vertu-med-okkur-i-lidi-serfrdingur-kerfisvarna-2"
+   "url": "https://alfred.is/starf/vertu-med-okkur-i-lidi-serfrdingur-kerfisvarna-2",
+   "aug": [
+    {
+     "h": "alfred",
+     "url": "https://alfred.is/starf/vertu-med-okkur-i-lidi-serfrdingur-kerfisvarna-2"
+    }
+   ]
   },
   {
-   "slug": "framkvmdastjori-klinisks-svids",
    "t": "Framkvæmdastjóri klínísks sviðs",
    "f": "Sjúkrahúsið á Akureyri",
    "logo": "https://images.alfred.is/logo/dcbc14ab-c850-4250-a02a-93100f6dd19a.png",
@@ -94,10 +221,35 @@
    ],
    "birt": "2026-12-04",
    "frestur": "2026-12-14",
-   "url": "https://alfred.is/starf/framkvmdastjori-klinisks-svids"
+   "url": "https://alfred.is/starf/framkvmdastjori-klinisks-svids",
+   "aug": [
+    {
+     "h": "alfred",
+     "url": "https://alfred.is/starf/framkvmdastjori-klinisks-svids"
+    },
+    {
+     "h": "starfatorg",
+     "url": "https://island.is/starfatorg/x-4b850aed-f348-425b-bccd-7044aae265f0"
+    }
+   ]
   },
   {
-   "slug": "jolagsla-akureyri-keflavik-og-selfoss",
+   "t": "Verkefnastjóri sviðsskrifstofu",
+   "f": "Háskólinn á Akureyri",
+   "logo": "https://images.ctfassets.net/8k0h54kbe6bj/5VQXDtb3LOctZyWjPf2Sfq/e9d8de59736749d63393a524d86a875d/HA-lo_go_-23.png",
+   "a": "Norðurslóð 2, 600 Akureyri",
+   "teg": [],
+   "birt": "2026-12-03",
+   "frestur": "2026-12-21",
+   "url": "https://island.is/starfatorg/x-1179de9c-f1de-48cb-bbab-92e9c4036d8a",
+   "aug": [
+    {
+     "h": "starfatorg",
+     "url": "https://island.is/starfatorg/x-1179de9c-f1de-48cb-bbab-92e9c4036d8a"
+    }
+   ]
+  },
+  {
    "t": "Jólagæsla - Akureyri, Keflavík og Selfoss",
    "f": "Max Security",
    "logo": "https://images.alfred.is/logo/is-dbfdb45f-ae1f-41ad-9bcb-4c2b2033daba.jpeg",
@@ -111,10 +263,63 @@
    ],
    "birt": "2026-12-03",
    "frestur": "2026-12-17",
-   "url": "https://alfred.is/starf/jolagsla-akureyri-keflavik-og-selfoss"
+   "url": "https://alfred.is/starf/jolagsla-akureyri-keflavik-og-selfoss",
+   "aug": [
+    {
+     "h": "alfred",
+     "url": "https://alfred.is/starf/jolagsla-akureyri-keflavik-og-selfoss"
+    }
+   ]
   },
   {
-   "slug": "starf-i-framleidslu-og-afyllingu-hja-viking-brugghus-1",
+   "t": "Sumarafleysingar lækna og læknanema hjá Heilbrigðisstofnun Norðurlands (HSN) - Heilsugæslustöðin á Akureyri, Sunnuhlíð",
+   "f": "Heilbrigðisstofnun Norðurlands",
+   "logo": "https://images.ctfassets.net/8k0h54kbe6bj/6GDzLOjPmYDFHOOFAuyxGX/169f5e27b1e6e2267124e202600c1f6d/hsnlogo.png",
+   "a": "Sunnuhlíð 12, 603 Akureyri",
+   "teg": [],
+   "birt": "2026-12-02",
+   "frestur": "2027-02-01",
+   "url": "https://island.is/starfatorg/x-e99ea55b-edbc-4771-9d56-eabcbd16671a",
+   "aug": [
+    {
+     "h": "starfatorg",
+     "url": "https://island.is/starfatorg/x-e99ea55b-edbc-4771-9d56-eabcbd16671a"
+    }
+   ]
+  },
+  {
+   "t": "Sumarstörf 2027 - Læknar/læknanemar",
+   "f": "Sjúkrahúsið á Akureyri",
+   "logo": "https://images.ctfassets.net/8k0h54kbe6bj/71K3eubkLHBLeGsmKHtoQY/c6d526618c95acb8328ab19eb27ac455/SAk_lit.svg",
+   "a": "Eyrarlandsvegur, 600 Akureyri",
+   "teg": [],
+   "birt": "2026-12-01",
+   "frestur": "2027-01-11",
+   "url": "https://island.is/starfatorg/x-11e1ef94-7c7a-465b-a500-34989f48ec27",
+   "aug": [
+    {
+     "h": "starfatorg",
+     "url": "https://island.is/starfatorg/x-11e1ef94-7c7a-465b-a500-34989f48ec27"
+    }
+   ]
+  },
+  {
+   "t": "Hjúkrunarfræðingur á gjörgæsludeild Sjúkrahússins á Akureyri",
+   "f": "Sjúkrahúsið á Akureyri",
+   "logo": "https://images.ctfassets.net/8k0h54kbe6bj/71K3eubkLHBLeGsmKHtoQY/c6d526618c95acb8328ab19eb27ac455/SAk_lit.svg",
+   "a": "Eyrarlandsvegur, 600 Akureyri",
+   "teg": [],
+   "birt": "2026-12-01",
+   "frestur": "2026-12-14",
+   "url": "https://island.is/starfatorg/x-03deee9b-a44a-42b2-9490-9196061d21e7",
+   "aug": [
+    {
+     "h": "starfatorg",
+     "url": "https://island.is/starfatorg/x-03deee9b-a44a-42b2-9490-9196061d21e7"
+    }
+   ]
+  },
+  {
    "t": "Starf í framleiðslu og áfyllingu hjá Víking brugghús",
    "f": "Víking Brugghús CCEP á Íslandi",
    "logo": "https://images.alfred.is/logo/91383ada-040c-4e9f-b2cd-72cbf5cc7e90.png",
@@ -124,10 +329,15 @@
    ],
    "birt": "2026-12-01",
    "frestur": "2026-12-13",
-   "url": "https://alfred.is/starf/starf-i-framleidslu-og-afyllingu-hja-viking-brugghus-1"
+   "url": "https://alfred.is/starf/starf-i-framleidslu-og-afyllingu-hja-viking-brugghus-1",
+   "aug": [
+    {
+     "h": "alfred",
+     "url": "https://alfred.is/starf/starf-i-framleidslu-og-afyllingu-hja-viking-brugghus-1"
+    }
+   ]
   },
   {
-   "slug": "hotel-kea-leitar-ad-starfsmanni-i-gestamottoku-a-nturvakt",
    "t": "Hótel Kea leitar að starfsmanni í gestamóttöku á næturvakt.",
    "f": "Kea Hótelrekstur ehf",
    "logo": "https://images.alfred.is/logo/910ec279-fa1f-4860-a68d-bd1154570501.png",
@@ -138,10 +348,47 @@
    ],
    "birt": "2026-12-01",
    "frestur": "2026-12-14",
-   "url": "https://alfred.is/starf/hotel-kea-leitar-ad-starfsmanni-i-gestamottoku-a-nturvakt"
+   "url": "https://alfred.is/starf/hotel-kea-leitar-ad-starfsmanni-i-gestamottoku-a-nturvakt",
+   "aug": [
+    {
+     "h": "alfred",
+     "url": "https://alfred.is/starf/hotel-kea-leitar-ad-starfsmanni-i-gestamottoku-a-nturvakt"
+    }
+   ]
   },
   {
-   "slug": "taktu-vid-keflunu-serfrdingur-framkvmda",
+   "t": "Sjúkraliði á endurhæfingardeild Sjúkrahússins á Akureyri",
+   "f": "Sjúkrahúsið á Akureyri",
+   "logo": "https://images.ctfassets.net/8k0h54kbe6bj/71K3eubkLHBLeGsmKHtoQY/c6d526618c95acb8328ab19eb27ac455/SAk_lit.svg",
+   "a": "v/Eyrarlandsveg, 600 Akureyri",
+   "teg": [],
+   "birt": "2026-11-30",
+   "frestur": "2026-12-14",
+   "url": "https://island.is/starfatorg/x-dc6c3ddd-846c-4f95-beaa-1c95bd0bb4f8",
+   "aug": [
+    {
+     "h": "starfatorg",
+     "url": "https://island.is/starfatorg/x-dc6c3ddd-846c-4f95-beaa-1c95bd0bb4f8"
+    }
+   ]
+  },
+  {
+   "t": "Sérfræðilæknir í lyflækningum við Sjúkrahúsið á Akureyri",
+   "f": "Sjúkrahúsið á Akureyri",
+   "logo": "https://images.ctfassets.net/8k0h54kbe6bj/71K3eubkLHBLeGsmKHtoQY/c6d526618c95acb8328ab19eb27ac455/SAk_lit.svg",
+   "a": "Eyrarlandsvegi, 600 Akureyri",
+   "teg": [],
+   "birt": "2026-11-30",
+   "frestur": "2026-12-17",
+   "url": "https://island.is/starfatorg/x-754f5ccd-63b7-4776-b757-1a22b83f67e8",
+   "aug": [
+    {
+     "h": "starfatorg",
+     "url": "https://island.is/starfatorg/x-754f5ccd-63b7-4776-b757-1a22b83f67e8"
+    }
+   ]
+  },
+  {
    "t": "Taktu við keflinu - Sérfræðingur framkvæmda",
    "f": "Rarik ohf.",
    "logo": "https://images.alfred.is/logo/is-1427b544-2a89-4dd6-9d70-40b6b122aff1.jpeg",
@@ -151,10 +398,15 @@
    ],
    "birt": "2026-11-30",
    "frestur": "2026-12-13",
-   "url": "https://alfred.is/starf/taktu-vid-keflunu-serfrdingur-framkvmda"
+   "url": "https://alfred.is/starf/taktu-vid-keflunu-serfrdingur-framkvmda",
+   "aug": [
+    {
+     "h": "alfred",
+     "url": "https://alfred.is/starf/taktu-vid-keflunu-serfrdingur-framkvmda"
+    }
+   ]
   },
   {
-   "slug": "microsoft-365-serfrdingur",
    "t": "Microsoft 365 sérfræðingur",
    "f": "Advania",
    "logo": "https://images.alfred.is/logo/bcff9ff7-89f3-4ae1-8491-6ea5340b0cf6.png",
@@ -164,10 +416,15 @@
    ],
    "birt": "2026-11-30",
    "frestur": "2026-12-21",
-   "url": "https://alfred.is/starf/microsoft-365-serfrdingur"
+   "url": "https://alfred.is/starf/microsoft-365-serfrdingur",
+   "aug": [
+    {
+     "h": "alfred",
+     "url": "https://alfred.is/starf/microsoft-365-serfrdingur"
+    }
+   ]
   },
   {
-   "slug": "lektor-vid-hjukrunarfrdideild",
    "t": "Lektor við Hjúkrunarfræðideild",
    "f": "Háskólinn á Akureyri",
    "logo": "https://images.alfred.is/logo/88405634-9319-4b01-baed-316c5ed87af6.png",
@@ -177,10 +434,19 @@
    ],
    "birt": "2026-11-30",
    "frestur": "2026-12-11",
-   "url": "https://alfred.is/starf/lektor-vid-hjukrunarfrdideild"
+   "url": "https://alfred.is/starf/lektor-vid-hjukrunarfrdideild",
+   "aug": [
+    {
+     "h": "alfred",
+     "url": "https://alfred.is/starf/lektor-vid-hjukrunarfrdideild"
+    },
+    {
+     "h": "starfatorg",
+     "url": "https://island.is/starfatorg/x-80b45f9d-e17b-49eb-8e33-6847f6689140"
+    }
+   ]
   },
   {
-   "slug": "prentsmidur-eda-grafiskur-honnudur-oskast-i-i-utibuid-a-akureyri",
    "t": "Prentsmiður / nemi í prentsmíði / grafískur hönnuður óskast í útibúið á Akureyri",
    "f": "Prentmet Oddi ehf.",
    "logo": "https://images.alfred.is/logo/is-8d49ca7d-80f4-44e4-9798-4bbd626ae382.jpeg",
@@ -190,12 +456,17 @@
    ],
    "birt": "2026-11-27",
    "frestur": "2026-12-14",
-   "url": "https://alfred.is/starf/prentsmidur-eda-grafiskur-honnudur-oskast-i-i-utibuid-a-akureyri"
+   "url": "https://alfred.is/starf/prentsmidur-eda-grafiskur-honnudur-oskast-i-i-utibuid-a-akureyri",
+   "aug": [
+    {
+     "h": "alfred",
+     "url": "https://alfred.is/starf/prentsmidur-eda-grafiskur-honnudur-oskast-i-i-utibuid-a-akureyri"
+    }
+   ]
   },
   {
-   "slug": "lundarskoli-grunnskolakennari-a-unglingastigi",
    "t": "Lundarskóli: Grunnskólakennari á unglingastigi",
-   "f": "Akureyri",
+   "f": "Akureyrarbær",
    "logo": "https://images.alfred.is/logo/4c7cd6c3-5038-4744-b963-39bac8f37b6c.png",
    "a": "Dalsbraut/Lundarskóli, 600 Akureyri",
    "teg": [
@@ -203,12 +474,21 @@
    ],
    "birt": "2026-11-27",
    "frestur": "2026-12-11",
-   "url": "https://alfred.is/starf/lundarskoli-grunnskolakennari-a-unglingastigi"
+   "url": "https://alfred.is/starf/lundarskoli-grunnskolakennari-a-unglingastigi",
+   "aug": [
+    {
+     "h": "alfred",
+     "url": "https://alfred.is/starf/lundarskoli-grunnskolakennari-a-unglingastigi"
+    },
+    {
+     "h": "akureyri",
+     "url": "https://jobs.50skills.com/akureyri/45978"
+    }
+   ]
   },
   {
-   "slug": "listasafnid-a-akureyri-verkefnastjori-syninga",
    "t": "Listasafnið á Akureyri: Verkefnastjóri sýninga",
-   "f": "Akureyri",
+   "f": "Akureyrarbær",
    "logo": "https://images.alfred.is/logo/4c7cd6c3-5038-4744-b963-39bac8f37b6c.png",
    "a": "Geislagata 9, 600 Akureyri",
    "teg": [
@@ -217,10 +497,51 @@
    ],
    "birt": "2026-11-27",
    "frestur": "2026-12-11",
-   "url": "https://alfred.is/starf/listasafnid-a-akureyri-verkefnastjori-syninga"
+   "url": "https://alfred.is/starf/listasafnid-a-akureyri-verkefnastjori-syninga",
+   "aug": [
+    {
+     "h": "alfred",
+     "url": "https://alfred.is/starf/listasafnid-a-akureyri-verkefnastjori-syninga"
+    },
+    {
+     "h": "akureyri",
+     "url": "https://jobs.50skills.com/akureyri/45983"
+    }
+   ]
   },
   {
-   "slug": "solufulltrui-66-nordur-akureyri",
+   "t": "Hjúkrunarfræðingur á endurhæfingardeild Sjúkrahússins á Akureyri",
+   "f": "Sjúkrahúsið á Akureyri",
+   "logo": "https://images.ctfassets.net/8k0h54kbe6bj/71K3eubkLHBLeGsmKHtoQY/c6d526618c95acb8328ab19eb27ac455/SAk_lit.svg",
+   "a": "v/Eyrarlandsveg, 600 Akureyri",
+   "teg": [],
+   "birt": "2026-11-26",
+   "frestur": "2026-12-21",
+   "url": "https://island.is/starfatorg/x-a3b10e5b-d392-4a6e-bcc3-0689bae574d2",
+   "aug": [
+    {
+     "h": "starfatorg",
+     "url": "https://island.is/starfatorg/x-a3b10e5b-d392-4a6e-bcc3-0689bae574d2"
+    }
+   ]
+  },
+  {
+   "t": "Sálfræðingur á dag- og göngudeild geðdeildar við Sjúkrahúsið á Akureyri",
+   "f": "Sjúkrahúsið á Akureyri",
+   "logo": "https://images.ctfassets.net/8k0h54kbe6bj/71K3eubkLHBLeGsmKHtoQY/c6d526618c95acb8328ab19eb27ac455/SAk_lit.svg",
+   "a": "Eyrarlandsvegi, 600 Akureyri",
+   "teg": [],
+   "birt": "2026-11-26",
+   "frestur": "2027-01-07",
+   "url": "https://island.is/starfatorg/x-577ca744-6d78-479f-b251-bcbbca3cc141",
+   "aug": [
+    {
+     "h": "starfatorg",
+     "url": "https://island.is/starfatorg/x-577ca744-6d78-479f-b251-bcbbca3cc141"
+    }
+   ]
+  },
+  {
    "t": "Sölufulltrúi 66° Norður Akureyri",
    "f": "66°North",
    "logo": "https://images.alfred.is/logo/6c2fbd7a-91b9-4843-b10a-faec8d527256.png",
@@ -231,10 +552,15 @@
    ],
    "birt": "2026-11-23",
    "frestur": "2026-12-13",
-   "url": "https://alfred.is/starf/solufulltrui-66-nordur-akureyri"
+   "url": "https://alfred.is/starf/solufulltrui-66-nordur-akureyri",
+   "aug": [
+    {
+     "h": "alfred",
+     "url": "https://alfred.is/starf/solufulltrui-66-nordur-akureyri"
+    }
+   ]
   },
   {
-   "slug": "icewear-godafossi-solufulltruar",
    "t": "Icewear Goðafossi - Sölufulltrúar",
    "f": "ICEWEAR",
    "logo": "https://images.alfred.is/logo/a3fa274c-4c2c-4258-bf98-99d68ecd99be.png",
@@ -245,35 +571,191 @@
    ],
    "birt": "2026-11-18",
    "frestur": "2026-12-25",
-   "url": "https://alfred.is/starf/icewear-godafossi-solufulltruar"
+   "url": "https://alfred.is/starf/icewear-godafossi-solufulltruar",
+   "aug": [
+    {
+     "h": "alfred",
+     "url": "https://alfred.is/starf/icewear-godafossi-solufulltruar"
+    }
+   ]
   },
   {
-   "slug": "lyfjafrdingur-apotekarinn-a-akureyri",
-   "t": "Lyfjafræðingur - Apótekarinn á Akureyri",
-   "f": "Apótekarinn",
-   "logo": "https://images.alfred.is/logo/is-65c32ad6-791f-4c08-ac33-4d65beec4cd9.jpeg",
-   "a": "Gleráreyrar 1, 600 Akureyri",
+   "t": "Amtsbókasafnið: Verkefnastjóri ungmennastarfs",
+   "f": "Akureyrarbær",
+   "logo": "https://images.alfred.is/logo/4c7cd6c3-5038-4744-b963-39bac8f37b6c.png",
+   "a": "Akureyri",
    "teg": [
-    "Fullt starf",
-    "Hlutastarf"
+    "Fullt starf"
    ],
-   "birt": "2026-10-30",
-   "frestur": null,
-   "url": "https://alfred.is/starf/lyfjafrdingur-apotekarinn-a-akureyri"
+   "birt": null,
+   "frestur": "2026-12-23",
+   "url": "https://jobs.50skills.com/akureyri/46142",
+   "aug": [
+    {
+     "h": "akureyri",
+     "url": "https://jobs.50skills.com/akureyri/46142"
+    }
+   ]
   },
   {
-   "slug": "fjollbreytt-storf-vid-rstingar-a-akureyri-1",
-   "t": "Fjöllbreytt störf við ræstingar á Akureyri",
-   "f": "Hreint ehf",
-   "logo": "https://images.alfred.is/logo/is-1b18c918-ba07-48be-a3a0-ae9aa4390421.jpeg",
-   "a": "Furuvellir 1, 600 Akureyri",
+   "t": "Giljaskóli: Kennari, stærðfræði og náttúrufræði",
+   "f": "Akureyrarbær",
+   "logo": "https://images.alfred.is/logo/4c7cd6c3-5038-4744-b963-39bac8f37b6c.png",
+   "a": "Akureyri",
    "teg": [
-    "Fullt starf",
     "Hlutastarf"
    ],
-   "birt": "2026-10-28",
+   "birt": null,
+   "frestur": "2026-12-17",
+   "url": "https://jobs.50skills.com/akureyri/46108",
+   "aug": [
+    {
+     "h": "akureyri",
+     "url": "https://jobs.50skills.com/akureyri/46108"
+    }
+   ]
+  },
+  {
+   "t": "Síðuskóli: Þroskaþjálfi, iðjuþjálfi, kennari",
+   "f": "Akureyrarbær",
+   "logo": "https://images.alfred.is/logo/4c7cd6c3-5038-4744-b963-39bac8f37b6c.png",
+   "a": "Akureyri",
+   "teg": [
+    "Fullt starf"
+   ],
+   "birt": null,
+   "frestur": "2026-12-11",
+   "url": "https://jobs.50skills.com/akureyri/46049",
+   "aug": [
+    {
+     "h": "akureyri",
+     "url": "https://jobs.50skills.com/akureyri/46049"
+    }
+   ]
+  },
+  {
+   "t": "Oddeyrarskóli: Stuðningsfulltrúi / Starfsmaður í skóla með stuðning á unglingastigi",
+   "f": "Akureyrarbær",
+   "logo": "https://images.alfred.is/logo/4c7cd6c3-5038-4744-b963-39bac8f37b6c.png",
+   "a": "Akureyri",
+   "teg": [
+    "Hlutastarf"
+   ],
+   "birt": null,
+   "frestur": "2026-12-15",
+   "url": "https://jobs.50skills.com/akureyri/46048",
+   "aug": [
+    {
+     "h": "akureyri",
+     "url": "https://jobs.50skills.com/akureyri/46048"
+    }
+   ]
+  },
+  {
+   "t": "Leikskólinn Lundarsel-Pálmholt: Starfsmaður í leikskóla",
+   "f": "Akureyrarbær",
+   "logo": "https://images.alfred.is/logo/4c7cd6c3-5038-4744-b963-39bac8f37b6c.png",
+   "a": "Akureyri",
+   "teg": [
+    "Fullt starf"
+   ],
+   "birt": null,
+   "frestur": "2026-12-13",
+   "url": "https://jobs.50skills.com/akureyri/46022",
+   "aug": [
+    {
+     "h": "akureyri",
+     "url": "https://jobs.50skills.com/akureyri/46022"
+    }
+   ]
+  },
+  {
+   "t": "Brekkuskóli: Kennari á unglingastigi",
+   "f": "Akureyrarbær",
+   "logo": "https://images.alfred.is/logo/4c7cd6c3-5038-4744-b963-39bac8f37b6c.png",
+   "a": "Akureyri",
+   "teg": [
+    "Hlutastarf"
+   ],
+   "birt": null,
+   "frestur": "2026-12-13",
+   "url": "https://jobs.50skills.com/akureyri/46017",
+   "aug": [
+    {
+     "h": "akureyri",
+     "url": "https://jobs.50skills.com/akureyri/46017"
+    }
+   ]
+  },
+  {
+   "t": "Giljaskóli: Stuðningsfulltrúi / Starfsmaður með stuðning í skólastarfi",
+   "f": "Akureyrarbær",
+   "logo": "https://images.alfred.is/logo/4c7cd6c3-5038-4744-b963-39bac8f37b6c.png",
+   "a": "Akureyri",
+   "teg": [
+    "Hlutastarf"
+   ],
+   "birt": null,
+   "frestur": "2026-12-14",
+   "url": "https://jobs.50skills.com/akureyri/46012",
+   "aug": [
+    {
+     "h": "akureyri",
+     "url": "https://jobs.50skills.com/akureyri/46012"
+    }
+   ]
+  },
+  {
+   "t": "Giljaskóli: Stuðningsfulltrúi í sérdeild / Starfsmaður með stuðning í sérdeild",
+   "f": "Akureyrarbær",
+   "logo": "https://images.alfred.is/logo/4c7cd6c3-5038-4744-b963-39bac8f37b6c.png",
+   "a": "Akureyri",
+   "teg": [
+    "Hlutastarf"
+   ],
+   "birt": null,
+   "frestur": "2026-12-14",
+   "url": "https://jobs.50skills.com/akureyri/46003",
+   "aug": [
+    {
+     "h": "akureyri",
+     "url": "https://jobs.50skills.com/akureyri/46003"
+    }
+   ]
+  },
+  {
+   "t": "Brekkuskóli: Íþróttakennari",
+   "f": "Akureyrarbær",
+   "logo": "https://images.alfred.is/logo/4c7cd6c3-5038-4744-b963-39bac8f37b6c.png",
+   "a": "Akureyri",
+   "teg": [
+    "Fullt starf"
+   ],
+   "birt": null,
+   "frestur": "2026-12-12",
+   "url": "https://jobs.50skills.com/akureyri/45968",
+   "aug": [
+    {
+     "h": "akureyri",
+     "url": "https://jobs.50skills.com/akureyri/45968"
+    }
+   ]
+  },
+  {
+   "t": "Tilsjónarstarf: Barnaverndarþjónustan á Norðurlandi eystra",
+   "f": "Akureyrarbær",
+   "logo": "https://images.alfred.is/logo/4c7cd6c3-5038-4744-b963-39bac8f37b6c.png",
+   "a": "Akureyri",
+   "teg": [],
+   "birt": null,
    "frestur": null,
-   "url": "https://alfred.is/starf/fjollbreytt-storf-vid-rstingar-a-akureyri-1"
+   "url": "https://jobs.50skills.com/akureyri/40828",
+   "aug": [
+    {
+     "h": "akureyri",
+     "url": "https://jobs.50skills.com/akureyri/40828"
+    }
+   ]
   }
  ]
 }

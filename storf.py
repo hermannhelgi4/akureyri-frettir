@@ -1,5 +1,13 @@
 #!/usr/bin/env python3
-"""Störf: laus störf á Akureyri (póstnúmer 600–607) af Alfreð (alfred.is).
+"""Störf: laus störf á Akureyri og í nágrenni (póstnúmer 600–607 og 610 Grenivík).
+
+Heimildir (bætt við 2026-12-10, allar leyfðar í robots.txt; island.is og api.50skills.com hafa ekkert robots.txt):
+  Alfreð          alfred.is (sjá neðar)
+  Starfatorg      https://island.is/starfatorg – öll störf ríkisins; listinn er í __NEXT_DATA__ síðunnar (ein beiðni), hvert starf með póstnúmeri
+  Akureyrarbær    https://api.50skills.com/public/akureyri/jobs/ – sama opna gagnaslóð og síðan akureyri.is/atvinna-og-mannaudur/storf-i-bodi notar
+  Vinnumálastofnun  island.is/s/vinnumalastofnun/laus-storf – listinn kemur úr gagnaþjónustu island.is (getGenericListItems, svæði Norðurland eystra);
+                  aðeins störf sem nefna Akureyri eða nágrannasveit
+Sama starf á fleiri stöðum (sami vinnuveitandi + sama starfsheiti) birtist einu sinni með öllum auglýsingunum (reiturinn "aug").
 
 Keyrt tvisvar á dag í GitHub Actions („Uppfæra störf“, .github/workflows/storf.yml).
 
@@ -19,12 +27,12 @@ import html, json, os, re, sys, time
 import urllib.error, urllib.parse, urllib.request, urllib.robotparser
 from datetime import datetime, timezone
 
-UA = "Mozilla/5.0 (compatible; Akureyrarbladid-storf/1.0; +https://hermannhelgi4.github.io/akureyri-frettir/)"
+UA = "Mozilla/5.0 (compatible; HjartaAkureyrar-storf/1.0; +https://hermannhelgi4.github.io/akureyri-frettir/)"
 HOST = "https://alfred.is"
 SITEMAP = HOST + "/sitemap-jobs.xml"
 SLEEP = 3.0                 # sekúndur á milli beiðna
 MAX_PAGES = 420             # mest þetta margar starfssíður í einni keyrslu (~21 mín.); afgangurinn í næstu keyrslu
-POSTNR = range(600, 608)
+POSTNR = set(range(600, 608)) | {610}  # 610 = Grenivík
 F_DATA, F_STADA = "storf.json", "storf_stada.json"
 
 
@@ -33,32 +41,42 @@ def log(*a):
 
 
 class Net:
+    """robots.txt fyrir hvern vef (404 = engar takmarkanir), ein beiðni í einu, SLEEP sek. á milli beiðna á sama vef."""
     def __init__(self):
-        self.rp, self.last, self.n = None, 0, 0
+        self.robots, self.last, self.n = {}, {}, 0
 
     def allowed(self, url):
-        if self.rp is None:
+        p = urllib.parse.urlparse(url)
+        base = p.scheme + "://" + p.netloc
+        if base not in self.robots:
             rp = urllib.robotparser.RobotFileParser()
             try:
-                rp.parse(self._open(HOST + "/robots.txt").read().decode("utf-8", "replace").splitlines())
+                rp.parse(self._open(base + "/robots.txt").read().decode("utf-8", "replace").splitlines())
+            except urllib.error.HTTPError as e:
+                rp.parse([] if e.code in (404, 410) else ["User-agent: *", "Disallow: /"])
             except Exception:
-                return False
-            self.rp = rp
-        return self.rp.can_fetch(UA, url)
+                rp = None
+            self.robots[base] = rp
+        rp = self.robots[base]
+        return rp is not None and rp.can_fetch(UA, url)
 
-    def _open(self, url):
-        w = self.last + max(SLEEP, float((self.rp and self.rp.crawl_delay(UA)) or 0)) - time.time()
+    def _open(self, url, data=None, headers=None):
+        host = urllib.parse.urlparse(url).netloc
+        rp = self.robots.get(urllib.parse.urlparse(url).scheme + "://" + host)
+        w = self.last.get(host, 0) + max(SLEEP, float((rp and rp.crawl_delay(UA)) or 0)) - time.time()
         if w > 0:
             time.sleep(w)
-        self.last = time.time()
+        self.last[host] = time.time()
         self.n += 1
-        return urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=40)
+        h = {"User-Agent": UA}
+        h.update(headers or {})
+        return urllib.request.urlopen(urllib.request.Request(url, data=data, headers=h), timeout=40)
 
-    def get(self, url):
+    def get(self, url, data=None, headers=None):
         if not self.allowed(url):
-            return None, "bannað í robots.txt" if self.rp else "náði ekki í robots.txt"
+            return None, "bannað í robots.txt" if self.robots.get(urllib.parse.urlparse(url).scheme + "://" + urllib.parse.urlparse(url).netloc) else "náði ekki í robots.txt"
         try:
-            r = self._open(url)
+            r = self._open(url, data, headers)
             return r.read().decode(r.headers.get_content_charset() or "utf-8", "replace"), None
         except urllib.error.HTTPError as e:
             return None, "HTTP %s" % e.code
@@ -135,6 +153,172 @@ def parse_page(page):
     return out
 
 
+# =====================================================================================
+# Aðrar heimildir
+# =====================================================================================
+HEIMILDIR = {
+    "alfred": {"nafn": "Alfreð", "url": "https://alfred.is"},
+    "starfatorg": {"nafn": "Starfatorg", "url": "https://island.is/starfatorg"},
+    "akureyri": {"nafn": "Akureyrarbær", "url": "https://www.akureyri.is/atvinna-og-mannaudur/storf-i-bodi"},
+    "vmst": {"nafn": "Vinnumálastofnun", "url": "https://island.is/s/vinnumalastofnun/laus-storf"},
+}
+BAER = {600: "Akureyri", 601: "Akureyri", 602: "Akureyri", 603: "Akureyri", 604: "Akureyri", 605: "Akureyri", 606: "Akureyri", 607: "Akureyri", 610: "Grenivík"}
+NAGRENNI_RE = re.compile(r"akureyr|eyjafjarðarsveit|hrafnagil|hörgársveit|lónsbakk|svalbarðs|grenivík", re.I)
+SAFN_RE = re.compile(r"^\s*(viltu vera á skrá|almenn umsókn|tímabundin afleysingastörf\s*$)", re.I)  # almennar umsóknir, ekki auglýst starf
+TEG_50 = {"full_time": "Fullt starf", "part_time": "Hlutastarf", "temporary": "Tímabundið starf", "summer": "Sumarstarf"}
+
+
+def iso_dmy(s):
+    m = re.match(r"(\d{1,2})\.(\d{1,2})\.(\d{4})", s or "")
+    return "%s-%02d-%02d" % (m.group(3), int(m.group(2)), int(m.group(1))) if m else None
+
+
+def fetch_starfatorg(net):
+    page, err = net.get("https://island.is/starfatorg")
+    if page is None:
+        return None, err
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', page, re.S)
+    vac = None
+    def find(o):
+        nonlocal vac
+        if vac is not None:
+            return
+        if isinstance(o, dict):
+            v = o.get("vacancies")
+            if isinstance(v, list) and v and isinstance(v[0], dict) and "institutionName" in v[0]:
+                vac = v
+                return
+            for x in o.values():
+                find(x)
+        elif isinstance(o, list):
+            for x in o:
+                find(x)
+    try:
+        find(json.loads(m.group(1)))
+    except Exception:
+        pass
+    if not vac:
+        return None, "fann ekki starfalistann á síðunni"
+    out = []
+    for v in vac:
+        pcs = [l.get("postalCode") for l in (v.get("locations") or []) if isinstance(l, dict)]
+        pc = next((int(p) for p in pcs if str(p).isdigit() and int(p) in POSTNR), None)
+        if not pc or SAFN_RE.search(v.get("title") or ""):
+            continue
+        adr = (v.get("address") or "").strip()
+        out.append({"t": (v.get("title") or "").strip(), "f": (v.get("institutionName") or "").strip(),
+                    "logo": v["logoUrl"] if str(v.get("logoUrl") or "").startswith("https://") else "",
+                    "a": ("%s, %d %s" % (adr, pc, BAER[pc])) if adr else "%d %s" % (pc, BAER[pc]), "teg": [],
+                    "birt": iso_dmy(v.get("applicationDeadlineFrom")), "frestur": iso_dmy(v.get("applicationDeadlineTo")),
+                    "url": "https://island.is/starfatorg/" + v["id"], "h": "starfatorg"})
+    return out, None
+
+
+def fetch_akureyri(net):
+    txt, err = net.get("https://api.50skills.com/public/akureyri/jobs/")
+    if txt is None:
+        return None, err
+    try:
+        jobs = json.loads(txt)
+    except Exception:
+        return None, "ógilt svar"
+    out = []
+    for j in jobs if isinstance(jobs, list) else []:
+        L = [x for x in (j.get("languages") or []) if x.get("language") == "is"] or (j.get("languages") or [{}])
+        t = (L[0].get("title") or "").strip()
+        if not t or SAFN_RE.search(t) or not str(j.get("url") or "").startswith("https://"):
+            continue
+        out.append({"t": t, "f": "Akureyrarbær", "logo": "", "a": "Akureyri", "teg": [TEG_50[j["status"]]] if j.get("status") in TEG_50 else [],
+                    "birt": None, "frestur": (j.get("deadline") or "")[:10] or None, "url": j["url"], "h": "akureyri"})
+    return out, None
+
+
+VMST_LIST = "2JaZ1n1FDssBF7MskxfPDq"  # „Laus störf“-listinn á síðu Vinnumálastofnunar á island.is
+VMST_Q = ("query($input: GetGenericListItemsInput!){getGenericListItems(input:$input){total items{title slug date "
+          "cardIntro{__typename ... on Html{document}} content{__typename ... on Html{document}}}}}")
+
+
+def fetch_vmst(net):
+    out, page = [], 1
+    while page <= 5:
+        body = json.dumps({"query": VMST_Q, "variables": {"input": {"genericListId": VMST_LIST, "lang": "is", "page": page, "size": 100,
+                           "tags": ["nordurland-eystra"], "tagGroups": {"svaedi": ["nordurland-eystra"]}}}}).encode()
+        txt, err = net.get("https://island.is/api/graphql", body, {"Content-Type": "application/json"})
+        if txt is None:
+            return None, err
+        try:
+            g = json.loads(txt)["data"]["getGenericListItems"]
+        except Exception:
+            return None, "ógilt svar"
+        for it in g.get("items") or []:
+            full = it.get("title", "") + " " + " ".join(re.findall(r'"value":\s*"([^"]*)"', json.dumps(it, ensure_ascii=False)))
+            if not NAGRENNI_RE.search(full) or SAFN_RE.search(it.get("title") or ""):
+                continue
+            t = it.get("title", "").strip()
+            fy = ""
+            if " - " in t:  # „Skipstjóri í hvalaskoðun - Norðursigling hf.“
+                t, fy = [x.strip() for x in t.rsplit(" - ", 1)]
+            out.append({"t": t, "f": fy, "logo": "", "a": "Akureyri" if re.search(r"akureyr", full, re.I) else "", "teg": [],
+                        "birt": None, "frestur": None, "url": "https://island.is/s/vinnumalastofnun/laus-storf/" + it["slug"], "h": "vmst"})
+        if page * 100 >= (g.get("total") or 0):
+            break
+        page += 1
+    return out, None
+
+
+def fyrir_lykil(s):
+    s = (s or "").lower()
+    s = re.sub(r"\b(ehf|hf|ohf|sf|slf)\.?", "", s)
+    s = {"akureyri": "akureyrarbær", "akureyrarbær": "akureyrarbær"}.get(s.strip(), s)
+    return re.sub(r"[^0-9a-záðéíóúýþæö]", "", s)
+
+
+def titil_lykill(t):
+    return re.sub(r"[^0-9a-záðéíóúýþæö]", "", (t or "").lower())
+
+
+def sameina(rows):
+    """Eitt starf á vinnuveitanda + starfsheiti (líka nær eins starfsheiti hjá sama vinnuveitanda). Alfreð fyrst."""
+    import difflib
+    out = []
+    for r in rows:
+        k = (fyrir_lykil(r["f"]), titil_lykill(r["t"]))
+        hit = None
+        for o in out:
+            if o["_k"][0] != k[0] or not k[0]:
+                continue
+            if o["_k"][1] == k[1] or difflib.SequenceMatcher(None, o["_k"][1], k[1]).ratio() >= 0.9:
+                hit = o
+                break
+        if hit:
+            if not any(a["h"] == r["h"] for a in hit["aug"]):
+                hit["aug"].append({"h": r["h"], "url": r["url"]})
+            for f in ("frestur", "birt", "logo", "a"):
+                if not hit.get(f) and r.get(f):
+                    hit[f] = r[f]
+            if not hit.get("teg") and r.get("teg"):
+                hit["teg"] = r["teg"]
+            continue
+        x = dict(r)
+        x["_k"] = k
+        x["aug"] = [{"h": r["h"], "url": r["url"]}]
+        out.append(x)
+    # merki: sama vinnuveitanda-merki á öll störf hans (t.d. Akureyrarbær – merkið kemur af Alfreð)
+    logos = {}
+    for x in out:
+        if x.get("logo"):
+            logos.setdefault(x["_k"][0], x["logo"])
+    for x in out:
+        if not x.get("logo") and logos.get(x["_k"][0]):
+            x["logo"] = logos[x["_k"][0]]
+    for x in out:
+        x.pop("_k", None)
+        x.pop("h", None)
+        if fyrir_lykil(x["f"]) == "akureyrarbær":
+            x["f"] = "Akureyrarbær"
+    return out
+
+
 def load(fn, default):
     try:
         with open(fn, encoding="utf-8") as f:
@@ -150,18 +334,15 @@ def save(fn, data):
     os.replace(tmp, fn)
 
 
-def run(net):
-    stada = load(F_STADA, {}) or {}
-    known = stada.setdefault("storf", {})   # slóð → {"lm": lastmod, "ak": bool, "r": færsla ef á Akureyri}
+def run_alfred(net, stada):
+    """Alfreð: skilar (listi af störfum á svæðinu, villa)."""
+    known = stada.setdefault("storf", {})   # slóð → {"lm": lastmod, "ak": bool, "r": færsla ef á svæðinu}
     xml, err = net.get(SITEMAP)
     if xml is None:
-        log("X  VILLA: listi Alfreðs náðist ekki (%s) – ekkert uppfært" % err)
-        return 1
+        return None, "listi Alfreðs náðist ekki (%s)" % err
     sm = sitemap(xml)
     if len(sm) < 20 or (stada.get("fjoldi") and len(sm) < stada["fjoldi"] / 2):
-        log("X  VILLA: listinn hefur aðeins %d störf (síðast %s) – ekkert uppfært" % (len(sm), stada.get("fjoldi")))
-        return 1
-    # störf sem eru horfin af listanum
+        return None, "listinn hefur aðeins %d störf (síðast %s)" % (len(sm), stada.get("fjoldi"))
     for s in list(known):
         if s not in sm:
             del known[s]
@@ -183,32 +364,80 @@ def run(net):
             continue
         found = parse_page(page)
         if not any(x[0] == s for x in found):
-            known[s] = {"lm": sm[s], "ak": False}  # síðan hafði engin gögn (t.d. lokað starf)
+            known[s] = {"lm": sm[s], "ak": False}
         for slug, ak, r in found:
             if slug in sm and (slug == s or slug not in known or known[slug].get("lm") != sm[slug]):
                 known[slug] = {"lm": sm[slug], "ak": ak}
                 if ak:
                     known[slug]["r"] = r
     if sott and villur > sott / 2:
-        log("X  VILLA: %d af %d starfssíðum brugðust – ekkert uppfært" % (villur, sott))
-        return 1
-    today = datetime.now(timezone.utc).date().isoformat()
-    storf = [dict(v["r"]) for s, v in known.items() if v.get("ak") and v.get("r")]
-    storf = [r for r in storf if not r["utrunnid"] and not r["almenn"] and (not r["frestur"] or r["frestur"] >= today)]
-    for r in storf:
-        r.pop("utrunnid", None)
-        r.pop("almenn", None)
-        r.pop("fjarvinna", None)
-        r["url"] = HOST + "/starf/" + r["slug"]
-    storf.sort(key=lambda r: (r["birt"] or "", r["slug"]), reverse=True)
+        return None, "%d af %d starfssíðum brugðust" % (villur, sott)
     stada["fjoldi"] = len(sm)
-    save(F_DATA, {"heimild": {"nafn": "Alfreð", "url": HOST}, "storf": storf})
+    out = []
+    for s, v in known.items():
+        if v.get("ak") and v.get("r"):
+            r = dict(v["r"])
+            if r.pop("utrunnid", False) or r.pop("almenn", False):
+                continue
+            r.pop("fjarvinna", None)
+            r["url"] = HOST + "/starf/" + r.pop("slug")
+            r["h"] = "alfred"
+            out.append(r)
+    return out, None
+
+
+def run(net):
+    stada = load(F_STADA, {}) or {}
+    sidast = stada.setdefault("sidast", {})   # síðasti góði listi hverrar heimildar (ef heimild bilar)
+    today = datetime.now(timezone.utc).date().isoformat()
+    rows, villur, fjoldi = [], [], {}
+    for h, fn in (("alfred", lambda: run_alfred(net, stada)), ("starfatorg", lambda: fetch_starfatorg(net)),
+                  ("akureyri", lambda: fetch_akureyri(net)), ("vmst", lambda: fetch_vmst(net))):
+        log("== %s" % HEIMILDIR[h]["nafn"])
+        try:
+            res, err = fn()
+        except Exception as e:
+            res, err = None, "óvænt villa: %s" % str(e)[:120]
+        old = sidast.get(h) or []
+        if res is None:
+            villur.append("%s: %s" % (HEIMILDIR[h]["nafn"], err))
+            log("  X VILLA: %s – held %d störfum frá síðustu keyrslu" % (err, len(old)))
+            res = old
+        else:
+            sidast[h] = res
+        fjoldi[h] = len(res)
+        log("  %d störf á svæðinu" % len(res))
+        rows += res
+    if all(not sidast.get(h) for h in HEIMILDIR) and villur:
+        log("X  Engin heimild skilaði störfum – storf.json óbreytt")
+        return 1
+    rows = [r for r in rows if not r.get("frestur") or r["frestur"] >= today]
+    storf = sameina(rows)
+    # birt: þegar starfið sást fyrst, ef heimildin gefur ekki birtingardag
+    fyrsta = "sed" not in stada  # fyrsta keyrsla: störf sem voru þegar til teljast ekki ný
+    sed = stada.setdefault("sed", {})
+    live = set()
+    for r in storf:
+        k = r["aug"][0]["url"]
+        live.add(k)
+        sed.setdefault(k, "" if fyrsta else today)
+        if not r.get("birt"):
+            r["birt"] = sed[k] or None
+    for k in list(sed):
+        if k not in live:
+            del sed[k]
+    storf.sort(key=lambda r: (r["birt"] or "", r["url"]), reverse=True)
+    save(F_DATA, {"heimild": HEIMILDIR["alfred"], "heimildir": HEIMILDIR, "storf": storf})
     save(F_STADA, stada)
-    log("Störf á Akureyri: %d · síður sóttar: %d · beiðnir alls: %d · óþekkt eftir: %d"
-        % (len(storf), sott, net.n, sum(1 for s in sm if s not in known)))
+    fleiri = sum(1 for r in storf if len(r["aug"]) > 1)
+    log("\nStörf á svæðinu: %d (%s) · auglýst á fleiri en einum stað: %d · beiðnir: %d"
+        % (len(storf), ", ".join("%s %d" % (HEIMILDIR[h]["nafn"], n) for h, n in fjoldi.items()), fleiri, net.n))
+    for v in villur:
+        log("VILLA " + v)
     if os.environ.get("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
-            f.write("# Störf\n\n- Á lista Alfreðs: %d\n- Á Akureyri: %d\n- Síður sóttar: %d\n" % (len(sm), len(storf), sott))
+            f.write("# Störf\n\n" + "".join("- %s: %d\n" % (HEIMILDIR[h]["nafn"], n) for h, n in fjoldi.items())
+                    + "- Eftir sameiningu: %d\n" % len(storf) + "".join("\n**VILLA:** %s\n" % v for v in villur))
     return 0
 
 
