@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-10T11:40:56+00:00",
+ "uppfaert": "2026-12-10T12:11:07+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -14,16 +14,16 @@
    "midill": "Kaffið",
    "straumur_virkar": true,
    "villa": null,
-   "nyjast": "2026-12-09",
-   "dagar": 1,
+   "nyjast": "2026-12-10",
+   "dagar": 0,
    "vidvorun": false
   },
   {
    "midill": "Vikudagur",
    "straumur_virkar": true,
    "villa": null,
-   "nyjast": "2026-12-09",
-   "dagar": 1,
+   "nyjast": "2026-12-10",
+   "dagar": 0,
    "vidvorun": false
   },
   {
@@ -70,9 +70,9 @@
    "midill": "Hörgársveit",
    "straumur_virkar": true,
    "villa": null,
-   "nyjast": "2026-12-02",
-   "dagar": 8,
-   "vidvorun": true
+   "nyjast": "2026-12-10",
+   "dagar": 0,
+   "vidvorun": false
   },
   {
    "midill": "Grýtubakkahreppur",
