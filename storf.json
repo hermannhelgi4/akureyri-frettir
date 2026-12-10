@@ -1,24 +1,24 @@
 {
- "heimild": {
-  "nafn": "Alfreð",
-  "url": "https://alfred.is"
- },
  "heimildir": {
   "alfred": {
    "nafn": "Alfreð",
-   "url": "https://alfred.is"
+   "url": "https://alfred.is",
+   "kerfi": "alfred.is"
   },
   "starfatorg": {
    "nafn": "Starfatorg",
-   "url": "https://island.is/starfatorg"
+   "url": "https://island.is/starfatorg",
+   "kerfi": "Ísland.is"
   },
   "akureyri": {
    "nafn": "Akureyrarbær",
-   "url": "https://www.akureyri.is/atvinna-og-mannaudur/storf-i-bodi"
+   "url": "https://www.akureyri.is/atvinna-og-mannaudur/storf-i-bodi",
+   "kerfi": "50skills"
   },
   "vmst": {
    "nafn": "Vinnumálastofnun",
-   "url": "https://island.is/s/vinnumalastofnun/laus-storf"
+   "url": "https://island.is/s/vinnumalastofnun/laus-storf",
+   "kerfi": "Ísland.is"
   }
  },
  "storf": [
