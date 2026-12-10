@@ -157,10 +157,10 @@ def parse_page(page):
 # Aðrar heimildir
 # =====================================================================================
 HEIMILDIR = {
-    "alfred": {"nafn": "Alfreð", "url": "https://alfred.is"},
-    "starfatorg": {"nafn": "Starfatorg", "url": "https://island.is/starfatorg"},
-    "akureyri": {"nafn": "Akureyrarbær", "url": "https://www.akureyri.is/atvinna-og-mannaudur/storf-i-bodi"},
-    "vmst": {"nafn": "Vinnumálastofnun", "url": "https://island.is/s/vinnumalastofnun/laus-storf"},
+    "alfred": {"nafn": "Alfreð", "url": "https://alfred.is", "kerfi": "alfred.is"},
+    "starfatorg": {"nafn": "Starfatorg", "url": "https://island.is/starfatorg", "kerfi": "Ísland.is"},
+    "akureyri": {"nafn": "Akureyrarbær", "url": "https://www.akureyri.is/atvinna-og-mannaudur/storf-i-bodi", "kerfi": "50skills"},
+    "vmst": {"nafn": "Vinnumálastofnun", "url": "https://island.is/s/vinnumalastofnun/laus-storf", "kerfi": "Ísland.is"},
 }
 BAER = {600: "Akureyri", 601: "Akureyri", 602: "Akureyri", 603: "Akureyri", 604: "Akureyri", 605: "Akureyri", 606: "Akureyri", 607: "Akureyri", 610: "Grenivík"}
 NAGRENNI_RE = re.compile(r"akureyr|eyjafjarðarsveit|hrafnagil|hörgársveit|lónsbakk|svalbarðs|grenivík", re.I)
@@ -427,7 +427,7 @@ def run(net):
         if k not in live:
             del sed[k]
     storf.sort(key=lambda r: (r["birt"] or "", r["url"]), reverse=True)
-    save(F_DATA, {"heimild": HEIMILDIR["alfred"], "heimildir": HEIMILDIR, "storf": storf})
+    save(F_DATA, {"heimildir": HEIMILDIR, "storf": storf})
     save(F_STADA, stada)
     fleiri = sum(1 for r in storf if len(r["aug"]) > 1)
     log("\nStörf á svæðinu: %d (%s) · auglýst á fleiri en einum stað: %d · beiðnir: %d"

@@ -48,7 +48,7 @@ TEGUNDIR = {  # tegund á söluvef → tegund á okkar vef
     "sumarhús": "Sumarhús", "sumarbústaður": "Sumarhús",
     "atvinnuhús": "Atvinnuhúsnæði", "atvinn.": "Atvinnuhúsnæði", "atvinn": "Atvinnuhúsnæði", "atvinnuhúsnæði": "Atvinnuhúsnæði", "lager - iðnaðarhúsnæði": "Atvinnuhúsnæði",
     "verslunarhúsnæði": "Atvinnuhúsnæði", "skrifstofuhúsnæði": "Atvinnuhúsnæði", "hesthús": "Atvinnuhúsnæði",
-    "lóð": "Lóð", "lóðir": "Lóð", "jörð": "Lóð",
+    "lóð": "Lóð", "lóðir": "Lóð", "jörð": "Lóð", "jörð/lóð": "Lóð", "raðhús/parhús": "Raðhús",  # síðustu tvö: tegundir Vísis
 }
 
 

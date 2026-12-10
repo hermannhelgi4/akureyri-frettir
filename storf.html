@@ -105,7 +105,7 @@ var SHOW_LOGOS = true;
 var PAGE = 40;
 
 var $ = function (id) { return document.getElementById(id); };
-var S = [], SRC = {}, HEIM = { alfred: { nafn: "Alfreð", url: "https://alfred.is" } }, type = "all", sort = "new", query = "", shown = PAGE, TYPES = [];
+var S = [], HEIM = { alfred: { nafn: "Alfreð", url: "https://alfred.is" } }, type = "all", sort = "new", query = "", shown = PAGE, TYPES = [];
 var DAY = 864e5;
 
 function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
@@ -168,7 +168,6 @@ function chips() {
 }
 
 AB.getJSON("storf.json").then(function (d) {
-  SRC = d.heimild || {};
   if (d.heimildir) HEIM = d.heimildir;
   S = (d.storf || []).filter(function (s) { return s && s.t && s.url; }).map(function (s) { s.teg = s.teg || []; s.f = s.f || ""; s.a = s.a || ""; return s; });
   // tegundir eftir fjölda (algengast fyrst)
