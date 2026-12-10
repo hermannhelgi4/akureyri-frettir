@@ -1,5 +1,17 @@
 [
   {
+    "title": "Frá Sjúkrahúsinu á Akureyri til Rauða krossins",
+    "link": "https://www.visir.is/g/20262975561d/fra-sjukrahusinu-a-akureyri-til-rauda-krossins",
+    "summary": "Hildigunnur Svavarsdóttir hefur verið ráðin sviðsstjóri aðgerðasviðs hjá Rauða krossinum á Íslandi og mun hefja störf 1. mars næstkomandi. Starfið var auglýst í lok október og bárust 52 umsóknir. Hildigunnur var áður forstjóri Sjúkrahússins á Akureyri og óskaði eftir því að láta af störfum þar í feb",
+    "date": "2026-12-10T13:09:16+00:00",
+    "image": "https://www.visir.is/i/2FDD865330A73F482C7F76850FFC363837C0122169422D017C8330FA6F28D83C_1600x900.jpg",
+    "source": "Vísir",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
     "title": "Jólastund Norræna félagsins á Norðurlandi á laugardaginn",
     "link": "https://www.vikubladid.is/is/moya/news/jolastund-norraena-felagsins-a-nordurlandi-a-laugardaginn",
     "summary": "Á laugardaginn stendur Norræna félagið á Norðurlandi til norrænnar jólastundar í samstarfi við Amtsbókasafnið og Tehús Sigurlínu. Frá klukkan 13:00-15:00 er öllum velkomið að taka þátt í notalegri jólastund þar sem hægt verður að læra að flétta danskt jólahjarta, gæða sér á eplaskífum og sænsku lúsí",
@@ -30,6 +42,18 @@
     "date": "2026-12-10T12:03:00+00:00",
     "image": "https://www.vikubladid.is/static/news/sm/1796904377_hildigunnur.jpg",
     "source": "Vikudagur",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
+    "title": "Hildigunnur ráðin sviðsstjóri hjá Rauða krossinum",
+    "link": "https://kaffid.is/hildigunnur-svavarsdottir-radin-svidsstjori-hja-rauda-krossinum",
+    "summary": "Hildigunnur Svavarsdóttir hefur verið ráðin sviðsstjóri aðgerðasviðs hjá Rauða krossinum á Íslandi og mun hefja störf 1. mars næstkomandi. Starfið var auglýst…",
+    "date": "2026-12-10T12:00:00+00:00",
+    "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/Screenshot%202026-12-10%20at%2013.11.53-800x450.webp",
+    "source": "Kaffið",
     "category": "Fréttamiðlar",
     "cats": [
       "Fréttir"
@@ -1862,19 +1886,6 @@
     "date": "2026-12-04T20:23:00+00:00",
     "image": "https://www.visir.is/i/474D2228C315BA6ADB65019857E60527C1CF268FBAF544FB15F27E3583E9D752_1600x900.jpg",
     "source": "Vísir",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir",
-      "Íþróttir"
-    ]
-  },
-  {
-    "title": "Stubbur framlengir út 2027",
-    "link": "https://kaffid.is/stubbur-framlengir-ut-2027",
-    "summary": "Steinþór Már Auðunsson eða Stubbur eins og hann er iðulega kallaður skrifaði í dag undir nýjan eins árs samning við knattspyrnudeild KA og er nú…",
-    "date": "2026-12-04T19:56:07+00:00",
-    "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/stubbur2026-800x450.webp",
-    "source": "Kaffið",
     "category": "Fréttamiðlar",
     "cats": [
       "Fréttir",
@@ -4793,19 +4804,6 @@
     "date": "2026-11-13T20:21:10+00:00",
     "image": "https://myndir.ruv.is/eyJidWNrZXQiOiAicnV2LXByb2QtcnV2aXMtcHVibGljIiwgImtleSI6ICJtZWRpYS9wdWJsaWMvb3JpZ2luYWxfaW1hZ2VzLzIwMjUwOTI2LTE5MzA1OS1NdW1taUx1LmpwZyIsICJlZGl0cyI6IHsidG9Gb3JtYXQiOiAid2VicCIsICJ3ZWJwIjogeyJxdWFsaXR5IjogNjB9LCAicmVzaXplIjogeyJ3aWR0aCI6ICIxNjAwIiwgImZpdCI6ICJjb3ZlciIsICJoZWlnaHQiOiAiOTAwIn19fQ==",
     "source": "RÚV",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir",
-      "Íþróttir"
-    ]
-  },
-  {
-    "title": "KA-menn halda sér í toppbaráttunni",
-    "link": "https://www.visir.is/g/20262962936d/ka-menn-halda-ser-i-toppbarattunni",
-    "summary": "KA sótti tvö stig alla leið á Selfoss í kvöld í 10. umferð Olís-deildar karla í handbolta með sex marka sigri, 36-30, í leik sem þó var æsispennandi nánast allan tímann.",
-    "date": "2026-11-13T19:40:16+00:00",
-    "image": "https://www.visir.is/i/084A48AAB4E6C9CA39A539528126FFA645029650A73D8028971C54DA3FA5396B_1600x900.jpg",
-    "source": "Vísir",
     "category": "Fréttamiðlar",
     "cats": [
       "Fréttir",
