@@ -3,7 +3,7 @@
 
 Keyrt tvisvar á dag í GitHub Actions („Uppfæra fasteignir“, .github/workflows/fasteignir.yml).
 
-Heimildir (aðeins söluskrár fasteignasalanna sjálfra; ekki Vísir, mbl.is eða aðrir samsafnsvefir):
+Heimildir: söluskrár fasteignasalanna sjálfra, og fasteignavefur Vísis fyrir allar aðrar sölur (bætt við 2026-12-10, sjá „Vísir“ neðar):
   Byggð          https://www.byggd.is/soluskra
   Kasa           https://www.kasafasteignir.is/soluskra
   FS fasteignir  https://www.fsfasteignir.is/soluskra
@@ -24,7 +24,7 @@ Prófun án nets: python3 fasteignir.py --prof
 import html, json, os, re, sys, time
 import http.cookiejar, urllib.error, urllib.parse, urllib.request, urllib.robotparser
 
-UA = "Mozilla/5.0 (compatible; Akureyrarbladid-fasteignir/1.0; +https://hermannhelgi4.github.io/akureyri-frettir/)"
+UA = "Mozilla/5.0 (compatible; HjartaAkureyrar-fasteignir/1.0; +https://hermannhelgi4.github.io/akureyri-frettir/)"
 SLEEP = 3.0                      # sekúndur á milli beiðna á sama vef
 POSTNR = range(600, 608)         # 600–607
 F_DATA, F_STADA = "fasteignir.json", "fasteignir_stada.json"
@@ -94,6 +94,9 @@ class Net:
         self._wait(url)
         self.n += 1
         req = urllib.request.Request(url, data=data, headers={"User-Agent": UA})
+        if "visir.is" in url:
+            # Vísir setur nýja vafraköku við hverja leit; eftir ~40 leitir verður hausinn of stór (HTTP 400). Engar kökur þar.
+            return urllib.request.urlopen(req, timeout=40)
         return self.op.open(req, timeout=40)
 
     def get(self, url, data=None):
@@ -327,6 +330,156 @@ def cover_image(net, site, item):
 
 
 # =====================================================================================
+# Vísir (fasteignir.visir.is): allar aðrar sölur, og eignir sem beinu vefirnir sýna ekki (t.d. 604–607)
+# =====================================================================================
+# robots.txt Vísis leyfir leitina (/ajaxsearch/getresults, sama og leitarsíðan notar), eignasíður (/property/) og /realestate/.
+# Bannað: /agency/, /service/, /admin/ o.fl. – aldrei notað.
+VISIR = "https://fasteignir.visir.is"
+VISIR_ZIP = "zip=" + ",".join(str(p) for p in POSTNR)
+VISIR_BEINT = {127: "byggd", 146: "kasa", 341: "fs", 220: "eignaver", 87: "kaupa"}  # Vísis-auðkenni sala sem eru líka lesnar beint
+VISIR_NOFN = {216: "Fastak", 213: "Borg", 50: "TORG", 10: "Lind", 372: "Nordik", 378: "Lifum Heima", 274: "Helgafell",
+              301: "DIXON", 312: "Croisette", 380: "Aldir", 94: "Fasteignamiðstöðin", 38: "Fasteignamarkaðurinn"}  # stutt nöfn
+VISIR_VEFIR = {216: "https://fastak.is", 213: "https://fastborg.is", 50: "https://fstorg.is"}  # vefir sem Vísir gefur upp
+VISIR_SKANNA = 40  # ef fleiri óþekktar eignir: spyrja um hverja sölu (færri beiðnir) í stað hverrar eignasíðu
+
+
+def stutt_nafn(aid, nafn):
+    if aid in VISIR_NOFN:
+        return VISIR_NOFN[aid]
+    n = re.sub(r"\b(ehf|slf|hf)\.?$", "", (nafn or "").strip(), flags=re.I).strip(" ,.")
+    n = re.sub(r"^Fasteignasalan\s+|\s+fasteignasala$", "", n, flags=re.I).strip()
+    return n or ("Sala %d" % aid)
+
+
+def visir_cards(page):
+    """Niðurstöðusíða Vísis → {eignanúmer: hrá færsla}. Tvö útlit eru á síðunni (breitt og venjulegt); hvert eignanúmer einu sinni."""
+    order = []
+    for m in re.finditer(r'href="/property/(\d+)"', page):
+        if m.group(1) not in order:
+            order.append(m.group(1))
+    pos = [page.find('href="/property/' + k) for k in order] + [len(page)]
+    out = {}
+    for n, k in enumerate(order):
+        b = page[max(0, pos[n] - 1500) if n == 0 else pos[n]:pos[n + 1]]
+        b2 = page[pos[n]:pos[n + 1]]
+        a = (re.search(r'estate__item-title">\s*<span>(.*?)</span>\s*<br>\s*([^<]*)', b2, re.S)
+             or re.search(r'estate__item-top">\s*<span>(.*?)</span>\s*,\s*([^<]*)<', b2, re.S))
+        if not a:
+            continue
+        p = re.search(r'estate__price[^"]*">\s*([^<]*)<', b2)
+        t = re.search(r'estate__class[^"]*">([^<]*)<', b2)
+        sz = re.search(r'parameters--1">([^<]*)<', b2)
+        img = re.search(r'(https://api-beta\.fasteignir\.is/pictures/%s/[0-9a-f]+-\d+x\d+\.(?:jpg|jpeg|png|webp))' % k, page)  # ljósmynd (ekki staticmap = kort)
+        out[int(k)] = {"id": int(k), "titill": txt(a.group(1)), "bær": txt(a.group(2)), "teg": txt(t.group(1)) if t else "",
+                       "m2": m2(txt(sz.group(1)) if sz else ""), "verd_txt": txt(p.group(1)) if p else "", "mynd": img.group(1) if img else ""}
+    return out
+
+
+def visir_leit(net, extra=""):
+    """Allar síður einnar leitar (25 á síðu). Skilar ({nr: færsla}, villa)."""
+    found, page = {}, 1
+    while page <= 60:
+        html_, info = net.get(VISIR + "/ajaxsearch/getresults?stype=sale&%s%s&itemcount=100&viewmode=list&page=%d" % (VISIR_ZIP, extra, page))
+        if html_ is None:
+            return None, info
+        c = visir_cards(html_)
+        new = {k: v for k, v in c.items() if k not in found}
+        found.update(new)
+        pages = [int(x) for x in re.findall(r'rel="(\d+)"', html_)] or [1]
+        if not new or page >= max(pages):
+            break
+        page += 1
+    return found, None
+
+
+def visir_solur(net, stada):
+    """{auðkenni sölu: fullt nafn} af /realestate/ (geymt í stöðu)."""
+    page, info = net.get(VISIR + "/realestate/")
+    if page:
+        d = {int(a): txt(n) for a, n in re.findall(r'href="/realestate/view/(\d+)"[^>]*>(?:\s*<[^>]+>)*\s*([^<]{3,80})', page)}
+        if d:
+            stada["solur"] = {str(k): v for k, v in d.items()}
+    return {int(k): v for k, v in (stada.get("solur") or {}).items()}
+
+
+def fetch_visir(net, stada):
+    """Eignir á Vísi í 600–607 með sölu. Skilar (hráar færslur með "ag", villa)."""
+    cards, err = visir_leit(net)
+    if cards is None:
+        return None, "leit: " + err
+    ag = {int(k): v for k, v in (stada.get("ag") or {}).items() if int(k) in cards}  # eign → sala (aðeins eignir sem eru enn til)
+    ukn = [k for k in cards if k not in ag]
+    if len(ukn) > VISIR_SKANNA:
+        log("  %d óþekktar eignir – spyr um hverja sölu" % len(ukn))
+        brest = 0
+        for aid in sorted(visir_solur(net, stada)):
+            r, e = visir_leit(net, "&agency=%d" % aid)
+            if r is None:
+                log("  ! sala %d: %s" % (aid, e))
+                brest += 1
+                if brest > 5:
+                    return None, "of margar sölur brugðust (%s)" % e
+                continue
+            for k in r:
+                if k in cards:
+                    ag[k] = aid
+    else:
+        for k in ukn:
+            page, info = net.get(VISIR + "/property/%d" % k)
+            m = re.search(r'agents-container.*?href="/realestate/view/(\d+)"', page or "", re.S)
+            if m:
+                ag[k] = int(m.group(1))
+    stada["ag"] = {str(k): v for k, v in ag.items()}
+    out = []
+    for k, c in cards.items():
+        if k in ag:
+            c["ag"] = ag[k]
+            out.append(c)
+    return out, None
+
+
+def visir_items(raw, nofn, direct):
+    """Hráar Vísis-færslur → okkar færslur. Eign sem beinn vefur sömu sölu sýnir er sleppt; eign sem passar við aðra
+    sölu fær nákvæmlega sama lykil svo hún sameinist (líka þótt rithátturinn sé ólíkur, t.d. „2b“ / „2“)."""
+    by_house = {}
+    for x in direct:
+        by_house.setdefault((norm(x["gata"]), x["nr"]), []).append(x)
+    out, solur = [], {}
+    for c in raw:
+        pn = re.search(r"\b(\d{3})\b", c["bær"] or "")
+        if not pn or int(pn.group(1)) not in POSTNR:
+            continue
+        aid = c["ag"]
+        site = VISIR_BEINT.get(aid) or ("v%d" % aid)
+        if site.startswith("v"):
+            solur[site] = {"nafn": stutt_nafn(aid, nofn.get(aid)), "url": VISIR_VEFIR.get(aid) or "%s/realestate/view/%d" % (VISIR, aid), "visir": True}
+        gata, nr, staf, ib, birt = address(c["titill"])
+        leiga = bool(re.search(r"\b(til\s+leigu|leiga)\b", c["titill"], re.I))
+        x = {"site": site, "id": c["id"], "url": "%s/property/%d" % (VISIR, c["id"]), "a": birt, "gata": gata, "nr": nr, "staf": staf, "ib": ib,
+             "pn": int(pn.group(1)), "teg": teg(c["teg"]), "m2": c["m2"], "herb": None, "verd": None if leiga else kr(c["verd_txt"]),
+             "verd_txt": c["verd_txt"] if leiga else None, "leiga": leiga, "mynd": c.get("mynd") or "", "visir": True}
+        matches = []
+        for d in by_house.get((norm(gata), nr), []):
+            if staf and d["staf"] and staf != d["staf"]:
+                continue
+            if ib and d["ib"] and norm(ib) != norm(d["ib"]):
+                continue
+            if x["m2"] and d["m2"] and abs(x["m2"] - d["m2"]) > 1.5:
+                continue
+            if not x["m2"] or not d["m2"]:
+                if not (ib and d["ib"]):
+                    continue
+            matches.append(d)
+        if any(d["site"] == site for d in matches):
+            continue  # sama sala sýnir eignina á eigin vef – hann gildir
+        if matches:
+            for f in ("a", "gata", "nr", "staf", "ib", "m2", "leiga"):
+                x[f] = matches[0][f]
+        out.append(x)
+    return out, solur
+
+
+# =====================================================================================
 # Sameining
 # =====================================================================================
 def merge(items):
@@ -358,13 +511,13 @@ def merge(items):
 
 
 def record(xs, likleg):
-    xs = sorted(xs, key=lambda x: -x["id"])
+    xs = sorted(xs, key=lambda x: (bool(x.get("visir")), -x["id"]))  # vefur sölunnar fyrst (tengill og mynd), Vísir síðast
     best = next((x for x in xs if x["site"] == "byggd"), xs[0])  # Byggð hefur herbergjafjölda
     verd = sorted({x["verd"] for x in xs if x["verd"]})
     mynd = next((x.get("mynd") for x in xs if x.get("mynd")), "")
     r = {"a": best["a"], "gata": best["gata"], "pn": best["pn"], "teg": best["teg"], "m2": best["m2"],
          "herb": next((x["herb"] for x in xs if x["herb"]), None), "verd": verd[0] if verd else None,
-         "nr": max(x["id"] for x in xs), "mynd": mynd,
+         "nr": max(x["id"] for x in xs if not x.get("visir")) if any(not x.get("visir") for x in xs) else max(x["id"] for x in xs), "mynd": mynd,
          "solur": [{"s": x["site"], "id": x["id"], "url": x["url"], "verd": x["verd"]} for x in xs]}
     if len(verd) > 1:
         r["verd_oll"] = verd
@@ -425,6 +578,21 @@ def run(net):
         stada["vefir"][site] = {"items": items, "alls": res["alls"]}
         log("  %d eignir í 600–607 (af %d í leit), %d nýjar eignasíður sóttar" % (len(items), res["alls"], nyjar))
         rows += items
+    # Vísir: allar aðrar sölur (og eignir beinu salanna sem þeirra eigin leit nær ekki til)
+    log("== Vísir (aðrar sölur)")
+    vst = stada.setdefault("visir", {})
+    raw, err = fetch_visir(net, vst)
+    old_raw = vst.get("raw", [])
+    if err or (old_raw and len(raw) < len(old_raw) / 2) or len(raw) < 100:
+        villur.append("Vísir: %s" % (err or "aðeins %d eignir (voru %d)" % (len(raw or []), len(old_raw))))
+        log("  X VILLA: %s – held %d eignum frá síðustu keyrslu" % (villur[-1], len(old_raw)))
+        raw = old_raw
+    else:
+        vst["raw"] = raw
+        ok_sites += 1
+    vitems, vsolur = visir_items(raw, {int(k): v for k, v in (vst.get("solur") or {}).items()}, [x for x in rows if not x.get("visir")])
+    log("  %d skráningar á Vísi · %d bætast við (aðrar sölur eða ekki á vef sölunnar)" % (len(raw), len(vitems)))
+    rows += vitems
     if ok_sites == 0:
         log("X  Allir vefir brugðust – fasteignir.json ekki uppfærð")
         for v in villur:
@@ -436,21 +604,41 @@ def run(net):
         if k not in live:
             del myndir[k]
     eignir = merge(rows)
-    eignir.sort(key=lambda r: -r["nr"])
-    data = {"solur": {k: {"nafn": v["nafn"], "url": v["host"] + "/soluskra"} for k, v in SITES.items()}, "eignir": eignir}
+    # Nýjustu efst: eftir því hvenær eignin sást fyrst (Vísir og sölurnar nota ólíka númeraröð, svo númerið eitt dugar ekki).
+    # Fyrsta keyrsla með Vísi: allt sem var þegar til fær 0; beinu sölurnar fyrst, svo Vísir.
+    fyrsta = "sed" not in stada
+    sed = stada.setdefault("sed", {})
+    now = int(time.time())
+    for x in rows:
+        sed.setdefault("%s:%d" % (x["site"], x["id"]), 0 if fyrsta else now)
+    for k in list(sed):
+        if k not in live:
+            del sed[k]
+    def rkey(r):
+        t = min(sed.get("%s:%d" % (x["s"], x["id"]), 0) for x in r["solur"])
+        vonly = all("visir.is" in x["url"] for x in r["solur"])
+        return (-t, vonly, -r["nr"])
+    eignir.sort(key=rkey)
+    for i, r in enumerate(eignir):
+        r["o"] = i  # röðin sem vefurinn sýnir undir „Nýjast fyrst“
+    solur = {k: {"nafn": v["nafn"], "url": v["host"] + "/soluskra"} for k, v in SITES.items()}
+    solur.update(vsolur)
+    solur["visir"] = {"nafn": "Vísir", "url": VISIR, "safn": True}
+    data = {"solur": solur, "eignir": eignir}
     save(F_DATA, data)
     save(F_STADA, stada)
     sam = [r for r in eignir if len(r["solur"]) > 1]
     log("\nSkráningar: %d · eignir eftir sameiningu: %d · sameinaðar: %d (þar af „líklega sama“: %d) · beiðnir: %d"
         % (len(rows), len(eignir), len(sam), sum(1 for r in sam if r.get("likleg")), net.n))
     for r in sam:
-        log("  %s %s (%s m²): %s%s" % (r["a"], r["pn"], r["m2"], " + ".join("%s %s" % (SITES[s["s"]]["nafn"], s["verd"] or "Tilboð") for s in r["solur"]),
+        log("  %s %s (%s m²): %s%s" % (r["a"], r["pn"], r["m2"], " + ".join("%s %s" % (solur.get(s["s"], {}).get("nafn", s["s"]), s["verd"] or "Tilboð") for s in r["solur"]),
                                         "  [líklega sama eign]" if r.get("likleg") else ""))
     for v in villur:
         log("VILLA " + v)
     if os.environ.get("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
-            f.write("# Fasteignir\n\n" + "\n".join("- %s: %d eignir" % (SITES[s]["nafn"], sum(1 for x in rows if x["site"] == s)) for s in SITES)
+            f.write("# Fasteignir\n\n" + "\n".join("- %s: %d eignir" % (SITES[s]["nafn"], sum(1 for x in rows if x["site"] == s and not x.get("visir"))) for s in SITES)
+                    + "\n- Af Vísi (aðrar sölur o.fl.): %d" % sum(1 for x in rows if x.get("visir"))
                     + "\n- Eftir sameiningu: %d\n" % len(eignir) + "".join("\n**VILLA:** " + v + "\n" for v in villur))
     return 0
 

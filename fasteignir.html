@@ -165,12 +165,14 @@ function filtered() {
 function sorted(arr) {
   var P = function (e) { return e.leiga || !e.verd ? null : e.verd; };
   var byNull = function (a, b, f, dir) { var x = f(a), y = f(b); if (x == null && y == null) return 0; if (x == null) return 1; if (y == null) return -1; return dir * (x - y); };
+  // Röð gagnavélarinnar (o: nýjast fyrst, eftir því hvenær eignin sást fyrst); eldri gögn án o: eftir eignanúmeri
+  var ord = function (a, b) { return a.o != null && b.o != null ? a.o - b.o : b.nr - a.nr; };
   var f = {
-    "new": function (a, b) { return b.nr - a.nr; },
-    pa: function (a, b) { return byNull(a, b, P, 1) || b.nr - a.nr; },
-    pd: function (a, b) { return byNull(a, b, P, -1) || b.nr - a.nr; },
-    sd: function (a, b) { return byNull(a, b, function (e) { return e.m2; }, -1) || b.nr - a.nr; },
-    sa: function (a, b) { return byNull(a, b, function (e) { return e.m2; }, 1) || b.nr - a.nr; },
+    "new": function (a, b) { return ord(a, b); },
+    pa: function (a, b) { return byNull(a, b, P, 1) || ord(a, b); },
+    pd: function (a, b) { return byNull(a, b, P, -1) || ord(a, b); },
+    sd: function (a, b) { return byNull(a, b, function (e) { return e.m2; }, -1) || ord(a, b); },
+    sa: function (a, b) { return byNull(a, b, function (e) { return e.m2; }, 1) || ord(a, b); },
     ad: function (a, b) { return a.a.localeCompare(b.a, "is", { numeric: true }); }
   }[sort];
   return arr.slice().sort(f);
@@ -226,8 +228,12 @@ AB.getJSON("fasteignir.json").then(function (d) {
   E = (d.eignir || []).filter(function (e) { return e && e.a && e.solur && e.solur.length; });
   // Heildarfjöldi úr sama lista og listinn sjálfur (eignir eftir sameiningu); breytist ekki með síunum
   $("sub").innerHTML = "<b>" + E.length + "</b> eignir til sölu á Akureyri";
-  $("src").innerHTML = "Eignirnar koma úr söluskrám " + Object.keys(SOLUR).map(function (k) {
+  // Beinu sölurnar nefndar; aðrar sölur (lesnar af Vísi) teknar saman
+  var beint = Object.keys(SOLUR).filter(function (k) { return !SOLUR[k].visir && !SOLUR[k].safn; });
+  var adrar = Object.keys(SOLUR).filter(function (k) { return SOLUR[k].visir; }).length;
+  $("src").innerHTML = "Eignirnar koma úr söluskrám " + beint.map(function (k) {
     return '<a href="' + esc(SOLUR[k].url) + '" target="_blank" rel="noopener">' + esc(SOLUR[k].nafn) + "</a>"; }).join(", ").replace(/, ([^,]*)$/, " og $1") +
+    (SOLUR.visir ? ", og " + (adrar ? adrar + " annarra sala " : "") + 'af <a href="' + esc(SOLUR.visir.url) + '" target="_blank" rel="noopener">fasteignavef Vísis</a>' : "") +
     ". Smelltu á eign til að sjá hana hjá fasteignasölunni. Verð og upplýsingar geta hafa breyst, og fasteignasalan veitir allar nánari upplýsingar.";
   $("maxp").innerHTML = MAXP.map(function (v) { return '<option value="' + v + '">' + (v ? v + " millj." : "Ekkert hámark") + "</option>"; }).join("");
   $("mins").innerHTML = MINS.map(function (v) { return '<option value="' + v + '">' + (v ? v + " m²" : "Engin") + "</option>"; }).join("");
