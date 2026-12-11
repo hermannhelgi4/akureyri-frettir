@@ -2418,11 +2418,11 @@
    "ak": false
   },
   "markadsstjori-timon-og-flota-hlutastarf": {
-   "lm": "2026-12-11T13:26:42Z",
+   "lm": "2026-12-11T15:58:17Z",
    "ak": false
   },
   "serfrdingur-i-stafrnni-markadssetningu-sand": {
-   "lm": "2026-12-11T13:45:38Z",
+   "lm": "2026-12-11T15:55:19Z",
    "ak": false
   },
   "felagsradgjafar-i-kvenna-og-barnathjonustu-1": {
@@ -2460,9 +2460,41 @@
   "bifvelavirki-ford-6": {
    "lm": "2026-12-11T14:52:12Z",
    "ak": false
+  },
+  "vorumerkjastjori-innfluttra-vorumerkja-noi-sirius": {
+   "lm": "2026-12-11T15:06:37Z",
+   "ak": false
+  },
+  "svidsstjori-nytingar": {
+   "lm": "2026-12-11T15:12:25Z",
+   "ak": false
+  },
+  "svidsstjori-umhverfis": {
+   "lm": "2026-12-11T15:24:56Z",
+   "ak": false
+  },
+  "svidsstjori-rekstrar": {
+   "lm": "2026-12-11T15:19:45Z",
+   "ak": false
+  },
+  "vefstjori-17": {
+   "lm": "2026-12-11T15:27:16Z",
+   "ak": false
+  },
+  "nams-og-starfsradgjafi-oskast-vegna-forfalla": {
+   "lm": "2026-12-11T15:51:44Z",
+   "ak": false
+  },
+  "leikskolakennari-oskast-63": {
+   "lm": "2026-12-11T15:54:17Z",
+   "ak": false
+  },
+  "vaktstjori-joklaleidsogumanna": {
+   "lm": "2026-12-11T16:35:08Z",
+   "ak": false
   }
  },
- "fjoldi": 538,
+ "fjoldi": 546,
  "sidast": {
   "alfred": [
    {
