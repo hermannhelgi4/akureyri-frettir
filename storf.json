@@ -23,6 +23,28 @@
  },
  "storf": [
   {
+   "t": "Amtsbókasafnið: Verkefnastjóri ungmennastarfs",
+   "f": "Akureyrarbær",
+   "logo": "https://images.alfred.is/logo/4c7cd6c3-5038-4744-b963-39bac8f37b6c.png",
+   "a": "Brekkugata 17, 600 Akureyri",
+   "teg": [
+    "Fullt starf"
+   ],
+   "birt": "2026-12-11",
+   "frestur": "2026-12-23",
+   "url": "https://alfred.is/starf/amtsbokasafnid-verkefnastjori-ungmennastarfs",
+   "aug": [
+    {
+     "h": "alfred",
+     "url": "https://alfred.is/starf/amtsbokasafnid-verkefnastjori-ungmennastarfs"
+    },
+    {
+     "h": "akureyri",
+     "url": "https://jobs.50skills.com/akureyri/46142"
+    }
+   ]
+  },
+  {
    "t": "Verkefnastjóri framkvæmda",
    "f": "atNorth",
    "logo": "https://images.alfred.is/logo/is-8e894d56-533e-4cde-bea3-dc4547bdff05.png",
@@ -576,24 +598,6 @@
     {
      "h": "alfred",
      "url": "https://alfred.is/starf/icewear-godafossi-solufulltruar"
-    }
-   ]
-  },
-  {
-   "t": "Amtsbókasafnið: Verkefnastjóri ungmennastarfs",
-   "f": "Akureyrarbær",
-   "logo": "https://images.alfred.is/logo/4c7cd6c3-5038-4744-b963-39bac8f37b6c.png",
-   "a": "Akureyri",
-   "teg": [
-    "Fullt starf"
-   ],
-   "birt": null,
-   "frestur": "2026-12-23",
-   "url": "https://jobs.50skills.com/akureyri/46142",
-   "aug": [
-    {
-     "h": "akureyri",
-     "url": "https://jobs.50skills.com/akureyri/46142"
     }
    ]
   },
