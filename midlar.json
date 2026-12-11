@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-11T12:30:56+00:00",
+ "uppfaert": "2026-12-11T13:00:58+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -54,8 +54,8 @@
    "midill": "Fjallabyggð",
    "straumur_virkar": true,
    "villa": null,
-   "nyjast": "2026-12-10",
-   "dagar": 1,
+   "nyjast": "2026-12-11",
+   "dagar": 0,
    "vidvorun": false
   },
   {
@@ -94,8 +94,8 @@
    "midill": "Akureyrarbær",
    "straumur_virkar": true,
    "villa": null,
-   "nyjast": "2026-12-09",
-   "dagar": 2,
+   "nyjast": "2026-12-11",
+   "dagar": 0,
    "vidvorun": false
   },
   {

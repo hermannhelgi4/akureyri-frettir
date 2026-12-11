@@ -1,5 +1,29 @@
 [
   {
+    "title": "Fundur í bæjarstjórn 15. desember 2026",
+    "link": "https://www.akureyri.is/fundur-i-baejarstjorn-15-desember-2026",
+    "summary": "Bæjarstjórn Akureyrar kemur saman til fundar þriðjudaginn 15. desember næstkomandi klukkan 16:00.",
+    "date": "2026-12-11T12:58:28+00:00",
+    "image": "https://akureyri.payload.is/api/media/file/fyrir-utan-radhus-2000x1333.jpg",
+    "source": "Akureyrarbær",
+    "category": "Bærinn",
+    "cats": [
+      "Bærinn"
+    ]
+  },
+  {
+    "title": "Ókeypis ráðgjöf og stuðningur fyrir ungt fólk í Fjallabyggð",
+    "link": "https://www.fjallabyggd.is/is/frettir/okeypis-radgjof-og-studningur-fyrir-ungt-folk-i-fjallabyggd",
+    "summary": "Bergið headspace býður ungmennum á aldrinum 12–25 ára í Fjallabyggð upp á ókeypis ráðgjöf og stuðning. Ráðgjafi frá Berginu kemur einu sinni í mánuði til Ólafsfjarðar og fara viðtölin fram í Menntaskólanum á Tröllaskaga. Bergið er lágþröskuldaþjónust...",
+    "date": "2026-12-11T12:48:00+00:00",
+    "image": "https://www.fjallabyggd.is/static/news/sm/bergid-logo.jpg",
+    "source": "Fjallabyggð",
+    "category": "Nærsveitir",
+    "cats": [
+      "Nærsveitir"
+    ]
+  },
+  {
     "title": "Aðsókn að Flugsafninu hefur nær þrefaldast á sjö árum",
     "link": "https://www.vikubladid.is/is/moya/news/adsokn-ad-flugsafninu-hefur-naer-threfaldast-a-sjo-arum",
     "summary": "„Um 200 manns heimsóttu okkur þennan dag og við erum afskaplega þakklát fyrir góðar viðtökur“ segir Steinunn María Sveinsdóttir safnstjóri Flugsafns Íslands. Á laugardag var gestum boðið að koma á safnið og ræða við einn af þyrluflugmönnum Landshelgisgæslunnar, Sigurð Ásgeirsson, sem er einn af mörg",
@@ -4383,18 +4407,6 @@
     ]
   },
   {
-    "title": "Bæjarstjórn heimsótti JE Vélaverkstæði",
-    "link": "https://www.fjallabyggd.is/is/frettir/baejarstjorn-heimsotti-je-velaverkstaedi",
-    "summary": "Eigendur og forsvarsmenn JE Vélaverkstæðis buðu bæjarstjóra og kjörnum fulltrúum Fjallabyggðar nýverið í heimsókn þar sem gestir fengu tækifæri til að kynna sér starfsemi fyrirtækisins og framtíðaráform þess. Heimsóknin var í framhaldi af erindi fyr...",
-    "date": "2026-11-18T14:01:00+00:00",
-    "image": "https://www.fjallabyggd.is/static/news/sm/ded98ea3-d9d5-41f3-855f-07c544596d17.jpeg",
-    "source": "Fjallabyggð",
-    "category": "Nærsveitir",
-    "cats": [
-      "Nærsveitir"
-    ]
-  },
-  {
     "title": "Stórleikur í Skautahöllinni",
     "link": "https://www.sasport.is/is/moya/news/toppbaratta-i-skautahollinni-a-laugardaginn",
     "summary": "Það er stórleikur framundan í Toppdeild kvenna í íshokkí þegar SA tekur á móti SR í Skautahöllinni á Akureyri laugardaginn 21. nóvember kl. 16.45. SA hefur sýnt styrk sinn á tímabilinu og situr nú á toppi deildarinnar með 13 stig eftir fimm leiki. SR er með fjögur stig eftir jafn marga leiki, en Fjö",
@@ -4891,18 +4903,6 @@
     "cats": [
       "Fréttir",
       "Íþróttir"
-    ]
-  },
-  {
-    "title": "Fundur í bæjarstjórn 17. nóvember 2026",
-    "link": "https://www.akureyri.is/fundur-i-baejarstjorn-17-november-2026",
-    "summary": "Bæjarstjórn Akureyrar kemur saman til fundar þriðjudaginn 17. nóvember næstkomandi klukkan 16:00.",
-    "date": "2026-11-13T14:22:20+00:00",
-    "image": "https://akureyri.payload.is/api/media/file/fyrir-utan-radhus-2000x1333.jpg",
-    "source": "Akureyrarbær",
-    "category": "Bærinn",
-    "cats": [
-      "Bærinn"
     ]
   },
   {
