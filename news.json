@@ -392,18 +392,6 @@
     ]
   },
   {
-    "title": "Jólasýning Listskautadeildar á sunnudaginn",
-    "link": "https://www.sasport.is/is/moya/news/jolasyning-listskautadeildar-a-sunnudaginn",
-    "summary": "Listskautadeild Skautafélags Akureyrar heldur sína árlegu jólasýningu næstkomandi sunnudag, 13. desember, klukkan 17.00, undir yfirskriftinni Desember fyrir dyrum. Þar stíga iðkendur deildarinnar á svellið og bjóða upp á glæsilega sýningu þar sem afrakstur annarinnar fær að njóta sín.",
-    "date": "2026-12-10T15:55:00+00:00",
-    "image": "https://www.sasport.is/static/news/sm/935564210_1693117169275178_4570366580991683859_n.jpg",
-    "source": "Skautafélag Akureyrar",
-    "category": "Íþróttir",
-    "cats": [
-      "Íþróttir"
-    ]
-  },
-  {
     "title": "Erfiðleikar við sorphirðu þessa viku og íbúar hvattir til að sandbera heimreiðar og plön",
     "link": "https://www.esveit.is/eyjafjardarsveit/frettir/erfidleikar-vid-sorphirdu-thessa-viku-og-ibuar-hvattir-til-ad-sandbera-heimreidar-og-plon",
     "summary": "Gera má ráð fyrir töfum á sorphirðu þessa viku vegna hálku. Íbúar er hvattir til að sandbera heimreiðar og plön til að auðvelda sorpbílum að komast leiða sinna og fyrir starfsfólk Terra að fóta sig. Terra mun halda saman upplýsingum um þá bæi sem þarf að sleppa og bregðast við þegar aðstæður leyfa.",
@@ -510,6 +498,18 @@
     "category": "Fréttamiðlar",
     "cats": [
       "Fréttir"
+    ]
+  },
+  {
+    "title": "Tveir stórleikir á laugardaginn: SA tekur á móti SR",
+    "link": "https://www.sasport.is/is/moya/news/tveir-storleikir-og-ovaentur-gladningur-i-skautahollinni-a-laugardaginn-sa-tekur-a-moti-sr",
+    "summary": "Það verður sannkölluð íshokkíveisla í Skautahöllinni á Akureyri á morgun, laugardaginn 12. desember, þegar bæði kvenna- og karlalið Skautafélags Akureyrar taka á móti erkifjendum sínum úr Skautafélagi Reykjavíkur. Um tvo mikilvæga leiki í Toppdeildunum er að ræða og má búast við spennu og hörku á sv",
+    "date": "2026-12-10T13:35:00+00:00",
+    "image": "https://www.sasport.is/static/news/sm/sa-sr-kvk.jpg",
+    "source": "Skautafélag Akureyrar",
+    "category": "Íþróttir",
+    "cats": [
+      "Íþróttir"
     ]
   },
   {
@@ -922,6 +922,18 @@
     "category": "Menning",
     "cats": [
       "Bærinn"
+    ]
+  },
+  {
+    "title": "Jólasýning Listskautadeildar á sunnudaginn",
+    "link": "https://www.sasport.is/is/moya/news/jolasyning-listskautadeildar-a-sunnudaginn",
+    "summary": "Listskautadeild Skautafélags Akureyrar heldur sína árlegu jólasýningu næstkomandi sunnudag, 13. desember, klukkan 17.00, undir yfirskriftinni Desember fyrir dyrum. Þar stíga iðkendur deildarinnar á svellið og bjóða upp á glæsilega sýningu þar sem afrakstur annarinnar fær að njóta sín.",
+    "date": "2026-12-09T15:55:00+00:00",
+    "image": "https://www.sasport.is/static/news/sm/935564210_1693117169275178_4570366580991683859_n.jpg",
+    "source": "Skautafélag Akureyrar",
+    "category": "Íþróttir",
+    "cats": [
+      "Íþróttir"
     ]
   },
   {
