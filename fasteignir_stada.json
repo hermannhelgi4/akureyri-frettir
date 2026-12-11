@@ -10376,16 +10376,6 @@
     "ag": 146
    },
    {
-    "id": 1161234,
-    "titill": "Krókeyrarnöf 10",
-    "bær": "600 Akureyri",
-    "teg": "Einbýli",
-    "m2": 246.2,
-    "verd_txt": "167.000.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1161234/62af946a451268c2e5f9b801e134301d-640x400.jpg",
-    "ag": 87
-   },
-   {
     "id": 1167005,
     "titill": "Lónsvegur 11 203",
     "bær": "604 Akureyri",
@@ -11094,6 +11084,16 @@
     "verd_txt": "74.150.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1164016/bcd026af12eb6847e9f0bf931ba14cc5-358x224.jpg",
     "ag": 213
+   },
+   {
+    "id": 1161234,
+    "titill": "Krókeyrarnöf 10",
+    "bær": "600 Akureyri",
+    "teg": "Einbýli",
+    "m2": 246.2,
+    "verd_txt": "167.000.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1161234/62af946a451268c2e5f9b801e134301d-640x400.jpg",
+    "ag": 87
    },
    {
     "id": 1163927,
