@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-11T14:40:55+00:00",
+ "uppfaert": "2026-12-11T14:51:06+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -174,9 +174,9 @@
    "midill": "KA",
    "straumur_virkar": true,
    "villa": null,
-   "nyjast": "2026-12-04",
-   "dagar": 7,
-   "vidvorun": true
+   "nyjast": "2026-12-11",
+   "dagar": 0,
+   "vidvorun": false
   },
   {
    "midill": "Þór",
