@@ -254,6 +254,72 @@
    },
    "hvad_gerist": "já = dagarnir í \"tillaga\" fara í matur_sersok.json og birtast á vefnum. Lagaðu \"tillaga\" fyrst ef lesturinn er rangur. nei = ekkert gerist.",
    "svar": ""
+  },
+  {
+   "lykill": "hatid:bautinn:5c760805",
+   "tegund": "hátíð",
+   "stadur": "bautinn",
+   "lysing": "Bautinn: hátíðartímar á heimasíðu",
+   "texti": [
+    "24. til 25. desember (Aðfangadagur og jóladagur): lokað",
+    "26. desember (Annar í jólum): 16:00-22:00",
+    "31. desember (Gamlársdagur): lokað",
+    "1. janúar (Nýársdagur): 16:00-22:00"
+   ],
+   "slod": "https://bautinn.is/stadurinn/",
+   "tillaga": {
+    "2026-12-24": "lokað",
+    "2026-12-25": "lokað",
+    "2026-12-26": "16-22",
+    "2026-12-31": "lokað",
+    "2027-01-01": "16-22"
+   },
+   "hvad_gerist": "já = dagarnir í \"tillaga\" fara í matur_sersok.json og birtast á vefnum. Lagaðu \"tillaga\" fyrst ef lesturinn er rangur. nei = ekkert gerist.",
+   "svar": ""
+  },
+  {
+   "lykill": "hatid:rub23:492a1506",
+   "tegund": "hátíð",
+   "stadur": "rub23",
+   "lysing": "Rub23: hátíðartímar á heimasíðu",
+   "texti": [
+    "24. til 25. desember (Aðfangadagur og jóladagur): lokað",
+    "26. desember (Annar í jólum): 17:00-23:00",
+    "31. desember (Gamlársdagur): 17:00-22:00",
+    "1. janúar (Nýársdagur): lokað"
+   ],
+   "slod": "https://rub23.is/stadurinn/",
+   "tillaga": {
+    "2026-12-24": "lokað",
+    "2026-12-25": "lokað",
+    "2026-12-26": "17-23",
+    "2026-12-31": "17-22",
+    "2027-01-01": "lokað"
+   },
+   "hvad_gerist": "já = dagarnir í \"tillaga\" fara í matur_sersok.json og birtast á vefnum. Lagaðu \"tillaga\" fyrst ef lesturinn er rangur. nei = ekkert gerist.",
+   "svar": ""
+  },
+  {
+   "lykill": "hatid:pizzasmidjan:5c760805",
+   "tegund": "hátíð",
+   "stadur": "pizzasmidjan",
+   "lysing": "Pizzasmiðjan: hátíðartímar á heimasíðu",
+   "texti": [
+    "24. til 25. desember (Aðfangadagur og jóladagur): lokað",
+    "26. desember (Annar í jólum): 16:00-22:00",
+    "31. desember (Gamlársdagur): lokað",
+    "1. janúar (Nýársdagur): 16:00-22:00"
+   ],
+   "slod": "https://pizzasmidjan.is/stadurinn/",
+   "tillaga": {
+    "2026-12-24": "lokað",
+    "2026-12-25": "lokað",
+    "2026-12-26": "16-22",
+    "2026-12-31": "lokað",
+    "2027-01-01": "16-22"
+   },
+   "hvad_gerist": "já = dagarnir í \"tillaga\" fara í matur_sersok.json og birtast á vefnum. Lagaðu \"tillaga\" fyrst ef lesturinn er rangur. nei = ekkert gerist.",
+   "svar": ""
   }
  ],
  "hafnad": [
