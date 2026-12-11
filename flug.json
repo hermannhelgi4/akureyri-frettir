@@ -16,9 +16,6 @@
   ],
   "from": "2026-12-12",
   "until": "2027-04-24",
-  "skip": [
-   "2027-01-02"
-  ],
   "confirmed": true,
   "auto": "easyjet"
  },
