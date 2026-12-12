@@ -375,19 +375,6 @@
     "kind": "Íþróttir"
   },
   {
-    "title": "Vitringarnir 3 - 2026",
-    "source": "MAK / Hof",
-    "link": "https://www.mak.is/is/vidburdir/vitringarnir-3-2026",
-    "start": "2026-12-11",
-    "end": "2026-12-11",
-    "time": "19:00",
-    "image": "https://www.mak.is/static/calendar/images/submit_1778669405.jpg?v=1796770510",
-    "note": "Fáir miðar · Frá 13.999 kr.",
-    "cat0": "Tónleikar",
-    "venue": "Hamraborg, Hof",
-    "kind": "Tónlist"
-  },
-  {
     "title": "Snæfell – Þór Ak.",
     "source": "Íþróttir",
     "sport": "Körfubolti",
@@ -405,31 +392,6 @@
     "fiba": "2856701",
     "res": "70–81",
     "kind": "Íþróttir"
-  },
-  {
-    "title": "Brother Grass",
-    "source": "Græni hatturinn",
-    "link": "https://www.graenihatturinn.is/is/brother-grass-11-dec-2026/eid/293",
-    "start": "2026-12-11",
-    "end": "2026-12-11",
-    "time": "21:00",
-    "image": "https://www.graenihatturinn.is/storage/event/poster/main/368x430/ILJkuYVKbhzWteKlJBdWUluBWPOhNj-metaQnJvdGhlciBncmFzcy5qcGc=-.webp",
-    "note": "Uppselt · Frá 6.900 kr.",
-    "venue": "",
-    "kind": "Tónlist"
-  },
-  {
-    "title": "Vitringarnir 3 - 2026",
-    "source": "MAK / Hof",
-    "link": "https://www.mak.is/is/vidburdir/vitringarnir-3-2026",
-    "start": "2026-12-11",
-    "end": "2026-12-11",
-    "time": "22:00",
-    "image": "https://www.mak.is/static/calendar/images/submit_1778669405.jpg?v=1796770510",
-    "note": "Fáir miðar · Frá 13.999 kr.",
-    "cat0": "Tónleikar",
-    "venue": "Hamraborg, Hof",
-    "kind": "Tónlist"
   },
   {
     "title": "Marísól og leitin að gleðinni",
@@ -632,6 +594,8 @@
     "teams": [
       "Þór Ak."
     ],
+    "live": "https://fibalivestats.dcd.shared.geniussports.com/u/KKI/2944702/",
+    "fiba": "2944702",
     "kind": "Íþróttir"
   },
   {
