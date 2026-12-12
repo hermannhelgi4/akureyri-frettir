@@ -3328,6 +3328,52 @@ def mak_status(result, today):
           % (n_id, n_name, n_none, fetched))
 
 
+# Matar- og drykkjarviðburðir eru ekki birtir (eigandinn vill engan matartengdan viðburð, líka þótt skemmtun fylgi).
+# Orðamörk: aðeins heil orð/orðhlutar sem byrja orðið (eða enda samsett orð, t.d. jóla|hlaðborð), svo „Skilaboðaskjóðan“ o.fl. haldist.
+_W = "A-Za-zÁÐÉÍÓÚÝÞÆÖáðéíóúýþæö"
+FOOD_RE = re.compile(
+    r"(?<![" + _W + r"])(?:"
+    r"sk[aö]t(?:a|u|una|unni|unnar)(?![" + _W + r"])|sköt(?:u)?(?:veisl|hlaðborð|messa)[" + _W + r"]*|"   # skata, skötuveisla
+    r"brönsi?(?![" + _W + r"])|brunch|"
+    r"[" + _W + r"]*hlaðborð[" + _W + r"]*|"                                                         # hlaðborð, jólahlaðborð
+    r"smakk[" + _W + r"]*|[" + _W + r"]*smökk(?:un|unin|unar)[" + _W + r"]*|"                       # smakk, vínsmökkun
+    r"matseðil[" + _W + r"]*|matseðl[" + _W + r"]*|"
+    r"kvöldverð[" + _W + r"]*|dinner|hádegisverð[" + _W + r"]*|"
+    r"[" + _W + r"]*glögg(?![" + _W + r"])|"                                                             # glögg, jólaglögg
+    r"pop[- ]?up\s+eldhús[" + _W + r"]*"
+    r")", re.I)
+THORRI_RE = re.compile(r"(?<![" + _W + r"])þorrablót", re.I)
+BALL_RE = re.compile(r"ball|dansleik|tónleik", re.I)  # líka inni í samsettum orðum (Þorrablótsball)
+
+
+def is_food_event(title):
+    """Satt ef titillinn snýst um mat eða drykk (þá er viðburðinum sleppt). Þorrablót er aðeins sleppt ef ekki er skýrt að það sé ball/tónleikar."""
+    t = title or ""
+    if FOOD_RE.search(t):
+        return True
+    return bool(THORRI_RE.search(t)) and not BALL_RE.search(t)
+
+
+def matur_prof():
+    """Sjálfprófanir fyrir matarsíuna (python frettir.py --prof-matur)."""
+    out = ["Fersk skata!", "Jóla-Drag Bröns Akureyri", "Skötuveisla í Hofi", "Jólahlaðborð Hótel Kea", "Vínsmökkun á Eyju",
+           "Brunch með DJ", "Jólaglögg og piparkökur", "Þorrablót Akureyrar", "Kvöldverður og tónleikar", "Pop-up eldhús á Ráðhústorgi",
+           "Smakkseðill North"]
+    keep = ["Krissmas Spesjal", "Vitringarnir 3 – 2026", "Skilaboðaskjóðan", "Þorrablótsball með Stuðlabandinu", "Ari Eldjárn: Áramótaskop 2026",
+            "Skautadiskó", "Skátamót", "Brönsugl og Bubbi", "Hlaðvarp í beinni"]
+    bad = 0
+    for t in out:
+        if not is_food_event(t):
+            bad += 1
+            print("VILLA: átti að detta út: %s" % t)
+    for t in keep:
+        if is_food_event(t):
+            bad += 1
+            print("VILLA: átti að haldast inni: %s" % t)
+    print("Sjálfprófanir matarsíu: %d villur af %d" % (bad, len(out) + len(keep)))
+    return 1 if bad else 0
+
+
 def mida_prof():
     """Sjálfprófanir fyrir miðastöðu MAK (python frettir.py --prof-mida). Engin netumferð."""
     import os, tempfile
@@ -3455,6 +3501,11 @@ def collect_events():
             print("   dæmi: %s – %s %s" % (e["start"], e["title"][:60], e["time"]))
         result += expanded
     result = [e for e in result if e["end"] >= today.isoformat()]
+    # Matar- og drykkjarviðburðir (skata, bröns, hlaðborð, smökkun …) eru ekki birtir
+    food = [e for e in result if not e.get("sport") and is_food_event(e.get("title"))]
+    if food:
+        result = [e for e in result if e not in food]
+        print("Matarviðburðum sleppt: %d – %s" % (len(food), "; ".join(sorted({"%s (%s, %s)" % (e["title"][:50], e.get("source"), e["start"]) for e in food}))))
     # Miðastaða MAK-sýninga: beint frá Tix eftir auðkenni (menningarfelag.is vísar á Tix), annars eftir nafni/tíma
     try:
         mak_status(result, today)
@@ -4261,4 +4312,6 @@ def main():
 if __name__ == "__main__":
     if "--prof-mida" in sys.argv:
         sys.exit(mida_prof())
+    if "--prof-matur" in sys.argv:
+        sys.exit(matur_prof())
     main()
