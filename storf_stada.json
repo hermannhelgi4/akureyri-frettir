@@ -2919,17 +2919,6 @@
     "frestur": "2026-12-14",
     "url": "https://island.is/starfatorg/x-4b850aed-f348-425b-bccd-7044aae265f0",
     "h": "starfatorg"
-   },
-   {
-    "t": "Lektor við Hjúkrunarfræðideild",
-    "f": "Háskólinn á Akureyri",
-    "logo": "https://images.ctfassets.net/8k0h54kbe6bj/5VQXDtb3LOctZyWjPf2Sfq/e9d8de59736749d63393a524d86a875d/HA-lo_go_-23.png",
-    "a": "Norðurslóð 2, 600 Akureyri",
-    "teg": [],
-    "birt": "2026-11-13",
-    "frestur": "2026-12-11",
-    "url": "https://island.is/starfatorg/x-80b45f9d-e17b-49eb-8e33-6847f6689140",
-    "h": "starfatorg"
    }
   ],
   "akureyri": [
@@ -2957,19 +2946,6 @@
     "birt": null,
     "frestur": "2026-12-17",
     "url": "https://jobs.50skills.com/akureyri/46108",
-    "h": "akureyri"
-   },
-   {
-    "t": "Síðuskóli: Þroskaþjálfi, iðjuþjálfi, kennari",
-    "f": "Akureyrarbær",
-    "logo": "",
-    "a": "Akureyri",
-    "teg": [
-     "Fullt starf"
-    ],
-    "birt": null,
-    "frestur": "2026-12-11",
-    "url": "https://jobs.50skills.com/akureyri/46049",
     "h": "akureyri"
    },
    {
@@ -3038,30 +3014,6 @@
     "h": "akureyri"
    },
    {
-    "t": "Listasafnið á Akureyri: Verkefnastjóri sýninga",
-    "f": "Akureyrarbær",
-    "logo": "",
-    "a": "Akureyri",
-    "teg": [],
-    "birt": null,
-    "frestur": "2026-12-11",
-    "url": "https://jobs.50skills.com/akureyri/45983",
-    "h": "akureyri"
-   },
-   {
-    "t": "Lundarskóli: Grunnskólakennari á unglingastigi",
-    "f": "Akureyrarbær",
-    "logo": "",
-    "a": "Akureyri",
-    "teg": [
-     "Fullt starf"
-    ],
-    "birt": null,
-    "frestur": "2026-12-11",
-    "url": "https://jobs.50skills.com/akureyri/45978",
-    "h": "akureyri"
-   },
-   {
     "t": "Brekkuskóli: Íþróttakennari",
     "f": "Akureyrarbær",
     "logo": "",
@@ -3098,9 +3050,6 @@
   "https://alfred.is/starf/icewear-godafossi-solufulltruar": "",
   "https://alfred.is/starf/taktu-vid-keflunu-serfrdingur-framkvmda": "",
   "https://alfred.is/starf/prentsmidur-eda-grafiskur-honnudur-oskast-i-i-utibuid-a-akureyri": "",
-  "https://alfred.is/starf/listasafnid-a-akureyri-verkefnastjori-syninga": "",
-  "https://alfred.is/starf/lundarskoli-grunnskolakennari-a-unglingastigi": "",
-  "https://alfred.is/starf/lektor-vid-hjukrunarfrdideild": "",
   "https://alfred.is/starf/vertu-med-okkur-i-lidi-serfrdingur-kerfisvarna-2": "",
   "https://alfred.is/starf/hotel-kea-leitar-ad-starfsmanni-i-gestamottoku-a-nturvakt": "",
   "https://alfred.is/starf/microsoft-365-serfrdingur": "",
@@ -3121,7 +3070,6 @@
   "https://island.is/starfatorg/x-a3b10e5b-d392-4a6e-bcc3-0689bae574d2": "",
   "https://island.is/starfatorg/x-577ca744-6d78-479f-b251-bcbbca3cc141": "",
   "https://jobs.50skills.com/akureyri/46108": "",
-  "https://jobs.50skills.com/akureyri/46049": "",
   "https://jobs.50skills.com/akureyri/46048": "",
   "https://jobs.50skills.com/akureyri/46022": "",
   "https://jobs.50skills.com/akureyri/46017": "",
