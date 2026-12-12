@@ -471,7 +471,9 @@ AB.nextDep = function (f) {
   for (var i = 0; i < 14; i++) { var x = new Date(d.getTime() + i * 864e5); if (x > until) break; if ((f.days || []).indexOf(DAYS[x.getUTCDay()]) >= 0 && (f.skip || []).indexOf(ymd(x)) < 0) return ex && pd(ex) < x ? pd(ex) : x; }
   return ex ? pd(ex) : null;
 };
-AB.shortDate = function (d) { return d.getUTCDate() + ". " + MONS[d.getUTCMonth()] + (d.getUTCFullYear() !== nowUTC().getUTCFullYear() ? " " + d.getUTCFullYear() : ""); };
+// Ártal fylgir dagsetningu sem er meira en ~2 mánuði (60 daga) frá deginum í dag, svo „19. okt.“ líti ekki út fyrir að vera á næstunni
+AB.farYear = function (d) { var t0 = pd(ymd(nowUTC())); return Math.abs((d - t0) / 864e5) > 60 ? " " + d.getUTCFullYear() : ""; };
+AB.shortDate = function (d) { return d.getUTCDate() + ". " + MONS[d.getUTCMonth()] + AB.farYear(d); };
 // Allar skráðar ferðir sem eru ekki liðnar, raðaðar eftir næstu ferð
 AB.flightRows = function (list) {
   var t0 = ymd(nowUTC()), rows = [];

@@ -470,7 +470,7 @@ function renderFlights(list) {
     var tx = el("div"); tx.appendChild(el("h4", "hl", f.to));
     tx.appendChild(el("div", "sub", r.kind === "weekly" ? f.operator + " · " + (f.days || []).join(" og ") : f.operator + (f.price ? " · " + f.price : "")));
     a.appendChild(tx);
-    var nx = r.kind === "weekly" ? (r.next ? "Næst " + WDS[r.next.getUTCDay()] + " " + r.next.getUTCDate() + ". " + MONS[r.next.getUTCMonth()] : "Frá " + AB.shortDate(pd(f.from))) : AB.shortDate(r.next);
+    var nx = r.kind === "weekly" ? (r.next ? (AB.farYear(r.next) ? "" : "Næst ") + WDS[r.next.getUTCDay()] + " " + r.next.getUTCDate() + ". " + MONS[r.next.getUTCMonth()] + AB.farYear(r.next) : "Frá " + AB.shortDate(pd(f.from))) : AB.shortDate(r.next);
     a.appendChild(el("span", "nx", nx)); box.appendChild(a);
   });
 }

@@ -224,7 +224,7 @@ function calendar(op, w) {
     var days = {}; w.forEach(function (f) { f.days.forEach(function (d) { days[d] = 1; }); });
     var wk = el("div", "wkrow"); FL_ORDER.forEach(function (d) { var s = el("span", days[d] ? "on" : "", d); if (days[d]) s.setAttribute("aria-label", d + ": flogið"); wk.appendChild(s); }); info.appendChild(wk);
     w.forEach(function (f) { if (f.from != null && f.until != null) info.appendChild(el("div", "when", "Alla " + joinIs(FL_ORDER.filter(function (d) { return f.days.indexOf(d) >= 0; }).map(function (d) { return PLURAL[d] || d; })) + " · " + full(f.from) + " – " + full(f.until) + " " + dObj(f.until).getUTCFullYear())); });
-    info.appendChild(el("span", "pill", "Næsta flug: " + dayName(nx) + ". " + full(nx) + " · eftir " + Math.round((nx - T0) / DAY) + " daga"));
+    info.appendChild(el("span", "pill", (AB.farYear(dObj(nx)) ? "" : "Næsta flug: ") + dayName(nx) + ". " + full(nx) + AB.farYear(dObj(nx)) + " · eftir " + Math.round((nx - T0) / DAY) + " daga"));
     var ex = el("button", "fbtn line", "Sjá dagatal og bóka"); ex.type = "button"; ex.style.display = "flex"; ex.addEventListener("click", function () { st.expanded = true; render(); }); info.appendChild(ex);
     pkList(w, st, info);
     return c;
@@ -233,7 +233,7 @@ function calendar(op, w) {
 
   if (nx != null) {
     var fl = w.filter(function (f) { return onDay(f, nx); }).map(label).join(" + ");
-    var p = el("p", "meta"); p.appendChild(document.createTextNode("Næsta flug: ")); p.appendChild(el("b", "", dayName(nx) + ". " + fdate(nx))); p.appendChild(document.createTextNode(" · " + fl)); info.appendChild(p);
+    var p = el("p", "meta"); if (!AB.farYear(dObj(nx))) p.appendChild(document.createTextNode("Næsta flug: ")); p.appendChild(el("b", "", dayName(nx) + ". " + fdate(nx) + AB.farYear(dObj(nx)))); p.appendChild(document.createTextNode(" · " + fl)); info.appendChild(p);
   } else info.appendChild(el("p", "meta", "Engin flug framundan"));
 
   if (labels.length > 1) {
