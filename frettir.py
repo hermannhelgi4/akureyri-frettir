@@ -2016,6 +2016,15 @@ KKI_STATE = "zJ9uKouyG33qaF8IIQPsd7FgE2CH/uG9vnVV9mJJEDJhOjEyOntzOjE5OiJsZWFndWV
 KKI_CLUB = 1567  # Þór Akureyri
 KKI_LEAGUES = [191, 231, 190, 189, 205, 208]  # 1. deild karla/kvenna, Bónus deild karla/kvenna, VÍS bikar karla/kvenna
 KKI_LINK = "https://www.kki.is/motamal/leikir-og-urslit/motayfirlit/"
+KKI_NAMES_FILE = "kki_deildir.json"   # heiti hverrar deildar (league_id → nafn) eins og það kemur í leikjagögnum KKÍ
+KKI_NAMES = {}                         # fyllt í read_kki; töflurnar (stand_kki) nota sama heiti
+
+
+def kki_name(lg, fallback):
+    """Heiti deildar úr gögnum KKÍ (sama og leikirnir), annars síðasta þekkta heiti, annars fallback."""
+    if lg in KKI_NAMES:
+        return KKI_NAMES[lg]
+    return (_load(KKI_NAMES_FILE, {}) or {}).get(str(lg)) or fallback
 KKI_DATE = re.compile(r"(\d{2})-(\d{2})-(\d{4}) (\d{2}):(\d{2})")
 
 
@@ -2079,6 +2088,8 @@ def read_kki(today):
                 break
             time.sleep(0.3)
         mine = [r for r in rows if r["home"] in SPORT_TEAMS or r["away"] in SPORT_TEAMS]
+        if rows and rows[0]["league"]:
+            KKI_NAMES[lg] = rows[0]["league"]
         if rows:
             print("   Körfubolti deild %d (%s): %d leikir, %d hjá Þór Ak." % (lg, rows[0]["league"], len(rows), len(mine)))
         for r in mine:
@@ -2087,7 +2098,29 @@ def read_kki(today):
                         "comp": r["league"], "date": r["date"], "time": r["time"], "home": r["home"], "away": r["away"],
                         "rh": r["rh"], "ra": r["ra"], "venue": r["venue"], "link": r.get("link") or KKI_LINK})
         time.sleep(0.3)
+    if KKI_NAMES:
+        try:
+            names = _load(KKI_NAMES_FILE, {}) or {}
+            names.update({str(k): v for k, v in KKI_NAMES.items()})
+            with open(KKI_NAMES_FILE, "w", encoding="utf-8") as f:
+                json.dump(names, f, ensure_ascii=False, indent=1)
+        except Exception as e:
+            print("X  KKÍ deildaheiti: gat ekki vistað (%s)" % e)
     return out
+
+
+def fix_kki_names(stand):
+    """Töflur KKÍ fá sama heiti og leikirnir (read_kki og töflurnar keyra samtímis, svo heitin eru samræmd aftur hér).
+    Skilar True ef einhverju var breytt."""
+    changed = False
+    for g in stand or []:
+        if g.get("sport") == "Körfubolti" and g.get("lg"):
+            n = kki_name(g["lg"], g["comp"])
+            if n != g["comp"]:
+                print("   Tafla KKÍ: „%s“ → „%s“ (heiti úr leikjagögnum KKÍ)" % (g["comp"], n))
+                g["comp"] = n
+                changed = True
+    return changed
 
 
 # Fótbolti: KSÍ. Hvert mót hefur síðu með leikjum sem eftir eru og aðra með úrslitum (bæði birt í HTML).
@@ -3090,6 +3123,7 @@ def stand_bli(today):
     return out
 
 
+# Heitin hér eru aðeins varaleið: töflurnar fá sama heiti og leikirnir úr gögnum KKÍ (kki_name), t.d. „Bæjarins Beztu deild karla“
 KKI_STAND = {190: ("Karlar", "Bónus deild karla"), 189: ("Konur", "Bónus deild kvenna"),
              191: ("Karlar", "1. deild karla"), 231: ("Konur", "1. deild kvenna")}
 
@@ -3139,7 +3173,7 @@ def stand_kki(today):
                                           param__showTeamLogo="1", param__teamLogoSize="40x40"))
             rows = kki_table(raw)
             if rows and has_mine(rows):
-                out.append({"sport": "Körfubolti", "gender": gender, "comp": comp, "link": KKI_LINK, "rows": rows})
+                out.append({"sport": "Körfubolti", "gender": gender, "comp": kki_name(lg, comp), "lg": lg, "link": KKI_LINK, "rows": rows})
         except Exception as e:
             print("X  Tafla KKÍ deild %d: tókst ekki (%s)" % (lg, e))
         time.sleep(0.3)
@@ -4284,6 +4318,12 @@ def main():
         if err is not None:
             print("X  Töflur: óvænt villa (%s)" % err)
             stand = _load("standings.json", [])
+    try:  # körfuboltatöflur: sama deildarheiti og leikirnir (úr gögnum KKÍ)
+        if fix_kki_names(stand):
+            with open("standings.json", "w", encoding="utf-8") as f:
+                json.dump(stand, f, ensure_ascii=False, indent=1)
+    except Exception as e:
+        print("X  KKÍ deildaheiti: %s" % e)
     try:
         offers = load_offers(datetime.now().date())
     except Exception as e:
