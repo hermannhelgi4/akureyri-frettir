@@ -943,38 +943,91 @@ def mak_categories(page):
     return out
 
 
+MAK_BASE = "https://menningarfelag.is/vidburdir/"  # nýr vefur MAK (mak.is vísar þangað frá des. 2026)
+MAK_TIX = re.compile(r'href="https://checkout\.tix\.is/[^"]*?/tickets/(\d+)/(?:(\d+)/?)?"')
+MAK_SPAN = re.compile(r'(\d{1,2})\.\s*(?:([A-Za-zÁÐÉÍÓÚÝÞÆÖáðéíóúýþæö]+)\.?\s*(?=[-–]))?(?:[-–]\s*(\d{1,2})\.\s*)?([A-Za-zÁÐÉÍÓÚÝÞÆÖáðéíóúýþæö]+)\b')
+MAK_SOLD = re.compile(r">\s*(?:UPPSELT|Uppselt)\s*!?\s*<")  # hnappur/merki sem segir „Uppselt“ (ekki orð í lýsingu)
+
+
+def _mak_mon(w):
+    return MONTHS_IS.get((w or "").lower()[:3])
+
+
+def mak_hall(raw):
+    """„Hof-Hamraborg“ → „Hamraborg, Hof“; „Hamrar“ → „Hamrar, Hof“; „Samkomuhúsið“ helst."""
+    raw = html.unescape(raw or "").strip()
+    rest = re.sub(r"^hof\s*[-–]\s*", "", raw, flags=re.I).strip()
+    return rest + ", Hof" if rest.lower() in HOF_HALLS else raw
+
+
+def mak_cat(flokkar):
+    f = (flokkar or "").split()
+    if "leikhus" in f:
+        return "leikhús"
+    if "tonleikar" in f:
+        return "tónleikar"
+    if "uppistand" in f:
+        return "uppistand"
+    if "barna" in f or "fjolskyldan" in f:
+        return "fjölskyldan"
+    return ""
+
+
 def read_mak(today):
-    """Menningarfélag Akureyrar (Hof, Samkomuhúsið o.fl.). Dagsetning án ártals; ártal ályktað."""
-    base = "https://www.mak.is/is/vidburdir"
-    page = fetch_page(base)
-    mak_cat = mak_categories(page)
-    print("   MAK: flokkur lesinn úr síðunni fyrir %d viðburði" % len(mak_cat))
-    pat = re.compile(r"/is/vidburdir/[^/?#]+/?$")
-    events, nodate = [], 0
-    for g in link_groups(page, pat):
-        link = urljoin(base, g["href"])
-        slug = link.rstrip("/").rsplit("/", 1)[-1]
-        d, src = None, ""
-        for chunk in (g["text"], g["after"], g["before"]):
-            d = parse_dates(chunk, today)
-            if d:
-                src = chunk
-                break
-        if not d:
-            nodate += 1
+    """Menningarfélag Akureyrar (Hof, Samkomuhúsið o.fl.) af menningarfelag.is/vidburdir/.
+    Hvert spjald: titill, dagur/dagar (ár úr data-month), tími, salur og „Kaupa miða“-tengill á Tix (eventId[/dateId])."""
+    page = fetch_page(MAK_BASE)
+    by = {}
+    for b in page.split('<div class="emc-item"')[1:]:
+        link = re.search(r'data-href="([^"]+)"', b)
+        mo = re.search(r'data-month="(\d{4})-(\d{2})"', b)
+        h2 = re.search(r"<h2[^>]*>(.*?)</h2>", b, re.S)
+        if not (link and mo and h2):
             continue
-        title = _first_part(g["text"])
-        if len(title) < 3 and g["imgs"]:
-            title = clean(g["imgs"][0][2])
-        if len(title) < 3:
-            title = _first_part(g["after"]) or _slug_title(slug)
-        tm = TIME_RE.search(src) or TIME_RE.search(g["text"] + " " + g["after"])
-        img = urljoin(base, g["imgs"][0][1]) if g["imgs"] and g["imgs"][0][1] else None
-        events.append({"title": title[:140], "source": "MAK / Hof", "link": link, "start": d[0].isoformat(),
-                       "end": d[1].isoformat(), "time": ("%02d:%s" % (int(tm.group(1)), tm.group(2))) if tm else "",
-                       "image": img, "note": "", "cat0": mak_cat.get(slug, "")})
-    if nodate:
-        print("   VIÐVÖRUN MAK: %d tenglar án dagsetningar voru sleppt" % nodate)
+        spans = [clean(html.unescape(re.sub(r"<[^>]+>", "", x))) for x in re.findall(r'<span class="gb-text text-md-[^"]*"[^>]*>(.*?)</span>', b, re.S)]
+        ds = next((x for x in spans if MAK_SPAN.search(x)), "")
+        m = MAK_SPAN.search(ds)
+        if not m:
+            continue
+        y = int(mo.group(1))
+        mon2 = _mak_mon(m.group(4))
+        mon1 = _mak_mon(m.group(2)) or mon2
+        if not mon2:
+            continue
+        try:
+            d1 = date(y, mon1, int(m.group(1)))
+            d2 = date(y + (1 if mon2 < mon1 else 0), mon2, int(m.group(3))) if m.group(3) else d1
+        except ValueError:
+            continue
+        tm = next((x for x in spans if TIME_RE.fullmatch(x or "")), "")
+        hall = next((x for x in spans if x and x != ds and x != tm), "")
+        img = re.search(r'<img[^>]+src="([^"]+)"', b)
+        url = link.group(1)
+        e = by.get(url)
+        if not e:
+            e = by[url] = {"title": clean(html.unescape(re.sub(r"<[^>]+>", "", h2.group(1))))[:140], "source": "MAK / Hof", "link": url,
+                           "start": d1.isoformat(), "end": d2.isoformat(), "time": tm, "image": img.group(1) if img else None,
+                           "note": "", "cat0": mak_cat((re.search(r'data-flokkar="([^"]*)"', b) or [None, ""])[1]),
+                           "venue": mak_hall(hall), "_dates": {}}
+        e["start"], e["end"] = min(e["start"], d1.isoformat()), max(e["end"], d2.isoformat())
+        for eid, did in MAK_TIX.findall(b):
+            e.setdefault("tix", eid)
+            if did and d1 == d2:
+                e["_dates"][d1.isoformat()] = did
+        if MAK_SOLD.search(b) and d1 == d2:
+            e.setdefault("_sold", []).append(d1.isoformat())
+    events = []
+    for e in by.values():
+        if len(e["_dates"]) == 1 and e["start"] == e["end"]:
+            e["tixDate"] = next(iter(e["_dates"].values()))
+        e["tixDates"] = e.pop("_dates")
+        sold = e.pop("_sold", [])
+        if sold and e["start"] == e["end"]:
+            e["makSold"] = True
+        if not e["tixDates"]:
+            e.pop("tixDates")
+        events.append(e)
+    print("   MAK (menningarfelag.is): %d viðburðir, %d með Tix-tengil" % (len(events), sum(1 for e in events if e.get("tix"))))
     return events
 
 
@@ -1019,7 +1072,7 @@ def read_graeni(today):
 SHOW_RE = re.compile(r"\b(\d{1,2})\s*\.?\s*(jan|feb|mar|apr|maí|mai|jún|jun|júl|jul|ágú|agu|sep|okt|nóv|nov|des)\b\.?"
                      r"(?:\s+([01]?\d|2[0-3]):([0-5]\d))?", re.I)
 DETAIL_TTL = 2 * 24 * 3600  # síða hvers viðburðar er sótt aftur í fyrsta lagi á 2ja daga fresti
-DETAIL_VER = 5  # hækkað þegar lesarinn bætir við upplýsingum, svo gömul gögn séu sótt aftur
+DETAIL_VER = 6  # hækkað þegar lesarinn bætir við upplýsingum, svo gömul gögn séu sótt aftur
 
 
 def main_text(page):
@@ -1109,10 +1162,27 @@ def mak_venue(page):
     return raw
 
 
+MAK_SHOW = re.compile(r'<a href="https://checkout\.tix\.is/[^"]*?/tickets/(\d+)/(\d+)/?"[^>]*>(.*?)</a>', re.S)
+
+
 def mak_detail(page, e, today):
-    sh = showings_to_dates(mak_showings(page), date.fromisoformat(e["start"]))
-    return {"showings": [[d.isoformat(), tm] for d, tm in sh], "image": _og(page), "price": parse_price(page_text(page)),
-            "venue": mak_venue(page), "txt": main_text(page)[:900]}
+    """Síða viðburðar á menningarfelag.is: hver sýning er tengill á Tix (…/tickets/<eventId>/<dateId>/) með „11. des.“ og „19:00 – fös.“.
+    Skilar sýningum sem [dagur, tími, dateId, uppselt]."""
+    raw = []
+    for eid, did, inner in MAK_SHOW.findall(page):
+        t = clean(html.unescape(re.sub(r"<[^>]+>", " ", inner)))
+        m = SHOW_RE.search(t)
+        if not m:
+            continue
+        tm = TIME_RE.search(t[m.end():] if m.group(3) is None else t)
+        raw.append(((int(m.group(1)), MONTHS_IS[m.group(2).lower()], ("%02d:%s" % (int(tm.group(1)), tm.group(2))) if tm else ""),
+                    did, bool(re.search(r"\buppselt\b", t, re.I))))
+    sh = showings_to_dates([r[0] for r in raw], date.fromisoformat(e["start"]))
+    out = []
+    if len(sh) == len(raw):
+        out = [[d.isoformat(), tm, r[1], r[2]] for (d, tm), r in zip(sh, raw)]
+    return {"showings": out, "image": _og(page), "price": parse_price(page_text(page)), "venue": "", "txt": main_text(page)[:900],
+            "sold": bool(MAK_SOLD.search(page)) and not out}
 
 
 def graeni_detail(page, e, today):
@@ -1259,6 +1329,17 @@ FEW_TICKETS = "Fáir miðar"  # sama orðalag og Græni hatturinn notar
 TIX_STATUS = {}  # (dagur, tími) -> [(nafn staðlað, „Uppselt“/„Fáir miðar eftir“)] – fyllt í read_tix
 
 
+def tix_date_status(x):
+    """Staða einnar Tix-sýningar. Tix gefur (des. 2026): SoldOut true/false, SaleStatus 0 = NoStatus, 1 = FewTickets, 2 = SoldOut.
+    Fjöldi lausra miða er EKKI gefinn (Capacity/Remaining = -1, Prices[].Quota/Remaining = null; aðeins Sold)."""
+    txt = str(x.get("SaleStatusText") or "").lower().replace(" ", "")
+    if x.get("SoldOut") or x.get("SaleStatus") == 2 or "soldout" in txt:
+        return "Uppselt"
+    if x.get("SaleStatus") == 1 or txt == "fewtickets":
+        return FEW_TICKETS
+    return ""
+
+
 def tix_status(data):
     """Staða sýninga á Akureyri sem eru inni frá öðrum síðum (MAK/Hof, Samkomuhúsið o.fl.), svo hægt sé að merkja þær.
     Tix gefur aðeins upp „uppselt“ eða „fáir miðar eftir“, ekki fjölda lausra sæta (sætakortið er bannað í robots.txt)."""
@@ -1272,7 +1353,7 @@ def tix_status(data):
             if not (AK_SKIP.search(place) or AK_PLACE.search(place)):  # Hof, Samkomuhúsið, Græni hatturinn … og aðrir staðir á Akureyri
                 continue
             sd = x.get("StartDate") or ""
-            st = "Uppselt" if x.get("SoldOut") else (FEW_TICKETS if x.get("SaleStatusText") == "FewTickets" else "")
+            st = tix_date_status(x)
             if st and len(sd) >= 16:
                 out.append([name, sd[:10], sd[11:16], st])
     return out
@@ -1305,10 +1386,8 @@ def tix_events(eid, slug, data):
             if len(sd) < 10:
                 continue
             notes = []
-            if x.get("SoldOut"):
-                notes.append("Uppselt")
-            elif x.get("SaleStatusText") == "FewTickets":
-                notes.append(FEW_TICKETS)
+            if tix_date_status(x):
+                notes.append(tix_date_status(x))
             lo, hi = x.get("MinPrice"), x.get("MaxPrice")
             if lo:
                 fmt = lambda n: "{:,}".format(int(n)).replace(",", ".")
@@ -3164,6 +3243,139 @@ def clean_venue(v):
     return ", ".join(dict.fromkeys(parts))
 
 
+STATUS_RE = re.compile(r"^(uppselt|fáir miðar(?: eftir)?|(?:aðeins )?\d+ miðar? eftir)$", re.I)
+MAK_TIX_CACHE = "mak_tix.json"   # staða Tix-sýninga MAK eftir auðkenni (eventId → dagsetningar)
+
+
+def set_status(note, st, keep_site=False):
+    """Setur stöðu fremst í note og fjarlægir eldri stöðu, svo „Uppselt · Fáir miðar“ geti aldrei staðið saman.
+    keep_site: staða sem síðan sjálf gaf (t.d. Græni hatturinn) víkur ekki fyrir vægari stöðu frá Tix."""
+    parts = [p for p in (note or "").split(" · ") if p]
+    old = [p for p in parts if STATUS_RE.match(p)]
+    rest = [p for p in parts if not STATUS_RE.match(p)]
+    if keep_site and old and (not st or st != "Uppselt"):
+        return note or ""
+    return " · ".join(([st] if st else []) + rest)
+
+
+def mak_status(result, today):
+    """Staða MAK-sýninga: (1) „Uppselt“ á menningarfelag.is gildir alltaf; (2) Tix eftir auðkenni (eventId + dateId,
+    eða eventId + dagur/tími); (3) varaleið: nafn + dagur/tími (TIX_STATUS úr read_tix). Staðan er smíðuð upp á nýtt í hverri keyrslu."""
+    mak = [e for e in result if e.get("source") == "MAK / Hof"]
+    cache = _load(MAK_TIX_CACHE, {})
+    now = time.time()
+    soon = (today + timedelta(days=14)).isoformat()
+    eids = {}
+    for e in mak:
+        if e.get("tix"):
+            eids[e["tix"]] = min(eids.get(e["tix"], "9999"), e["start"])
+    fetched = 0
+    for eid, first in sorted(eids.items(), key=lambda kv: kv[1]):
+        c = cache.get(eid) or {}
+        ttl = 50 * 60 if first <= soon else 3 * 3600  # næstu 14 dagar: hverja fulla keyrslu (~klst.), annars á 3 klst. fresti
+        if now - c.get("ts", 0) < ttl:
+            continue
+        try:
+            data = tix_fetch(eid)
+        except Exception as ex:
+            print("   Tix %s: %s – nota fyrri stöðu" % (eid, str(ex)[:80]))
+            continue
+        dates = []
+        for g in data if isinstance(data, list) else ([data] if data else []):
+            for x in (g or {}).get("Dates") or []:
+                sd = x.get("StartDate") or ""
+                dates.append([str(x.get("EventId")), sd[:10], sd[11:16], tix_date_status(x),
+                              "SoldOut=%s SaleStatus=%s %s" % (x.get("SoldOut"), x.get("SaleStatus"), x.get("SaleStatusText"))])
+        cache[eid] = {"ts": now, "d": dates}
+        fetched += 1
+        time.sleep(1)
+    for k in list(cache):  # gömul auðkenni sem eru horfin af MAK
+        if k not in eids and now - cache[k].get("ts", 0) > 30 * 86400:
+            del cache[k]
+    try:
+        with open(MAK_TIX_CACHE, "w", encoding="utf-8") as f:
+            json.dump(cache, f, ensure_ascii=False)
+    except Exception:
+        pass
+    n_id = n_name = n_none = 0
+    for e in mak:
+        st, how, raw = "", "", ""
+        dates = (cache.get(e.get("tix") or "") or {}).get("d") or []
+        x = None
+        if dates:
+            x = next((d for d in dates if e.get("tixDate") and d[0] == e["tixDate"]), None)
+            if not x and e.get("time"):
+                x = next((d for d in dates if d[1] == e["start"] and d[2] == e["time"]), None)
+            if not x:
+                same = [d for d in dates if d[1] == e["start"]]
+                x = same[0] if len(same) == 1 else None
+        if x:
+            st, how, raw = x[3], "id", x[4]
+        else:
+            st = tix_match_status(e)
+            how = "nafn" if st else ""
+        if e.get("makSold"):
+            st, how = "Uppselt", how or "síða"
+        if how in ("id",):
+            n_id += 1
+        elif how in ("nafn", "síða"):
+            n_name += 1
+        else:
+            n_none += 1
+        e["note"] = set_status(e.get("note"), st)
+        e["_st"] = (how, raw)
+    print("Miðastaða MAK: %d sýningar paraðar eftir Tix-auðkenni, %d eftir nafni/tíma, %d án stöðu (%d Tix-viðburðir sóttir núna)"
+          % (n_id, n_name, n_none, fetched))
+
+
+def mida_prof():
+    """Sjálfprófanir fyrir miðastöðu MAK (python frettir.py --prof-mida). Engin netumferð."""
+    import os, tempfile
+    bad = 0
+    cwd = os.getcwd()
+    tmp = tempfile.mkdtemp()
+    os.chdir(tmp)
+    try:
+        now = time.time()
+        cache = {"100": {"ts": now, "d": [["9001", "2026-12-20", "20:00", "Uppselt", "SoldOut=True SaleStatus=2 SoldOut"],
+                                          ["9002", "2026-12-21", "20:00", FEW_TICKETS, "SoldOut=False SaleStatus=1 FewTickets"]]},
+                 "200": {"ts": now, "d": [["9101", "2026-12-22", "19:30", "Uppselt", "SoldOut=True SaleStatus=2 SoldOut"]]}}
+        with open(MAK_TIX_CACHE, "w", encoding="utf-8") as fh:
+            json.dump(cache, fh)
+        TIX_STATUS.clear()
+        TIX_STATUS[("2026-12-23", "20:00")] = [[_mid_norm("Jólatónleikar án tengils"), FEW_TICKETS]]
+        ev = [
+            {"source": "MAK / Hof", "title": "A", "start": "2026-12-20", "time": "20:00", "tix": "100", "tixDate": "9001", "note": "5.900 kr."},  # 1
+            {"source": "MAK / Hof", "title": "B", "start": "2026-12-22", "time": "20:00", "tix": "200", "note": ""},                         # 2 ólíkur tími
+            {"source": "MAK / Hof", "title": "C", "start": "2026-12-20", "time": "20:00", "tix": "100", "tixDate": "9001",
+             "note": "Fáir miðar · 4.900 kr."},                                                                                                # 3 Fáir → Uppselt
+            {"source": "MAK / Hof", "title": "Jólatónleikar án tengils", "start": "2026-12-23", "time": "20:00", "note": "Uppselt · 3.000 kr."},  # 4 án Tix
+            {"source": "MAK / Hof", "title": "D", "start": "2026-12-21", "time": "20:00", "tix": "100", "tixDate": "9002", "note": "Uppselt"},  # 5 Uppselt → Fáir
+            {"source": "MAK / Hof", "title": "E", "start": "2026-12-24", "time": "16:00", "note": "Fáir miðar"},                             # 6 engin staða lengur
+            {"source": "MAK / Hof", "title": "F", "start": "2026-12-24", "time": "16:00", "note": "", "makSold": True},                      # 7 síðan segir uppselt
+        ]
+        mak_status(ev, date(2026, 12, 12))
+        want = ["Uppselt · 5.900 kr.", "Uppselt", "Uppselt · 4.900 kr.", "Fáir miðar · 3.000 kr.", "Fáir miðar", "", "Uppselt"]
+        names = ["uppselt eftir auðkenni", "ólíkur tími MAK/Tix (sami dagur)", "Fáir miðar → Uppselt (gamla hverfur)", "án Tix-tengils (nafn/tími)",
+                 "Uppselt → Fáir miðar", "gömul staða hverfur", "Uppselt á síðu MAK gildir"]
+        for e, w, n in zip(ev, want, names):
+            if e["note"] != w:
+                bad += 1
+                print("VILLA %s: fékk %r, átti að vera %r" % (n, e["note"], w))
+        if set_status("Uppselt · Fáir miðar · 2.000 kr.", FEW_TICKETS) != "Fáir miðar · 2.000 kr.":
+            bad += 1
+            print("VILLA set_status")
+        if tix_date_status({"SoldOut": False, "SaleStatus": 2, "SaleStatusText": "SoldOut"}) != "Uppselt" or \
+           tix_date_status({"SaleStatusText": "Sold Out Online"}) != "Uppselt" or tix_date_status({"SaleStatus": 0, "SaleStatusText": "NoStatus"}) != "":
+            bad += 1
+            print("VILLA tix_date_status")
+    finally:
+        os.chdir(cwd)
+        TIX_STATUS.clear()
+    print("Sjálfprófanir miðastöðu: %d villur af 9" % bad)
+    return 1 if bad else 0
+
+
 def collect_events():
     today = datetime.now(timezone.utc).date()
     old = _load("events.json", [])
@@ -3208,9 +3420,19 @@ def collect_events():
             fut = [s for s in d.get("showings", []) if s[0] >= today.isoformat()]
             if fut:
                 split += 1
-                for iso, tm in fut:
-                    expanded.append(dict(e, start=iso, end=iso, time=tm or e.get("time", "")))
+                for s in fut:
+                    x = dict(e, start=s[0], end=s[0], time=s[1] or e.get("time", ""))
+                    if len(s) > 2 and s[2]:
+                        x["tixDate"] = s[2]
+                    elif (e.get("tixDates") or {}).get(s[0]) and sum(1 for z in fut if z[0] == s[0]) == 1:
+                        x["tixDate"] = e["tixDates"][s[0]]
+                    x.pop("makSold", None)
+                    if len(s) > 3 and s[3]:
+                        x["makSold"] = True
+                    expanded.append(x)
                 continue
+            if d.get("sold"):
+                e["makSold"] = True
             if d.get("time") and not e.get("time"):
                 e["time"] = d["time"]
             expanded.append(e)
@@ -3233,20 +3455,31 @@ def collect_events():
             print("   dæmi: %s – %s %s" % (e["start"], e["title"][:60], e["time"]))
         result += expanded
     result = [e for e in result if e["end"] >= today.isoformat()]
-    # Uppselt / Fáir miðar eftir frá Tix á sýningar annarra síðna (MAK/Hof o.fl.); tengillinn helst óbreyttur (t.d. á mak.is)
+    # Miðastaða MAK-sýninga: beint frá Tix eftir auðkenni (menningarfelag.is vísar á Tix), annars eftir nafni/tíma
+    try:
+        mak_status(result, today)
+    except Exception as ex:
+        print("X  Miðastaða MAK: óvænt villa (%s)" % ex)
+    # Uppselt / Fáir miðar frá Tix á sýningar annarra síðna (eftir degi, tíma og nafni); tengillinn helst óbreyttur
     marked = 0
     for e in result:
+        if e.get("source") == "MAK / Hof":
+            continue
         st = tix_match_status(e)
-        if st and st not in (e.get("note") or "") and "Uppselt" not in (e.get("note") or ""):
-            e["note"] = " · ".join([st] + ([e["note"]] if e.get("note") else []))
-            marked += 1
-    print("Staða frá Tix: %d sýningar merktar (Uppselt / Fáir miðar eftir)" % marked)
+        if st:
+            n2 = set_status(e.get("note"), st, keep_site=True)
+            if n2 != (e.get("note") or ""):
+                e["note"] = n2
+                marked += 1
+    print("Staða frá Tix (aðrar síður): %d sýningar merktar (Uppselt / Fáir miðar)" % marked)
     # Sýning Freyvangsleikhússins sem kemur líka frá Tix (Miðasala) er aðeins birt undir Freyvangsleikhúsinu
     fv = {(e["link"].split("/event/")[-1].split("/")[0], e["start"], e.get("time", "")) for e in result if e["source"] == FREYVANGUR}
     result = [e for e in result if not (e["source"] == MIDASALA and "tix.is/event/" in e["link"]
                                          and (e["link"].split("/event/")[-1].split("/")[0], e["start"], e.get("time", "")) in fv)]
     seen, uniq = set(), []
     for e in result:
+        e.pop("_st", None)
+        e.pop("tixDates", None)
         key = (e["source"], re.sub(r"\W+", "", e["title"].lower()), e["start"], e["end"], e.get("time", ""))
         if key in seen:
             continue
@@ -4026,4 +4259,6 @@ def main():
 
 
 if __name__ == "__main__":
+    if "--prof-mida" in sys.argv:
+        sys.exit(mida_prof())
     main()
