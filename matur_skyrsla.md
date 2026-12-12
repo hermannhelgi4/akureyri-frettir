@@ -8,8 +8,8 @@
 
 ## Ekki tókst að lesa nokkra daga í röð
 
-- LYST í Pennanum Eymundsson: 7 dagar (tími án vikudags)
-- Akureyri Backpackers: 5 dagar (heimasíða svaraði ekki)
+- LYST í Pennanum Eymundsson: 8 dagar (tími án vikudags)
+- Akureyri Backpackers: 6 dagar (heimasíða svaraði ekki)
 
 ## Tillögur sem bíða samþykkis (matur_tillogur.json)
 
