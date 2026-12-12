@@ -529,7 +529,8 @@
  {
   "sport": "Körfubolti",
   "gender": "Karlar",
-  "comp": "1. deild karla",
+  "comp": "Bæjarins Beztu deild karla",
+  "lg": 191,
   "link": "https://www.kki.is/motamal/leikir-og-urslit/motayfirlit/",
   "rows": [
    {
@@ -670,7 +671,8 @@
  {
   "sport": "Körfubolti",
   "gender": "Konur",
-  "comp": "1. deild kvenna",
+  "comp": "Bæjarins Beztu deild kvenna",
+  "lg": 231,
   "link": "https://www.kki.is/motamal/leikir-og-urslit/motayfirlit/",
   "rows": [
    {
