@@ -187,10 +187,13 @@ function imgHtml(e, href) {
 function cardHtml(e) {
   var first = e.solur[0], href = first.url;
   var meta = ["<b>" + esc(e.teg) + "</b>", esc(e.pn + " Akureyri")];
-  if (e.m2) meta.push(String(e.m2).replace(".", ",") + " m²");
+  var m2t = function (v) { return String(v).replace(".", ","); };
+  if (e.m2) meta.push(m2t(e.m2) + (e.m2_max ? "–" + m2t(e.m2_max) : "") + " m²");
   if (e.herb) meta.push(plur(e.herb, "herbergi", "herbergi"));
   var price;
-  if (e.leiga) price = "<strong>Til leigu</strong>" + (e.verd_txt && !/tilbo/i.test(e.verd_txt) ? "<span>" + esc(e.verd_txt) + "</span>" : "");
+  if (e.hopur) price = "<strong>" + (e.verd ? (e.verd_max ? mill(e.verd).replace(" millj.", "") + "–" + mill(e.verd_max) : mill(e.verd)) : "Tilboð") + "</strong>" +
+    "<span>" + e.hopur + " " + esc(e.hopur_ord || "eignir") + " til sölu</span>";
+  else if (e.leiga) price = "<strong>Til leigu</strong>" + (e.verd_txt && !/tilbo/i.test(e.verd_txt) ? "<span>" + esc(e.verd_txt) + "</span>" : "");
   else if (e.verd_oll) price = "<strong>" + e.verd_oll.map(mill).join(" / ") + '</strong><span class="two">' +
     e.solur.map(function (s) { return esc((SOLUR[s.s] || {}).nafn || s.s) + ": " + (s.verd ? mill(s.verd) : "Tilboð"); }).join(" · ") + "</span>";
   else if (e.verd) price = "<strong>" + mill(e.verd) + "</strong>" + (e.m2 && !NO_SQM[e.teg] ? "<span>" + thus(Math.round(e.verd / e.m2 / 1000)) + " þús. kr./m²</span>" : "");
@@ -199,10 +202,10 @@ function cardHtml(e) {
     var n = (SOLUR[s.s] || {}).nafn || s.s;
     return '<a class="ftag" href="' + esc(s.url) + '" target="_blank" rel="noopener" aria-label="Sjá eignina hjá ' + esc(n) + '">' + esc(n) + ' <span aria-hidden="true">↗</span></a>';
   });
-  if (e.solur.length > 1) tags.push('<span class="ftag info">Auglýst hjá ' + e.solur.length + " sölum</span>");
+  if (e.solur.length > 1 && !e.hopur) tags.push('<span class="ftag info">Auglýst hjá ' + e.solur.length + " sölum</span>");
   if (e.leiga) tags.unshift('<span class="ftag rent">Til leigu</span>');
   return '<li class="fe">' + imgHtml(e, href) +
-    '<div class="fbody"><h3><a href="' + esc(href) + '" target="_blank" rel="noopener">' + esc(e.a) + "</a></h3>" +
+    '<div class="fbody"><h3><a href="' + esc(href) + '" target="_blank" rel="noopener">' + esc(e.a) + (e.hopur ? " – " + e.hopur + " " + esc(e.hopur_ord || "eignir") + " til sölu" : "") + "</a></h3>" +
     '<div class="fmeta">' + meta.join("<span aria-hidden=\"true\">·</span>") + "</div>" +
     '<div class="fprice">' + price + "</div>" +
     '<div class="ftags">' + tags.join("") + "</div></div></li>";

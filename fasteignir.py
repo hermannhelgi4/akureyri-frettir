@@ -441,9 +441,10 @@ def fetch_visir(net, stada):
 def visir_items(raw, nofn, direct):
     """Hráar Vísis-færslur → okkar færslur. Eign sem beinn vefur sömu sölu sýnir er sleppt; eign sem passar við aðra
     sölu fær nákvæmlega sama lykil svo hún sameinist (líka þótt rithátturinn sé ólíkur, t.d. „2b“ / „2“)."""
-    by_house = {}
+    by_house, by_title = {}, {}
     for x in direct:
         by_house.setdefault((norm(x["gata"]), x["nr"]), []).append(x)
+        by_title.setdefault(norm(x["a"]), []).append(x)
     out, solur = [], {}
     for c in raw:
         pn = re.search(r"\b(\d{3})\b", c["bær"] or "")
@@ -458,11 +459,16 @@ def visir_items(raw, nofn, direct):
         x = {"site": site, "id": c["id"], "url": "%s/property/%d" % (VISIR, c["id"]), "a": birt, "gata": gata, "nr": nr, "staf": staf, "ib": ib,
              "pn": int(pn.group(1)), "teg": teg(c["teg"]), "m2": c["m2"], "herb": None, "verd": None if leiga else kr(c["verd_txt"]),
              "verd_txt": c["verd_txt"] if leiga else None, "leiga": leiga, "mynd": c.get("mynd") or "", "visir": True}
+        # sama sala, sama heiti (óháð há-/lágstöfum) = sama skráning, líka án húsnúmers og fermetra (t.d. „Ísgerðin - rekstur til sölu“)
+        if any(d["site"] == site and norm(d["a"]) == norm(birt) and d["pn"] == x["pn"] for d in by_title.get(norm(birt), [])):
+            continue
         matches = []
         for d in by_house.get((norm(gata), nr), []):
             if staf and d["staf"] and staf != d["staf"]:
                 continue
-            if ib and d["ib"] and norm(ib) != norm(d["ib"]):
+            if norm(ib) != norm(d["ib"]) and (ib or d["ib"]):
+                continue  # bil/íbúð þarf að passa: „1C-119“ er ekki sama eign og „Lækjarvellir 1“ (án bilnúmers)
+            if (staf or d["staf"]) and staf != d["staf"] and not ib:
                 continue
             if x["m2"] and d["m2"] and abs(x["m2"] - d["m2"]) > 1.5:
                 continue
@@ -508,6 +514,53 @@ def merge(items):
             continue
         out.append(record(xs, k in likleg))
     return out
+
+
+HOP_TEG = {"Atvinnuhúsnæði": ("bil", "bil"), "Lóð": ("lóð", "lóðir")}  # tegundir þar sem mörg eins bil/lóðir verða eitt spjald
+HOP_MIN = 3        # svo margar skráningar (eftir sameiningu) þarf til
+HOP_M2 = 0.15      # svipuð stærð: innan ±15% frá minnstu
+
+
+def group_units(eignir):
+    """Mörg eins bil í sama húsi (sama gata + húsnúmer + tegund, svipuð stærð) → eitt hópspjald,
+    t.d. „Lækjarvellir 1 – 14 bil til sölu“ í stað 14 eins spjalda. Íbúðir eru ekki sameinaðar (hver íbúð er ólík)."""
+    groups = {}
+    for r in eignir:
+        if r.get("leiga") or r.get("teg") not in HOP_TEG:
+            continue
+        g, nr, _, _, _ = address(r["a"].replace(", íb. ", " ").replace(", ", " "))
+        nr_hus = re.match(r"\d+", str(nr) or "")
+        if not nr_hus:
+            continue
+        groups.setdefault((norm(r["gata"]), nr_hus.group(0), r["teg"], r["pn"]), []).append(r)
+    out, used = [], set()
+    for k, rs in groups.items():
+        rs = [r for r in rs if r.get("m2")]
+        if len(rs) < HOP_MIN:
+            continue
+        lo = min(r["m2"] for r in rs)
+        rs = [r for r in rs if r["m2"] <= lo * (1 + HOP_M2)]
+        if len(rs) < HOP_MIN:
+            continue
+        verd = sorted(r["verd"] for r in rs if r.get("verd"))
+        solur, seen = [], set()
+        for r in sorted(rs, key=lambda r: -r["nr"]):
+            for s in r["solur"]:
+                if s["s"] not in seen:  # einn tengill á hverja sölu (nýjasta skráning hennar)
+                    seen.add(s["s"])
+                    solur.append(dict(s))
+        eint, fleirt = HOP_TEG[k[2]]
+        m2s = sorted(r["m2"] for r in rs)
+        h = {"a": "%s %s" % (rs[0]["gata"], k[1]), "gata": rs[0]["gata"], "pn": k[3], "teg": k[2], "m2": m2s[0], "herb": None,
+             "verd": verd[0] if verd else None, "nr": max(r["nr"] for r in rs), "mynd": next((r["mynd"] for r in rs if r.get("mynd")), ""),
+             "solur": solur, "hopur": len(rs), "hopur_ord": fleirt}
+        if m2s[-1] != m2s[0]:
+            h["m2_max"] = m2s[-1]
+        if len(verd) > 1 and verd[-1] != verd[0]:
+            h["verd_max"] = verd[-1]
+        out.append(h)
+        used.update(id(r) for r in rs)
+    return [r for r in eignir if id(r) not in used] + out, len(used), len(out)
 
 
 def record(xs, likleg):
@@ -604,6 +657,9 @@ def run(net):
         if k not in live:
             del myndir[k]
     eignir = merge(rows)
+    eignir, n_hop, n_spj = group_units(eignir)
+    if n_spj:
+        log("Hópspjöld: %d skráningar af eins bilum/lóðum urðu %d spjöld" % (n_hop, n_spj))
     # Nýjustu efst: eftir því hvenær eignin sást fyrst (Vísir og sölurnar nota ólíka númeraröð, svo númerið eitt dugar ekki).
     # Fyrsta keyrsla með Vísi: allt sem var þegar til fær 0; beinu sölurnar fyrst, svo Vísir.
     fyrsta = "sed" not in stada
@@ -676,7 +732,29 @@ def selftest():
             or not any(not r.get("likleg") and len(r["solur"]) == 2 and r["nr"] == 9 for r in m):
         bad += 1
         print("VILLA merge", json.dumps(m, ensure_ascii=False))
-    print("Sjálfprófanir: %d villur af %d" % (bad, len(cases) + 2))
+    # Vísir: bil með númeri parast ekki við eign án númers; sama sala + sama heiti = ein skráning
+    base = {"pn": 604, "teg": "Atvinnuhúsnæði", "verd_txt": "17.900.000 kr.", "mynd": "", "bær": "604 Akureyri"}
+    raw = [dict(base, id=1, titill="Lækjarvellir 1C-119", m2=45.2, ag=216), dict(base, id=2, titill="Lækjarvellir 1C 119", m2=45.2, ag=341),
+           dict(base, id=3, titill="Lækjarvellir 1C-120", m2=45.2, ag=216), dict(base, id=4, titill="Lækjarvellir 1C-121", m2=45.2, ag=216),
+           dict(base, id=5, titill="Ísgerðin - Rekstur til sölu", m2=0.0, ag=146, verd_txt="Tilboð", bær="600 Akureyri")]
+    direct = [{"site": "byggd", "id": 10, "url": "b", "a": "Lækjarvellir 1", "gata": "Lækjarvellir", "nr": "1", "staf": "", "ib": "", "pn": 604,
+               "teg": "Atvinnuhúsnæði", "m2": 45.0, "herb": None, "verd": 19700000, "verd_txt": None, "leiga": False, "mynd": ""},
+              {"site": "kasa", "id": 11, "url": "k", "a": "Ísgerðin - rekstur til sölu", "gata": "Ísgerðin - rekstur til sölu", "nr": "", "staf": "",
+               "ib": "", "pn": 600, "teg": "Atvinnuhúsnæði", "m2": 0.0, "herb": None, "verd": None, "verd_txt": None, "leiga": False, "mynd": ""}]
+    vi, _ = visir_items(raw, {216: "Fasteignasala Akureyrar ehf"}, direct)
+    if any(x["a"] == "Lækjarvellir 1" for x in vi) or any("sgerð" in x["a"] for x in vi):
+        bad += 1
+        print("VILLA visir_items", [x["a"] for x in vi])
+    allt = merge(direct + vi)
+    if len(allt) != 5:  # Lækjarvellir 1 (Byggð), 1c íb. 119 (Fastak + FS saman), 1c 120, 1c 121, Ísgerðin
+        bad += 1
+        print("VILLA merge Vísis", [(r["a"], [s["s"] for s in r["solur"]]) for r in allt])
+    hop, n, k = group_units(allt)
+    g = [r for r in hop if r.get("hopur")]
+    if k != 1 or g[0]["hopur"] != 4 or g[0]["a"] != "Lækjarvellir 1" or len(hop) != 2 or {s["s"] for s in g[0]["solur"]} != {"byggd", "v216", "fs"}:
+        bad += 1
+        print("VILLA group_units", json.dumps(hop, ensure_ascii=False)[:600])
+    print("Sjálfprófanir: %d villur af %d" % (bad, len(cases) + 5))
     return 1 if bad else 0
 
 

@@ -6180,6 +6180,44 @@
    "items": [
     {
      "site": "kaupa",
+     "id": 950413,
+     "url": "https://www.kaupa.is/soluskra/eign/950413",
+     "a": "Stekkjartún 22, íb. 101",
+     "gata": "Stekkjartún",
+     "nr": "22",
+     "staf": "",
+     "ib": "101",
+     "pn": 600,
+     "teg": "Fjölbýli",
+     "m2": 87.0,
+     "herb": null,
+     "verd": 59900000,
+     "verd_txt": null,
+     "leiga": false,
+     "listamynd": "/thumb.php?file=fasteignir/950413/950413_138704_1.jpg&size=560x420",
+     "mynd": "https://www.kaupa.is/thumb.php?file=fasteignir/950413/950413_138704_1.jpg&size=560x420"
+    },
+    {
+     "site": "kaupa",
+     "id": 950273,
+     "url": "https://www.kaupa.is/soluskra/eign/950273",
+     "a": "Tjarnarlundur 4, íb. 203",
+     "gata": "Tjarnarlundur",
+     "nr": "4",
+     "staf": "",
+     "ib": "203",
+     "pn": 600,
+     "teg": "Fjölbýli",
+     "m2": 98.0,
+     "herb": null,
+     "verd": 56900000,
+     "verd_txt": null,
+     "leiga": false,
+     "listamynd": "/thumb.php?file=fasteignir/950273/950273_745032_1.jpg&size=560x420",
+     "mynd": "https://www.kaupa.is/thumb.php?file=fasteignir/950273/950273_745032_1.jpg&size=560x420"
+    },
+    {
+     "site": "kaupa",
      "id": 949564,
      "url": "https://www.kaupa.is/soluskra/eign/949564",
      "a": "Geirþrúðarhagi 2, íb. 105",
@@ -6365,7 +6403,7 @@
      "verd": 79900000,
      "verd_txt": null,
      "leiga": false,
-     "listamynd": "/thumb.php?file=fasteignir/947108/947108_586690_1.jpg&size=560x420",
+     "listamynd": "/thumb.php?file=fasteignir/947108/947108_751328_1.jpg&size=560x420",
      "mynd": "https://www.kaupa.is/thumb.php?file=fasteignir/947108/947108_586690_1.jpg&size=560x420"
     },
     {
@@ -6443,25 +6481,6 @@
      "leiga": false,
      "listamynd": "/thumb.php?file=fasteignir/946967/946967_128689_1.jpg&size=560x420",
      "mynd": "https://www.kaupa.is/thumb.php?file=fasteignir/946967/946967_128689_1.jpg&size=560x420"
-    },
-    {
-     "site": "kaupa",
-     "id": 946071,
-     "url": "https://www.kaupa.is/soluskra/eign/946071",
-     "a": "Tjarnarlundur 4, íb. 203",
-     "gata": "Tjarnarlundur",
-     "nr": "4",
-     "staf": "",
-     "ib": "203",
-     "pn": 600,
-     "teg": "Fjölbýli",
-     "m2": 98.0,
-     "herb": null,
-     "verd": 56900000,
-     "verd_txt": null,
-     "leiga": false,
-     "listamynd": "/thumb.php?file=fasteignir/946071/946071_206849_1.jpg&size=560x420",
-     "mynd": "https://www.kaupa.is/thumb.php?file=fasteignir/946071/946071_206849_1.jpg&size=560x420"
     },
     {
      "site": "kaupa",
@@ -7453,6 +7472,63 @@
     },
     {
      "site": "kaupa",
+     "id": 950433,
+     "url": "https://www.kaupa.is/soluskra/eign/950433",
+     "a": "Goðanes 1b, eign 103",
+     "gata": "Goðanes",
+     "nr": "1",
+     "staf": "b",
+     "ib": "eign 103",
+     "pn": 603,
+     "teg": "Atvinnuhúsnæði",
+     "m2": 143.0,
+     "herb": null,
+     "verd": 63900000,
+     "verd_txt": null,
+     "leiga": false,
+     "listamynd": "/thumb.php?file=fasteignir/950433/950433_926621_1.jpg&size=560x420",
+     "mynd": "https://www.kaupa.is/thumb.php?file=fasteignir/950433/950433_926621_1.jpg&size=560x420"
+    },
+    {
+     "site": "kaupa",
+     "id": 950263,
+     "url": "https://www.kaupa.is/soluskra/eign/950263",
+     "a": "Áshlíð 17, íb. 101",
+     "gata": "Áshlíð",
+     "nr": "17",
+     "staf": "",
+     "ib": "101",
+     "pn": 603,
+     "teg": "Fjölbýli",
+     "m2": 146.0,
+     "herb": null,
+     "verd": 87900000,
+     "verd_txt": null,
+     "leiga": false,
+     "listamynd": "/thumb.php?file=fasteignir/950263/950263_141651_1.jpg&size=560x420",
+     "mynd": "https://www.kaupa.is/thumb.php?file=fasteignir/950263/950263_141651_1.jpg&size=560x420"
+    },
+    {
+     "site": "kaupa",
+     "id": 950260,
+     "url": "https://www.kaupa.is/soluskra/eign/950260",
+     "a": "Vestursíða 20, íb. 302",
+     "gata": "Vestursíða",
+     "nr": "20",
+     "staf": "",
+     "ib": "302",
+     "pn": 603,
+     "teg": "Fjölbýli",
+     "m2": 53.0,
+     "herb": null,
+     "verd": 39500000,
+     "verd_txt": null,
+     "leiga": false,
+     "listamynd": "/thumb.php?file=fasteignir/950260/950260_823813_1.jpg&size=560x420",
+     "mynd": "https://www.kaupa.is/thumb.php?file=fasteignir/950260/950260_823813_1.jpg&size=560x420"
+    },
+    {
+     "site": "kaupa",
      "id": 950067,
      "url": "https://www.kaupa.is/soluskra/eign/950067",
      "a": "Keilusíða 9, íb. 101",
@@ -7890,25 +7966,6 @@
     },
     {
      "site": "kaupa",
-     "id": 945130,
-     "url": "https://www.kaupa.is/soluskra/eign/945130",
-     "a": "Skarðshlíð 14, íb. 302",
-     "gata": "Skarðshlíð",
-     "nr": "14",
-     "staf": "",
-     "ib": "302",
-     "pn": 603,
-     "teg": "Fjölbýli",
-     "m2": 84.0,
-     "herb": null,
-     "verd": 46900000,
-     "verd_txt": null,
-     "leiga": false,
-     "listamynd": "/thumb.php?file=fasteignir/945130/945130_107354_1.jpg&size=560x420",
-     "mynd": "https://www.kaupa.is/thumb.php?file=fasteignir/945130/945130_107354_1.jpg&size=560x420"
-    },
-    {
-     "site": "kaupa",
      "id": 945129,
      "url": "https://www.kaupa.is/soluskra/eign/945129",
      "a": "Melasíða 5j",
@@ -8077,25 +8134,6 @@
      "leiga": false,
      "listamynd": "/thumb.php?file=fasteignir/942201/942201_768105_1.jpg&size=560x420",
      "mynd": "https://www.kaupa.is/thumb.php?file=fasteignir/942201/942201_768105_1.jpg&size=560x420"
-    },
-    {
-     "site": "kaupa",
-     "id": 941566,
-     "url": "https://www.kaupa.is/soluskra/eign/941566",
-     "a": "Goðanes 1b, eign 103",
-     "gata": "Goðanes",
-     "nr": "1",
-     "staf": "b",
-     "ib": "eign 103",
-     "pn": 603,
-     "teg": "Atvinnuhúsnæði",
-     "m2": 143.0,
-     "herb": null,
-     "verd": 63900000,
-     "verd_txt": null,
-     "leiga": false,
-     "listamynd": "/thumb.php?file=fasteignir/941566/941566_945863_1.jpg&size=560x420",
-     "mynd": "https://www.kaupa.is/thumb.php?file=fasteignir/941566/941566_945863_1.jpg&size=560x420"
     },
     {
      "site": "kaupa",
@@ -8279,7 +8317,7 @@
      "ib": "",
      "pn": 603,
      "teg": "Einbýli",
-     "m2": 325.0,
+     "m2": 179.0,
      "herb": null,
      "verd": 119900000,
      "verd_txt": null,
@@ -8764,25 +8802,6 @@
     },
     {
      "site": "kaupa",
-     "id": 844515,
-     "url": "https://www.kaupa.is/soluskra/eign/844515",
-     "a": "Týsnes 14b, eign 114",
-     "gata": "Týsnes",
-     "nr": "14",
-     "staf": "b",
-     "ib": "eign 114",
-     "pn": 603,
-     "teg": "Atvinnuhúsnæði",
-     "m2": 52.0,
-     "herb": null,
-     "verd": 25990000,
-     "verd_txt": null,
-     "leiga": false,
-     "listamynd": "/thumb.php?file=fasteignir/844515/844515_574916_1.jpg&size=560x420",
-     "mynd": "https://www.kaupa.is/thumb.php?file=fasteignir/844515/844515_574916_1.jpg&size=560x420"
-    },
-    {
-     "site": "kaupa",
      "id": 841318,
      "url": "https://www.kaupa.is/soluskra/eign/841318",
      "a": "Draupnisgata 4",
@@ -8820,7 +8839,7 @@
      "mynd": "https://www.kaupa.is/thumb.php?file=fasteignir/908877/908877_456326_1.jpg&size=560x420"
     }
    ],
-   "alls": 139
+   "alls": 140
   }
  },
  "myndir": {
@@ -9132,7 +9151,6 @@
   "kaupa:947105": "https://www.kaupa.is/thumb.php?file=fasteignir/947105/947105_791377_1.jpg&size=560x420",
   "kaupa:947103": "https://www.kaupa.is/thumb.php?file=fasteignir/947103/947103_199115_1.jpg&size=560x420",
   "kaupa:946967": "https://www.kaupa.is/thumb.php?file=fasteignir/946967/946967_128689_1.jpg&size=560x420",
-  "kaupa:946071": "https://www.kaupa.is/thumb.php?file=fasteignir/946071/946071_206849_1.jpg&size=560x420",
   "kaupa:945324": "https://www.kaupa.is/thumb.php?file=fasteignir/945324/945324_918294_1.jpg&size=560x420",
   "kaupa:945169": "https://www.kaupa.is/thumb.php?file=fasteignir/945169/945169_283612_1.jpg&size=560x420",
   "kaupa:945132": "https://www.kaupa.is/thumb.php?file=fasteignir/945132/945132_993124_1.jpg&size=560x420",
@@ -9205,7 +9223,6 @@
   "kaupa:947093": "https://www.kaupa.is/thumb.php?file=fasteignir/947093/947093_855560_1.jpg&size=560x420",
   "kaupa:945856": "https://www.kaupa.is/thumb.php?file=fasteignir/945856/945856_140764_1.jpg&size=560x420",
   "kaupa:945322": "https://www.kaupa.is/thumb.php?file=fasteignir/945322/945322_700500_1.jpg&size=560x420",
-  "kaupa:945130": "https://www.kaupa.is/thumb.php?file=fasteignir/945130/945130_107354_1.jpg&size=560x420",
   "kaupa:945129": "https://www.kaupa.is/thumb.php?file=fasteignir/945129/945129_734065_1.jpg&size=560x420",
   "kaupa:944620": "https://www.kaupa.is/thumb.php?file=fasteignir/944620/944620_745725_1.jpg&size=560x420",
   "kaupa:944375": "https://www.kaupa.is/thumb.php?file=fasteignir/944375/944375_806894_1.jpg&size=560x420",
@@ -9215,7 +9232,6 @@
   "kaupa:943303": "https://www.kaupa.is/thumb.php?file=fasteignir/943303/943303_712653_1.jpg&size=560x420",
   "kaupa:942423": "https://www.kaupa.is/thumb.php?file=fasteignir/942423/942423_425380_1.jpg&size=560x420",
   "kaupa:942201": "https://www.kaupa.is/thumb.php?file=fasteignir/942201/942201_768105_1.jpg&size=560x420",
-  "kaupa:941566": "https://www.kaupa.is/thumb.php?file=fasteignir/941566/941566_945863_1.jpg&size=560x420",
   "kaupa:940748": "https://www.kaupa.is/thumb.php?file=fasteignir/940748/940748_598310_1.jpg&size=560x420",
   "kaupa:939466": "https://www.kaupa.is/thumb.php?file=fasteignir/939466/939466_888927_1.jpg&size=560x420",
   "kaupa:939412": "https://www.kaupa.is/thumb.php?file=fasteignir/939412/939412_846688_1.jpg&size=560x420",
@@ -9251,7 +9267,6 @@
   "kaupa:868113": "https://www.kaupa.is/thumb.php?file=fasteignir/868113/868113_443618_1.jpg&size=560x420",
   "kaupa:861824": "https://www.kaupa.is/thumb.php?file=fasteignir/861824/861824_241494_1.jpg&size=560x420",
   "kaupa:846131": "https://www.kaupa.is/thumb.php?file=fasteignir/846131/846131_918302_1.jpg&size=560x420",
-  "kaupa:844515": "https://www.kaupa.is/thumb.php?file=fasteignir/844515/844515_574916_1.jpg&size=560x420",
   "kaupa:841318": "https://www.kaupa.is/thumb.php?file=fasteignir/841318/841318_445565_1.jpg&size=560x420",
   "kaupa:908877": "https://www.kaupa.is/thumb.php?file=fasteignir/908877/908877_456326_1.jpg&size=560x420",
   "fs:949540": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/949540/949540_463446_1.jpg&size=560x420",
@@ -9286,7 +9301,12 @@
   "fs:950315": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/950315/950315_720822_1.jpg&size=560x420",
   "fs:950313": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/950313/950313_139297_1.jpg&size=560x420",
   "fs:950312": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/950312/950312_936920_1.jpg&size=560x420",
-  "fs:950311": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/950311/950311_282833_1.jpg&size=560x420"
+  "fs:950311": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/950311/950311_282833_1.jpg&size=560x420",
+  "kaupa:950413": "https://www.kaupa.is/thumb.php?file=fasteignir/950413/950413_138704_1.jpg&size=560x420",
+  "kaupa:950273": "https://www.kaupa.is/thumb.php?file=fasteignir/950273/950273_745032_1.jpg&size=560x420",
+  "kaupa:950433": "https://www.kaupa.is/thumb.php?file=fasteignir/950433/950433_926621_1.jpg&size=560x420",
+  "kaupa:950263": "https://www.kaupa.is/thumb.php?file=fasteignir/950263/950263_141651_1.jpg&size=560x420",
+  "kaupa:950260": "https://www.kaupa.is/thumb.php?file=fasteignir/950260/950260_823813_1.jpg&size=560x420"
  },
  "visir": {
   "solur": {
@@ -10255,16 +10275,6 @@
     "ag": 372
    },
    {
-    "id": 1167879,
-    "titill": "Hulduholt 2b",
-    "bær": "603 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 131.0,
-    "verd_txt": "110.585.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1167879/5195734080eaa5ab47462757d757251f-358x224.jpg",
-    "ag": 372
-   },
-   {
     "id": 1167880,
     "titill": "Hulduholt 2a",
     "bær": "603 Akureyri",
@@ -10272,6 +10282,16 @@
     "m2": 140.8,
     "verd_txt": "119.680.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1167880/6421254a2d3ceef111f72f949dca8b22-358x224.jpg",
+    "ag": 372
+   },
+   {
+    "id": 1167879,
+    "titill": "Hulduholt 2b",
+    "bær": "603 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 131.0,
+    "verd_txt": "110.585.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1167879/5195734080eaa5ab47462757d757251f-358x224.jpg",
     "ag": 372
    },
    {
@@ -10575,6 +10595,16 @@
     "ag": 146
    },
    {
+    "id": 1164227,
+    "titill": "Stapasíða 11e",
+    "bær": "603 Akureyri",
+    "teg": "Raðhús/Parhús",
+    "m2": 164.6,
+    "verd_txt": "92.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1164227/92375c96533fe8619e5485ed5e25ab19-640x400.jpg",
+    "ag": 87
+   },
+   {
     "id": 1167000,
     "titill": "Lónsvegur 11 103",
     "bær": "604 Akureyri",
@@ -10803,16 +10833,6 @@
     "verd_txt": "92.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1165819/03e4ef6381f3471f949d72f50c260f6f-358x224.jpg",
     "ag": 146
-   },
-   {
-    "id": 1164227,
-    "titill": "Stapasíða 11e",
-    "bær": "603 Akureyri",
-    "teg": "Raðhús/Parhús",
-    "m2": 164.6,
-    "verd_txt": "92.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1164227/92375c96533fe8619e5485ed5e25ab19-640x400.jpg",
-    "ag": 87
    },
    {
     "id": 1165808,
@@ -11055,16 +11075,6 @@
     "ag": 220
    },
    {
-    "id": 1161234,
-    "titill": "Krókeyrarnöf 10",
-    "bær": "600 Akureyri",
-    "teg": "Einbýli",
-    "m2": 246.2,
-    "verd_txt": "167.000.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1161234/62af946a451268c2e5f9b801e134301d-640x400.jpg",
-    "ag": 87
-   },
-   {
     "id": 1164347,
     "titill": "Lækjarmói 8 íbúð 402",
     "bær": "603 Akureyri",
@@ -11293,6 +11303,16 @@
     "verd_txt": "73.490.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1163871/49663a39eea202a1b0ea92e761700631-358x224.jpg",
     "ag": 127
+   },
+   {
+    "id": 1161234,
+    "titill": "Krókeyrarnöf 10",
+    "bær": "600 Akureyri",
+    "teg": "Einbýli",
+    "m2": 246.2,
+    "verd_txt": "167.000.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1161234/62af946a451268c2e5f9b801e134301d-640x400.jpg",
+    "ag": 87
    },
    {
     "id": 1163816,
@@ -16667,7 +16687,6 @@
   "kaupa:947105": 0,
   "kaupa:947103": 0,
   "kaupa:946967": 0,
-  "kaupa:946071": 0,
   "kaupa:945324": 0,
   "kaupa:945169": 0,
   "kaupa:945132": 0,
@@ -16743,7 +16762,6 @@
   "kaupa:947093": 0,
   "kaupa:945856": 0,
   "kaupa:945322": 0,
-  "kaupa:945130": 0,
   "kaupa:945129": 0,
   "kaupa:944620": 0,
   "kaupa:944375": 0,
@@ -16753,7 +16771,6 @@
   "kaupa:943303": 0,
   "kaupa:942423": 0,
   "kaupa:942201": 0,
-  "kaupa:941566": 0,
   "kaupa:940748": 0,
   "kaupa:939466": 0,
   "kaupa:939412": 0,
@@ -16789,7 +16806,6 @@
   "kaupa:868113": 0,
   "kaupa:861824": 0,
   "kaupa:846131": 0,
-  "kaupa:844515": 0,
   "kaupa:841318": 0,
   "kaupa:908877": 0,
   "kaupa:1166989": 0,
@@ -16842,7 +16858,6 @@
   "fs:1156886": 0,
   "fs:1156881": 0,
   "kaupa:1156819": 0,
-  "kaupa:260017": 0,
   "v10:1156806": 0,
   "kasa:1155122": 0,
   "kasa:1153473": 0,
@@ -16940,7 +16955,6 @@
   "v216:839152": 0,
   "v216:826637": 0,
   "v213:817718": 0,
-  "kasa:713825": 0,
   "kaupa:764620": 0,
   "v216:714035": 0,
   "fs:684341": 0,
@@ -16970,15 +16984,16 @@
   "fs:950311": 1797007449,
   "kaupa:1168310": 1797007449,
   "kaupa:1168309": 1797007449,
-  "kaupa:1168308": 1797007449,
   "kasa:1168153": 1797007449,
-  "kaupa:1167905": 1797007449,
-  "kaupa:373543": 1797007449,
   "v372:1167881": 1797007449,
   "v372:1167880": 1797007449,
   "v372:1167879": 1797007449,
   "v372:1167878": 1797007449,
   "v372:1167877": 1797007449,
-  "kaupa:1130852": 1797007449
+  "kaupa:950413": 1797110333,
+  "kaupa:950273": 1797110333,
+  "kaupa:950433": 1797110333,
+  "kaupa:950263": 1797110333,
+  "kaupa:950260": 1797110333
  }
 }
