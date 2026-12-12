@@ -407,6 +407,7 @@
     "teams": [
       "KA"
     ],
+    "res": "3–0",
     "kind": "Íþróttir"
   },
   {
@@ -454,6 +455,7 @@
     "teams": [
       "KA/Þór"
     ],
+    "live": "https://www.hbstatz.is/?live=13125",
     "kind": "Íþróttir"
   },
   {
@@ -752,7 +754,7 @@
     "venue": "Hamraborg, Hof",
     "tix": "22176",
     "tixDate": "123376",
-    "kind": "Uppistand"
+    "kind": "Tónlist"
   },
   {
     "title": "KK, Mugison & Jón Jónsson",
@@ -807,7 +809,7 @@
     "venue": "Hamraborg, Hof",
     "tix": "22176",
     "tixDate": "122510",
-    "kind": "Uppistand"
+    "kind": "Tónlist"
   },
   {
     "title": "Krissmas Spesjal",
@@ -1577,7 +1579,7 @@
     "venue": "Hamrar, Hof",
     "tix": "21853",
     "tixDate": "117173",
-    "kind": "Uppistand"
+    "kind": "Tónlist"
   },
   {
     "title": "SA – Fjölnir",
@@ -2521,7 +2523,7 @@
     "note": "",
     "cat0": "",
     "venue": "Hamrar, Hof",
-    "kind": "Leiklist"
+    "kind": "Tónlist"
   },
   {
     "title": "Skallagrímur – Þór Ak.",
