@@ -1,5 +1,18 @@
 [
   {
+    "title": "Nýr erlendur leikmaður og langþráður sigur",
+    "link": "https://www.akureyri.net/is/moya/news/nyr-erlendur-leikmadur-og-langthradur-sigur",
+    "summary": "Þórsarar unnu langþráðan sigur í næstefstu deild Íslandsmóts karla í körfubolta, Bæjarins beztu deildinni, þegar þeir sóttu Snæfell heim í Stykkishólm í gærkvöld. Ellefu stigum munaði á liðunum þegar upp var staðið, 70-81. Þórsarar lögðu grunninn að...",
+    "date": "2026-12-12T09:00:00+00:00",
+    "image": "https://www.akureyri.net/static/news/sm/sindri-bikar-kk-3077.jpg",
+    "source": "Akureyri.net",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir",
+      "Íþróttir"
+    ]
+  },
+  {
     "title": "Jólalaugin sungin í Sundlaug Akureyrar",
     "link": "https://www.akureyri.net/is/moya/news/jolalaugin-sungin-i-sundlaug-akureyrar",
     "summary": "Karlakór Akureyrar-Geysir syngur jólalög í Sundlaug Akureyrar kl. 11:30 í dag, laugardag 12. desember. Viðburðurinn er hluti af verkefni Þjóðminjasafns Íslands vegna sundlauga á Íslandi. Svavar Alfreð Jónsson er formaður kórsins og hann segir að kór...",
@@ -1290,18 +1303,6 @@
     "date": "2026-12-09T14:26:11+00:00",
     "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/Screenshot%202026-12-09%20at%2015.24.58-800x450.webp",
     "source": "Kaffið",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
-    ]
-  },
-  {
-    "title": "Rafmagn komið á öll hverfi bæjarins",
-    "link": "https://www.akureyri.net/is/moya/news/rafmagn-komid-a-oll-hverfi-baejarins",
-    "summary": "Rafmagn er komið aftur á öll hverfi á Akureyri. Bilun varð í aðveitustöðinni í Kollugerði í hádeginu sem olli því að rafmagnslaust varð í öllu Glerárhverfi (Þorpinu) og hluta Oddeyrar, ljós kviknuðu á ný í Hlíðahverfi laust fyrir klukkan 13 og nú er ...",
-    "date": "2026-12-09T14:15:00+00:00",
-    "image": "https://www.akureyri.net/static/news/sm/media.jpg",
-    "source": "Akureyri.net",
     "category": "Fréttamiðlar",
     "cats": [
       "Fréttir"
