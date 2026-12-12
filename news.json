@@ -1,5 +1,78 @@
 [
   {
+    "title": "Jólalaugin sungin í Sundlaug Akureyrar",
+    "link": "https://www.akureyri.net/is/moya/news/jolalaugin-sungin-i-sundlaug-akureyrar",
+    "summary": "Karlakór Akureyrar-Geysir syngur jólalög í Sundlaug Akureyrar kl. 11:30 í dag, laugardag 12. desember. Viðburðurinn er hluti af verkefni Þjóðminjasafns Íslands vegna sundlauga á Íslandi. Svavar Alfreð Jónsson er formaður kórsins og hann segir að kór...",
+    "date": "2026-12-12T06:00:00+00:00",
+    "image": "https://www.akureyri.net/static/news/sm/kag.jpg",
+    "source": "Akureyri.net",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
+    "title": "Það er eitthvað sérstakt við ilminn af jólaglöggi",
+    "link": "https://www.akureyri.net/is/moya/news/thad-er-eitthvad-serstakt-vid-ilminn-af-jolagloggi",
+    "summary": "„Það er eitthvað sérstakt við ilminn af jólaglöggi. Kanill, negull, kardimommur og heitt vín mynda saman ilm sem margir tengja ósjálfrátt við aðventuna. Það þarf ekki einu sinni að smakka drykkinn til að finna að jólin séu á næsta leiti. Ilmurinn ein...",
+    "date": "2026-12-12T06:00:00+00:00",
+    "image": "https://www.akureyri.net/static/news/sm/glogg-tilvisun-nota-3.jpg",
+    "source": "Akureyri.net",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
+    "title": "Tveir tvíhöfðar í dag, fótbolti og pílukast",
+    "link": "https://www.akureyri.net/is/moya/news/tveir-tvihofdar-i-dag-og-fotbolti-og-pilukast",
+    "summary": "Áhugaverður laugardagur fram undan, tvíhöfði svokallaður í boði bæði í KA-heimilinu og í Skautahöllinni, blak karla og kvenna og íshokkí karla og kvenna. Handboltakonurnar í KA/Þór keyra líka aftur í gang eftir EM-fríið, eiga útileik í dag. Íslandsmó...",
+    "date": "2026-12-12T06:00:00+00:00",
+    "image": "https://www.akureyri.net/static/news/sm/ithrottir-12.12..png",
+    "source": "Akureyri.net",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir",
+      "Íþróttir"
+    ]
+  },
+  {
+    "title": "Dagur Hollvina SAk á Glerártorgi í dag",
+    "link": "https://www.akureyri.net/is/moya/news/dagur-hollvina-sak-a-glerartorgi-i-dag",
+    "summary": "Árlegur Dagur Hollvina Sjúkrahússins á Akureyri verður á Glerártorgi í dag, laugardaginn 12. desember á milli klukkan 13.00 og 15.00. Þar tekur stjórn Hollvina á móti gestum, segir frá því hvernig framlög félagsmanna nýtast sjúklingum og starfsfólki ...",
+    "date": "2026-12-12T06:00:00+00:00",
+    "image": "https://www.akureyri.net/static/news/sm/skjamynd-9826.jpg",
+    "source": "Akureyri.net",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
+    "title": "Jólaglögg – böl eða blessun",
+    "link": "https://www.akureyri.net/is/moya/news/jolaglogg-bol-eda-blessun",
+    "summary": "",
+    "date": "2026-12-12T06:00:00+00:00",
+    "image": "https://www.akureyri.net/static/news/sm/jolaglogg-inni2.jpg",
+    "source": "Akureyri.net",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
+    "title": "Svona er þjálfarateymi kvennaliðs KA",
+    "link": "https://fotbolti.net/news/12-12-2026/svona-er-thjalfarateymi-kvennalids-ka",
+    "summary": "KA hefur kynnt þjálfarateymi nýstofnaðs meistaraflokks kvenna í knattspyrnu fyrir komandi tímabil, en þeir Aðalbjörn Hannesson og Anton Orri Sigurbjörnsson munu stýra liðinu í sameiningu.",
+    "date": "2026-12-12T06:00:00+00:00",
+    "image": "https://fotbolti.net/images/news/931000/931486/800/image.jpg",
+    "source": "Fótbolti.net",
+    "category": "Íþróttir",
+    "cats": [
+      "Íþróttir"
+    ]
+  },
+  {
     "title": "Helvítis fantur ertu! – eftir Guðjón Inga Eiríksson",
     "link": "https://dal.is/helvitis-fantur-ertu-eftir-gudjon-inga-eiriksson/",
     "summary": "Í bókinni Helvítis fantur ertu! segir Gunnar Ingi Gunnarsson frá ævi sinni og dregur þá fram margvíslegar myndir. Hann segir",
@@ -193,18 +266,6 @@
     "summary": "Frumkvöðlar tengdir Drift EA, miðstöð frumkvöðla og nýsköpunar á Akureyri, hafa tryggt sér um 240 milljónir króna í fjármögnun síðan Drift var komið á laggirnar fyrir tveimur árum. Þar af eru 182 milljónir króna styrkir úr sjóðum, meðal annars frá Tæ...",
     "date": "2026-12-11T14:00:00+00:00",
     "image": "https://www.akureyri.net/static/news/sm/drift-ea_20261203-_sso8771.jpg",
-    "source": "Akureyri.net",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
-    ]
-  },
-  {
-    "title": "Jólalaugin sungin í Sundlaug Akureyrar",
-    "link": "https://www.akureyri.net/is/moya/news/jolalaugin-sungin-i-sundlaug-akureyrar",
-    "summary": "Karlakór Akureyrar-Geysir syngur jólalög í Sundlaug Akureyrar að morgni laugardagsins 12. desember kl. 11:30. Viðburðurinn er hluti af verkefni Þjóðminjasafns Íslands vegna sundlauga á Íslandi. Svavar Alfreð Jónsson er formaður kórsins og hann segir...",
-    "date": "2026-12-11T13:30:00+00:00",
-    "image": "https://www.akureyri.net/static/news/sm/kag.jpg",
     "source": "Akureyri.net",
     "category": "Fréttamiðlar",
     "cats": [
@@ -1404,18 +1465,6 @@
     ]
   },
   {
-    "title": "Rafmagnslaust í Þorpinu og hluta Oddeyrar",
-    "link": "https://www.akureyri.net/is/moya/news/rafmagnslaust-i-thorpinu-og-hluta-oddeyrar",
-    "summary": "Rafmagn fór af hluta Akureyrar fyrir nokkrum mínútum. Ekki er vitað hvað veldur en starfsmenn Norðurorku hafa verið sendir út af örkinni til að reyna að komast að því. Norðurorka hefur fengið ábendingar um að rafmagnslaust sé í Hlíða-, Gilja- og Síð...",
-    "date": "2026-12-09T12:18:00+00:00",
-    "image": "https://www.akureyri.net/static/news/sm/glerarhverfi.jpg",
-    "source": "Akureyri.net",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
-    ]
-  },
-  {
     "title": "Alþjóðasamtök um félagsvísindi á norðurslóðum eiga sterk tengsl við Akureyri",
     "link": "https://www.unak.is/is/samfelagid/frettasafn/frettir/althjodasamtok-um-felagsvisindi-a-nordurslodum-eiga-sterk-tengsl-vid-akureyri",
     "summary": "12. Alþjóðaþing félagsvísinda norðurslóða framundan og kallað eftir ágripum",
@@ -1569,44 +1618,6 @@
     "category": "Menntun",
     "cats": [
       "Bærinn"
-    ]
-  },
-  {
-    "title": "„Fór að skæla þegar Bergur bauð mér hlutverkið“",
-    "link": "https://www.akureyri.net/is/moya/news/eg-for-ad-skaela-thegar-bergur-baud-mer-hlutverkid",
-    "summary": "akureyri.net",
-    "date": "2026-12-09T06:00:00+00:00",
-    "image": "https://www.akureyri.net/static/news/sm/vidtal-adalmynd.jpg",
-    "source": "Akureyri.net",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
-    ]
-  },
-  {
-    "title": "Handbolti: Þór tekur á móti Selfossi í kvöld",
-    "link": "https://www.akureyri.net/is/moya/news/handbolti-thor-tekur-a-moti-selfossi-i-kvold",
-    "summary": "Þór tekur á móti Selfossi í 14. umferð Olísdeildar karla í handbolta í Íþróttahöllinni á Akureyri í kvöld kl. 19. Þórsarar færðu sig upp um eitt sæti með 48-31 sigri á HK á útivelli í síðustu umferð, sitja í 9. sætinu með 8 stig, jafn mörg stig og S...",
-    "date": "2026-12-09T06:00:00+00:00",
-    "image": "https://www.akureyri.net/static/news/sm/arm_5917.jpg",
-    "source": "Akureyri.net",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir",
-      "Íþróttir"
-    ]
-  },
-  {
-    "title": "Auðvelt gegn Fram – KA á mikilli siglingu",
-    "link": "https://www.akureyri.net/is/moya/news/audvelt-gegn-fram-ka-a-mikilli-siglingu",
-    "summary": "KA vann 39:31 sigur á Fram í KA-heimilinu í kvöld í viðureign liðanna í efstu deild karla í handknattleik, Olísdeildinni. Þetta var fimmti sigur KA í röð og liðið færist í aukana með hverjum leiknum. Gestirnir voru með yfirhöndina fyrstu þrjár...",
-    "date": "2026-12-08T22:00:00+00:00",
-    "image": "https://www.akureyri.net/static/news/sm/dagurarni.jpg",
-    "source": "Akureyri.net",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir",
-      "Íþróttir"
     ]
   },
   {
@@ -3281,18 +3292,6 @@
     "category": "Menntun",
     "cats": [
       "Bærinn"
-    ]
-  },
-  {
-    "title": "Svona lítur nýtt þjálfarateymi Sigga Höskulds út",
-    "link": "https://fotbolti.net/news/30-11-2026/svona-litur-nytt-thjalfarateymi-sigga-hoskulds-ut",
-    "summary": "Þór hefur gert breytingar á þjálfarateyminu sínu en Eiður Benedikt Eiríksson var aðstoðarþjáflari Sigurðar Heiðars Höskuldssonar síðasta sumar en hann var ráðinn framkvæmdastjóri knattspyrnudeildar Þórs á dögunum. Orri Sigurjónsson kemur inn í teymið en hann starfaði hjá Þrótti síðastliðið ár. Hann ",
-    "date": "2026-11-30T07:00:00+00:00",
-    "image": "https://fotbolti.net/images/news/930000/930403/800/image.jpg",
-    "source": "Fótbolti.net",
-    "category": "Íþróttir",
-    "cats": [
-      "Íþróttir"
     ]
   },
   {
