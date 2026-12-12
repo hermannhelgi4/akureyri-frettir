@@ -51,7 +51,7 @@ AB.fail = function (box, txt) { box.innerHTML = ""; box.appendChild(el("p", "err
 // ---- Lið: sama nafnasamræming og í appinu („Þór Ak.“ = Þór) ----
 var ALIAS = { "þór ak.": "Þór", "þór ak": "Þór", "þór akureyri": "Þór", "ka akureyri": "KA", "skautafélag akureyrar": "SA" };
 var teamName = AB.teamName = function (x) { x = (x || "").trim(); return ALIAS[x.toLowerCase()] || x; };
-AB.HOME = ["Þór", "KA", "KA/Þór"];
+AB.HOME = ["Þór", "KA", "KA/Þór", "SA"];
 var SPORT_ORDER = AB.SPORT_ORDER = ["Handbolti", "Fótbolti", "Körfubolti", "Blak", "Íshokkí"];
 var SPORT_ICON = AB.SPORT_ICON = { "Fótbolti": "⚽", "Handbolti": "🤾", "Körfubolti": "🏀", "Blak": "🏐", "Íshokkí": "🏒" };
 var BASE_TEAMS = [["Þór","Handbolti","Karlar"],["KA","Handbolti","Karlar"],["KA/Þór","Handbolti","Konur"],["Þór","Fótbolti","Karlar"],["KA","Fótbolti","Karlar"],["Þór","Fótbolti","Konur"],["KA","Fótbolti","Konur"],["Þór","Körfubolti","Karlar"],["Þór","Körfubolti","Konur"],["KA","Blak","Karlar"],["KA","Blak","Konur"],["SA","Íshokkí","Karlar"],["SA","Íshokkí","Konur"]];
@@ -341,8 +341,15 @@ AB.upcomingEvents = function (evs) {
     return true;
   }).sort(function (a, b) { return evDay(a).localeCompare(evDay(b)) || (a.time || "").localeCompare(b.time || ""); });
 };
-// Forsíðureglan: allir viðburðir fyrsta dagsins, fyllt upp í þrjá, mest átta
-AB.homeEvents = function (up) { var n = up.length ? up.filter(function (e) { return evDay(e) === evDay(up[0]); }).length : 0; return up.slice(0, Math.min(8, Math.max(n, 3))); };
+// Forsíðureglan: ALLIR viðburðir fyrsta dagsins; ef þeir eru færri en þrír bætast við HEILIR dagar (dagur er aldrei skorinn í miðju)
+AB.homeEvents = function (up) {
+  var out = [], i = 0;
+  while (i < up.length && out.length < 3) {
+    var d = evDay(up[i]), same = up.filter(function (e) { return evDay(e) === d; });
+    out = out.concat(same); i += same.length;
+  }
+  return out;
+};
 AB.eventRow = function (e, big) {
   var t0 = ymd(nowUTC()), a = el("a", "ev" + (big ? " big" : "")); a.href = e.link; a.target = "_blank"; a.rel = "noopener";
   var dd = pd(evDay(e)), dt = el("div", "dt"); dt.appendChild(el("b", "", dd.getUTCDate())); dt.appendChild(el("span", "", MONS[dd.getUTCMonth()])); a.appendChild(dt);

@@ -458,7 +458,7 @@ function renderGames() {
   day.sort(function (a, b) { return (AB.gameRank[AB.gState(a).k] - AB.gameRank[AB.gState(b).k]) || (AB.startOf(a) - AB.startOf(b)); });
   box.innerHTML = "";
   if (!day.length) { box.appendChild(el("p", "empty", "Engir leikir framundan.")); return; }
-  day.slice(0, 6).forEach(function (e) { box.appendChild(AB.gameCard(e)); });
+  day.forEach(function (e) { box.appendChild(AB.gameCard(e)); }); // allir leikir dagsins (aldrei skorið)
 }
 function renderFlights(list) {
   var box = $("flights"); box.innerHTML = "";

@@ -1845,6 +1845,8 @@ def read_hsi(today):
 # Íshokkí: Íshokkísamband Íslands birtir leiki sem töflu á stats.iihf.com (mót 99 = karlar, 100 = konur)
 IHI_TOURNAMENTS = [(99, "Karlar", "Toppdeild karla"), (100, "Konur", "Toppdeild kvenna")]
 IHI_NAMES = {"SA": "SA", "SR": "SR", "FJO": "Fjölnir"}  # önnur skammstöfun birtist óbreytt
+# IIHF-gögnin gefa engan leikstað: hvert lið leikur heimaleiki í sinni höll (heimalið → staður)
+IHI_VENUE = {"SA": "Skautahöllin á Akureyri", "SR": "Skautahöllin í Laugardal", "Fjölnir": "Egilshöll"}
 IHI_ROW = re.compile(r"(\d{2})\.(\d{2})\.(\d{4})\s+(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)\s+(\d{2}:\d{2})")
 IHI_TEAMS = re.compile(r"\b([A-Z][A-Z0-9]{1,3})\s+-\s+([A-Z][A-Z0-9]{1,3})\b")
 IHI_SCORE = re.compile(r"\b(\d{1,2})\s+-\s+(\d{1,2})\b")
@@ -1870,7 +1872,7 @@ def ihi_parse(page, tid, gender, comp, link):
                 rh, ra = sc.group(1), sc.group(2)
         out.append({"sport": "Íshokkí", "gender": gender, "comp": comp,
                     "date": "%s-%s-%s" % (mk.group(3), mk.group(2), mk.group(1)), "time": mk.group(4),
-                    "home": h, "away": a, "rh": rh, "ra": ra, "venue": "", "link": link})
+                    "home": h, "away": a, "rh": rh, "ra": ra, "venue": IHI_VENUE.get(h, ""), "link": link})
     return out
 
 
@@ -2327,6 +2329,12 @@ def collect_sports(old, today):
     events, fresh = [], []
     for kind, lst in matches:
         if kind == "old":
+            for e in lst:  # íshokkí: leikstaður á leikjum sem haldið er í (IIHF-gögnin gefa engan stað)
+                if e.get("sport") == "Íshokkí":
+                    v = IHI_VENUE.get((e.get("title") or "").split(" – ")[0].strip(), "")
+                    parts = [p for p in (e.get("note") or "").split(" · ") if p]
+                    if v and v not in parts and "Frestað" not in parts:
+                        e["note"] = " · ".join(parts + [v])
             events += [e for e in lst if e.get("end", "") >= cutoff]
         else:
             fresh += lst
