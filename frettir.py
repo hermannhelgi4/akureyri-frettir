@@ -4137,23 +4137,196 @@ def _h_ngrams(s, k=8):
     return {" ".join(w[i:i + k]) for i in range(len(w) - k + 1)}
 
 
+# ---- Meginmál frétta (þrep 2 í pörun) ----
+# Skyndiminni frettir_texti.json: slóð → {"d": sótt, "tf": {orðstofn: fjöldi}, "f": [sérkenni], "ng": [kjötkássa 10 orða runa]}.
+# TEXTINN SJÁLFUR ER EKKI VISTAÐUR (repo-ið er opinbert) – aðeins það sem samanburðurinn þarf. Misheppnað: {"d", "x": ástæða}.
+HELST_TEXT_FILE = "frettir_texti.json"
+HELST_TEXT_DAYS = 3
+HELST_TEXT_CHARS = 1500
+HELST_FETCH_FULL = 40     # mest svo margar nýjar síður í fullri keyrslu
+HELST_FETCH_FAST = 10     # … og í hröðu keyrslunni (--frettir)
+HELST_CAND_HOURS = 24     # kandídata-par: ólíkar heimildir innan 24 klst.
+_JUNK_PARA = re.compile(r"^(?:mest lesið|í beinni|tengdar fréttir|fleiri fréttir|lesa meira|lestu meira|nýjast|deila|auglýsing|athugasemdir)\b", re.I)
+_host_last = {}
+
+
+def article_text(page):
+    """Meginmál: <article> með mestum texta (annars allar <p> síðunnar); valmyndir, „mest lesið“ og auglýsingar sleppt. Fyrstu ~1500 stafir."""
+    best = []
+    for a in re.findall(r"<article\b[^>]*>(.*?)</article>", page, re.S | re.I):
+        ps = paras_from_page(a)
+        if sum(map(len, ps)) > sum(map(len, best)):
+            best = ps
+    if sum(map(len, best)) < 300:
+        best = paras_from_page(page)
+    out = []
+    for p in best:
+        if _JUNK_PARA.match(p):
+            continue
+        if len(p) > 200 and not re.search(r"[.!?…]", p):
+            continue  # valmynd / listi af tenglum (enginn setningarendir)
+        out.append(p)
+    return " ".join(out)[:HELST_TEXT_CHARS]
+
+
+def _h_text_tokens(text):
+    return [w[:5] for w in _h_norm(text).split() if len(w) > 2 and w not in _H_STOP and not w.isdigit()]
+
+
+def _h_text_features(text):
+    """Sérkenni meginmáls: sömu og úr fyrirsögn/inngangi + úrslit/stöður (42-34) og raðtölur með nafnorði (15. umferð, 2. sæti)."""
+    f = _h_features({"title": "", "summary": text})
+    for a, b in re.findall(r"(?<![\d:])(?<!\d[,.])(\d{1,3})\s?[-–]\s?(\d{1,3})(?!\d|[,.:]\d)", text):
+        f.add("%s-%s" % (a, b))
+    for a, b in re.findall(r"(?<!\d)(\d{1,2})\.\s+(umferð|sæti|sætið|sætinu|deild|leikhluta)", text, re.I):
+        f.add("%s.%s" % (a, b.lower()[:4]))
+    return f
+
+
+def text_signature(text):
+    import hashlib
+    tf = {}
+    for t in _h_text_tokens(text):
+        tf[t] = tf.get(t, 0) + 1
+    words = _h_norm(text).split()
+    ng = sorted({hashlib.md5(" ".join(words[i:i + 10]).encode()).hexdigest()[:8] for i in range(len(words) - 9)})
+    return {"tf": tf, "f": sorted(_h_text_features(text)), "ng": ng}
+
+
+def load_text_cache(now=None):
+    now = now or datetime.now(timezone.utc)
+    try:
+        with open(HELST_TEXT_FILE, encoding="utf-8") as f:
+            d = json.load(f)
+    except Exception:
+        return {}
+    keep = {}
+    for u, e in d.items():
+        try:
+            if (now - datetime.fromisoformat(e["d"])).total_seconds() <= HELST_TEXT_DAYS * 86400:
+                keep[u] = e
+        except Exception:
+            pass
+    return keep
+
+
+def save_text_cache(cache):
+    new = json.dumps(cache, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+    try:
+        with open(HELST_TEXT_FILE, encoding="utf-8") as f:
+            if f.read() == new:
+                return
+    except Exception:
+        pass
+    with open(HELST_TEXT_FILE, "w", encoding="utf-8") as f:
+        f.write(new)
+
+
+def fetch_article_signature(url):
+    """Sækir frétt (robots.txt + Crawl-delay virt) → undirskrift meginmáls. Villur: {"x": …}; None = netvilla, reynt aftur síðar."""
+    if not allowed(url):
+        return {"x": "robots"}
+    host = urlparse(url).netloc
+    rp = _robots.get("%s://%s" % (urlparse(url).scheme, host))
+    try:
+        gap = max(1.0, float(rp.crawl_delay("AkureyriFrettir") or 1)) if rp else 1.0
+    except Exception:
+        gap = 1.0
+    wait = _host_last.get(host, 0) + gap - time.time()
+    if wait > 0:
+        time.sleep(wait)
+    _host_last[host] = time.time()
+    try:
+        page = fetch_page(url)
+    except urllib.error.HTTPError as e:
+        return {"x": "http %d" % e.code}
+    except Exception:
+        return None
+    text = article_text(page)
+    if len(text) < 200:
+        return {"x": "enginn texti (læst eða tóm síða)"}
+    return text_signature(text)
+
+
+def same_source_dupes(items, hours=24):
+    """Sama frétt tvisvar frá SAMA miðli innan 24 klst. (inngangur ≥ 0,85 líkur eða önnur fyrirsögnin byrjar á hinni):
+    aðeins nýjasta útgáfan er geymd (jafn tími → lengri fyrirsögn, þ.e. leiðrétta útgáfan). Skilar (geymdar, [(hent, geymd)])."""
+    import difflib
+
+    def dt(x):
+        try:
+            d = datetime.fromisoformat((x.get("date") or "").replace("Z", "+00:00"))
+            return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+        except ValueError:
+            return None
+    order = sorted(items, key=lambda x: (x.get("date") or "", len(x.get("title") or "")), reverse=True)
+    kept, gone, by_src = [], [], {}
+    for x in order:
+        dx, tx, lx = dt(x), _h_norm(x.get("title")), _h_lead(x)
+        hit = None
+        for y in by_src.get(x.get("source"), []):
+            dy = dt(y)
+            if dx is None or dy is None or abs((dy - dx).total_seconds()) > hours * 3600:
+                continue
+            ty, ly = _h_norm(y.get("title")), _h_lead(y)
+            short, long_ = sorted((tx, ty), key=len)
+            # sami inngangur dugar aðeins ef fyrirsagnirnar eiga a.m.k. eitt orð sameiginlegt – miðlar setja stundum
+            # rangan inngang á frétt (Kaffið 9.12.: „atNorth og Drift EA í samstarf“ með inngangi jólatónleikafréttar)
+            tw = lambda t: {w[:5] for w in t.split() if len(w) > 2 and w not in _H_STOP}
+            if (len(short.split()) >= 3 and long_.startswith(short)) or \
+                    (lx and ly and tw(tx) & tw(ty) and difflib.SequenceMatcher(None, lx, ly).ratio() >= 0.85):
+                hit = y
+                break
+        if hit is not None:
+            gone.append((x, hit))
+            if not hit.get("image") and x.get("image"):
+                hit["image"] = x["image"]
+            continue
+        kept.append(x)
+        by_src.setdefault(x.get("source"), []).append(x)
+    keep_ids = {id(x) for x in kept}
+    return [x for x in items if id(x) in keep_ids], gone
+
+
+def _h_body_same(a, b, sa, sb, idf):
+    """Þrep 2: meginmál beggja borið saman. Skilar ástæðu eða None.
+    (a) TF-IDF cosine ≥ 0,35; (b) ≥ 5 sameiginleg sérkenni og cosine ≥ 0,20; (c) sameiginleg 10 orða runa."""
+    import math
+
+    def v(s):
+        w = {t: c * idf.get(t, idf.get("", 1.0)) for t, c in s["tf"].items()}
+        n = math.sqrt(sum(x * x for x in w.values())) or 1
+        return {t: x / n for t, x in w.items()}
+    va, vb = v(sa), v(sb)
+    cos = sum(x * vb.get(t, 0) for t, x in va.items())
+    shared = set(sa["f"]) & set(sb["f"])
+    if cos >= 0.35:
+        return "meginmál-cosine %.2f" % cos
+    if len(shared) >= 5 and cos >= 0.20:
+        return "meginmál: %d sérkenni, cosine %.2f" % (len(shared), cos)
+    if set(sa["ng"]) & set(sb["ng"]):
+        return "sameiginleg runa (meginmál)"
+    return None
+
+
 def helst_same(a, b, vec):
     """Sama frétt? (a) upphaf fréttatexta næstum eins eða 8 orða runa sameiginleg; (b) ≥ 2 sameiginleg sérkenni OG cosine ≥ 0,45;
-    (c) nákvæmlega sama fyrirsögn (≥ 4 orð). Algeng orð tengja aldrei ein og sér."""
+    (c) nákvæmlega sama fyrirsögn (≥ 4 orð). Algeng orð tengja aldrei ein og sér. Skilar ástæðu (texta) eða None."""
     import difflib
     if a["source"] == b["source"]:
-        return False
+        return None
     la, lb = a["_lead"], b["_lead"]
     if la and lb:
-        if difflib.SequenceMatcher(None, la, lb).ratio() >= 0.75:
-            return True
+        r = difflib.SequenceMatcher(None, la, lb).ratio()
+        if r >= 0.75:
+            return "inngangur %.2f" % r
         # sameiginleg 8 orða runa dugar aðeins ef fréttirnar deila líka sérkenni – annars getur þetta verið staðlað orðalag
         # (t.d. „og þriggja ára áætlun fyrir árin 2028–2030“ í fjárhagsáætlunum ólíkra sveitarfélaga)
         if (a["_ng"] & b["_ng"]) and (a["_feat"] & b["_feat"]):
-            return True
+            return "sameiginleg runa (inngangur)"
     ta, tb = _h_norm(a["title"]), _h_norm(b["title"])
     if ta == tb and len(ta.split()) >= 4:
-        return True
+        return "sama fyrirsögn"
     shared = a["_feat"] & b["_feat"]
     if len(shared) >= 2:
         va, vb = vec[id(a)], vec[id(b)]
@@ -4161,8 +4334,8 @@ def helst_same(a, b, vec):
         # ≥ 4 sameiginleg sérnöfn (ekki bara tölur) er mjög sterkt merki: þá dugar lægra orðavigra-hlutfall
         names = [f for f in shared if not re.fullmatch(r"[\d,]+", f)]
         if dot >= 0.45 or (len(names) >= 4 and dot >= 0.30):
-            return True
-    return False
+            return "sérkenni %d, cosine %.2f" % (len(shared), dot)
+    return None
 
 
 def _h_is_media(n):
@@ -4177,8 +4350,10 @@ def _h_pick_title(items):
     return max(ok, key=lambda n: len(n["title"]))
 
 
-def helst_clusters(news, now=None, hours=HELST_HOURS, pool_days=HELST_POOL_DAYS, area=True):
-    """Klasar frétta frá ÓLÍKUM heimildum um sama atburð (union-find). Skilar lista fyrir helst.json."""
+def helst_clusters(news, now=None, hours=HELST_HOURS, pool_days=HELST_POOL_DAYS, area=True, texts=None, fetch=None, fetch_limit=0, stats=None):
+    """Klasar frétta frá ÓLÍKUM heimildum um sama atburð (union-find). Skilar lista fyrir helst.json.
+    Þrep 1: fyrirsögn + inngangur (helst_same). Þrep 2: kandídata-pör (ólíkar heimildir innan 24 klst., ≥ 2 sameiginleg sérkenni)
+    sem ná ekki þrepi 1 eru borin saman á meginmáli (texts = skyndiminni slóð → undirskrift; fetch(slóð) sækir mest fetch_limit nýjar)."""
     import math
     now = now or datetime.now(timezone.utc)
     pool = []
@@ -4222,15 +4397,59 @@ def helst_clusters(news, now=None, hours=HELST_HOURS, pool_days=HELST_POOL_DAYS,
             parent[i] = parent[parent[i]]
             i = parent[i]
         return i
+    edges, cands = [], []
     for i in range(len(pool)):
         for j in range(i + 1, len(pool)):
-            if helst_same(pool[i], pool[j], vec):
+            r = helst_same(pool[i], pool[j], vec)
+            if r:
                 parent[find(i)] = find(j)
-    groups = {}
+                edges.append((i, j, r))
+            elif pool[i]["source"] != pool[j]["source"] and \
+                    abs((pool[i]["_d"] - pool[j]["_d"]).total_seconds()) <= HELST_CAND_HOURS * 3600 and \
+                    len(pool[i]["_feat"] & pool[j]["_feat"]) >= 2:
+                cands.append((i, j))
+    # Þrep 2: meginmál (aðeins fyrir kandídata-pör sem eru ekki þegar í sama klasa)
+    fetched = 0
+    if texts is not None:
+        cands = [(i, j) for i, j in cands if find(i) != find(j)]
+        need = []
+        for i, j in sorted(cands, key=lambda p: max(pool[p[0]]["_d"], pool[p[1]]["_d"]), reverse=True):
+            for k in (i, j):
+                l = pool[k]["link"]
+                if l not in texts and l not in need:
+                    need.append(l)
+        if fetch:
+            for l in need[:fetch_limit]:
+                sig = fetch(l)
+                fetched += 1
+                if sig is not None:
+                    sig["d"] = now.isoformat()
+                    texts[l] = sig
+        sig = {k: texts.get(x["link"]) for k, x in enumerate(pool)}
+        sig = {k: v for k, v in sig.items() if v and "tf" in v}
+        if sig:
+            df = {}
+            for k, x in enumerate(pool):
+                for t in (set(sig[k]["tf"]) if k in sig else set(toks[id(x)])):
+                    df[t] = df.get(t, 0) + 1
+            idf = {t: math.log((N + 1) / (c + 0.5)) for t, c in df.items()}
+            idf[""] = math.log((N + 1) / 0.5)
+            for i, j in cands:
+                if find(i) == find(j) or i not in sig or j not in sig:
+                    continue
+                r = _h_body_same(pool[i], pool[j], sig[i], sig[j], idf)
+                if r:
+                    parent[find(i)] = find(j)
+                    edges.append((i, j, r))
+    if stats is not None:
+        stats.update({"kandidatar": len(cands), "sott": fetched})
+    groups, why = {}, {}
     for i, x in enumerate(pool):
         groups.setdefault(find(i), []).append(x)
+    for i, j, r in edges:
+        why.setdefault(find(i), []).append("%s ↔ %s: %s" % (pool[i]["source"], pool[j]["source"], r))
     out = []
-    for items in groups.values():
+    for root, items in groups.items():
         recent = [x for x in items if hours is None or (now - x["_d"]).total_seconds() <= hours * 3600]
         if len({x["source"] for x in recent}) < 2:
             continue  # a.m.k. tvær heimildir hafa fjallað um málið síðustu 36 klst.
@@ -4254,7 +4473,8 @@ def helst_clusters(news, now=None, hours=HELST_HOURS, pool_days=HELST_POOL_DAYS,
                     "title": t["title"], "summary": (t.get("summary") or next((x.get("summary") for x in ordered if _h_lead(x)), "")),
                     "image": img, "first": min(x["_d"] for x in items).isoformat(), "last": newest.isoformat(),
                     "score": round(len(items) * 0.5 ** (max(0.0, (now - newest).total_seconds()) / 3600 / HELST_HALFLIFE), 3),
-                    "sources": [{"source": x["source"], "title": x["title"], "link": x["link"], "date": x["date"]} for x in ordered]})
+                    "sources": [{"source": x["source"], "title": x["title"], "link": x["link"], "date": x["date"]} for x in ordered],
+                    "_why": why.get(root, [])})
     out.sort(key=lambda c: (c["score"], len(c["sources"]), c["last"]), reverse=True)  # mikilvægast fyrst: fleiri heimildir og nýrra
     # stigin breytast með tímanum: aðeins notuð til að raða (og í logginn), ekki vistuð – annars breyttist helst.json í hverri keyrslu
     for c in out:
@@ -4262,15 +4482,25 @@ def helst_clusters(news, now=None, hours=HELST_HOURS, pool_days=HELST_POOL_DAYS,
     return out
 
 
-def write_helst(news):
+def write_helst(news, fast=False):
+    texts = load_text_cache()
+    st = {}
     try:
-        cl = helst_clusters(news)
+        cl = helst_clusters(news, texts=texts, fetch=fetch_article_signature,
+                            fetch_limit=HELST_FETCH_FAST if fast else HELST_FETCH_FULL, stats=st)
     except Exception as e:
         print("X  Helst: villa (%s) – helst.json óbreytt" % e)
         return
-    print("Helst: %d klasar" % len(cl))
+    try:
+        save_text_cache(texts)
+    except Exception as e:
+        print("X  %s: tókst ekki að vista (%s)" % (HELST_TEXT_FILE, e))
+    print("Helst: %d klasar · %d kandídata-pör · %d síður sóttar (meginmál, %d í skyndiminni)" % (
+        len(cl), st.get("kandidatar", 0), st.get("sott", 0), len(texts)))
     for c in cl:
         print("   • %s  [%s]  stig %.2f" % (c["title"][:80], ", ".join(s["source"] for s in c["sources"]), c["_score"]))
+        for w in c["_why"]:
+            print("       – %s" % w)
     new = json.dumps([{k: v for k, v in c.items() if not k.startswith("_")} for c in cl], ensure_ascii=False, indent=1)
     try:
         with open(HELST_FILE, encoding="utf-8") as f:
@@ -4346,7 +4576,62 @@ def helst_prof():
     if not c or c["sources"][0]["source"] != "Norðurorka":
         bad += 1
         print("VILLA: Norðurorka átti að vera fyrst")
-    print("Sjálfprófanir Helst: %d villur af 13" % bad)
+    # ---- Þrep 2: meginmál. Prófgögn = undirskriftir raunverulegra frétta 13.12. (helst_prof_texti.json, enginn texti, ekkert net) ----
+    import os
+    try:
+        with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "helst_prof_texti.json"), encoding="utf-8") as f:
+            fx = json.load(f)
+    except Exception as e:
+        print("VILLA: helst_prof_texti.json vantar (%s)" % e)
+        return 1
+
+    def m(key, src, title, summary, date, cat="Fréttamiðlar"):
+        x = n(src, title, summary, cat, date)
+        x["link"] = "prof:" + key
+        return x
+    T = [
+        m("visir_ka", "Vísir", "KA með stórsigur á Val og lyfti sér upp í annað sæti",
+          "Þremur leikjum er lokið í 15. umferð Olís deild karla sem heldur áfram göngu sinni í dag. KA vann öflugan sigur á Val, ÍBV vann HK og Víkingur hafði betur gegn Þór.", "2026-12-13T18:49:16+00:00"),
+        m("ruv_ka", "RÚV", "KA tók Val í karphúsið",
+          "KA lék á als oddi þegar Valur kom í heimsókn í úrvalsdeild karla í handbolta í dag. Gott gengi Víkings hélt áfram og ÍBV sótti sigur í Kórinn.", "2026-12-13T18:57:13+00:00"),
+        m("visir_armann", "Vísir", "Ármann með stórsigur á Þór Akureyri í VÍS bikarkeppni kvenna",
+          "Ármann sótti síðasta farseðilinn inn í 8-liða úrslit VÍS bikarkeppni kvenna með 45 stiga sigri á Þór Akureyri í höllinni á Akureyri í dag.", "2026-12-13T20:42:00+00:00"),
+        m("aknet_alli", "Akureyri.net", "Aðalbjörn og Anton Orri aðalþjálfarar KA",
+          "Aðalbjörn Hannesson og Anton Orri Sigurbjörnsson hafa verið ráðnir aðalþjálfarar nýstofnaðs kvennaliðs KA í knattspyrnu, Nicklas Rulle, verður markmannsþjálfari og Gunnlaugur Bjarnar Baldursson.", "2026-12-13T10:00:00+00:00"),
+        m("aknet_gler", "Akureyri.net", "Jólatónleikar Kórs Glerárkirkju í dag",
+          "Jólatónleikar Kórs Glerárkirkju verða í dag, sunnudaginn 13. desember kl. 14.30 í kirkjunni. Einsöngvari er Margrét Árnadóttir og á fiðlu leikur Marika Alavere.", "2026-12-13T06:00:00+00:00"),
+        m("kaffid_modru", "Kaffið", "Jólatónleikar í Möðruvallakirkju",
+          "Þann 22. desember kl. 19:00 heldur Bjöllubandið hátíðlega jólatónleika í Möðruvallakirkju í Hörgársveit. Boðið verður uppá léttar veitingar og kakó að lokinni…", "2026-12-12T20:35:35+00:00"),
+    ]
+    now2 = datetime(2026, 12, 13, 21, tzinfo=timezone.utc)
+    cl0 = helst_clusters(T, now=now2, hours=None, pool_days=None, area=False)  # án meginmáls: KA–Val nær EKKI saman (dæmið)
+    cl2 = helst_clusters(T, now=now2, hours=None, pool_days=None, area=False, texts={"prof:" + k: v for k, v in fx.items()})
+    if grp("KA tók Val í karphúsið", cl0):
+        print("ATH: KA–Val parast nú þegar án meginmáls (prófið reynir þá ekki á þrep 2)")
+    c = grp("KA tók Val í karphúsið", cl2)
+    if not c or sorted(s["source"] for s in c["sources"]) != ["RÚV", "Vísir"] or \
+            "prof:visir_ka" not in [s["link"] for s in c["sources"]]:
+        bad += 1
+        print("VILLA: KA–Val (Vísir + RÚV) átti að vera klasi, fékk %s" % ([s["title"] for s in c["sources"]] if c else None))
+    for t in ("Ármann með stórsigur á Þór Akureyri í VÍS bikarkeppni kvenna", "Aðalbjörn og Anton Orri aðalþjálfarar KA",
+              "Jólatónleikar Kórs Glerárkirkju í dag", "Jólatónleikar í Möðruvallakirkju"):
+        if grp(t, cl2):
+            bad += 1
+            print("VILLA: „%s“ átti ekki að parast: %s" % (t, [s["title"] for s in grp(t, cl2)["sources"]]))
+    # ---- Sama frétt tvisvar frá sama miðli ----
+    V1 = n("Vísir", "KA með stórsigur á Val", "Þremur leikjum er lokið í 14. umferð Olís deild karla sem heldur áfram göngu sinni í dag. KA vann öflugan sigur á Val, ÍBV vann HK og Víkingur hafði betur gegn Þór.", date="2026-12-13T18:49:16+00:00")
+    V2 = n("Vísir", "KA með stórsigur á Val og lyfti sér upp í annað sæti", "Þremur leikjum er lokið í 15. umferð Olís deild karla sem heldur áfram göngu sinni í dag. KA vann öflugan sigur á Val, ÍBV vann HK og Víkingur hafði betur gegn Þór.", date="2026-12-13T18:49:16+00:00")
+    V3 = n("Vísir", "Ármann með stórsigur á Þór Akureyri í VÍS bikarkeppni kvenna", "Ármann sótti síðasta farseðilinn inn í 8-liða úrslit VÍS bikarkeppni kvenna.", date="2026-12-13T20:42:00+00:00")
+    K1 = n("Kaffið", "atNorth og Drift EA í samstarf", "Jólatónleikarnir Hátíðartónar verða haldnir í Akureyrarkirkju 19. desember næstkomandi. Þar býður söngkonan Jónína Björt Gunnarsdóttir gestum að staldra við í…", date="2026-12-09T10:14:27+00:00")
+    K2 = n("Kaffið", "Jónína Björt gefur út nýtt lag og boðar til jólatónleika", "Jólatónleikarnir Hátíðartónar verða haldnir í Akureyrarkirkju 19. desember næstkomandi. Þar býður söngkonan Jónína Björt Gunnarsdóttir gestum að staldra við í…", date="2026-12-09T19:27:21+00:00")
+    if same_source_dupes([K1, K2])[1]:
+        bad += 1
+        print("VILLA: Kaffið atNorth / Jónína Björt (sami rangi inngangur, ólík fyrirsögn) mátti ekki sameina")
+    kept, gone = same_source_dupes([V3, V1, V2])
+    if [x["title"] for x in kept] != [V3["title"], V2["title"]] or len(gone) != 1:
+        bad += 1
+        print("VILLA: Vísisfréttirnar tvær áttu að verða ein (sú nýjasta/leiðrétta), fékk %s" % [x["title"] for x in kept])
+    print("Sjálfprófanir Helst: %d villur af 21" % bad)
     return 1 if bad else 0
 
 
@@ -4553,6 +4838,10 @@ def main():
             merged.append(i)
     if dup_removed:
         print("Tvítekningar: %d fréttir sama miðils með sömu fyrirsögn/slóð fjarlægðar" % dup_removed)
+    # Sama frétt tvisvar frá sama miðli með ólíkri fyrirsögn (t.d. leiðrétt útgáfa): aðeins nýjasta útgáfan
+    merged, gone = same_source_dupes(merged)
+    for x, y in gone:
+        print("Sama frétt tvisvar (%s): „%s“ sameinuð í „%s“ (%s)" % (x["source"], x["title"], y["title"], y["link"]))
     for i in merged:
         i["cats"] = news_cats(i)
     new_json = json.dumps(merged, ensure_ascii=False, indent=2)
@@ -4565,7 +4854,7 @@ def main():
         with open("news.json", "w", encoding="utf-8") as f:
             f.write(new_json)
     print("news.json: %s" % ("BREYTT" if changed else "óbreytt (engar nýjar fréttir)"))
-    write_helst(merged)  # „Helst í fréttum“ (líka í hröðu keyrslunni)
+    write_helst(merged, fast)  # „Helst í fréttum“ (líka í hröðu keyrslunni)
 
     if fast:
         # Vefsíðan fær nýju fréttirnar; annað efni kemur úr vistuðum skrám (engar nýjar fyrirspurnir).
