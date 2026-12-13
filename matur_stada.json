@@ -1,9 +1,8 @@
 {
  "villur": {
-  "lyst-penninn": 8,
-  "akureyri-backpackers": 6
+  "akureyri-backpackers": 7
  },
- "va_listi": "2026-12-06",
+ "va_listi": "2026-12-13",
  "va_skodad": {
   "va:braudgerdahus-akureyrar-bakery": "líklega sami og staður sem er þegar inni",
   "va:holtsel-farm-made-ice-cream": "utan Akureyrarbæjar",
@@ -16,5 +15,5 @@
   "va:veganesti": "tillaga",
   "va:sjanghae": "lokaður – tekinn út 2026-12-06 (kemur ekki aftur sem tillaga)"
  },
- "keyrt": "2026-12-12"
+ "keyrt": "2026-12-13"
 }
