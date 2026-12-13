@@ -1,90 +1,5 @@
 [
   {
-    "title": "Afturelding – KA",
-    "source": "Íþróttir",
-    "sport": "Blak",
-    "gender": "Karlar",
-    "link": "https://bli-web.dataproject.com/CompetitionMatches.aspx?ID=142&PID=209",
-    "start": "2026-11-21",
-    "end": "2026-11-21",
-    "time": "13:30",
-    "image": null,
-    "note": "Útileikur · Unbrokendeild karla · Myntkauphöllin (Varmá)",
-    "teams": [
-      "KA"
-    ],
-    "res": "0–3",
-    "kind": "Íþróttir"
-  },
-  {
-    "title": "KA/Þór – ÍBV",
-    "source": "Íþróttir",
-    "sport": "Handbolti",
-    "gender": "Konur",
-    "link": "https://www.hsi.is/match/110544",
-    "start": "2026-11-21",
-    "end": "2026-11-21",
-    "time": "15:30",
-    "image": null,
-    "note": "Heimaleikur · Olís deild kvenna · KA heimilið",
-    "teams": [
-      "KA/Þór"
-    ],
-    "res": "32–35",
-    "kind": "Íþróttir"
-  },
-  {
-    "title": "Afturelding – KA",
-    "source": "Íþróttir",
-    "sport": "Blak",
-    "gender": "Konur",
-    "link": "https://bli-web.dataproject.com/CompetitionMatches.aspx?ID=143&PID=211",
-    "start": "2026-11-21",
-    "end": "2026-11-21",
-    "time": "15:30",
-    "image": null,
-    "note": "Útileikur · Unbrokendeild kvenna · Myntkauphöllin (Varmá)",
-    "teams": [
-      "KA"
-    ],
-    "res": "1–3",
-    "kind": "Íþróttir"
-  },
-  {
-    "title": "SA – SR",
-    "source": "Íþróttir",
-    "sport": "Íshokkí",
-    "gender": "Konur",
-    "link": "https://stats.iihf.com/ihi/100/index.html",
-    "start": "2026-11-21",
-    "end": "2026-11-21",
-    "time": "16:45",
-    "image": null,
-    "note": "Heimaleikur · Toppdeild kvenna · Skautahöllin á Akureyri",
-    "teams": [
-      "SA"
-    ],
-    "res": "5–4",
-    "kind": "Íþróttir"
-  },
-  {
-    "title": "Þór Ak. – Selfoss",
-    "source": "Íþróttir",
-    "sport": "Körfubolti",
-    "gender": "Konur",
-    "link": "https://www.kki.is/motamal/leikir-og-urslit/motayfirlit/Leikur?league_id=231&season_id=132570&game_id=6156214",
-    "start": "2026-11-21",
-    "end": "2026-11-21",
-    "time": "18:00",
-    "image": null,
-    "note": "Heimaleikur · Bæjarins Beztu deild kvenna · Höllin Ak",
-    "teams": [
-      "Þór Ak."
-    ],
-    "res": "107–79",
-    "kind": "Íþróttir"
-  },
-  {
     "title": "Þór – KA",
     "source": "Íþróttir",
     "sport": "Handbolti",
@@ -388,8 +303,6 @@
     "teams": [
       "Þór Ak."
     ],
-    "live": "https://fibalivestats.dcd.shared.geniussports.com/u/KKI/2856701/",
-    "fiba": "2856701",
     "res": "70–81",
     "kind": "Íþróttir"
   },
@@ -409,21 +322,6 @@
     ],
     "res": "3–0",
     "kind": "Íþróttir"
-  },
-  {
-    "title": "Vitringarnir 3 – 2026",
-    "source": "MAK / Hof",
-    "link": "https://menningarfelag.is/vidburdir/vitringarnir-3-2026/",
-    "start": "2026-12-12",
-    "end": "2026-12-12",
-    "time": "16:00",
-    "image": "https://menningarfelag.is/wp-content/uploads/2026/05/Poster_21585-2.jpg.webp",
-    "note": "Fáir miðar · 13.999 kr.",
-    "cat0": "",
-    "venue": "Hamraborg, Hof",
-    "tix": "21585",
-    "tixDate": "122781",
-    "kind": "Tónlist"
   },
   {
     "title": "SA – SR",
@@ -455,7 +353,6 @@
     "teams": [
       "KA/Þór"
     ],
-    "live": "https://www.hbstatz.is/?live=13125",
     "res": "29–23",
     "kind": "Íþróttir"
   },
@@ -477,21 +374,6 @@
     "kind": "Íþróttir"
   },
   {
-    "title": "Vitringarnir 3 – 2026",
-    "source": "MAK / Hof",
-    "link": "https://menningarfelag.is/vidburdir/vitringarnir-3-2026/",
-    "start": "2026-12-12",
-    "end": "2026-12-12",
-    "time": "19:00",
-    "image": "https://menningarfelag.is/wp-content/uploads/2026/05/Poster_21585-2.jpg.webp",
-    "note": "Fáir miðar · 13.999 kr.",
-    "cat0": "",
-    "venue": "Hamraborg, Hof",
-    "tix": "21585",
-    "tixDate": "116442",
-    "kind": "Tónlist"
-  },
-  {
     "title": "SA – SR",
     "source": "Íþróttir",
     "sport": "Íshokkí",
@@ -506,33 +388,6 @@
       "SA"
     ],
     "kind": "Íþróttir"
-  },
-  {
-    "title": "Laddi og Hljómsveit mannanna - Jóla hvað?",
-    "source": "Græni hatturinn",
-    "link": "https://www.graenihatturinn.is/is/laddi-og-hljomsveit-mannanna-jola-hvad-12-dec-2026/eid/283",
-    "start": "2026-12-12",
-    "end": "2026-12-12",
-    "time": "21:00",
-    "image": "https://www.graenihatturinn.is/storage/event/poster/main/368x430/LtCalN6ewik4zUeLiQWp712Me87flq-metaNVdGcUtZS3cuanBn-.webp",
-    "note": "Uppselt · Frá 8.900 kr.",
-    "venue": "",
-    "kind": "Tónlist"
-  },
-  {
-    "title": "Vitringarnir 3 – 2026",
-    "source": "MAK / Hof",
-    "link": "https://menningarfelag.is/vidburdir/vitringarnir-3-2026/",
-    "start": "2026-12-12",
-    "end": "2026-12-12",
-    "time": "22:00",
-    "image": "https://menningarfelag.is/wp-content/uploads/2026/05/Poster_21585-2.jpg.webp",
-    "note": "Fáir miðar · 13.999 kr.",
-    "cat0": "",
-    "venue": "Hamraborg, Hof",
-    "tix": "21585",
-    "tixDate": "116443",
-    "kind": "Tónlist"
   },
   {
     "title": "Marísól og leitin að gleðinni",
