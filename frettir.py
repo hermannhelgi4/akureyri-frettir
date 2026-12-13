@@ -4071,6 +4071,285 @@ def kind_default(e):
     return "Tónlist"
 
 
+# =====================================================================================
+# „Helst í fréttum“: sama frétt hjá fleiri en einum miðli → einn klasi (helst.json)
+# =====================================================================================
+HELST_FILE = "helst.json"
+HELST_HOURS = 36          # aðeins fréttir síðustu 36 klst. („það helsta í dag“, Hermann 2026-12-13)
+HELST_POOL_DAYS = 7       # upprunaleg tilkynning (félag/stofnun, ekki fréttamiðill) má fylgja klasa þótt hún sé allt að viku gömul
+HELST_HALFLIFE = 24       # röðun: stig = fjöldi heimilda × ½^(aldur nýjustu fréttar / 24 klst.)
+HELST_LEAD = 200          # upphaf fréttatexta sem er borið saman
+NEWS_MEDIA_CATS = {"Fréttamiðlar"}
+NEWS_MEDIA_SRC = {"Fótbolti.net"}   # fréttamiðill þótt flokkurinn sé Íþróttir
+_H_STOP = set("""að af og í á um við til frá með fyrir eftir sem er var voru verður verða hefur hafa hafði sé séu ekki en eða það þetta þessi þessa þessum
+hann hún þeir þær þau sig sín sína sinn sitt hans hennar þeirra okkar ég við þú þið hér þar nú þá svo líka einnig mjög meira
+eins ein einn eitt tveir tvö tvær þrír þrjú fjórir árið ár dag daginn í dag á morgun morgun kl klukkan desember janúar
+febrúar mars apríl maí júní júlí ágúst september október nóvember sunnudag sunnudaginn mánudag þriðjudag miðvikudag
+fimmtudag föstudag laugardag helgina vikunni viku verið hafi hafa mun munu geta getur skal skulu öll allir allt alla
+jólatónleikar jólatónleika jólasýning jólasýningu leikur leik leiknum styrkur styrk opnar opnun nýr ný nýtt""".split())
+_H_GENERIC = re.compile(r"^(?:akurey|íslan|norður|eyjafj|jólin|jóla)", re.I)  # „sérkenni“ sem eru of algeng
+# (mánuður með stórum staf inni í setningu er hins vegar sérkenni, t.d. sýningin „Desember fyrir dyrum“)
+_H_OUTSIDE = re.compile(r"(?<!\w)(?:norðurþing|þingeyjarsveit|tjörnes|langanes|skútustað|raufarhöfn|kópask)\w*", re.I)  # utan svæðis (auk _OTHER_PLACES)
+
+
+def _h_norm(t):
+    t = (t or "").replace("­", "").lower()
+    t = re.sub(r"[„“”\"'’‘«»]", "", t)
+    t = re.sub(r"[–—\-/]", " ", t)
+    t = re.sub(r"[^\w\s,]", " ", t)
+    t = re.sub(r"(?<!\d),|,(?!\d)", " ", t)
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def _h_lead(n):
+    """Upphaf fréttatexta, eða tómt ef textinn er of stuttur (t.d. bara nafn höfundar)."""
+    s = _h_norm(n.get("summary"))
+    return s[:HELST_LEAD] if len(s.split()) >= 10 else ""
+
+
+def _h_features(n):
+    """Sérkenni: sérnöfn inni í setningu, skammstafanir (KA, HA) og sjaldgæfar tölur (240, 88,3). Stofn = fyrstu 6 stafir."""
+    out = set()
+    for part in (n.get("title") or "", n.get("summary") or ""):
+        part = part.replace("­", "")
+        for sent in re.split(r"(?<=[.!?:])\s+|\s+[–—-]\s+|[„“\"«]", part):
+            words = re.findall(r"[\wÁÐÉÍÓÚÝÞÆÖáðéíóúýþæö]+(?:,\d+)?", sent)
+            for i, w in enumerate(words):
+                if re.fullmatch(r"\d+(?:,\d+)?", w):
+                    if (len(w) >= 3 and not re.fullmatch(r"20\d\d", w)) or "," in w:
+                        out.add(w)
+                elif w.isupper() and 2 <= len(w) <= 5:
+                    out.add(w.lower())
+                elif i > 0 and w[0].isupper() and len(w) >= 3:
+                    st = w.lower()[:6]
+                    if not _H_GENERIC.match(st):
+                        out.add(st)
+    return out
+
+
+def _h_tokens(n):
+    return [w[:5] for w in _h_norm((n.get("title") or "") + " " + (n.get("summary") or "")).split()
+            if len(w) > 2 and w not in _H_STOP and not w.isdigit()]
+
+
+def _h_ngrams(s, k=8):
+    w = s.split()
+    return {" ".join(w[i:i + k]) for i in range(len(w) - k + 1)}
+
+
+def helst_same(a, b, vec):
+    """Sama frétt? (a) upphaf fréttatexta næstum eins eða 8 orða runa sameiginleg; (b) ≥ 2 sameiginleg sérkenni OG cosine ≥ 0,45;
+    (c) nákvæmlega sama fyrirsögn (≥ 4 orð). Algeng orð tengja aldrei ein og sér."""
+    import difflib
+    if a["source"] == b["source"]:
+        return False
+    la, lb = a["_lead"], b["_lead"]
+    if la and lb:
+        if difflib.SequenceMatcher(None, la, lb).ratio() >= 0.75:
+            return True
+        # sameiginleg 8 orða runa dugar aðeins ef fréttirnar deila líka sérkenni – annars getur þetta verið staðlað orðalag
+        # (t.d. „og þriggja ára áætlun fyrir árin 2028–2030“ í fjárhagsáætlunum ólíkra sveitarfélaga)
+        if (a["_ng"] & b["_ng"]) and (a["_feat"] & b["_feat"]):
+            return True
+    ta, tb = _h_norm(a["title"]), _h_norm(b["title"])
+    if ta == tb and len(ta.split()) >= 4:
+        return True
+    shared = a["_feat"] & b["_feat"]
+    if len(shared) >= 2:
+        va, vb = vec[id(a)], vec[id(b)]
+        dot = sum(w * vb.get(t, 0) for t, w in va.items())
+        # ≥ 4 sameiginleg sérnöfn (ekki bara tölur) er mjög sterkt merki: þá dugar lægra orðavigra-hlutfall
+        names = [f for f in shared if not re.fullmatch(r"[\d,]+", f)]
+        if dot >= 0.45 or (len(names) >= 4 and dot >= 0.30):
+            return True
+    return False
+
+
+def _h_is_media(n):
+    return n.get("category") in NEWS_MEDIA_CATS or n.get("source") in NEWS_MEDIA_SRC
+
+
+def _h_pick_title(items):
+    """Ein af raunverulegu fyrirsögnunum: án „á morgun“/„í dag“ ef til er, helst frá fréttamiðli, lengsta undir ~90 stöfum."""
+    timeless = [n for n in items if not re.search(r"\bá morgun\b|\bí dag\b", n["title"], re.I)] or items
+    media = [n for n in timeless if _h_is_media(n)] or timeless
+    ok = [n for n in media if len(n["title"]) <= 90] or media
+    return max(ok, key=lambda n: len(n["title"]))
+
+
+def helst_clusters(news, now=None, hours=HELST_HOURS, pool_days=HELST_POOL_DAYS, area=True):
+    """Klasar frétta frá ÓLÍKUM heimildum um sama atburð (union-find). Skilar lista fyrir helst.json."""
+    import math
+    now = now or datetime.now(timezone.utc)
+    pool = []
+    for n in news:
+        try:
+            d = datetime.fromisoformat((n.get("date") or "").replace("Z", "+00:00"))
+        except ValueError:
+            continue
+        if d.tzinfo is None:
+            d = d.replace(tzinfo=timezone.utc)
+        age = (now - d).total_seconds()
+        if _h_is_media(n):
+            if hours is not None and age > hours * 3600:
+                continue  # fréttir miðla: aðeins síðustu 36 klst.
+        elif pool_days is not None and age > pool_days * 86400:
+            continue  # upprunaleg tilkynning: allt að viku gömul
+        x = dict(n)
+        x["_d"], x["_lead"], x["_feat"] = d, _h_lead(n), _h_features(n)
+        x["_ng"] = _h_ngrams(x["_lead"])
+        pool.append(x)
+    # TF-IDF yfir fréttir tímabilsins (algeng orð fá lágt vægi)
+    df = {}
+    toks = {}
+    for x in pool:
+        toks[id(x)] = _h_tokens(x)
+        for t in set(toks[id(x)]):
+            df[t] = df.get(t, 0) + 1
+    N = max(len(pool), 1)
+    vec = {}
+    for x in pool:
+        tf = {}
+        for t in toks[id(x)]:
+            tf[t] = tf.get(t, 0) + 1
+        v = {t: c * math.log((N + 1) / (df[t] + 0.5)) for t, c in tf.items()}
+        norm = math.sqrt(sum(w * w for w in v.values())) or 1
+        vec[id(x)] = {t: w / norm for t, w in v.items()}
+    parent = list(range(len(pool)))
+
+    def find(i):
+        while parent[i] != i:
+            parent[i] = parent[parent[i]]
+            i = parent[i]
+        return i
+    for i in range(len(pool)):
+        for j in range(i + 1, len(pool)):
+            if helst_same(pool[i], pool[j], vec):
+                parent[find(i)] = find(j)
+    groups = {}
+    for i, x in enumerate(pool):
+        groups.setdefault(find(i), []).append(x)
+    out = []
+    for items in groups.values():
+        recent = [x for x in items if hours is None or (now - x["_d"]).total_seconds() <= hours * 3600]
+        if len({x["source"] for x in recent}) < 2:
+            continue  # a.m.k. tvær heimildir hafa fjallað um málið síðustu 36 klst.
+        newest = max(x["_d"] for x in items)
+        if area:
+            txt = " ".join((x["title"] or "") + " " + (x.get("summary") or "") for x in items)
+            local = _AK_RE.search(txt) or _AK_SIGNAL.search(txt) or any(not _h_is_media(x) for x in items)
+            if not local and any(_OTHER_PLACES.search(x["title"] or "") or _H_OUTSIDE.search(x["title"] or "") for x in items):
+                continue  # fjallar eingöngu um annað svæði (t.d. Norðurþing)
+        # ein frétt á heimild (sú elsta, þ.e. fyrsta birting hennar)
+        per = {}
+        for x in sorted(items, key=lambda x: x["_d"]):
+            per.setdefault(x["source"], x)
+        items = list(per.values())
+        orig = [x for x in items if not _h_is_media(x)]
+        rest = [x for x in items if _h_is_media(x)]
+        ordered = sorted(orig, key=lambda x: x["_d"]) + sorted(rest, key=lambda x: x["_d"])
+        t = _h_pick_title(items)
+        img = next((x.get("image") for x in ordered if x.get("image")), "")
+        out.append({"id": __import__("hashlib").md5("|".join(sorted(x["link"] for x in items)).encode()).hexdigest()[:10],
+                    "title": t["title"], "summary": (t.get("summary") or next((x.get("summary") for x in ordered if _h_lead(x)), "")),
+                    "image": img, "first": min(x["_d"] for x in items).isoformat(), "last": newest.isoformat(),
+                    "score": round(len(items) * 0.5 ** (max(0.0, (now - newest).total_seconds()) / 3600 / HELST_HALFLIFE), 3),
+                    "sources": [{"source": x["source"], "title": x["title"], "link": x["link"], "date": x["date"]} for x in ordered]})
+    out.sort(key=lambda c: (c["score"], len(c["sources"]), c["last"]), reverse=True)  # mikilvægast fyrst: fleiri heimildir og nýrra
+    # stigin breytast með tímanum: aðeins notuð til að raða (og í logginn), ekki vistuð – annars breyttist helst.json í hverri keyrslu
+    for c in out:
+        c["_score"] = c.pop("score")
+    return out
+
+
+def write_helst(news):
+    try:
+        cl = helst_clusters(news)
+    except Exception as e:
+        print("X  Helst: villa (%s) – helst.json óbreytt" % e)
+        return
+    print("Helst: %d klasar" % len(cl))
+    for c in cl:
+        print("   • %s  [%s]  stig %.2f" % (c["title"][:80], ", ".join(s["source"] for s in c["sources"]), c["_score"]))
+    new = json.dumps([{k: v for k, v in c.items() if not k.startswith("_")} for c in cl], ensure_ascii=False, indent=1)
+    try:
+        with open(HELST_FILE, encoding="utf-8") as f:
+            if f.read() == new:
+                return
+    except Exception:
+        pass
+    with open(HELST_FILE, "w", encoding="utf-8") as f:
+        f.write(new)
+
+
+def helst_prof():
+    """Sjálfprófanir fyrir „Helst í fréttum“ (python frettir.py --prof-helst). Engin netumferð."""
+    def n(src, title, summary, cat="Fréttamiðlar", date="2026-12-12T12:00:00+00:00"):
+        return {"source": src, "title": title, "summary": summary, "category": cat, "date": date, "link": "https://x/%s/%s" % (src, abs(hash(title))), "image": ""}
+    SA = "Íþróttir"
+    D = [
+        n("Kaffið", "Jólasýning Listskautadeildar Skautafélags Akureyrar", "Listskautadeild Skautafélags Akureyrar heldur sína árlegu jólasýningu næstkomandi sunnudag, 13. desember klukkan 17.00, undir yfirskriftinni Desember fyrir…"),
+        n("Vikudagur", "Jólasýning Listskautadeildar á morgun sunnudaginn 13 des.", "Listskautadeild Skautafélags Akureyrar heldur sína árlegu jólasýningu á morgun sunnudag, 13. desember klukkan 17.00, undir yfirskriftinni Desember fyrir dyrum. Þar stíga iðkendur deildarinnar á svellið og sýna afrakstur æfinga ann"),
+        n("Skautafélag Akureyrar", "Jólasýning Listskautadeildar á sunnudaginn", "Listskautadeild Skautafélags Akureyrar heldur sína árlegu jólasýningu næstkomandi sunnudag, 13. desember, klukkan 17.00, undir yfirskriftinni Desember fyrir dyrum. Þar stíga iðkendur deildarinnar á svellið og bjóða upp á glæsilega", SA, "2026-12-09T15:55:00+00:00"),
+        n("Akureyri.net", "Listskautasýning: „Desember fyrir dyrum“", "Árleg jólasýning listskautadeildar Skautafélags Akureyrar verður í Skautahöllinni á Akureyri í dag kl. 17. Yfirskrift sýningarinnar er Desember fyrir dyrum. Iðkendur listskatadeildar á öllum aldri stíga á svellið og „bjóða upp á g"),
+        n("KA", "Þjálfarateymi kvennaliðs KA klárt - Alli og Anton stýra", "Það eru spennandi tímar framundan hjá nýstofnuðu kvennaliði KA í knattspyrnu en þeir Aðalbjörn Hannesson (Alli) og Anton Orri Sigurbjörnsson munu þjálfa liðið ásamt Nicklas Rulle, markmannsþjálfara, og Gunnlaugi Bjarnar Baldurssyn", SA),
+        n("Fótbolti.net", "Svona er þjálfarateymi kvennaliðs KA", "KA hefur kynnt þjálfarateymi nýstofnaðs meistaraflokks kvenna í knattspyrnu fyrir komandi tímabil, en þeir Aðalbjörn Hannesson og Anton Orri Sigurbjörnsson munu stýra liðinu í sameiningu.", SA),
+        n("Kaffið", "Þjálfarateymi kvennaliðs KA klárt", "Það eru spennandi tímar framundan hjá nýstofnuðu kvennaliði KA í knattspyrnu en þeir Aðalbjörn Hannesson (Alli) og Anton Orri Sigurbjörnsson munu þjálfa liðið…"),
+        n("Akureyri.net", "Aðalbjörn og Anton Orri aðalþjálfarar KA", "Aðalbjörn Hannesson og Anton Orri Sigurbjörnsson hafa verið ráðnir aðalþjálfarar nýstofnaðs kvennaliðs KA í knattspyrnu, Nicklas Rulle, verður markmannsþjálfari og Gunnlaugur Bjarnar Baldursson. Þetta er tilkynnt á vef KA. Þar seg"),
+        n("Vísir", "Krefjast svara um framtíð Kristnesspítala", "Stjórn samtakanna Björgum Kristnesspítala segir þögn stjórnvalda um framtíð endurhæfingardeildar á Kristnesspítala óásættanlega. Þau segja áralanga uppbyggingu sérhæfðrar endurhæfingarþjónustu fyrir norðan í hættu. Mygla greindist"),
+        n("Kaffið", "„Þögn stjórnvalda um framtíð Kristnesspítala er óásættanleg“", "Yfirlýsing frá stjórn samtakanna Björgum Kristnesspítala Þögn stjórnvalda um framtíð Kristnesspítala er óásættanleg Nú þegar búið er að hætta starfsemi í…"),
+        n("Vikudagur", "Þögn stjórnvalda um framtíð Kristnesspítala er óásættanleg", "Nú þegar búið er að hætta starfsemi í Kristnesspítala sem nálgast hundrað ára starfsafmæli sitt, blasir við sú alvarlega staða að áratuga uppbygging sérhæfðrar endurhæfingarþjónustu á Norðurlandi er í hættu og nánast að engu orðin"),
+        n("Akureyri.net", "Hildigunnur sviðsstjóri hjá Rauða krossinum", "Hildigunnur Svavarsdóttir, fyrrverandi forstjóri Sjúkrahússins á Akureyri, hefur verið ráðin sviðsstjóri aðgerðasviðs hjá Rauða krossinum á Íslandi og mun hefja störf 1. mars næstkomandi. Starfið var auglýst í lok október og bárus"),
+        n("Vikudagur", "Hildigunnur Svavarsdóttir ráðin sviðsstjóri aðgerðasviðs hjá Rauða krossinum", "Hildigunnur Svavarsdóttir hefur verið ráðin sviðsstjóri aðgerðasviðs hjá Rauða krossinum á Íslandi og mun hefja störf 1. mars næstkomandi. Starfið var auglýst í lok október og bárust 52 umsóknir."),
+        n("Kaffið", "Hildigunnur ráðin sviðsstjóri hjá Rauða krossinum", "Hildigunnur Svavarsdóttir hefur verið ráðin sviðsstjóri aðgerðasviðs hjá Rauða krossinum á Íslandi og mun hefja störf 1. mars næstkomandi. Starfið var auglýst…"),
+        n("Kaffið", "Rafmagnsleysi í Þorpinu og á hluta af Eyrinni", "Víðtæk bilun er í dreifikerfi rafveitu á Akureyri. Bilunin er aðveitustöðinni í Kollugerði, með þeim afleiðingum að rafmagnslaust er í öllu Þorpinu og á hluta…"),
+        n("Norðurorka", "Rafmagnsleysi í Þorpinu og á hluta af Eyrinni", "Víðtæk bilun er í dreifikerfi rafveitu á Akureyri. Bilunin er aðveitustöðinni í Kollugerði, með þeim afleiðingum að rafmagnslaust er í öllu Þorpinu og á hluta af Eyrinni. Unnið er að greiningu á biluninni og viðgerð í framhaldinu.", "Bærinn"),
+        n("Akureyri.net", "Jólatónleikar Kórs Glerárkirkju í dag", "Jólatónleikar Kórs Glerárkirkju verða í dag, sunnudaginn 13. desember kl. 14.30 í kirkjunni. Einsöngvari er Margrét Árnadóttir og á fiðlu leikur Marika Alavere. „Fjölbreytt dagskrá, kórinn syngur t.d. verk eftir Vivaldi og César F"),
+        n("Kaffið", "Jólatónleikar í Möðruvallakirkju", "\"Þann 22. desember kl. 19:00 heldur Bjöllubandið hátíðlega jólatónleika í Möðruvallakirkju í Hörgársveit. Boðið verður uppá léttar veitingar og kakó að lokinni…"),
+        n("Akureyri.net", "Árlegir Jólasöngvar í Akureyrarkirkju", "Akureyrarkirkja býður til árlegra Jólasöngva í dag, 13. desember, þriðja sunnudag í aðventu. Tónleikarnir hefjast klukkan 17 og koma þar fram Kór Akureyrarkirkju og Eldri barnakór kirkjunnar. Aðgangur er ókeypis. Á efnisskránni ve"),
+        n("Kaffið", "Áfram hækkanir í Norðurþingi", "Hóf hjá öðrum – hækkanir í Norðurþingi Það er óskiljanlegt að meirihluti sveitarstjórnar Norðurþings hafi ákveðið að hækka fasteignagjöld um 4,2% (að…"),
+        n("Akureyri.net", "Áfram hækkanir í Norðurþingi", "Ágúst Sigurður Óskarsson"),
+    ]
+    now = datetime(2026, 12, 13, 12, tzinfo=timezone.utc)
+    allc = helst_clusters(D, now=now, hours=None, pool_days=None, area=False)
+    shown = helst_clusters(D, now=now, hours=None, pool_days=None, area=True)
+    def grp(t, cl):
+        return next((c for c in cl if any(s["title"] == t for s in c["sources"])), None)
+    bad = 0
+    want = [("Jólasýning Listskautadeildar á sunnudaginn", 4), ("Svona er þjálfarateymi kvennaliðs KA", 4),
+            ("Krefjast svara um framtíð Kristnesspítala", 3), ("Hildigunnur sviðsstjóri hjá Rauða krossinum", 3),
+            ("Rafmagnsleysi í Þorpinu og á hluta af Eyrinni", 2), ("Áfram hækkanir í Norðurþingi", 2)]
+    for t, k in want:
+        c = grp(t, allc)
+        if not c or len(c["sources"]) != k:
+            bad += 1
+            print("VILLA: „%s“ átti að vera í klasa með %d heimildum, fékk %s" % (t, k, [s["source"] for s in c["sources"]] if c else None))
+    # staðlað orðalag í fjárhagsáætlunum tveggja sveitarfélaga má ekki para
+    D.append(n("Svalbarðsstrandarhreppur", "Álagningarhlutfall fasteignaskatts á íbúðarhúsnæði lækkar í 0,34%",
+               "Sveitarstjórn Svalbarðsstrandarhrepps samþykkti samhljóða fjárhagsáætlun ársins 2027 og þriggja ára áætlun fyrir árin 2028–2030.", "Nærsveitir"))
+    D.append(n("Trölli.is", "Fjárhagsáætlun Fjallabyggðar samþykkt með fjórum atkvæðum gegn þremur",
+               "Bæjarstjórn Fjallabyggðar samþykkti fjárhagsáætlun sveitarfélagsins fyrir árið 2027, ásamt fjárfestingaáætlun og þriggja ára áætlun fyrir árin 2028–2030, með fj"))
+    allc = helst_clusters(D, now=now, hours=None, pool_days=None, area=False)
+    for t in ("Jólatónleikar Kórs Glerárkirkju í dag", "Jólatónleikar í Möðruvallakirkju", "Árlegir Jólasöngvar í Akureyrarkirkju",
+              "Fjárhagsáætlun Fjallabyggðar samþykkt með fjórum atkvæðum gegn þremur"):
+        if grp(t, allc):
+            bad += 1
+            print("VILLA: „%s“ átti ekki að parast: %s" % (t, [s["title"] for s in grp(t, allc)["sources"]]))
+    if grp("Áfram hækkanir í Norðurþingi", shown):
+        bad += 1
+        print("VILLA: Norðurþing átti ekki að birtast í Helst (utan svæðis)")
+    c = grp("Jólasýning Listskautadeildar á sunnudaginn", shown)
+    if not c or c["sources"][0]["source"] != "Skautafélag Akureyrar":
+        bad += 1
+        print("VILLA: upprunaleg heimild (Skautafélag Akureyrar) átti að vera fyrst")
+    c = grp("Rafmagnsleysi í Þorpinu og á hluta af Eyrinni", shown)
+    if not c or c["sources"][0]["source"] != "Norðurorka":
+        bad += 1
+        print("VILLA: Norðurorka átti að vera fyrst")
+    print("Sjálfprófanir Helst: %d villur af 13" % bad)
+    return 1 if bad else 0
+
+
 def main():
     # --frettir: hröð keyrsla (á ~10 mín. fresti) – aðeins fréttir; viðburðir, töflur, ferðir o.fl. eru sótt í fullri keyrslu (á klst. fresti)
     fast = "--frettir" in sys.argv
@@ -4286,6 +4565,7 @@ def main():
         with open("news.json", "w", encoding="utf-8") as f:
             f.write(new_json)
     print("news.json: %s" % ("BREYTT" if changed else "óbreytt (engar nýjar fréttir)"))
+    write_helst(merged)  # „Helst í fréttum“ (líka í hröðu keyrslunni)
 
     if fast:
         # Vefsíðan fær nýju fréttirnar; annað efni kemur úr vistuðum skrám (engar nýjar fyrirspurnir).
@@ -4362,4 +4642,6 @@ if __name__ == "__main__":
         sys.exit(mida_prof())
     if "--prof-matur" in sys.argv:
         sys.exit(matur_prof())
+    if "--prof-helst" in sys.argv:
+        sys.exit(helst_prof())
     main()

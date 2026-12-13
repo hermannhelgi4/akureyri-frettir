@@ -316,6 +316,57 @@ AB.newsItem = function (n, withSummary) {
   return it;
 };
 // Mest lesið: tenglar frá teljaranum, paraðir við news.json
+// ================= Helst í fréttum (helst.json: sama frétt hjá fleiri en einum miðli) =================
+// AB.helst(klasar, {n: fjöldi, open: fyrsti opinn, id: einkvæmt forskeyti}) → <section> eða null ef enginn klasi.
+// Hver klasi er hnappur (aria-expanded) sem opnar fellikassa með einni línu (tengli) á hvern miðil. Aðeins einn opinn í einu.
+var HELST_SEQ = 0;
+function helstDate(iso) { var d = new Date(iso); return isNaN(d) ? "" : d.getUTCDate() + ". " + MONS[d.getUTCMonth()]; }
+AB.helst = function (clusters, opt) {
+  opt = opt || {};
+  var list = (clusters || []).slice(0, opt.n || 3);
+  if (!list.length) return null;
+  var uid = "helst" + (++HELST_SEQ), sec = el("section", "sec helst" + (opt.cls ? " " + opt.cls : ""));
+  sec.setAttribute("aria-labelledby", uid + "-h");
+  var head = el("div", "sec-h"), h2 = el("h2", "", "Helst í fréttum"); h2.id = uid + "-h";
+  head.appendChild(h2); head.appendChild(el("span", "helst-sub", "Fleiri en einn miðill")); sec.appendChild(head);
+  var ol = el("ol", "helst-list"), btns = [];
+  list.forEach(function (c, i) {
+    var li = el("li"), b = el("button", "helst-q"); b.type = "button";
+    var pid = uid + "-" + i, srcs = c.sources || [];
+    b.setAttribute("aria-controls", pid);
+    b.appendChild(el("span", "helst-n", String(i + 1)));
+    var tx = el("span", "helst-t"); tx.appendChild(el("span", "helst-h", c.title));
+    tx.appendChild(el("span", "helst-m", srcs.length + " miðlar · " + srcs.map(function (s) { return s.source; }).join(", ")));
+    b.appendChild(tx);
+    var ar = el("span", "helst-ar"); ar.setAttribute("aria-hidden", "true"); ar.innerHTML = '<svg viewBox="0 0 12 8" width="12" height="8"><path d="M1 1l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>';
+    b.appendChild(ar);
+    var dd = el("div", "helst-drop"); dd.id = pid;
+    dd.appendChild(el("p", "helst-lab", "Lesa hjá"));
+    var ul = el("ul");
+    srcs.forEach(function (s) {
+      var a = el("a"); a.href = s.link; a.target = "_blank"; a.rel = "noopener"; a.dataset.track = "1";
+      var t = el("span", "helst-st"); t.appendChild(el("b", "", s.source)); t.appendChild(el("small", "", s.title));
+      a.appendChild(t); a.appendChild(el("time", "", helstDate(s.date)));
+      var go = el("span", "helst-go", "↗"); go.setAttribute("aria-hidden", "true"); a.appendChild(go);
+      var row = el("li"); row.appendChild(a); ul.appendChild(row);
+    });
+    dd.appendChild(ul);
+    var set = function (on) { b.setAttribute("aria-expanded", on ? "true" : "false"); dd.hidden = !on; li.classList.toggle("open", on); };
+    set(!!opt.open && i === 0);
+    b.addEventListener("click", function () {
+      var on = b.getAttribute("aria-expanded") !== "true";
+      btns.forEach(function (x) { x(false); });
+      set(on);
+    });
+    btns.push(set);
+    li.appendChild(b); li.appendChild(dd); ol.appendChild(li);
+  });
+  sec.appendChild(ol);
+  return sec;
+};
+// Slóðir allra frétta í fyrstu n klösunum (svo þær birtist ekki líka í fréttalista forsíðunnar)
+AB.helstLinks = function (clusters, n) { var s = {}; (clusters || []).slice(0, n).forEach(function (c) { (c.sources || []).forEach(function (x) { s[x.link] = 1; }); }); return s; };
+
 AB.renderTop = function (ol, emptyEl, news) {
   return getJSON(API + "/top").then(function (links) {
     var by = {}; news.forEach(function (n) { by[n.link] = n; });

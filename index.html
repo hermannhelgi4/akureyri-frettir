@@ -164,9 +164,10 @@
 
   <div class="grid">
     <section class="c-main sec" id="frettir" aria-labelledby="h-frettir">
-      <div class="sec-h"><h2 id="h-frettir">Fréttir</h2><a class="more" href="frettir.html">Sjá allt</a></div>
+      <div class="sec-h"><h2 id="h-frettir">Nýjustu fréttir</h2><a class="more" href="frettir.html">Sjá allt</a></div>
       <div id="lead" class="lead"></div>
       <div id="news" class="list"></div>
+      <div id="helst"></div>
     </section>
 
     <section class="c-games sec" id="ithrottir" aria-labelledby="h-games">
@@ -439,11 +440,16 @@ function renderQuiz(list) {
 
 // ================= Forsíðan: fréttir, leikir, viðburðir, staðan, flug, mest lesið =================
 var GAMES = [], NEWS = [];
+var HELST = [];
 function renderNews() {
   var box = $("lead"), list = $("news"); box.innerHTML = ""; list.innerHTML = "";
-  if (!NEWS.length) { box.appendChild(el("p", "empty", "Engar fréttir fundust.")); return; }
-  box.appendChild(AB.newsLead(NEWS[0]));
-  NEWS.slice(1, 5).forEach(function (n) { list.appendChild(AB.newsItem(n)); });
+  // Fréttir sem eru í „Helst í fréttum“ (3 efstu klasarnir) birtast ekki líka hér; næstu fréttir fylla upp í
+  var inHelst = AB.helstLinks(HELST, 3), show = NEWS.filter(function (n) { return !inHelst[n.link]; });
+  if (!show.length) { box.appendChild(el("p", "empty", "Engar fréttir fundust.")); return; }
+  box.appendChild(AB.newsLead(show[0]));
+  show.slice(1, 5).forEach(function (n) { list.appendChild(AB.newsItem(n)); });
+  var h = $("helst"); h.innerHTML = "";
+  var sec = AB.helst(HELST, { n: 3, open: true }); if (sec) h.appendChild(sec);
 }
 function renderGames() {
   var box = $("games"), t0 = ymd(nowUTC());
@@ -479,7 +485,8 @@ var renderStand = null;
 
 getJSON("weather.json").then(renderWeather).catch(function () { renderWeather(null); });
 AB.loadLogos().then(renderGames);
-getJSON("news.json").then(function (n) {
+Promise.all([getJSON("news.json"), getJSON("helst.json").catch(function () { return []; })]).then(function (r) {
+  var n = r[0]; HELST = Array.isArray(r[1]) ? r[1] : [];
   NEWS = AB.sortNews(n); renderNews();
   AB.renderTop($("top"), $("topEmpty"), NEWS);
 }).catch(function () { $("lead").innerHTML = '<p class="empty">Gat ekki sótt fréttir.</p>'; $("topEmpty").textContent = ""; });

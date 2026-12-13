@@ -34,6 +34,7 @@
     </section>
 
     <aside class="side" aria-label="Hliðardálkur">
+      <div id="helstSide"></div>
       <section class="sec" aria-labelledby="h-top">
         <div class="sec-h"><h2 id="h-top">Mest lesið</h2></div>
         <ol class="top" id="top"></ol>
@@ -57,7 +58,7 @@
 "use strict";
 var $ = AB.$, el = AB.el;
 AB.page({ page: "frettir", view: "news" });
-var NEWS = [], STEP = 20, shown = STEP, state = { cat: "", src: "", q: "" };
+var NEWS = [], HELST = [], STEP = 20, shown = STEP, state = { cat: "", src: "", q: "" };
 // Síur á vefnum → flokkar í news.json. „Akureyri“ = allt sem var undir Fréttir og Bærinn. Frétt getur verið í fleiri en einum flokki.
 var FILTERS = [["", "Allt"], ["Akureyri", "Akureyri", ["Fréttir", "Bærinn"]], ["Nærsveitir", "Nærsveitir", ["Nærsveitir"]], ["Íþróttir", "Íþróttir", ["Íþróttir"]]];
 function catsOf(n) { return n.cats || [n.category]; }
@@ -77,7 +78,12 @@ function render() {
   if (!list.length) { lead.appendChild(el("p", "empty", "Engar fréttir passa við valið. Prófaðu aðra síu eða leit.")); $("more").hidden = true; return; }
   // Aðeins fyrirsögn og fyrsta setningin; smellt á fréttina til að lesa meira hjá miðlinum
   lead.appendChild(AB.newsLead(list[0], true));
-  list.slice(1, shown).forEach(function (n) { box.appendChild(AB.newsItem(n, "first")); });
+  // Helst í fréttum inni í listanum á eftir 4. frétt (sést aðeins þegar hliðardálkurinn fellur undir listann, og aðeins án síu/leitar)
+  var plain = !state.cat && !state.src && !state.q;
+  list.slice(1, shown).forEach(function (n, i) {
+    box.appendChild(AB.newsItem(n, "first"));
+    if (i === 2 && plain) { var sec = AB.helst(HELST, { n: 5, open: false }); if (sec) { var w = el("div", "helst-inline"); w.appendChild(sec); box.appendChild(w); } }
+  });
   $("more").hidden = list.length <= shown;
 }
 function buildFilters() {
@@ -94,7 +100,9 @@ $("src").addEventListener("change", function () { state.src = this.value; shown 
 $("q").addEventListener("input", function () { state.q = this.value.trim(); shown = STEP; render(); });
 $("more").addEventListener("click", function () { shown += STEP; render(); });
 
-AB.getJSON("news.json").then(function (n) {
+Promise.all([AB.getJSON("news.json"), AB.getJSON("helst.json").catch(function () { return []; })]).then(function (r) {
+  var n = r[0]; HELST = Array.isArray(r[1]) ? r[1] : [];
+  var side = AB.helst(HELST, { n: 5, open: true }); if (side) $("helstSide").appendChild(side);
   NEWS = AB.sortNews(n); buildFilters(); render();
   AB.renderTop($("top"), $("topEmpty"), NEWS);
 }).catch(function () { AB.fail($("lead"), "Gat ekki sótt fréttir. Reyndu aftur eftir smástund."); $("topEmpty").textContent = ""; });
