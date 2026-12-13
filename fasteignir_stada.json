@@ -10095,14 +10095,14 @@
   },
   "raw": [
    {
-    "id": 1167009,
-    "titill": "Lónsvegur",
-    "bær": "604 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 87.5,
-    "verd_txt": "66.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1167009/7c078d0df2289db9fc75ea398c12ef6b-640x400.jpg",
-    "ag": 146
+    "id": 1161234,
+    "titill": "Krókeyrarnöf 10",
+    "bær": "600 Akureyri",
+    "teg": "Einbýli",
+    "m2": 246.2,
+    "verd_txt": "167.000.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1161234/62af946a451268c2e5f9b801e134301d-640x400.jpg",
+    "ag": 87
    },
    {
     "id": 1166989,
@@ -10355,16 +10355,6 @@
     "ag": 341
    },
    {
-    "id": 1164227,
-    "titill": "Stapasíða 11e",
-    "bær": "603 Akureyri",
-    "teg": "Raðhús/Parhús",
-    "m2": 164.6,
-    "verd_txt": "92.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1164227/92375c96533fe8619e5485ed5e25ab19-640x400.jpg",
-    "ag": 87
-   },
-   {
     "id": 1167808,
     "titill": "Lækjarmói 8 404",
     "bær": "603 Akureyri",
@@ -10543,6 +10533,16 @@
     "verd_txt": "49.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1167060/ac473b82e763946e5fe767cc14350668-358x224.jpg",
     "ag": 127
+   },
+   {
+    "id": 1167009,
+    "titill": "Lónsvegur 9 203",
+    "bær": "604 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 87.5,
+    "verd_txt": "66.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1167009/7c078d0df2289db9fc75ea398c12ef6b-358x224.jpg",
+    "ag": 146
    },
    {
     "id": 1167008,
@@ -10825,13 +10825,13 @@
     "ag": 146
    },
    {
-    "id": 1161234,
-    "titill": "Krókeyrarnöf 10",
-    "bær": "600 Akureyri",
-    "teg": "Einbýli",
-    "m2": 246.2,
-    "verd_txt": "167.000.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1161234/62af946a451268c2e5f9b801e134301d-640x400.jpg",
+    "id": 1164227,
+    "titill": "Stapasíða 11e",
+    "bær": "603 Akureyri",
+    "teg": "Raðhús/Parhús",
+    "m2": 164.6,
+    "verd_txt": "92.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1164227/92375c96533fe8619e5485ed5e25ab19-640x400.jpg",
     "ag": 87
    },
    {
