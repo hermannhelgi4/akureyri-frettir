@@ -443,13 +443,14 @@ var GAMES = [], NEWS = [];
 var HELST = [];
 function renderNews() {
   var box = $("lead"), list = $("news"); box.innerHTML = ""; list.innerHTML = "";
-  // Fréttir sem eru í „Helst í fréttum“ (3 efstu klasarnir) birtast ekki líka hér; næstu fréttir fylla upp í
-  var inHelst = AB.helstLinks(HELST, 3), show = NEWS.filter(function (n) { return !inHelst[n.link]; });
+  // Fréttir sem eru í „Helst í fréttum“ (5 efstu klasarnir) birtast ekki líka hér; næstu fréttir fylla upp í
+  var inHelst = AB.helstLinks(HELST, 5), show = NEWS.filter(function (n) { return !inHelst[n.link]; });
   if (!show.length) { box.appendChild(el("p", "empty", "Engar fréttir fundust.")); return; }
   box.appendChild(AB.newsLead(show[0]));
   show.slice(1, 5).forEach(function (n) { list.appendChild(AB.newsItem(n)); });
   var h = $("helst"); h.innerHTML = "";
-  var sec = AB.helst(HELST, { n: 3, open: true }); if (sec) h.appendChild(sec);
+  // 5 klasar, allir lokaðir: ýtt á frétt til að sjá miðlana
+  var sec = AB.helst(HELST, { n: 5, open: false }); if (sec) h.appendChild(sec);
 }
 function renderGames() {
   var box = $("games"), t0 = ymd(nowUTC());

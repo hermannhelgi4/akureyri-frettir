@@ -102,7 +102,7 @@ $("more").addEventListener("click", function () { shown += STEP; render(); });
 
 Promise.all([AB.getJSON("news.json"), AB.getJSON("helst.json").catch(function () { return []; })]).then(function (r) {
   var n = r[0]; HELST = Array.isArray(r[1]) ? r[1] : [];
-  var side = AB.helst(HELST, { n: 5, open: true }); if (side) $("helstSide").appendChild(side);
+  var side = AB.helst(HELST, { n: 5, open: false }); if (side) $("helstSide").appendChild(side);
   NEWS = AB.sortNews(n); buildFilters(); render();
   AB.renderTop($("top"), $("topEmpty"), NEWS);
 }).catch(function () { AB.fail($("lead"), "Gat ekki sótt fréttir. Reyndu aftur eftir smástund."); $("topEmpty").textContent = ""; });
