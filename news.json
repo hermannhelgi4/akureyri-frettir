@@ -1,5 +1,42 @@
 [
   {
+    "title": "Aðalbjörn og Anton Orri aðalþjálfarar KA",
+    "link": "https://www.akureyri.net/is/moya/news/adalbjorn-og-anton-orri-adalthjalfarar-ka",
+    "summary": "Aðalbjörn Hannesson og Anton Orri Sigurbjörnsson hafa verið ráðnir aðalþjálfarar nýstofnaðs kvennaliðs KA í knattspyrnu, Nicklas Rulle, verður markmannsþjálfari og Gunnlaugur Bjarnar Baldursson. Þetta er tilkynnt á vef KA. Þar segir um þjálfarana: ...",
+    "date": "2026-12-13T10:00:00+00:00",
+    "image": "https://www.akureyri.net/static/news/sm/fotbolti-kvk2026-thjalfarar.jpg",
+    "source": "Akureyri.net",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir",
+      "Íþróttir"
+    ]
+  },
+  {
+    "title": "Herbert Bárður Jónsson heiðursfélagi er níræður í dag",
+    "link": "https://www.thorsport.is/is/frettir-greinar/herbert-bardur-jonsson-heidursfelagi-er-niraedur-i-dag",
+    "summary": "Til hamingju með árin 90 Herbert Bárður Jónsson",
+    "date": "2026-12-13T10:00:00+00:00",
+    "image": "https://www.thorsport.is/static/news/sm/herbert-jonsson.jpg?v=1",
+    "source": "Þór",
+    "category": "Íþróttir",
+    "cats": [
+      "Íþróttir"
+    ]
+  },
+  {
+    "title": "Sjúkrapróf í dagskóla",
+    "link": "https://www.vma.is/is/skolinn/frettir/sjukraprof-i-dagskola-2",
+    "summary": "Sjúkrapróf í dagskóla",
+    "date": "2026-12-13T09:41:00+00:00",
+    "image": "https://www.vma.is/static/news/sm/1797155222_1793364269_1790954745_brautaskipti.png",
+    "source": "VMA",
+    "category": "Menntun",
+    "cats": [
+      "Bærinn"
+    ]
+  },
+  {
     "title": "Árlegir Jólasöngvar í Akureyrarkirkju",
     "link": "https://www.akureyri.net/is/moya/news/arlegir-jolasongvar-i-akureyrarkirkju",
     "summary": "Akureyrarkirkja býður til árlegra Jólasöngva í dag, 13. desember, þriðja sunnudag í aðventu. Tónleikarnir hefjast klukkan 17 og koma þar fram Kór Akureyrarkirkju og Eldri barnakór kirkjunnar. Aðgangur er ókeypis. Á efnisskránni verður fjölbreytt aðv...",
@@ -26,7 +63,7 @@
   {
     "title": "Listskautasýning: „Desember fyrir dyrum“",
     "link": "https://www.akureyri.net/is/moya/news/listskautasyning-desember-fyrir-dyrum",
-    "summary": "Árleg jólasýning listskautadeildar Skautafélags Akureyrar verður í Skautahöllinni á Akureyri í dag kl. 17. Yfirskrift sýningarinnar er Desember fyrir dyrum. Iðkendur listskatadeildar á öllum aldri stíga á svellið og „bjóða upp á glæsilega sýningu þ...",
+    "summary": "Árleg jólasýning listskautadeildar Skautafélags Akureyrar verður í Skautahöllinni á Akureyri í dag kl. 17. Yfirskrift sýningarinnar er Desember fyrir dyrum. Iðkendur listskatadeildar á öllum aldri stíga á svellið og „bjóða upp á glæsilega sýni...",
     "date": "2026-12-13T06:00:00+00:00",
     "image": "https://www.akureyri.net/static/news/sm/jolasyning-listskautadeildar-sa-2026.jpg",
     "source": "Akureyri.net",
@@ -1274,18 +1311,6 @@
     "cats": [
       "Fréttir",
       "Íþróttir"
-    ]
-  },
-  {
-    "title": "100 ára hús við „Park Avenue Akureyrar“",
-    "link": "https://www.akureyri.net/is/moya/news/100-ara-hus-vid-park-avenue-akureyrar",
-    "summary": "„Eina af tilkomumeiri götumyndum Akureyrar er að finna suður og upp af Akureyrarkirkju, en við ytri og neðri hluta Eyrarlandsvegar, standa að mestu vegleg og skrautleg steinhús frá 3. áratug 20. aldar.“ Þannig hefst pistill Arnórs Blika Hallmundsson...",
-    "date": "2026-12-10T10:30:00+00:00",
-    "image": "https://www.akureyri.net/static/news/sm/eyrarlandsvegur-20-tilvisun.jpg",
-    "source": "Akureyri.net",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
     ]
   },
   {
@@ -5119,18 +5144,6 @@
     ]
   },
   {
-    "title": "Sveinsbréf afhent í Hofi",
-    "link": "https://www.vma.is/is/skolinn/frettir/sveinsbref-afhent-i-hofi",
-    "summary": "Sveinsbréf",
-    "date": "2026-11-12T07:00:00+00:00",
-    "image": "https://www.vma.is/static/news/sm/4277.max-1840x1840.jpg",
-    "source": "VMA",
-    "category": "Menntun",
-    "cats": [
-      "Bærinn"
-    ]
-  },
-  {
     "title": "Landhelgisgæsla Íslands 100 ára, 1926-2026",
     "link": "https://dal.is/landhelgisgaesla-islands-100-ara-1926-2026/",
     "summary": "Nýlega kom út bókin Svipmyndir úr 100 ára sögu – Landhelgisgæsla Íslands 1926-2026. Höfundar hennar eru Guðjón Arngrímsson og Guðni",
@@ -6464,18 +6477,6 @@
     "summary": "ÍSLANDSMEISTARAR U18",
     "date": "2026-10-06T08:49:00+00:00",
     "image": "https://www.thorsport.is/static/news/sm/pila.jpg?v=1791276690",
-    "source": "Þór",
-    "category": "Íþróttir",
-    "cats": [
-      "Íþróttir"
-    ]
-  },
-  {
-    "title": "Myndir úr leikjum Þórs og Þorlákshafnar Þórsurum",
-    "link": "https://www.thorsport.is/is/frettir-greinar/myndir-ur-leikjum-thors-og-thorlakshafnar-thorsurum",
-    "summary": "Nokkrar myndir úr leikjum Þórs og Þórs úr Þorlákshöfn karla og kvenna eru komnar í myndaalbúm.",
-    "date": "2026-10-05T23:35:00+00:00",
-    "image": "https://www.thorsport.is/static/news/sm/sigurlaug-eva-pjo_3142.jpg?v=1",
     "source": "Þór",
     "category": "Íþróttir",
     "cats": [

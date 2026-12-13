@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-13T09:50:57+00:00",
+ "uppfaert": "2026-12-13T10:01:24+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -36,11 +36,11 @@
   },
   {
    "midill": "Dal.is",
-   "straumur_virkar": true,
-   "villa": null,
+   "straumur_virkar": false,
+   "villa": "<urlopen error timed out> [https://dal.is/feed]",
    "nyjast": "2026-12-12",
    "dagar": 1,
-   "vidvorun": false
+   "vidvorun": true
   },
   {
    "midill": "SBA-Norðurleið",
@@ -134,14 +134,14 @@
    "midill": "VMA",
    "straumur_virkar": true,
    "villa": null,
-   "nyjast": "2026-12-10",
-   "dagar": 3,
+   "nyjast": "2026-12-13",
+   "dagar": 0,
    "vidvorun": false
   },
   {
    "midill": "Menningarfélag Akureyrar",
    "straumur_virkar": false,
-   "villa": "not well-formed (invalid token): line 5, column 169 [https://www.mak.is/is/feed]",
+   "villa": "HTTP Error 415: Unsupported Media Type [https://www.mak.is/is/feed]",
    "nyjast": "2026-10-13",
    "dagar": 61,
    "vidvorun": true
@@ -182,9 +182,9 @@
    "midill": "Þór",
    "straumur_virkar": true,
    "villa": null,
-   "nyjast": "2026-12-05",
-   "dagar": 8,
-   "vidvorun": true
+   "nyjast": "2026-12-13",
+   "dagar": 0,
+   "vidvorun": false
   },
   {
    "midill": "Skautafélag Akureyrar",
