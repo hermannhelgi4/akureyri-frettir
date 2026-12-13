@@ -1,39 +1,5 @@
 [
  {
-  "id": "f26681474d",
-  "title": "Aðalbjörn og Anton Orri aðalþjálfarar KA",
-  "summary": "Aðalbjörn Hannesson og Anton Orri Sigurbjörnsson hafa verið ráðnir aðalþjálfarar nýstofnaðs kvennaliðs KA í knattspyrnu, Nicklas Rulle, verður markmannsþjálfari og Gunnlaugur Bjarnar Baldursson. Þetta er tilkynnt á vef KA. Þar segir um þjálfarana: ...",
-  "image": "https://www.ka.is/static/news/sm/fotbolti-kvk2026-thjalfarar.jpg",
-  "first": "2026-12-11T17:15:00+00:00",
-  "last": "2026-12-13T10:00:00+00:00",
-  "sources": [
-   {
-    "source": "KA",
-    "title": "Þjálfarateymi kvennaliðs KA klárt - Alli og Anton stýra",
-    "link": "https://www.ka.is/knattspyrna/frettir/thjalfarateymi-kvennalids-ka-klart-alli-og-anton-styra",
-    "date": "2026-12-11T17:15:00+00:00"
-   },
-   {
-    "source": "Fótbolti.net",
-    "title": "Svona er þjálfarateymi kvennaliðs KA",
-    "link": "https://fotbolti.net/news/12-12-2026/svona-er-thjalfarateymi-kvennalids-ka",
-    "date": "2026-12-12T06:00:00+00:00"
-   },
-   {
-    "source": "Kaffið",
-    "title": "Þjálfarateymi kvennaliðs KA klárt",
-    "link": "https://kaffid.is/thjalfarateymi-kvennalids-ka-klart",
-    "date": "2026-12-12T17:27:51+00:00"
-   },
-   {
-    "source": "Akureyri.net",
-    "title": "Aðalbjörn og Anton Orri aðalþjálfarar KA",
-    "link": "https://www.akureyri.net/is/moya/news/adalbjorn-og-anton-orri-adalthjalfarar-ka",
-    "date": "2026-12-13T10:00:00+00:00"
-   }
-  ]
- },
- {
   "id": "2e1c59f60c",
   "title": "Jólasýning Listskautadeildar Skautafélags Akureyrar",
   "summary": "Listskautadeild Skautafélags Akureyrar heldur sína árlegu jólasýningu næstkomandi sunnudag, 13. desember klukkan 17.00, undir yfirskriftinni Desember fyrir…",
@@ -64,6 +30,34 @@
     "title": "Listskautasýning: „Desember fyrir dyrum“",
     "link": "https://www.akureyri.net/is/moya/news/listskautasyning-desember-fyrir-dyrum",
     "date": "2026-12-13T06:00:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "64140ad581",
+  "title": "Aðalbjörn og Anton Orri aðalþjálfarar KA",
+  "summary": "Aðalbjörn Hannesson og Anton Orri Sigurbjörnsson hafa verið ráðnir aðalþjálfarar nýstofnaðs kvennaliðs KA í knattspyrnu, Nicklas Rulle, verður markmannsþjálfari og Gunnlaugur Bjarnar Baldursson. Þetta er tilkynnt á vef KA. Þar segir um þjálfarana: ...",
+  "image": "https://www.ka.is/static/news/sm/fotbolti-kvk2026-thjalfarar.jpg",
+  "first": "2026-12-11T17:15:00+00:00",
+  "last": "2026-12-13T10:00:00+00:00",
+  "sources": [
+   {
+    "source": "KA",
+    "title": "Þjálfarateymi kvennaliðs KA klárt - Alli og Anton stýra",
+    "link": "https://www.ka.is/knattspyrna/frettir/thjalfarateymi-kvennalids-ka-klart-alli-og-anton-styra",
+    "date": "2026-12-11T17:15:00+00:00"
+   },
+   {
+    "source": "Kaffið",
+    "title": "Þjálfarateymi kvennaliðs KA klárt",
+    "link": "https://kaffid.is/thjalfarateymi-kvennalids-ka-klart",
+    "date": "2026-12-12T17:27:51+00:00"
+   },
+   {
+    "source": "Akureyri.net",
+    "title": "Aðalbjörn og Anton Orri aðalþjálfarar KA",
+    "link": "https://www.akureyri.net/is/moya/news/adalbjorn-og-anton-orri-adalthjalfarar-ka",
+    "date": "2026-12-13T10:00:00+00:00"
    }
   ]
  },
