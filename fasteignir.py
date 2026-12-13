@@ -505,6 +505,18 @@ def merge(items):
         if k0 in groups and k[3] and k[4] and not ({x["site"] for x in groups[k]} & {x["site"] for x in groups[k0]}):
             groups[k0] += groups.pop(k)
             likleg.add(k0)
+    # Sama eign þótt önnur salan lýsi hlutanum (2026-12-13, Hermann): „Austurbyggð 16“ (FS) = „Austurbyggð 16, efri hæð“ (Hvammur),
+    # sömu fermetrar. Aðeins lýsing án tölu (efri hæð, jarðhæð …), ólíkar sölur, og aðeins ef EINN slíkur hluti er til af sömu stærð.
+    for k in list(groups):
+        if k not in groups or not k[3] or re.search(r"\d", k[3]) or not k[4]:
+            continue
+        k0 = (k[0], k[1], k[2], "", k[4], k[5])
+        if k0 not in groups:
+            continue
+        sibs = [j for j in groups if j[3] and j[:3] == k[:3] and j[4:] == k[4:]]
+        if len(sibs) != 1 or {x["site"] for x in groups[k]} & {x["site"] for x in groups[k0]}:
+            continue
+        groups[k] = groups.pop(k0) + groups[k]
     out = []
     for k, xs in groups.items():
         # sama sala má ekki birtast tvisvar í einni færslu – þá eru þetta tvær eignir (t.d. tvær íbúðir án íbúðarnúmers)
@@ -563,9 +575,15 @@ def group_units(eignir):
     return [r for r in eignir if id(r) not in used] + out, len(used), len(out)
 
 
+PLACE_IB = re.compile(r"akureyri|eyjafj|hörgár|svalbar|grenivík|hrafnagil|kjarnaskóg", re.I)  # „íbúð“ sem er bara staðarheiti
+
+
 def record(xs, likleg):
     xs = sorted(xs, key=lambda x: (bool(x.get("visir")), -x["id"]))  # vefur sölunnar fyrst (tengill og mynd), Vísir síðast
     best = next((x for x in xs if x["site"] == "byggd"), xs[0])  # Byggð hefur herbergjafjölda
+    if not best.get("ib"):
+        # „Austurbyggð 16, efri hæð“ segir meira en „Austurbyggð 16“ (en „Lækjargata 3, Akureyri“ ekki)
+        best = next((x for x in xs if x.get("ib") and not PLACE_IB.search(x["ib"])), best)
     verd = sorted({x["verd"] for x in xs if x["verd"]})
     mynd = next((x.get("mynd") for x in xs if x.get("mynd")), "")
     r = {"a": best["a"], "gata": best["gata"], "pn": best["pn"], "teg": best["teg"], "m2": best["m2"],
@@ -732,6 +750,21 @@ def selftest():
             or not any(not r.get("likleg") and len(r["solur"]) == 2 and r["nr"] == 9 for r in m):
         bad += 1
         print("VILLA merge", json.dumps(m, ensure_ascii=False))
+    # „Austurbyggð 16“ (FS) og „Austurbyggð 16, efri hæð“ (Hvammur), 180 m² = sama eign; tvær lýstar hæðir sömu stærðar = óljóst, ekki sameinað
+    e = dict(a, site="fs", id=950222, a="Austurbyggð 16", gata="Austurbyggð", nr="16", staf="", ib="", pn=600, m2=180, verd=89900000)
+    f = dict(e, site="kaupa", id=945169, a="Austurbyggð 16, efri hæð", ib="efri hæð", teg="Hæð")
+    m = merge([e, f])
+    if len(m) != 1 or m[0]["a"] != "Austurbyggð 16, efri hæð" or len(m[0]["solur"]) != 2:
+        bad += 1
+        print("VILLA merge Austurbyggð", json.dumps(m, ensure_ascii=False))
+    if len(merge([e, f, dict(f, site="byggd", id=11, a="Austurbyggð 16, neðri hæð", ib="neðri hæð")])) != 3:
+        bad += 1
+        print("VILLA merge: tvær hæðir sömu stærðar áttu ekki að sameinast við „Austurbyggð 16“")
+    g = dict(e, site="byggd", id=21, a="Lækjargata 3", gata="Lækjargata", nr="3", m2=274)
+    m = merge([g, dict(g, site="v94", id=22, a="Lækjargata 3, Akureyri", ib="Akureyri", visir=True)])
+    if len(m) != 1 or m[0]["a"] != "Lækjargata 3":
+        bad += 1
+        print("VILLA merge Lækjargata 3 (Vísir „, Akureyri“)", json.dumps(m, ensure_ascii=False)[:300])
     # Vísir: bil með númeri parast ekki við eign án númers; sama sala + sama heiti = ein skráning
     base = {"pn": 604, "teg": "Atvinnuhúsnæði", "verd_txt": "17.900.000 kr.", "mynd": "", "bær": "604 Akureyri"}
     raw = [dict(base, id=1, titill="Lækjarvellir 1C-119", m2=45.2, ag=216), dict(base, id=2, titill="Lækjarvellir 1C 119", m2=45.2, ag=341),
@@ -754,7 +787,7 @@ def selftest():
     if k != 1 or g[0]["hopur"] != 4 or g[0]["a"] != "Lækjarvellir 1" or len(hop) != 2 or {s["s"] for s in g[0]["solur"]} != {"byggd", "v216", "fs"}:
         bad += 1
         print("VILLA group_units", json.dumps(hop, ensure_ascii=False)[:600])
-    print("Sjálfprófanir: %d villur af %d" % (bad, len(cases) + 5))
+    print("Sjálfprófanir: %d villur af %d" % (bad, len(cases) + 8))
     return 1 if bad else 0
 
 
