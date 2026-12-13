@@ -618,7 +618,7 @@
    "ak": false
   },
   "tknimadur-i-uppsetningu-og-thjonustu-a-gausium-thrifarobotum": {
-   "lm": "2026-12-08T17:29:51Z",
+   "lm": "2026-12-13T11:03:41Z",
    "ak": false
   },
   "tknistarf-a-austurlandi": {
@@ -690,10 +690,6 @@
   },
   "lagerstarfsmadur-og-utkeyrsla-8": {
    "lm": "2026-11-19T09:05:24Z",
-   "ak": false
-  },
-  "bilstjori-lagerstarfsmadur-5": {
-   "lm": "2026-10-31T14:45:12Z",
    "ak": false
   },
   "almenn-umsokn-70": {
@@ -1090,16 +1086,8 @@
    "lm": "2026-12-01T14:34:18Z",
    "ak": false
   },
-  "serkennslustjori-leikskolinn-hnodrabol-11": {
-   "lm": "2026-11-26T09:40:59Z",
-   "ak": false
-  },
   "almenn-umsokn-98": {
    "lm": "2026-10-15T16:35:35Z",
-   "ak": false
-  },
-  "sjukrathjalfari-taugateymi": {
-   "lm": "2026-11-30T08:47:18Z",
    "ak": false
   },
   "housekeeping-weekend-daytime-borgarnes": {
@@ -1236,10 +1224,6 @@
   },
   "asetning-lakkvarnarfilmu-og-lakkvarnarefna-a-bifreidar-3": {
    "lm": "2026-11-19T20:27:38Z",
-   "ak": false
-  },
-  "reyndur-idnadarmadur-oskast-2": {
-   "lm": "2026-12-01T16:25:43Z",
    "ak": false
   },
   "areidanleikaserfrdingur-reliability-engineer": {
@@ -1573,36 +1557,9 @@
    "lm": "2026-11-23T14:01:24Z",
    "ak": false
   },
-  "prentsmidur-nemi-i-prentsmidi-grafiskur-honnudur-oskast-i-utibuid-a-egilsstodum": {
-   "lm": "2026-11-26T10:02:52Z",
-   "ak": false
-  },
-  "oskum-eftir-prentsmid-grafiskum-honnudi-i-umbrot-honnun-og-formhonnun-i-reykjavik": {
-   "lm": "2026-12-07T18:20:21Z",
-   "ak": false
-  },
   "oskum-eftir-vidskiptastjora-i-solu-og-thjonustu-a-umbudum-almennu-prentverki-bokum-og-fl": {
    "lm": "2026-12-06T12:15:23Z",
    "ak": false
-  },
-  "prentsmidur-eda-grafiskur-honnudur-oskast-i-i-utibuid-a-akureyri": {
-   "lm": "2026-11-27T14:22:54Z",
-   "ak": true,
-   "r": {
-    "slug": "prentsmidur-eda-grafiskur-honnudur-oskast-i-i-utibuid-a-akureyri",
-    "t": "Prentsmiður / nemi í prentsmíði / grafískur hönnuður óskast í útibúið á Akureyri",
-    "f": "Prentmet Oddi ehf.",
-    "logo": "https://images.alfred.is/logo/is-8d49ca7d-80f4-44e4-9798-4bbd626ae382.jpeg",
-    "a": "Furuvellir 5, 600 Akureyri",
-    "teg": [
-     "Fullt starf"
-    ],
-    "birt": "2026-11-27",
-    "frestur": "2026-12-14",
-    "utrunnid": false,
-    "almenn": false,
-    "fjarvinna": false
-   }
   },
   "starfsmadur-a-fjarmalasvid-innheimta-2": {
    "lm": "2026-11-30T09:23:00Z",
@@ -1650,10 +1607,6 @@
   },
   "nam-i-flugumferdarstjorn-4": {
    "lm": "2026-12-01T14:40:47Z",
-   "ak": false
-  },
-  "leikskolakennari-a-hnodrabol-25": {
-   "lm": "2026-11-20T15:42:41Z",
    "ak": false
   },
   "verkstjori-verkefnastjori-i-byggingarframkvmdum": {
@@ -2320,7 +2273,7 @@
    "ak": false
   },
   "kirkjuvordur-50-100": {
-   "lm": "2026-12-12T17:09:08Z",
+   "lm": "2026-12-13T10:03:34Z",
    "ak": false
   },
   "hlutastarf-aldur-20": {
@@ -2328,7 +2281,7 @@
    "ak": false
   }
  },
- "fjoldi": 516,
+ "fjoldi": 508,
  "sidast": {
   "alfred": [
    {
@@ -2439,19 +2392,6 @@
     "birt": "2026-11-30",
     "frestur": "2026-12-13",
     "url": "https://alfred.is/starf/taktu-vid-keflunu-serfrdingur-framkvmda",
-    "h": "alfred"
-   },
-   {
-    "t": "Prentsmiður / nemi í prentsmíði / grafískur hönnuður óskast í útibúið á Akureyri",
-    "f": "Prentmet Oddi ehf.",
-    "logo": "https://images.alfred.is/logo/is-8d49ca7d-80f4-44e4-9798-4bbd626ae382.jpeg",
-    "a": "Furuvellir 5, 600 Akureyri",
-    "teg": [
-     "Fullt starf"
-    ],
-    "birt": "2026-11-27",
-    "frestur": "2026-12-14",
-    "url": "https://alfred.is/starf/prentsmidur-eda-grafiskur-honnudur-oskast-i-i-utibuid-a-akureyri",
     "h": "alfred"
    },
    {
@@ -2830,7 +2770,6 @@
   "https://alfred.is/starf/solufulltrui-66-nordur-akureyri": "",
   "https://alfred.is/starf/icewear-godafossi-solufulltruar": "",
   "https://alfred.is/starf/taktu-vid-keflunu-serfrdingur-framkvmda": "",
-  "https://alfred.is/starf/prentsmidur-eda-grafiskur-honnudur-oskast-i-i-utibuid-a-akureyri": "",
   "https://alfred.is/starf/vertu-med-okkur-i-lidi-serfrdingur-kerfisvarna-2": "",
   "https://alfred.is/starf/hotel-kea-leitar-ad-starfsmanni-i-gestamottoku-a-nturvakt": "",
   "https://alfred.is/starf/microsoft-365-serfrdingur": "",
