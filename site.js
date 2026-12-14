@@ -232,12 +232,26 @@ function sponsor(page) {
 // Sama nafnlausa heimsóknatalning og áður (tilviljanakennt auðkenni í vafranum, engin IP-tala vistuð)
 function visit(view) {
   var id = ""; try { id = localStorage.getItem("vid") || ""; if (!id) { id = Math.random().toString(36).slice(2) + Date.now().toString(36); localStorage.setItem("vid", id); } } catch (e) { id = "s" + Math.random().toString(36).slice(2) + Date.now().toString(36); }
+  // „Ekki telja þetta tæki“ (fyrir eigin tæki): opna síðuna með ?ekkitelja – ?telja afturkallar. Gildir fyrir þennan vafra.
+  var q = location.search, off = false;
+  try {
+    if (/[?&]ekkitelja\b/.test(q)) { localStorage.setItem("ekkitelja", "1"); navigator.sendBeacon(API + "/ignore", JSON.stringify({ i: id, on: 1 })); alertBar("Þetta tæki er ekki talið í heimsóknatölunum (?telja afturkallar)."); }
+    else if (/[?&]telja\b/.test(q)) { localStorage.removeItem("ekkitelja"); navigator.sendBeacon(API + "/ignore", JSON.stringify({ i: id, on: 0 })); alertBar("Þetta tæki er talið aftur."); }
+    off = localStorage.getItem("ekkitelja") === "1";
+  } catch (e) {}
+  if (off) return;
   function ping() { if (document.hidden) return; try { navigator.sendBeacon(API + "/visit", JSON.stringify({ i: id, v: view })); } catch (e) {} }
   ping(); setInterval(ping, 120000); document.addEventListener("visibilitychange", function () { if (!document.hidden) ping(); });
+}
+function alertBar(msg) {
+  var d = document.createElement("div"); d.textContent = msg; d.setAttribute("role", "status");
+  d.style.cssText = "position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:#14202b;color:#fff;padding:10px 14px;border-radius:10px;font-size:14px;z-index:9999;max-width:90vw;box-shadow:0 4px 14px rgba(0,0,0,.25)";
+  document.body.appendChild(d); setTimeout(function () { d.remove(); }, 6000);
 }
 // Smellur á frétt telst í „Mest lesið“ (sami teljari og appið)
 document.addEventListener("click", function (e) {
   var a = e.target.closest && e.target.closest("a[data-track]"); if (!a) return;
+  try { if (localStorage.getItem("ekkitelja") === "1") return; } catch (x) {}
   try { navigator.sendBeacon(API + "/click", a.href); } catch (x) {}
 });
 
