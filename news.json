@@ -1,5 +1,17 @@
 [
   {
+    "title": "Viðtalstími bæjarfulltrúa fimmtudaginn 17. desember",
+    "link": "https://www.akureyri.is/vidtalstimi-baejarfulltrua-fimmtudaginn-17-desember",
+    "summary": "Boðið er upp á þrjú 30 mínútna viðtöl og þarf að bóka tíma fyrirfram á akureyri.is",
+    "date": "2026-12-14T10:14:31+00:00",
+    "image": "https://akureyri.payload.is/api/media/file/hlynur-johannsson-og-gunnar-mar-gunnarsson-1800x1044.png",
+    "source": "Akureyrarbær",
+    "category": "Bærinn",
+    "cats": [
+      "Bærinn"
+    ]
+  },
+  {
     "title": "Frábærir KA-menn völtuðu yfir Valsara",
     "link": "https://www.akureyri.net/is/moya/news/frabaerir-ka-menn-voltudu-yfir-valsara",
     "summary": "KA-menn fóru á kostum þegar Valsarar komu í heimsókn í gær í Olísdeildinni í handbolta, efstu deild Íslandsmótsins. Liðin voru í þriðja og fjórða sæti deildarinnar fyrir leikinn, KA með 22 stig en Valur 20 og eflaust hafa flestir reiknað með jafnri o...",
@@ -89,6 +101,18 @@
     "title": "Undirbúningur fyrir þyrlu á Akureyri hafinn",
     "link": "https://www.ruv.is/frettir/innlent/2026-12-13-undirbuningur-fyrir-thyrlu-a-akureyri-hafinn-495885/",
     "summary": "Undirbúningur fyrir bækistöð þyrlu Landhelgisgæslunnar á Akureyrarflugvelli er komin af stað. Deiliskipulag er klárt og byrjað að grafa rannsóknarholur á væntanlegri lóð.",
+    "date": "2026-12-13T21:20:44+00:00",
+    "image": "https://myndir.ruv.is/eyJidWNrZXQiOiAicnV2LXByb2QtcnV2aXMtcHVibGljIiwgImtleSI6ICJtZWRpYS9wdWJsaWMvb3JpZ2luYWxfaW1hZ2VzL0FLX2ZsdWd2b2xsdXItMy5qcGciLCAiZWRpdHMiOiB7InRvRm9ybWF0IjogIndlYnAiLCAid2VicCI6IHsicXVhbGl0eSI6IDYwfSwgInJlc2l6ZSI6IHsid2lkdGgiOiAiMTYwMCIsICJmaXQiOiAiY292ZXIiLCAiaGVpZ2h0IjogIjkwMCJ9fX0=",
+    "source": "RÚV",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
+    "title": "Undirbúningur hafinn fyrir þyrlu á Akureyri",
+    "link": "https://www.ruv.is/frettir/innlent/2026-12-13-undirbuningur-hafinn-fyrir-thyrlu-a-akureyri-495885/",
+    "summary": "Byrjað er að undirbúa bækistöð fyrir þyrlu Landhelgisgæslunnar á Akureyrarflugvelli. Deiliskipulagi er lokið og byrjað að grafa rannsóknarholur á lóðinni.",
     "date": "2026-12-13T21:20:44+00:00",
     "image": "https://myndir.ruv.is/eyJidWNrZXQiOiAicnV2LXByb2QtcnV2aXMtcHVibGljIiwgImtleSI6ICJtZWRpYS9wdWJsaWMvb3JpZ2luYWxfaW1hZ2VzL0FLX2ZsdWd2b2xsdXItMy5qcGciLCAiZWRpdHMiOiB7InRvRm9ybWF0IjogIndlYnAiLCAid2VicCI6IHsicXVhbGl0eSI6IDYwfSwgInJlc2l6ZSI6IHsid2lkdGgiOiAiMTYwMCIsICJmaXQiOiAiY292ZXIiLCAiaGVpZ2h0IjogIjkwMCJ9fX0=",
     "source": "RÚV",
@@ -4855,18 +4879,6 @@
     "category": "Nærsveitir",
     "cats": [
       "Nærsveitir"
-    ]
-  },
-  {
-    "title": "MindSpring styrkir foreldra í nýju samfélagi",
-    "link": "https://www.akureyri.is/namskeid-fyrir-foreldra-med-flottabakgrunn",
-    "summary": "Fyrsti hópurinn á Akureyri hefur lokið MindSpring-námskeiði á vegum samræmdrar móttöku flóttafólks.",
-    "date": "2026-11-16T10:56:47+00:00",
-    "image": "https://akureyri.payload.is/api/media/file/mindspring-2000x1500.jpg",
-    "source": "Akureyrarbær",
-    "category": "Bærinn",
-    "cats": [
-      "Bærinn"
     ]
   },
   {
