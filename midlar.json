@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-14T12:10:56+00:00",
+ "uppfaert": "2026-12-14T12:20:55+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -70,9 +70,9 @@
    "midill": "Hörgársveit",
    "straumur_virkar": true,
    "villa": null,
-   "nyjast": "2026-12-10",
-   "dagar": 4,
-   "vidvorun": true
+   "nyjast": "2026-12-14",
+   "dagar": 0,
+   "vidvorun": false
   },
   {
    "midill": "Grýtubakkahreppur",
