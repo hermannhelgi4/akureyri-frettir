@@ -3415,6 +3415,158 @@
    "items": [
     {
      "site": "fs",
+     "id": 950855,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/950855",
+     "a": "Stekkjartún 32, íb. 401",
+     "gata": "Stekkjartún",
+     "nr": "32",
+     "staf": "",
+     "ib": "401",
+     "pn": 600,
+     "teg": "Fjölbýli",
+     "m2": 103.0,
+     "herb": null,
+     "verd": 83500000,
+     "verd_txt": null,
+     "leiga": false,
+     "listamynd": "/thumb.php?file=fasteignir/950855/950855_186620_1.jpg&size=560x420",
+     "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/950855/950855_186620_1.jpg&size=560x420"
+    },
+    {
+     "site": "fs",
+     "id": 950802,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/950802",
+     "a": "Núpasíða 2d",
+     "gata": "Núpasíða",
+     "nr": "2",
+     "staf": "d",
+     "ib": "",
+     "pn": 603,
+     "teg": "Fjölbýli",
+     "m2": 128.0,
+     "herb": null,
+     "verd": 89600000,
+     "verd_txt": null,
+     "leiga": false,
+     "listamynd": "/thumb.php?file=fasteignir/950802/950802_994894_1.jpg&size=560x420",
+     "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/950802/950802_994894_1.jpg&size=560x420"
+    },
+    {
+     "site": "fs",
+     "id": 950801,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/950801",
+     "a": "Klettagerði 2",
+     "gata": "Klettagerði",
+     "nr": "2",
+     "staf": "",
+     "ib": "",
+     "pn": 600,
+     "teg": "Einbýli",
+     "m2": 193.0,
+     "herb": null,
+     "verd": 137900000,
+     "verd_txt": null,
+     "leiga": false,
+     "listamynd": "/thumb.php?file=fasteignir/950801/950801_219698_1.jpg&size=560x420",
+     "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/950801/950801_219698_1.jpg&size=560x420"
+    },
+    {
+     "site": "fs",
+     "id": 950800,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/950800",
+     "a": "Hulduholt 5",
+     "gata": "Hulduholt",
+     "nr": "5",
+     "staf": "",
+     "ib": "",
+     "pn": 603,
+     "teg": "Raðhús",
+     "m2": 150.0,
+     "herb": null,
+     "verd": null,
+     "verd_txt": null,
+     "leiga": false,
+     "listamynd": "/thumb.php?file=fasteignir/950800/950800_230779_1.jpg&size=560x420",
+     "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/950800/950800_230779_1.jpg&size=560x420"
+    },
+    {
+     "site": "fs",
+     "id": 950799,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/950799",
+     "a": "Lækjarmói 8, íb. 303",
+     "gata": "Lækjarmói",
+     "nr": "8",
+     "staf": "",
+     "ib": "303",
+     "pn": 603,
+     "teg": "Fjölbýli",
+     "m2": 71.0,
+     "herb": null,
+     "verd": 57900000,
+     "verd_txt": null,
+     "leiga": false,
+     "listamynd": "/thumb.php?file=fasteignir/950799/950799_99577_1.jpg&size=560x420",
+     "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/950799/950799_99577_1.jpg&size=560x420"
+    },
+    {
+     "site": "fs",
+     "id": 950797,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/950797",
+     "a": "Hofsbót 4, íb. 202",
+     "gata": "Hofsbót",
+     "nr": "4",
+     "staf": "",
+     "ib": "202",
+     "pn": 600,
+     "teg": "Atvinnuhúsnæði",
+     "m2": 167.0,
+     "herb": null,
+     "verd": 65900000,
+     "verd_txt": null,
+     "leiga": false,
+     "listamynd": "/thumb.php?file=fasteignir/950797/950797_888745_1.jpg&size=560x420",
+     "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/950797/950797_888745_1.jpg&size=560x420"
+    },
+    {
+     "site": "fs",
+     "id": 950796,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/950796",
+     "a": "Gudmannshagi 1, íb. 403",
+     "gata": "Gudmannshagi",
+     "nr": "1",
+     "staf": "",
+     "ib": "403",
+     "pn": 600,
+     "teg": "Fjölbýli",
+     "m2": 79.0,
+     "herb": null,
+     "verd": 69900000,
+     "verd_txt": null,
+     "leiga": false,
+     "listamynd": "/thumb.php?file=fasteignir/950796/950796_465248_1.jpg&size=560x420",
+     "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/950796/950796_465248_1.jpg&size=560x420"
+    },
+    {
+     "site": "fs",
+     "id": 950794,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/950794",
+     "a": "Álfabyggð 20, íb. 101",
+     "gata": "Álfabyggð",
+     "nr": "20",
+     "staf": "",
+     "ib": "101",
+     "pn": 600,
+     "teg": "Hæð",
+     "m2": 103.0,
+     "herb": null,
+     "verd": 59900000,
+     "verd_txt": null,
+     "leiga": false,
+     "listamynd": "/thumb.php?file=fasteignir/950794/950794_812792_1.jpg&size=560x420",
+     "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/950794/950794_812792_1.jpg&size=560x420"
+    },
+    {
+     "site": "fs",
      "id": 950323,
      "url": "https://www.fsfasteignir.is/soluskra/eign/950323",
      "a": "Týsnes 8, íb. 102",
@@ -3733,84 +3885,8 @@
      "verd": 43500000,
      "verd_txt": null,
      "leiga": false,
-     "listamynd": "/thumb.php?file=fasteignir/947451/947451_302790_1.jpg&size=560x420",
+     "listamynd": "/thumb.php?file=fasteignir/947451/947451_520641_1.jpg&size=560x420",
      "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/947451/947451_302790_1.jpg&size=560x420"
-    },
-    {
-     "site": "fs",
-     "id": 947032,
-     "url": "https://www.fsfasteignir.is/soluskra/eign/947032",
-     "a": "Vestursíða 20, íb. 101",
-     "gata": "Vestursíða",
-     "nr": "20",
-     "staf": "",
-     "ib": "101",
-     "pn": 603,
-     "teg": "Fjölbýli",
-     "m2": 74.0,
-     "herb": null,
-     "verd": 48900000,
-     "verd_txt": null,
-     "leiga": false,
-     "listamynd": "/thumb.php?file=fasteignir/947032/947032_782740_1.jpg&size=560x420",
-     "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/947032/947032_301399_1.jpg&size=560x420"
-    },
-    {
-     "site": "fs",
-     "id": 946974,
-     "url": "https://www.fsfasteignir.is/soluskra/eign/946974",
-     "a": "Gudmannshagi 1, íb. 403",
-     "gata": "Gudmannshagi",
-     "nr": "1",
-     "staf": "",
-     "ib": "403",
-     "pn": 600,
-     "teg": "Fjölbýli",
-     "m2": 79.0,
-     "herb": null,
-     "verd": 69900000,
-     "verd_txt": null,
-     "leiga": false,
-     "listamynd": "/thumb.php?file=fasteignir/946974/946974_958036_1.jpg&size=560x420",
-     "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/946974/946974_958036_1.jpg&size=560x420"
-    },
-    {
-     "site": "fs",
-     "id": 946939,
-     "url": "https://www.fsfasteignir.is/soluskra/eign/946939",
-     "a": "Klettagerði 2",
-     "gata": "Klettagerði",
-     "nr": "2",
-     "staf": "",
-     "ib": "",
-     "pn": 600,
-     "teg": "Einbýli",
-     "m2": 193.0,
-     "herb": null,
-     "verd": 137900000,
-     "verd_txt": null,
-     "leiga": false,
-     "listamynd": "/thumb.php?file=fasteignir/946939/946939_588639_1.jpg&size=560x420",
-     "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/946939/946939_588639_1.jpg&size=560x420"
-    },
-    {
-     "site": "fs",
-     "id": 946930,
-     "url": "https://www.fsfasteignir.is/soluskra/eign/946930",
-     "a": "Núpasíða 2d",
-     "gata": "Núpasíða",
-     "nr": "2",
-     "staf": "d",
-     "ib": "",
-     "pn": 603,
-     "teg": "Fjölbýli",
-     "m2": 128.0,
-     "herb": null,
-     "verd": 89600000,
-     "verd_txt": null,
-     "leiga": false,
-     "listamynd": "/thumb.php?file=fasteignir/946930/946930_779509_1.jpg&size=560x420",
-     "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/946930/946930_779509_1.jpg&size=560x420"
     },
     {
      "site": "fs",
@@ -3833,25 +3909,6 @@
     },
     {
      "site": "fs",
-     "id": 945161,
-     "url": "https://www.fsfasteignir.is/soluskra/eign/945161",
-     "a": "Lækjarmói 8, íb. 303",
-     "gata": "Lækjarmói",
-     "nr": "8",
-     "staf": "",
-     "ib": "303",
-     "pn": 603,
-     "teg": "Fjölbýli",
-     "m2": 71.0,
-     "herb": null,
-     "verd": 57900000,
-     "verd_txt": null,
-     "leiga": false,
-     "listamynd": "/thumb.php?file=fasteignir/945161/945161_772672_1.jpg&size=560x420",
-     "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/945161/945161_772672_1.jpg&size=560x420"
-    },
-    {
-     "site": "fs",
      "id": 945159,
      "url": "https://www.fsfasteignir.is/soluskra/eign/945159",
      "a": "Lækjarmói 6, íb. 501",
@@ -3868,25 +3925,6 @@
      "leiga": false,
      "listamynd": "/thumb.php?file=fasteignir/945159/945159_726781_1.jpg&size=560x420",
      "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/945159/945159_726781_1.jpg&size=560x420"
-    },
-    {
-     "site": "fs",
-     "id": 945155,
-     "url": "https://www.fsfasteignir.is/soluskra/eign/945155",
-     "a": "Álfabyggð 20, íb. 101",
-     "gata": "Álfabyggð",
-     "nr": "20",
-     "staf": "",
-     "ib": "101",
-     "pn": 600,
-     "teg": "Hæð",
-     "m2": 103.0,
-     "herb": null,
-     "verd": 59900000,
-     "verd_txt": null,
-     "leiga": false,
-     "listamynd": "/thumb.php?file=fasteignir/945155/945155_473617_1.jpg&size=560x420",
-     "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/945155/945155_473617_1.jpg&size=560x420"
     },
     {
      "site": "fs",
@@ -4061,25 +4099,6 @@
     },
     {
      "site": "fs",
-     "id": 943035,
-     "url": "https://www.fsfasteignir.is/soluskra/eign/943035",
-     "a": "Hulduholt 5",
-     "gata": "Hulduholt",
-     "nr": "5",
-     "staf": "",
-     "ib": "",
-     "pn": 603,
-     "teg": "Raðhús",
-     "m2": 150.0,
-     "herb": null,
-     "verd": null,
-     "verd_txt": null,
-     "leiga": false,
-     "listamynd": "/thumb.php?file=fasteignir/943035/943035_246543_1.jpg&size=560x420",
-     "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/943035/943035_246543_1.jpg&size=560x420"
-    },
-    {
-     "site": "fs",
      "id": 941514,
      "url": "https://www.fsfasteignir.is/soluskra/eign/941514",
      "a": "Lækjarmói 8, íb. 403",
@@ -4248,44 +4267,6 @@
      "leiga": false,
      "listamynd": "/thumb.php?file=fasteignir/941388/941388_757532_1.jpg&size=560x420",
      "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/941388/941388_757532_1.jpg&size=560x420"
-    },
-    {
-     "site": "fs",
-     "id": 940199,
-     "url": "https://www.fsfasteignir.is/soluskra/eign/940199",
-     "a": "Hofsbót 4, íb. 202",
-     "gata": "Hofsbót",
-     "nr": "4",
-     "staf": "",
-     "ib": "202",
-     "pn": 600,
-     "teg": "Atvinnuhúsnæði",
-     "m2": 167.0,
-     "herb": null,
-     "verd": 65900000,
-     "verd_txt": null,
-     "leiga": false,
-     "listamynd": "/thumb.php?file=fasteignir/940199/940199_656184_1.jpg&size=560x420",
-     "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/940199/940199_656184_1.jpg&size=560x420"
-    },
-    {
-     "site": "fs",
-     "id": 932700,
-     "url": "https://www.fsfasteignir.is/soluskra/eign/932700",
-     "a": "Stekkjartún 32, íb. 401",
-     "gata": "Stekkjartún",
-     "nr": "32",
-     "staf": "",
-     "ib": "401",
-     "pn": 600,
-     "teg": "Fjölbýli",
-     "m2": 103.0,
-     "herb": null,
-     "verd": 83500000,
-     "verd_txt": null,
-     "leiga": false,
-     "listamynd": "/thumb.php?file=fasteignir/932700/932700_882834_1.jpg&size=560x420",
-     "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/932700/932700_882834_1.jpg&size=560x420"
     },
     {
      "site": "fs",
@@ -4459,7 +4440,7 @@
      "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/732603/732603_27978_1.jpg&size=560x420"
     }
    ],
-   "alls": 55
+   "alls": 54
   },
   "eignaver": {
    "items": [
@@ -9013,14 +8994,8 @@
   "kasa:872841": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/872841/872841_851855_1.jpg&size=560x420",
   "kasa:811745": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/811745/811745_563440_1.jpg&size=560x420",
   "fs:947451": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/947451/947451_302790_1.jpg&size=560x420",
-  "fs:947032": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/947032/947032_301399_1.jpg&size=560x420",
-  "fs:946974": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/946974/946974_958036_1.jpg&size=560x420",
-  "fs:946939": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/946939/946939_588639_1.jpg&size=560x420",
-  "fs:946930": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/946930/946930_779509_1.jpg&size=560x420",
   "fs:945164": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/945164/945164_653617_1.jpg&size=560x420",
-  "fs:945161": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/945161/945161_772672_1.jpg&size=560x420",
   "fs:945159": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/945159/945159_726781_1.jpg&size=560x420",
-  "fs:945155": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/945155/945155_473617_1.jpg&size=560x420",
   "fs:944150": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/944150/944150_11257_1.jpg&size=560x420",
   "fs:944149": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/944149/944149_840911_1.jpg&size=560x420",
   "fs:944120": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/944120/944120_356947_1.jpg&size=560x420",
@@ -9030,7 +9005,6 @@
   "fs:943064": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/943064/943064_107507_1.jpg&size=560x420",
   "fs:943043": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/943043/943043_313990_1.jpg&size=560x420",
   "fs:943037": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/943037/943037_146307_1.jpg&size=560x420",
-  "fs:943035": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/943035/943035_246543_1.jpg&size=560x420",
   "fs:941514": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/941514/941514_609174_1.jpg&size=560x420",
   "fs:941513": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/941513/941513_828123_1.jpg&size=560x420",
   "fs:941494": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/941494/941494_498357_1.jpg&size=560x420",
@@ -9040,8 +9014,6 @@
   "fs:941390": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/941390/941390_828618_1.jpg&size=560x420",
   "fs:941389": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/941389/941389_141736_1.jpg&size=560x420",
   "fs:941388": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/941388/941388_757532_1.jpg&size=560x420",
-  "fs:940199": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/940199/940199_656184_1.jpg&size=560x420",
-  "fs:932700": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/932700/932700_882834_1.jpg&size=560x420",
   "fs:930922": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/930922/930922_917204_1.jpg&size=560x420",
   "fs:924194": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/924194/924194_258592_1.jpg&size=560x420",
   "fs:921062": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/921062/921062_105308_1.jpg&size=560x420",
@@ -9306,7 +9278,15 @@
   "kaupa:950273": "https://www.kaupa.is/thumb.php?file=fasteignir/950273/950273_745032_1.jpg&size=560x420",
   "kaupa:950433": "https://www.kaupa.is/thumb.php?file=fasteignir/950433/950433_926621_1.jpg&size=560x420",
   "kaupa:950263": "https://www.kaupa.is/thumb.php?file=fasteignir/950263/950263_141651_1.jpg&size=560x420",
-  "kaupa:950260": "https://www.kaupa.is/thumb.php?file=fasteignir/950260/950260_823813_1.jpg&size=560x420"
+  "kaupa:950260": "https://www.kaupa.is/thumb.php?file=fasteignir/950260/950260_823813_1.jpg&size=560x420",
+  "fs:950855": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/950855/950855_186620_1.jpg&size=560x420",
+  "fs:950802": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/950802/950802_994894_1.jpg&size=560x420",
+  "fs:950801": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/950801/950801_219698_1.jpg&size=560x420",
+  "fs:950800": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/950800/950800_230779_1.jpg&size=560x420",
+  "fs:950799": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/950799/950799_99577_1.jpg&size=560x420",
+  "fs:950797": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/950797/950797_888745_1.jpg&size=560x420",
+  "fs:950796": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/950796/950796_465248_1.jpg&size=560x420",
+  "fs:950794": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/950794/950794_812792_1.jpg&size=560x420"
  },
  "visir": {
   "solur": {
@@ -9482,7 +9462,6 @@
    "1167438": 87,
    "1167342": 87,
    "1167312": 87,
-   "1166992": 87,
    "1166990": 87,
    "1166989": 87,
    "1166988": 87,
@@ -9490,14 +9469,9 @@
    "1166986": 87,
    "1166985": 87,
    "1166984": 87,
-   "1166983": 87,
-   "1166982": 87,
    "1165782": 87,
    "1165585": 87,
-   "1165160": 87,
-   "1165159": 87,
    "1165157": 87,
-   "1164227": 87,
    "1163927": 87,
    "1163926": 87,
    "1163816": 87,
@@ -9505,7 +9479,6 @@
    "1163636": 87,
    "1162975": 87,
    "1162085": 87,
-   "1162084": 87,
    "1162083": 87,
    "1162012": 87,
    "1162007": 87,
@@ -9522,18 +9495,14 @@
    "1161234": 87,
    "1161233": 87,
    "1161228": 87,
-   "1161217": 87,
    "1160884": 87,
    "1159476": 87,
    "1158425": 87,
-   "1157253": 87,
    "1157250": 87,
-   "1156899": 87,
    "1156825": 87,
    "1156821": 87,
    "1156819": 87,
    "260017": 87,
-   "1156811": 87,
    "1156809": 87,
    "1156808": 87,
    "1156807": 87,
@@ -9553,7 +9522,6 @@
    "1153292": 87,
    "1153279": 87,
    "1153140": 87,
-   "1151528": 87,
    "1151105": 87,
    "1149711": 87,
    "1148779": 87,
@@ -9608,7 +9576,6 @@
    "1127763": 87,
    "1123018": 87,
    "1122576": 87,
-   "1120560": 87,
    "1120042": 87,
    "1120035": 87,
    "1120034": 87,
@@ -9846,7 +9813,6 @@
    "713825": 146,
    "1164016": 213,
    "1162811": 213,
-   "1162082": 213,
    "1157505": 213,
    "1157044": 213,
    "1156972": 213,
@@ -10018,14 +9984,7 @@
    "1166376": 341,
    "1161981": 341,
    "1161045": 341,
-   "1160911": 341,
-   "1160843": 341,
-   "1160825": 341,
    "1156887": 341,
-   "1156886": 341,
-   "1156884": 341,
-   "1156881": 341,
-   "1156880": 341,
    "1154987": 341,
    "1154986": 341,
    "1154959": 341,
@@ -10035,7 +9994,6 @@
    "1152853": 341,
    "1152821": 341,
    "1152813": 341,
-   "1152811": 341,
    "1149689": 341,
    "1149688": 341,
    "1149664": 341,
@@ -10045,11 +10003,8 @@
    "1149445": 341,
    "1149439": 341,
    "1149437": 341,
-   "1146935": 341,
    "1146927": 341,
    "1146924": 341,
-   "1131311": 341,
-   "1129039": 341,
    "1127815": 341,
    "1115019": 341,
    "1108665": 341,
@@ -10058,11 +10013,6 @@
    "951784": 341,
    "889871": 341,
    "888797": 341,
-   "887676": 341,
-   "684341": 341,
-   "684335": 341,
-   "684327": 341,
-   "684320": 341,
    "676974": 341,
    "1142703": 345,
    "987537": 356,
@@ -10082,7 +10032,6 @@
    "1168032": 341,
    "1167947": 87,
    "1167905": 87,
-   "373543": 87,
    "1167881": 372,
    "1167880": 372,
    "1167879": 372,
@@ -10091,17 +10040,43 @@
    "1168328": 87,
    "1168724": 50,
    "1168723": 50,
-   "1168681": 50
+   "1168681": 50,
+   "1169069": 87,
+   "1169647": 87,
+   "1169583": 87,
+   "1169582": 87,
+   "1169545": 87,
+   "1169544": 87,
+   "1169543": 87,
+   "1169524": 87,
+   "323061": 87,
+   "1169275": 213,
+   "1169136": 341,
+   "1048236": 341,
+   "1169106": 87,
+   "1169068": 87,
+   "1169067": 87,
+   "1169066": 341,
+   "1169065": 341,
+   "1169064": 341,
+   "1169063": 341,
+   "1169062": 341,
+   "1169061": 341,
+   "1169060": 341,
+   "1169059": 341,
+   "1169058": 341,
+   "1169057": 87,
+   "1169056": 87
   },
   "raw": [
    {
-    "id": 1164227,
+    "id": 1169069,
     "titill": "Stapasíða 11e",
     "bær": "603 Akureyri",
     "teg": "Raðhús/Parhús",
     "m2": 164.6,
     "verd_txt": "92.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1164227/92375c96533fe8619e5485ed5e25ab19-640x400.jpg",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1169069/c4d3d979f2abbbb8b4c293d05c50d412-640x400.jpg",
     "ag": 87
    },
    {
@@ -10112,6 +10087,266 @@
     "m2": 80.9,
     "verd_txt": "63.250.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1166989/0f011710faa04f76204c9207b7a679a8-640x400.jpg",
+    "ag": 87
+   },
+   {
+    "id": 1169647,
+    "titill": "Týsnes 6",
+    "bær": "603 Akureyri",
+    "teg": "Atvinnuhúsnæði",
+    "m2": 150.0,
+    "verd_txt": "69.500.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1169647/acb2737a8d6cf8b820ee051ba37587bc-358x224.jpg",
+    "ag": 87
+   },
+   {
+    "id": 1169583,
+    "titill": "Fossagil 6",
+    "bær": "603 Akureyri",
+    "teg": "Einbýli",
+    "m2": 205.3,
+    "verd_txt": "148.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1169583/e7276ddb64cd93ca7e01e82aed7fe5bc-358x224.jpg",
+    "ag": 87
+   },
+   {
+    "id": 1169582,
+    "titill": "Vættagil 6",
+    "bær": "603 Akureyri",
+    "teg": "Parhús",
+    "m2": 161.9,
+    "verd_txt": "106.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1169582/3d2ace15d6f06632020aa968a6d8c1b0-358x224.jpg",
+    "ag": 87
+   },
+   {
+    "id": 1169545,
+    "titill": "Lónsvegur 11 íbúð 103",
+    "bær": "604 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 72.1,
+    "verd_txt": "57.250.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1169545/4cd20270c6424e1246a490a953b31f4f-358x224.jpg",
+    "ag": 87
+   },
+   {
+    "id": 1169544,
+    "titill": "Lónsvegur 11 íbúð 101",
+    "bær": "604 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 58.5,
+    "verd_txt": "49.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1169544/94e83d0baedb67c018596d616a6f7acd-358x224.jpg",
+    "ag": 87
+   },
+   {
+    "id": 1169543,
+    "titill": "Lónsvegur 11 íbúð 102",
+    "bær": "604 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 53.9,
+    "verd_txt": "45.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1169543/a4ed239c15f00945d11b8ccceb5e2814-358x224.jpg",
+    "ag": 87
+   },
+   {
+    "id": 1169524,
+    "titill": "Vestursíða 20 íbúð 302",
+    "bær": "603 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 53.2,
+    "verd_txt": "39.500.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1169524/f7a9a82de42827254d749e8ee539d900-358x224.jpg",
+    "ag": 87
+   },
+   {
+    "id": 323061,
+    "titill": "Sólvellir 3",
+    "bær": "600 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 99.6,
+    "verd_txt": "61.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/323061/4843b174499cec35ae0f86054862b217-358x224.jpg",
+    "ag": 87
+   },
+   {
+    "id": 1169275,
+    "titill": "Reynihlíð 9D",
+    "bær": "604 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 99.8,
+    "verd_txt": "74.000.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1169275/b553dd8a634af1630c1390c96f702fc2-358x224.jpg",
+    "ag": 213
+   },
+   {
+    "id": 1169136,
+    "titill": "Stekkjartún 32 401",
+    "bær": "600 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 103.6,
+    "verd_txt": "83.500.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1169136/11706f15542db177a0dddbf97b36bb0d-358x224.jpg",
+    "ag": 341
+   },
+   {
+    "id": 1048236,
+    "titill": "Hagaskógur 1",
+    "bær": "604 Akureyri",
+    "teg": "Einbýli",
+    "m2": 249.6,
+    "verd_txt": "194.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1048236/93a472b5e9faf684bba0ab450a8fe860-358x224.jpg",
+    "ag": 341
+   },
+   {
+    "id": 1169106,
+    "titill": "Týsnes 14a eign 114",
+    "bær": "603 Akureyri",
+    "teg": "Atvinnuhúsnæði",
+    "m2": 76.7,
+    "verd_txt": "33.500.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1169106/939ef3ced78382b82d6a7311a45f8715-358x224.jpg",
+    "ag": 87
+   },
+   {
+    "id": 1169068,
+    "titill": "Hafnarstræti 100 íbúð 204",
+    "bær": "600 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 53.2,
+    "verd_txt": "38.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1169068/f25c8c4008fe52c4a74dab72019d540f-358x224.jpg",
+    "ag": 87
+   },
+   {
+    "id": 1169067,
+    "titill": "Lindasíða 51 nh með bílskúr",
+    "bær": "603 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 110.4,
+    "verd_txt": "68.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1169067/d8d520b72aef8ff44161698848c824aa-358x224.jpg",
+    "ag": 87
+   },
+   {
+    "id": 1169066,
+    "titill": "Reynihlíð 20B 202",
+    "bær": "604 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 165.6,
+    "verd_txt": "113.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1169066/a80ab7ca679d99833b87bfc56f864bcc-358x224.jpg",
+    "ag": 341
+   },
+   {
+    "id": 1169065,
+    "titill": "Núpasíða 2 D",
+    "bær": "603 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 128.0,
+    "verd_txt": "89.600.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1169065/56625a50a9c303ef53d7b9258350f37f-358x224.jpg",
+    "ag": 341
+   },
+   {
+    "id": 1169064,
+    "titill": "Klettagerði 2",
+    "bær": "600 Akureyri",
+    "teg": "Einbýli",
+    "m2": 193.3,
+    "verd_txt": "137.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1169064/a69e0d08a347d99923a1e470601d8494-358x224.jpg",
+    "ag": 341
+   },
+   {
+    "id": 1169063,
+    "titill": "Lækjarmói 8 303",
+    "bær": "603 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 71.4,
+    "verd_txt": "57.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1169063/36b3e11c49690419b32f9b1231e86dfc-358x224.jpg",
+    "ag": 341
+   },
+   {
+    "id": 1169062,
+    "titill": "Hulduholt 5",
+    "bær": "603 Akureyri",
+    "teg": "Raðhús/Parhús",
+    "m2": 150.7,
+    "verd_txt": "Tilboð",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1169062/164883f819b21a91614dab5927ed355d-358x224.jpg",
+    "ag": 341
+   },
+   {
+    "id": 1169061,
+    "titill": "Hofsbót 4 202",
+    "bær": "600 Akureyri",
+    "teg": "Atvinnuhúsnæði",
+    "m2": 167.0,
+    "verd_txt": "65.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1169061/6de38c0992c67d48dc6cabedc86b518c-358x224.jpg",
+    "ag": 341
+   },
+   {
+    "id": 1169060,
+    "titill": "Gudmannshagi 1 403",
+    "bær": "600 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 79.1,
+    "verd_txt": "69.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1169060/5783ccc02626adbe1b8c0ec3ce17c1ba-358x224.jpg",
+    "ag": 341
+   },
+   {
+    "id": 1169059,
+    "titill": "Brekkuhús 7",
+    "bær": "604 Akureyri",
+    "teg": "Jörð/lóð",
+    "m2": 862.0,
+    "verd_txt": "27.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1169059/9330cdf3c0b1dc69f91c7485df97a773-358x224.jpg",
+    "ag": 341
+   },
+   {
+    "id": 1169058,
+    "titill": "Álfabyggð 20 101",
+    "bær": "600 Akureyri",
+    "teg": "Hæð",
+    "m2": 103.9,
+    "verd_txt": "59.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1169058/08207e191ba6517ead232c25d2ab5f7d-358x224.jpg",
+    "ag": 341
+   },
+   {
+    "id": 1161262,
+    "titill": "Langimói 5 íbúð 101",
+    "bær": "603 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 96.4,
+    "verd_txt": "79.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1161262/003e7d1723dd3e61bbf3e1e7cc048069-640x400.jpg",
+    "ag": 87
+   },
+   {
+    "id": 1169057,
+    "titill": "Davíðshagi 12 íbúð 105",
+    "bær": "600 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 48.4,
+    "verd_txt": "44.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1169057/e246b5f8d9bfde1f426ccec161dfbbb0-358x224.jpg",
+    "ag": 87
+   },
+   {
+    "id": 1169056,
+    "titill": "Austurbyggð 16 efri hæð",
+    "bær": "600 Akureyri",
+    "teg": "Hæð",
+    "m2": 180.3,
+    "verd_txt": "89.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1169056/6da71b025d7b87d3929315921c2f5ad9-358x224.jpg",
     "ag": 87
    },
    {
@@ -10171,7 +10406,7 @@
     "teg": "Fjölbýli",
     "m2": 102.5,
     "verd_txt": "74.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1168309/923e2141c4196a1ced438dd1206a1e16-358x224.jpg",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1168309/76a1eb35f35b23113c38c362e6bd83d0-358x224.jpg",
     "ag": 87
    },
    {
@@ -10181,7 +10416,7 @@
     "teg": "Fjölbýli",
     "m2": 87.2,
     "verd_txt": "59.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1168308/95b1107645aa7c594be3b6f94669032a-358x224.jpg",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1168308/1453558cf7d228f94b65891f06a67e65-358x224.jpg",
     "ag": 87
    },
    {
@@ -10285,16 +10520,6 @@
     "ag": 87
    },
    {
-    "id": 373543,
-    "titill": "Vestursíða 20 íbúð 302",
-    "bær": "603 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 53.2,
-    "verd_txt": "39.500.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/373543/abd89766c7e58da8bf2cf007d63081c4-358x224.jpg",
-    "ag": 87
-   },
-   {
     "id": 1167881,
     "titill": "Kotabyggð 50",
     "bær": "606 Akureyri",
@@ -10305,16 +10530,6 @@
     "ag": 372
    },
    {
-    "id": 1167880,
-    "titill": "Hulduholt 2a",
-    "bær": "603 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 140.8,
-    "verd_txt": "119.680.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1167880/6421254a2d3ceef111f72f949dca8b22-358x224.jpg",
-    "ag": 372
-   },
-   {
     "id": 1167879,
     "titill": "Hulduholt 2b",
     "bær": "603 Akureyri",
@@ -10322,6 +10537,16 @@
     "m2": 131.0,
     "verd_txt": "110.585.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1167879/5195734080eaa5ab47462757d757251f-358x224.jpg",
+    "ag": 372
+   },
+   {
+    "id": 1167880,
+    "titill": "Hulduholt 2a",
+    "bær": "603 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 140.8,
+    "verd_txt": "119.680.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1167880/6421254a2d3ceef111f72f949dca8b22-358x224.jpg",
     "ag": 372
    },
    {
@@ -10353,16 +10578,6 @@
     "verd_txt": "69.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1167809/b883e01074c293ecea0ef3547c010170-358x224.jpg",
     "ag": 341
-   },
-   {
-    "id": 1161262,
-    "titill": "Langimói 5 íbúð 101",
-    "bær": "603 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 96.4,
-    "verd_txt": "79.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1161262/003e7d1723dd3e61bbf3e1e7cc048069-640x400.jpg",
-    "ag": 87
    },
    {
     "id": 1167808,
@@ -10655,16 +10870,6 @@
     "ag": 146
    },
    {
-    "id": 1166992,
-    "titill": "Lónsvegur 11 íbúð 101",
-    "bær": "604 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 58.5,
-    "verd_txt": "49.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1166992/5b2a7de119d3d1efa725ee7fc780f1eb-358x224.jpg",
-    "ag": 87
-   },
-   {
     "id": 1166990,
     "titill": "Lónsvegur 9 íbúð 203",
     "bær": "604 Akureyri",
@@ -10711,7 +10916,7 @@
     "teg": "Fjölbýli",
     "m2": 80.9,
     "verd_txt": "63.250.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1166985/26c927266b66dd3c9c61d89e0a25b622-358x224.jpg",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1166985/6c0dd81a6fadba715f4dfd1e14ae438c-358x224.jpg",
     "ag": 87
    },
    {
@@ -10722,26 +10927,6 @@
     "m2": 87.5,
     "verd_txt": "65.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1166984/f682e73bbd95ddcc74bd9026aa56a5f6-358x224.jpg",
-    "ag": 87
-   },
-   {
-    "id": 1166983,
-    "titill": "Lónsvegur 11 íbúð 103",
-    "bær": "604 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 72.1,
-    "verd_txt": "57.250.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1166983/580f5e790703a612a9fbe5af8011fb76-358x224.jpg",
-    "ag": 87
-   },
-   {
-    "id": 1166982,
-    "titill": "Lónsvegur 11 íbúð 102",
-    "bær": "604 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 53.9,
-    "verd_txt": "45.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1166982/81fa021e4864644d26686bdebc0b55d1-358x224.jpg",
     "ag": 87
    },
    {
@@ -10776,12 +10961,12 @@
    },
    {
     "id": 1166434,
-    "titill": "Dalsgerði 3 C",
+    "titill": "Dalsgerði 3C",
     "bær": "600 Akureyri",
     "teg": "Fjölbýli",
     "m2": 126.7,
     "verd_txt": "79.800.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1166434/dfb43a2d61fe4f57aa7de980690c0a60-358x224.jpg",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1166434/dd597f3f2db6b58d61f74df189dac24d-358x224.jpg",
     "ag": 220
    },
    {
@@ -10975,26 +11160,6 @@
     "ag": 220
    },
    {
-    "id": 1165160,
-    "titill": "Davíðshagi 12 íbúð 105",
-    "bær": "600 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 48.4,
-    "verd_txt": "44.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1165160/7e2b6389ad2a7c07b630cb83c9ea7829-358x224.jpg",
-    "ag": 87
-   },
-   {
-    "id": 1165159,
-    "titill": "Lindasíða 51 nh með bílskúr",
-    "bær": "603 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 110.4,
-    "verd_txt": "68.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1165159/e89a8e4f0391a744c1b4d1c58483cff4-358x224.jpg",
-    "ag": 87
-   },
-   {
     "id": 1165157,
     "titill": "Skarðshlíð 24 íbúð 402",
     "bær": "603 Akureyri",
@@ -11113,6 +11278,16 @@
     "verd_txt": "99.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1164278/58ec741c54e8aadcd0f442cce65159b1-358x224.jpg",
     "ag": 220
+   },
+   {
+    "id": 1161234,
+    "titill": "Krókeyrarnöf 10",
+    "bær": "600 Akureyri",
+    "teg": "Einbýli",
+    "m2": 246.2,
+    "verd_txt": "167.000.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1161234/62af946a451268c2e5f9b801e134301d-640x400.jpg",
+    "ag": 87
    },
    {
     "id": 1164276,
@@ -11435,16 +11610,6 @@
     "ag": 87
    },
    {
-    "id": 1162084,
-    "titill": "Grenilundur 4 - 202",
-    "bær": "600 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 103.5,
-    "verd_txt": "70.000.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1162084/174ff96fad24bf6a2ac440cc5550c557-358x224.jpg",
-    "ag": 87
-   },
-   {
     "id": 1162083,
     "titill": "Brekkugata 31",
     "bær": "600 Akureyri",
@@ -11453,16 +11618,6 @@
     "verd_txt": "65.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1162083/e2ee266e593a5e0d1b4c8d2a28ec75e0-358x224.jpg",
     "ag": 87
-   },
-   {
-    "id": 1162082,
-    "titill": "Reynihlíð 9D",
-    "bær": "604 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 99.8,
-    "verd_txt": "74.000.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1162082/e842ebed7d7a88b4bf9b46dcfc9c1873-358x224.jpg",
-    "ag": 213
    },
    {
     "id": 1162058,
@@ -11501,7 +11656,7 @@
     "teg": "Fjölbýli",
     "m2": 55.3,
     "verd_txt": "43.500.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1161981/f04ab093b5455832e442589e706f4b7c-358x224.jpg",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1161981/1ec85957b6ca396cbf391484f8e8e4e1-358x224.jpg",
     "ag": 341
    },
    {
@@ -11665,16 +11820,6 @@
     "ag": 87
    },
    {
-    "id": 1161234,
-    "titill": "Krókeyrarnöf 10",
-    "bær": "600 Akureyri",
-    "teg": "Einbýli",
-    "m2": 246.2,
-    "verd_txt": "167.000.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1161234/62af946a451268c2e5f9b801e134301d-358x224.jpg",
-    "ag": 87
-   },
-   {
     "id": 1161233,
     "titill": "Jóninnuhagi 2 íbúð 203",
     "bær": "600 Akureyri",
@@ -11695,16 +11840,6 @@
     "ag": 87
    },
    {
-    "id": 1161217,
-    "titill": "Fossagil 6",
-    "bær": "603 Akureyri",
-    "teg": "Einbýli",
-    "m2": 205.3,
-    "verd_txt": "148.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1161217/da5e3b336be0bebb988c0645bdbc62ab-358x224.jpg",
-    "ag": 87
-   },
-   {
     "id": 1161045,
     "titill": "Vestursíða 20 101",
     "bær": "603 Akureyri",
@@ -11712,16 +11847,6 @@
     "m2": 74.8,
     "verd_txt": "48.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1161045/2c2c38e371883bda6acde5a8cdd218d0-358x224.jpg",
-    "ag": 341
-   },
-   {
-    "id": 1160911,
-    "titill": "Gudmannshagi 1 403",
-    "bær": "600 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 79.1,
-    "verd_txt": "69.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1160911/de9f89b2dbd9a7a18a0c6096f136854b-358x224.jpg",
     "ag": 341
    },
    {
@@ -11743,26 +11868,6 @@
     "verd_txt": "52.500.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1160884/69f675099a1d802d4cb845d2ceff37cd-358x224.jpg",
     "ag": 87
-   },
-   {
-    "id": 1160843,
-    "titill": "Klettagerði 2",
-    "bær": "600 Akureyri",
-    "teg": "Einbýli",
-    "m2": 193.3,
-    "verd_txt": "137.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1160843/95a74850f0f00563bf15f777ad2e0a7e-358x224.jpg",
-    "ag": 341
-   },
-   {
-    "id": 1160825,
-    "titill": "Núpasíða 2 D",
-    "bær": "603 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 128.0,
-    "verd_txt": "89.600.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1160825/be2c9291926f0447a09390339ca5d6cb-358x224.jpg",
-    "ag": 341
    },
    {
     "id": 746152,
@@ -11925,16 +12030,6 @@
     "ag": 213
    },
    {
-    "id": 1157253,
-    "titill": "Hafnarstræti 100 íbúð 204",
-    "bær": "600 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 53.2,
-    "verd_txt": "38.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1157253/b87a99671898b0d7937b7a272d680fd6-358x224.jpg",
-    "ag": 87
-   },
-   {
     "id": 1157250,
     "titill": "Óseyri 6",
     "bær": "603 Akureyri",
@@ -11965,16 +12060,6 @@
     "ag": 213
    },
    {
-    "id": 1156899,
-    "titill": "Austurbyggð 16 efri hæð",
-    "bær": "600 Akureyri",
-    "teg": "Hæð",
-    "m2": 180.3,
-    "verd_txt": "89.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1156899/5e029a3784193828588a4c2e0fa86a44-358x224.jpg",
-    "ag": 87
-   },
-   {
     "id": 1156887,
     "titill": "Týsnes 8 108",
     "bær": "603 Akureyri",
@@ -11982,46 +12067,6 @@
     "m2": 207.3,
     "verd_txt": "64.400.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1156887/60149926af584bbaa8040d172eda47cd-358x224.jpg",
-    "ag": 341
-   },
-   {
-    "id": 1156886,
-    "titill": "Reynihlíð 20B 202",
-    "bær": "604 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 165.6,
-    "verd_txt": "113.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1156886/a27b03d4bff448261ef45ab69077a90e-358x224.jpg",
-    "ag": 341
-   },
-   {
-    "id": 1156884,
-    "titill": "Lækjarmói 8 303",
-    "bær": "603 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 71.4,
-    "verd_txt": "57.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1156884/de783e1f13ffdf04a3a8047dc58ec560-358x224.jpg",
-    "ag": 341
-   },
-   {
-    "id": 1156881,
-    "titill": "Brekkuhús 7",
-    "bær": "604 Akureyri",
-    "teg": "Jörð/lóð",
-    "m2": 862.0,
-    "verd_txt": "27.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1156881/1bc41a4d087a805fa48800278d482ea9-358x224.jpg",
-    "ag": 341
-   },
-   {
-    "id": 1156880,
-    "titill": "Álfabyggð 20 101",
-    "bær": "600 Akureyri",
-    "teg": "Hæð",
-    "m2": 103.9,
-    "verd_txt": "59.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1156880/4526ed16949b9d23ca64c3710f41dd34-358x224.jpg",
     "ag": 341
    },
    {
@@ -12062,16 +12107,6 @@
     "m2": 113.6,
     "verd_txt": "74.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/260017/0a3bc8998159c3b8dec0827da8447111-358x224.jpg",
-    "ag": 87
-   },
-   {
-    "id": 1156811,
-    "titill": "Holtagata 8 efri hæð",
-    "bær": "600 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 123.9,
-    "verd_txt": "69.500.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1156811/95af00751d1f29e5b8ee18c71f1cc503-358x224.jpg",
     "ag": 87
    },
    {
@@ -12595,16 +12630,6 @@
     "ag": 341
    },
    {
-    "id": 1152811,
-    "titill": "Hulduholt 5",
-    "bær": "603 Akureyri",
-    "teg": "Raðhús/Parhús",
-    "m2": 150.7,
-    "verd_txt": "Tilboð",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1152811/e8eab910b0629befa6d5602d37cfd36e-358x224.jpg",
-    "ag": 341
-   },
-   {
     "id": 1152763,
     "titill": "Klettaborg 64",
     "bær": "600 Akureyri",
@@ -12643,16 +12668,6 @@
     "verd_txt": "86.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1151710/74dd241e95d513f9c85a8a452deb100e-358x224.jpg",
     "ag": 220
-   },
-   {
-    "id": 1151528,
-    "titill": "Vættagil 6",
-    "bær": "603 Akureyri",
-    "teg": "Parhús",
-    "m2": 161.9,
-    "verd_txt": "106.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1151528/185449d5012390c4f6a1d2322cad6a92-358x224.jpg",
-    "ag": 87
    },
    {
     "id": 1151105,
@@ -13025,16 +13040,6 @@
     "ag": 146
    },
    {
-    "id": 1146935,
-    "titill": "Hofsbót 4 202",
-    "bær": "600 Akureyri",
-    "teg": "Atvinnuhúsnæði",
-    "m2": 167.0,
-    "verd_txt": "65.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1146935/4dfecd64f1a6bb6a332b14472806faa6-358x224.jpg",
-    "ag": 341
-   },
-   {
     "id": 1146927,
     "titill": "Stekkjarbyggð 7",
     "bær": "607 Akureyri",
@@ -13280,7 +13285,7 @@
     "bær": "603 Akureyri",
     "teg": "Atvinnuhúsnæði",
     "m2": 76.7,
-    "verd_txt": "34.000.000 kr.",
+    "verd_txt": "35.000.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1144627/d1b0c2eaf9eda37fdac8d5e7ba198b89-358x224.jpg",
     "ag": 216
    },
@@ -14025,16 +14030,6 @@
     "ag": 127
    },
    {
-    "id": 1131311,
-    "titill": "Stekkjartún 32 401",
-    "bær": "600 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 103.6,
-    "verd_txt": "83.500.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1131311/18f71314e880e9acfa035ab1f28a8c40-358x224.jpg",
-    "ag": 341
-   },
-   {
     "id": 1130996,
     "titill": "Hafnarstræti 100 204",
     "bær": "600 Akureyri",
@@ -14143,16 +14138,6 @@
     "verd_txt": "117.000.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/393109/24efdacd1bcbff7cb5aa016dc7044097-358x224.jpg",
     "ag": 40
-   },
-   {
-    "id": 1129039,
-    "titill": "Lækjarvellir 1C 121",
-    "bær": "604 Akureyri",
-    "teg": "Atvinnuhúsnæði",
-    "m2": 45.2,
-    "verd_txt": "17.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1129039/8f1d825ba3064256b2b740ad7bf6ba47-358x224.jpg",
-    "ag": 341
    },
    {
     "id": 1127815,
@@ -14313,16 +14298,6 @@
     "verd_txt": "84.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1120865/a89455a14678167bef8d4c3ba7a2add3-358x224.jpg",
     "ag": 220
-   },
-   {
-    "id": 1120560,
-    "titill": "Týsnes 14a eign 114",
-    "bær": "603 Akureyri",
-    "teg": "Atvinnuhúsnæði",
-    "m2": 76.7,
-    "verd_txt": "34.000.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1120560/b530cc6ae0ad2d18de57d40bbcefc80d-358x224.jpg",
-    "ag": 87
    },
    {
     "id": 1120042,
@@ -15985,16 +15960,6 @@
     "ag": 341
    },
    {
-    "id": 887676,
-    "titill": "Lækjarvellir 1C 119",
-    "bær": "604 Akureyri",
-    "teg": "Atvinnuhúsnæði",
-    "m2": 45.2,
-    "verd_txt": "17.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/887676/1b5be425f55b71768926683505208afa-358x224.jpg",
-    "ag": 341
-   },
-   {
     "id": 885642,
     "titill": "Óseyri 2",
     "bær": "603 Akureyri",
@@ -16143,46 +16108,6 @@
     "verd_txt": "17.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/714035/6e23382481c9b480b1b25058dd8db205-358x224.jpg",
     "ag": 216
-   },
-   {
-    "id": 684341,
-    "titill": "Lækjarvellir 1 C 120",
-    "bær": "604 Akureyri",
-    "teg": "Atvinnuhúsnæði",
-    "m2": 45.2,
-    "verd_txt": "17.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/684341/b49316a91a8b363aaec7c78f7ec2620d-358x224.jpg",
-    "ag": 341
-   },
-   {
-    "id": 684335,
-    "titill": "Lækjarvellir 1C 117",
-    "bær": "604 Akureyri",
-    "teg": "Atvinnuhúsnæði",
-    "m2": 45.2,
-    "verd_txt": "18.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/684335/d0dc8112151e9f6ea0a525fa8b47a7af-358x224.jpg",
-    "ag": 341
-   },
-   {
-    "id": 684327,
-    "titill": "Lækjarvellir 1C 116",
-    "bær": "604 Akureyri",
-    "teg": "Atvinnuhúsnæði",
-    "m2": 45.2,
-    "verd_txt": "18.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/684327/c4a90cd5c11b05774334ae7b590738c3-358x224.jpg",
-    "ag": 341
-   },
-   {
-    "id": 684320,
-    "titill": "Lækjarvellir 1 c 114",
-    "bær": "604 Akureyri",
-    "teg": "Atvinnuhúsnæði",
-    "m2": 45.2,
-    "verd_txt": "17.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/684320/55becf1e360c2c1d7312f6e725688fd7-358x224.jpg",
-    "ag": 341
    },
    {
     "id": 683776,
@@ -16545,14 +16470,8 @@
   "fs:949883": 0,
   "fs:949540": 0,
   "fs:947451": 0,
-  "fs:947032": 0,
-  "fs:946974": 0,
-  "fs:946939": 0,
-  "fs:946930": 0,
   "fs:945164": 0,
-  "fs:945161": 0,
   "fs:945159": 0,
-  "fs:945155": 0,
   "fs:944150": 0,
   "fs:944149": 0,
   "fs:944120": 0,
@@ -16562,7 +16481,6 @@
   "fs:943064": 0,
   "fs:943043": 0,
   "fs:943037": 0,
-  "fs:943035": 0,
   "fs:941514": 0,
   "fs:941513": 0,
   "fs:941494": 0,
@@ -16572,8 +16490,6 @@
   "fs:941390": 0,
   "fs:941389": 0,
   "fs:941388": 0,
-  "fs:940199": 0,
-  "fs:932700": 0,
   "fs:930922": 0,
   "fs:924194": 0,
   "fs:921062": 0,
@@ -16821,15 +16737,12 @@
   "kasa:1167000": 0,
   "kasa:1166997": 0,
   "kasa:1166996": 0,
-  "kaupa:1166992": 0,
   "kaupa:1166990": 0,
   "kaupa:1166988": 0,
   "kaupa:1166987": 0,
   "kaupa:1166986": 0,
   "kaupa:1166985": 0,
   "kaupa:1166984": 0,
-  "kaupa:1166983": 0,
-  "kaupa:1166982": 0,
   "v38:1166140": 0,
   "v274:1165843": 0,
   "v38:1165618": 0,
@@ -16841,7 +16754,6 @@
   "v213:1162811": 0,
   "v274:1162452": 0,
   "kaupa:1162085": 0,
-  "v213:1162082": 0,
   "v38:1161886": 0,
   "kaupa:1161759": 0,
   "v216:1160905": 0,
@@ -16852,8 +16764,6 @@
   "v213:1157505": 0,
   "v213:1157044": 0,
   "v213:1156972": 0,
-  "fs:1156886": 0,
-  "fs:1156881": 0,
   "kaupa:1156819": 0,
   "v10:1156806": 0,
   "kasa:1155122": 0,
@@ -16898,7 +16808,6 @@
   "kaupa:1132285": 0,
   "kaupa:1132282": 0,
   "v40:393109": 0,
-  "fs:1129039": 0,
   "v216:1126455": 0,
   "v216:1124855": 0,
   "kasa:1113349": 0,
@@ -16944,7 +16853,6 @@
   "kasa:978396": 0,
   "byggd:936739": 0,
   "kaupa:908062": 0,
-  "fs:887676": 0,
   "kaupa:872499": 0,
   "v216:839157": 0,
   "v216:839156": 0,
@@ -16954,10 +16862,6 @@
   "v213:817718": 0,
   "kaupa:764620": 0,
   "v216:714035": 0,
-  "fs:684341": 0,
-  "fs:684335": 0,
-  "fs:684327": 0,
-  "fs:684320": 0,
   "v216:683776": 0,
   "v216:683767": 0,
   "v216:683766": 0,
@@ -16994,6 +16898,24 @@
   "kaupa:950260": 1797110333,
   "v50:1168724": 1797144176,
   "v50:1168723": 1797144176,
-  "v50:1168681": 1797144176
+  "v50:1168681": 1797144176,
+  "fs:950855": 1797266670,
+  "fs:950802": 1797266670,
+  "fs:950801": 1797266670,
+  "fs:950800": 1797266670,
+  "fs:950799": 1797266670,
+  "fs:950797": 1797266670,
+  "fs:950796": 1797266670,
+  "fs:950794": 1797266670,
+  "kaupa:1169647": 1797266670,
+  "kaupa:1169545": 1797266670,
+  "kaupa:1169544": 1797266670,
+  "kaupa:1169543": 1797266670,
+  "kaupa:323061": 1797266670,
+  "v213:1169275": 1797266670,
+  "fs:1048236": 1797266670,
+  "fs:1169066": 1797266670,
+  "fs:1169059": 1797266670,
+  "fs:1161045": 1797266670
  }
 }
