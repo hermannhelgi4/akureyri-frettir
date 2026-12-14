@@ -1,5 +1,17 @@
 [
   {
+    "title": "Tónlist fyrir þau allra yngstu",
+    "link": "https://www.akureyri.is/tonlist-fyrir-thau-allra-yngstu",
+    "summary": "Tónlistarskólinn á Akureyri býður upp á Krútttónó og Smátónó, tónmenntakennslu fyrir börn á aldrinum 4–12 mánaða og eins til þriggja ára.",
+    "date": "2026-12-14T14:07:19+00:00",
+    "image": "https://akureyri.payload.is/api/media/file/hof-2000x1333.jpg",
+    "source": "Akureyrarbær",
+    "category": "Bærinn",
+    "cats": [
+      "Bærinn"
+    ]
+  },
+  {
     "title": "Samfélagssjóður EFLU Tveir styrkir til verkefna á Norðurlandi",
     "link": "https://www.vikubladid.is/is/moya/news/samfelagssjodur-eflu-tveir-styrkir-fra-til-verkefna-a-nordurlandi",
     "summary": "Tvö verkefni á Norðurlandi eru meðal tíu styrkþega Samfélagssjóðs EFLU í haust. Matargjafir Akureyrar og nágrennis hlutu styrk til Jólaaðstoðar 2026 og Matthildarsamtökin fengu styrk til að efla skaðaminnkandi þjónustu á Akureyri og í nágrenni.",
@@ -256,9 +268,9 @@
     ]
   },
   {
-    "title": "Kjarnafæðimótið: KA og Þór með sigra",
-    "link": "https://fotbolti.net/news/14-12-2026/kjarnafaedimotid-ka-og-thor-med-sigra",
-    "summary": "Kjarnafæðimótið hófst um síðustu helgi þegar þrír leikir fóru fram. Fjórir leikir fóru fram síðastliðinn laugardag þar sem aðallið KA og Þórs mættu til leiks. KA tók á móti Magna og vann 4-1 sigur. Valdimar Logi Sævarsson setti tóninn þegar hann skoraði tvö mörk snemma leiks. Guðjón Ernir Hrafnkelss",
+    "title": "Kjarnafæðismótið: KA og Þór með sigra",
+    "link": "https://fotbolti.net/news/14-12-2026/kjarnafaedismotid-ka-og-thor-med-sigraa",
+    "summary": "Kjarnafæðismótið hófst um síðustu helgi þegar þrír leikir fóru fram. Fjórir leikir fóru fram síðastliðinn laugardag þar sem aðallið KA og Þórs mættu til leiks. KA tók á móti Magna og vann 4-1 sigur. Valdimar Logi Sævarsson setti tóninn þegar hann skoraði tvö mörk snemma leiks. Guðjón Ernir Hrafnkels",
     "date": "2026-12-14T06:00:00+00:00",
     "image": "https://fotbolti.net/images/news/907000/907707/800/image.jpg",
     "source": "Fótbolti.net",
@@ -3041,18 +3053,6 @@
     ]
   },
   {
-    "title": "Nýr og auðmjúkur Djuric kominn í Blika - „Það sem gerðist á Akureyri efni í góða bók“",
-    "link": "https://fotbolti.net/news/02-12-2026/nyr-og-audmjukur-djuric-kominn-i-blika-thad-sem-gerdist-a-akureyri-efni-i-goda-bok",
-    "summary": "Danijel Dejan Djuric var í gær tilkynntur sem nýr leikmaður Breiðabliks. Hann gengur í raðir Breiðabliks frá KA en hann rifti samningi sínum við Akureyrarliðið í kjölfar fall liðsins úr Bestu deildinni. Danijel þekkir vel til í Kópavoginum en hann kom ungur að árum í Breiðablik frá Hvöt á Blönduósi.",
-    "date": "2026-12-02T13:57:00+00:00",
-    "image": "https://fotbolti.net/images/news/930000/930512/800/image.jpg",
-    "source": "Fótbolti.net",
-    "category": "Íþróttir",
-    "cats": [
-      "Íþróttir"
-    ]
-  },
-  {
     "title": "Fróðleikur og upplifun í jólagjöf",
     "link": "https://www.unak.is/is/samfelagid/frettasafn/frettir/frodleikur-og-upplifun-i-jolagjof",
     "summary": "Vísindaskóli unga fólksins verður haldinn 21.–25. júní 2027",
@@ -4866,18 +4866,6 @@
     "category": "Íþróttir",
     "cats": [
       "Íþróttir"
-    ]
-  },
-  {
-    "title": "Eyrún Lilja Aradóttir er Ungskáld 2026",
-    "link": "https://www.akureyri.is/eyrun-lilja-aradottir-er-ungskald-2026",
-    "summary": "Verðlaun í árlegri ritlistakeppni Ungskálda voru veitt við hátíðlega athöfn á Amtsbókasafninu í dag, á degi íslenskrar tungu.",
-    "date": "2026-11-16T16:28:39+00:00",
-    "image": "https://akureyri.payload.is/api/media/file/ungskald-26-1536x1120.jpg",
-    "source": "Akureyrarbær",
-    "category": "Bærinn",
-    "cats": [
-      "Bærinn"
     ]
   },
   {
