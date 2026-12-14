@@ -342,24 +342,6 @@
    ]
   },
   {
-   "t": "Starf í framleiðslu og áfyllingu hjá Víking brugghús",
-   "f": "Víking Brugghús CCEP á Íslandi",
-   "logo": "https://images.alfred.is/logo/91383ada-040c-4e9f-b2cd-72cbf5cc7e90.png",
-   "a": "Furuvellir 18, 600 Akureyri",
-   "teg": [
-    "Fullt starf"
-   ],
-   "birt": "2026-12-01",
-   "frestur": "2026-12-13",
-   "url": "https://alfred.is/starf/starf-i-framleidslu-og-afyllingu-hja-viking-brugghus-1",
-   "aug": [
-    {
-     "h": "alfred",
-     "url": "https://alfred.is/starf/starf-i-framleidslu-og-afyllingu-hja-viking-brugghus-1"
-    }
-   ]
-  },
-  {
    "t": "Hótel Kea leitar að starfsmanni í gestamóttöku á næturvakt.",
    "f": "Kea Hótelrekstur ehf",
    "logo": "https://images.alfred.is/logo/910ec279-fa1f-4860-a68d-bd1154570501.png",
@@ -411,24 +393,6 @@
    ]
   },
   {
-   "t": "Taktu við keflinu - Sérfræðingur framkvæmda",
-   "f": "Rarik ohf.",
-   "logo": "https://images.alfred.is/logo/is-1427b544-2a89-4dd6-9d70-40b6b122aff1.jpeg",
-   "a": "Óseyri 9, 603 Akureyri",
-   "teg": [
-    "Fullt starf"
-   ],
-   "birt": "2026-11-30",
-   "frestur": "2026-12-13",
-   "url": "https://alfred.is/starf/taktu-vid-keflunu-serfrdingur-framkvmda",
-   "aug": [
-    {
-     "h": "alfred",
-     "url": "https://alfred.is/starf/taktu-vid-keflunu-serfrdingur-framkvmda"
-    }
-   ]
-  },
-  {
    "t": "Microsoft 365 sérfræðingur",
    "f": "Advania",
    "logo": "https://images.alfred.is/logo/bcff9ff7-89f3-4ae1-8491-6ea5340b0cf6.png",
@@ -475,25 +439,6 @@
     {
      "h": "starfatorg",
      "url": "https://island.is/starfatorg/x-577ca744-6d78-479f-b251-bcbbca3cc141"
-    }
-   ]
-  },
-  {
-   "t": "Sölufulltrúi 66° Norður Akureyri",
-   "f": "66°North",
-   "logo": "https://images.alfred.is/logo/6c2fbd7a-91b9-4843-b10a-faec8d527256.png",
-   "a": "Strandgata, 600 Akureyri",
-   "teg": [
-    "Fullt starf",
-    "Hlutastarf"
-   ],
-   "birt": "2026-11-23",
-   "frestur": "2026-12-13",
-   "url": "https://alfred.is/starf/solufulltrui-66-nordur-akureyri",
-   "aug": [
-    {
-     "h": "alfred",
-     "url": "https://alfred.is/starf/solufulltrui-66-nordur-akureyri"
     }
    ]
   },
@@ -549,42 +494,6 @@
     {
      "h": "akureyri",
      "url": "https://jobs.50skills.com/akureyri/46048"
-    }
-   ]
-  },
-  {
-   "t": "Leikskólinn Lundarsel-Pálmholt: Starfsmaður í leikskóla",
-   "f": "Akureyrarbær",
-   "logo": "https://images.alfred.is/logo/4c7cd6c3-5038-4744-b963-39bac8f37b6c.png",
-   "a": "Akureyri",
-   "teg": [
-    "Fullt starf"
-   ],
-   "birt": null,
-   "frestur": "2026-12-13",
-   "url": "https://jobs.50skills.com/akureyri/46022",
-   "aug": [
-    {
-     "h": "akureyri",
-     "url": "https://jobs.50skills.com/akureyri/46022"
-    }
-   ]
-  },
-  {
-   "t": "Brekkuskóli: Kennari á unglingastigi",
-   "f": "Akureyrarbær",
-   "logo": "https://images.alfred.is/logo/4c7cd6c3-5038-4744-b963-39bac8f37b6c.png",
-   "a": "Akureyri",
-   "teg": [
-    "Hlutastarf"
-   ],
-   "birt": null,
-   "frestur": "2026-12-13",
-   "url": "https://jobs.50skills.com/akureyri/46017",
-   "aug": [
-    {
-     "h": "akureyri",
-     "url": "https://jobs.50skills.com/akureyri/46017"
     }
    ]
   },
