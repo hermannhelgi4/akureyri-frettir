@@ -26,5 +26,27 @@
     "date": "2026-12-14T10:00:00+00:00"
    }
   ]
+ },
+ {
+  "id": "e20dc37635",
+  "title": "Sveitarstjórn Þingeyjarsveitar styður fasta þyrlustöð á Akureyri",
+  "summary": "Sveitarstjórn Þingeyjarsveitar samþykkti samhljóða á fundi sínum 10 desember ályktun til stuðnings fastri starfsstöð þyrlusveitar Landhelgisgæslunnar á…",
+  "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/1697042291_lhg-1-800x450.webp",
+  "first": "2026-12-14T05:30:00+00:00",
+  "last": "2026-12-14T10:44:00+00:00",
+  "sources": [
+   {
+    "source": "Kaffið",
+    "title": "Sveitarstjórn Þingeyjarsveitar styður fasta þyrlustöð á Akureyri",
+    "link": "https://kaffid.is/sveitarstjorn-thingeyjarsveitar-stydur-fasta-thyrlustod-a-akureyri",
+    "date": "2026-12-14T05:30:00+00:00"
+   },
+   {
+    "source": "Vikudagur",
+    "title": "Þingeyjarsveit - Sveitarstjórn styður fasta þyrlustöð á Akureyri",
+    "link": "https://www.vikubladid.is/is/moya/news/thingeyjarsveit-sveitarstjorn-stydur-fasta-thyrlustod-a-akureyri",
+    "date": "2026-12-14T10:44:00+00:00"
+   }
+  ]
  }
 ]
