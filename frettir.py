@@ -2411,8 +2411,70 @@ def collect_sports(old, today):
             continue
         seen.add(k)
         uniq.append(e)
+    try:
+        with open("news.json", encoding="utf-8") as f:
+            ihi_results_from_news(uniq, json.load(f), today)
+    except Exception as e:
+        print("X  Íshokkíúrslit úr fréttum: %s" % e)
     print("OK Íþróttir: %d spjöld (leikir framundan og nýleg úrslit)" % len(uniq))
     return uniq
+
+
+# Íshokkíúrslit úr fréttum (2026-12-14): stats.iihf.com lokar á sjálfvirkan lestur (robots.txt → 403 síðan ~2.12.), svo leikir sem
+# haldið er í fá engin úrslit. Staðbundnir miðlar segja frá úrslitunum („Lokatölur urðu 6-1“, „töpuðu 1-6 fyrir SR-ingum“).
+# Úrslit eru aðeins sett ef EIN frétt (0–3 dögum eftir leik) nefnir mótherjann, eitt kyn, eina markatölu og skýrt sigur EÐA tap.
+IHI_OPP = {"SR": r"\bSR\b|SR-ing|Skautafélag\w* Reykjavíkur", "Fjölnir": r"Fjölni"}
+IHI_NEWS_SRC = {"Akureyri.net", "Skautafélag Akureyrar", "Vikudagur", "Kaffið", "RÚV", "Vísir", "mbl.is"}
+_IHI_WIN = re.compile(r"\b(?:sigur|sigri|sigraði|sigruðu|vann|vannst|unnu|lögðu)\b", re.I)
+_IHI_LOSS = re.compile(r"\b(?:tap|töpuðu|tapaði|tapið|lutu|biðu lægri)\b", re.I)
+_IHI_GENDER = {"Konur": re.compile(r"kvenna|kvennalið|SA-kon|konurnar|konur\b", re.I),
+               "Karlar": re.compile(r"karla|karlalið|Víking", re.I)}
+_IHI_SC = re.compile(r"(?<![\d.,:])(\d{1,2})\s?[-–]\s?(\d{1,2})(?![\d,.:]\d|\d)")
+
+
+def ihi_results_from_news(events, news, today):
+    for e in events:
+        if e.get("sport") != "Íshokkí" or e.get("res") or not e.get("start") or e["start"] >= today.isoformat():
+            continue
+        try:
+            home, away = [x.strip() for x in e["title"].split(" – ")]
+        except ValueError:
+            continue
+        ours = home if home in SPORT_TEAMS else away
+        opp = away if ours == home else home
+        if ours not in SPORT_TEAMS or opp not in IHI_OPP:
+            continue
+        d0 = date.fromisoformat(e["start"])
+        found = set()
+        for n in news:
+            if n.get("source") not in IHI_NEWS_SRC:
+                continue
+            try:
+                nd = date.fromisoformat((n.get("date") or "")[:10])
+            except ValueError:
+                continue
+            if not (d0 <= nd <= d0 + timedelta(days=3)):
+                continue
+            t = "%s. %s" % (n.get("title") or "", n.get("summary") or "")
+            if not re.search(IHI_OPP[opp], t) or not re.search(r"íshokk|\bSA\b|Skautafélag\w* Akureyrar|Toppdeild", t, re.I):
+                continue
+            g = [k for k, rx in _IHI_GENDER.items() if rx.search(t)]
+            scores = {tuple(sorted((int(a), int(b)))) for a, b in _IHI_SC.findall(t)}
+            win, loss = bool(_IHI_WIN.search(t)), bool(_IHI_LOSS.search(t))
+            if g != [e.get("gender")] or len(scores) != 1 or win == loss:
+                continue
+            lo, hi = next(iter(scores))
+            if lo == hi:
+                continue
+            o, th = (hi, lo) if win else (lo, hi)  # (okkar mörk, þeirra)
+            found.add(((o, th) if ours == home else (th, o), n["source"], n["title"]))
+        res = {r for r, _, _ in found}
+        if len(res) == 1:
+            (rh, ra), src, title = sorted(found)[0]
+            e["res"] = "%d–%d" % (rh, ra)
+            print("   Íshokkíúrslit úr frétt: %s %s (%s) %s – „%s“ (%s)" % (e["start"], e["title"], e["gender"], e["res"], title, src))
+        elif len(res) > 1:
+            print("VIÐVÖRUN Íshokkí %s %s: fréttir stangast á %s – engin úrslit sett" % (e["start"], e["title"], sorted(res)))
 
 
 # ---------- Flug frá Akureyri ----------
@@ -4512,6 +4574,41 @@ def write_helst(news, fast=False):
         f.write(new)
 
 
+def ishokki_prof():
+    """Sjálfprófanir: íshokkíúrslit úr fréttum (python frettir.py --prof-ishokki). Engin netumferð."""
+    def ev(title, g, d="2026-12-12"):
+        return {"title": title, "sport": "Íshokkí", "gender": g, "start": d, "end": d, "teams": ["SA"]}
+
+    def nw(title, summary, d="2026-12-12T19:30:00+00:00", src="Akureyri.net"):
+        return {"source": src, "title": title, "summary": summary, "date": d}
+    NEWS = [
+        nw("SA í yfirburðastöðu eftir fimm marka sigur", "Kvennalið Skautafélags Akureyrar vann öruggan sigur á liði Skautafélags Reykjavíkur í Toppdeildinni í íshokkí í dag. Lokatölur urðu 6-1."),
+        nw("Fimm marka tap SA – SR-ingar á toppnum", "Seinni viðureign tvíhöfðans í íshokkí í gær fór ekki eins vel og sú fyrri. Tölurnar urðu þær sömu, en SA Víkingar voru á öfugum enda, töpuðu 1-6 fyrir SR-ingum.", "2026-12-13T11:00:00+00:00"),
+        nw("Tveir stórleikir og óvæntur glaðningur í Skautahöllinni – SA tekur á móti SR", "Það verður sannkölluð íshokkíveisla í Skautahöllinni á Akureyri á morgun, laugardaginn 12. desember, þegar bæði kvenna- og karlalið Skautafélags Akureyrar taka á móti SR kl. 16:45 og 19:30.", "2026-12-11T14:19:00+00:00", "Vikudagur"),
+    ]
+    E = [ev("SA – SR", "Konur"), ev("SA – SR", "Karlar"), ev("SR – SA", "Karlar", "2026-12-05"), ev("SA – SR", "Konur", "2026-12-19")]
+    ihi_results_from_news(E, NEWS, date(2026, 12, 14))
+    bad = 0
+    for e, want in zip(E, ["6–1", "1–6", None, None]):
+        if e.get("res") != want:
+            bad += 1
+            print("VILLA: %s %s %s: fékk %r, átti að vera %r" % (e["start"], e["title"], e["gender"], e.get("res"), want))
+    # útileikur: SR – SA, SA vann 4-2 → 2–4
+    E2 = [ev("SR – SA", "Karlar", "2026-11-21")]
+    ihi_results_from_news(E2, [nw("SA Víkingar sóttu sigur suður", "SA vann SR 4-2 í Laugardalnum í Toppdeild karla í íshokkí.", "2026-11-21T21:00:00+00:00")], date(2026, 12, 14))
+    if E2[0].get("res") != "2–4":
+        bad += 1
+        print("VILLA: útileikur SR – SA átti að fá 2–4, fékk %r" % E2[0].get("res"))
+    # tvær fréttir sem stangast á → engin úrslit
+    E3 = [ev("SA – SR", "Konur")]
+    ihi_results_from_news(E3, NEWS[:1] + [nw("SA-konur unnu SR", "Kvennalið SA vann SR 5-1 í íshokkí.", src="Kaffið")], date(2026, 12, 14))
+    if E3[0].get("res"):
+        bad += 1
+        print("VILLA: fréttir stangast á – engin úrslit áttu að koma, fékk %r" % E3[0].get("res"))
+    print("Sjálfprófanir íshokkíúrslita: %d villur af 6" % bad)
+    return 1 if bad else 0
+
+
 def helst_prof():
     """Sjálfprófanir fyrir „Helst í fréttum“ (python frettir.py --prof-helst). Engin netumferð."""
     def n(src, title, summary, cat="Fréttamiðlar", date="2026-12-12T12:00:00+00:00"):
@@ -4931,6 +5028,8 @@ if __name__ == "__main__":
         sys.exit(mida_prof())
     if "--prof-matur" in sys.argv:
         sys.exit(matur_prof())
+    if "--prof-ishokki" in sys.argv:
+        sys.exit(ishokki_prof())
     if "--prof-helst" in sys.argv:
         sys.exit(helst_prof())
     main()
