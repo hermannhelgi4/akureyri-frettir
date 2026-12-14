@@ -1,5 +1,29 @@
 [
   {
+    "title": "Saga Bar opnar á Akureyri",
+    "link": "https://kaffid.is/saga-bar-opnar-a-akureyri",
+    "summary": "Barinn heitir Saga Bar, í höfuðið á systur minni. Markmiðið er að skapa góða stemningu og fanga þessa „pöbbamenningu\" sem er mjög stór í til dæmis Bretlandi og…",
+    "date": "2026-12-14T11:12:07+00:00",
+    "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/48-DSC01203-1600x900.webp",
+    "source": "Kaffið",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
+    "title": "„..á næsta ári liggja allir norðurslóðavegir til bæjarins.“",
+    "link": "https://www.unak.is/is/samfelagid/frettasafn/frettir/a-naesta-ari-liggja-allir-nordurslodavegir-til-baejarins",
+    "summary": "Samstarfssamningur til að efla Háskólann á Akureyri á sviði norðurslóðamála",
+    "date": "2026-12-14T11:12:00+00:00",
+    "image": "https://www.unak.is/static/news/sm/unak-frett_-nordurslodasamstarf-utanrikisraduneytid-14.12-2026.png",
+    "source": "Háskólinn á Akureyri",
+    "category": "Menntun",
+    "cats": [
+      "Bærinn"
+    ]
+  },
+  {
     "title": "Þingeyjarsveit - Sveitarstjórn styður fasta þyrlustöð á Akureyri",
     "link": "https://www.vikubladid.is/is/moya/news/thingeyjarsveit-sveitarstjorn-stydur-fasta-thyrlustod-a-akureyri",
     "summary": ",,Sveitarstjórn Þingeyjarsveitar samþykkti samhljóða á fundi sínum 10 desember ályktun til stuðnings fastri starfsstöð þyrlusveitar Landhelgisgæslunnar á Akureyri. Sveitarstjórn tekur jafnframt undir ályktun SSNE frá 8. desember um sama mál.\" Frá þessu segir á vefsíðu Þingeyjarsveitar.",
@@ -2284,18 +2308,6 @@
     "category": "Íþróttir",
     "cats": [
       "Íþróttir"
-    ]
-  },
-  {
-    "title": "Kraftur og metnaður",
-    "link": "https://kaffid.is/kraftur-og-metnadur",
-    "summary": "Árið 2026 hefur sannarlega verið viðburðarríkt hjá okkur á SAk. Það er þó alls ekki óalgengt þegar verkefnið er að skipuleggja og veita heilbrigðisþjónustu.…",
-    "date": "2026-12-08T13:04:36+00:00",
-    "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/Gudjon-Hauksson-forstjori-SAk-1600x900.jpg",
-    "source": "Kaffið",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
     ]
   },
   {
@@ -5558,18 +5570,6 @@
     "category": "Fréttamiðlar",
     "cats": [
       "Fréttir"
-    ]
-  },
-  {
-    "title": "„Á háskólasvæðinu er skemmtileg blanda af fólki frá ólíkum löndum“",
-    "link": "https://www.unak.is/is/samfelagid/frettasafn/frettir/a-haskolasvaedinu-er-skemmtileg-blanda-af-folki-fra-olikum-londum",
-    "summary": "Immaculate Nnanyonyi er stúdent við Háskólann á Akureyri og næsti viðmælandi í samstarfsverkefni Kaffið.is og Háskólans á Akureyri þar sem við kynnumst fólkinu sem myndar háskólasamfélagið.",
-    "date": "2026-11-03T15:57:00+00:00",
-    "image": "https://www.unak.is/static/news/sm/immaculate03-11.26.png",
-    "source": "Háskólinn á Akureyri",
-    "category": "Menntun",
-    "cats": [
-      "Bærinn"
     ]
   },
   {
