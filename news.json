@@ -1,5 +1,43 @@
 [
   {
+    "title": "Frábærir KA-menn völtuðu yfir Valsara",
+    "link": "https://www.akureyri.net/is/moya/news/frabaerir-ka-menn-voltudu-yfir-valsara",
+    "summary": "KA-menn fóru á kostum þegar Valsarar komu í heimsókn í gær í Olísdeildinni í handbolta, efstu deild Íslandsmótsins. Liðin voru í þriðja og fjórða sæti deildarinnar fyrir leikinn, KA með 22 stig en Valur 20 og eflaust hafa flestir reiknað með jafnri o...",
+    "date": "2026-12-14T10:00:00+00:00",
+    "image": "https://www.akureyri.net/static/news/sm/arm_4470-agust-eli.jpg",
+    "source": "Akureyri.net",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir",
+      "Íþróttir"
+    ]
+  },
+  {
+    "title": "Stórt tap og Þórsliðið úr leik í bikarkeppninni",
+    "link": "https://www.akureyri.net/is/moya/news/stort-tap-og-thorslidid-ur-leik-i-bikarkeppninni",
+    "summary": "Kvennalið Þórs í körfubolta er úr leik í bikarkeppni KKÍ eftir stórt tap fyrir Ármanni í gærkvöld. Lokatölur urðu 63-108. Ármenningar tóku forystuna eftir nokkrar mínútur, en leikurinn þó í jafnvægi fram eftir fyrri hálfleiknum. Þór komst yfir um mi...",
+    "date": "2026-12-14T10:00:00+00:00",
+    "image": "https://www.akureyri.net/static/news/sm/_u3a8995.jpg",
+    "source": "Akureyri.net",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir",
+      "Íþróttir"
+    ]
+  },
+  {
+    "title": "Hætt við að selja flugstöðvarbygginguna á Húsavíkurflugvelli",
+    "link": "https://www.vikubladid.is/is/moya/news/haett-vid-ad-selja-flugstodvarbygginguna-a-husavikurflugvelli",
+    "summary": "Samkvæmt frétt á vef Framsýnar hefur verið fallið frá þvi að selja flugstöðina a Húsavíkuflugvelli en heimild var fyrir því í fjárlagafrumvarpi því sem nú er til umræði á Alþingi",
+    "date": "2026-12-14T09:42:00+00:00",
+    "image": "https://www.vikubladid.is/static/news/sm/26febhusavik1-2048x1365.jpg",
+    "source": "Vikudagur",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
     "title": "Hafði enga framtíðarsýn en er nú uppteknasti maður Norðurlands",
     "link": "https://www.ruv.is/frettir/innlent/2026-12-14-hafdi-enga-framtidarsyn-en-er-nu-uppteknasti-madur-nordurlands-495916/",
     "summary": "Halldór Kristinn Harðarson, Dóri Ká, kemur nánast að öllum viðburðum sem haldnir eru á Norðurlandi utan menningarhússins Hofs. Landinn fylgdist með Dóra.",
@@ -1199,18 +1237,6 @@
     ]
   },
   {
-    "title": "Áfram hækkanir í Norðurþingi",
-    "link": "https://www.akureyri.net/is/moya/news/afram-haekkanir-i-nordurthingi",
-    "summary": "Ágúst Sigurður Óskarsson",
-    "date": "2026-12-11T06:00:00+00:00",
-    "image": "https://www.akureyri.net/static/news/sm/agust-sigurdur-oskarsson.jpg",
-    "source": "Akureyri.net",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
-    ]
-  },
-  {
     "title": "Jólatónleikar í Möðruvallakirkju",
     "link": "https://kaffid.is/jolatonleikar-i-modruvallakirkju",
     "summary": "\"Þann 22. desember kl. 19:00 heldur Bjöllubandið hátíðlega jólatónleika í Möðruvallakirkju í Hörgársveit. Boðið verður uppá léttar veitingar og kakó að lokinni…",
@@ -1333,18 +1359,6 @@
     "cats": [
       "Fréttir",
       "Nærsveitir"
-    ]
-  },
-  {
-    "title": "Viljum fyrst og fremst mæta þörfum sjúklinga",
-    "link": "https://www.akureyri.net/is/moya/news/viljum-fyrst-og-fremst-maeta-thorfum-sjuklinga",
-    "summary": "Guðjón Hauksson forstjóri Sjúkrahússins á Akureyri (SAk) segir stjórnendur stofnunarinnar leggja áherslu á að tryggja öfluga sérhæfða endurhæfingarþjónustu en bindi ekki afstöðu til þess við eina staðsetningu. Því sé ekki rétt að túlka afstöðu SAk þa...",
-    "date": "2026-12-10T17:30:00+00:00",
-    "image": "https://www.akureyri.net/static/news/sm/gudjon-sak-adal.jpg",
-    "source": "Akureyri.net",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
     ]
   },
   {
@@ -2235,18 +2249,6 @@
     "cats": [
       "Fréttir",
       "Nærsveitir"
-    ]
-  },
-  {
-    "title": "Öflugra sjúkrahús í heimabyggð",
-    "link": "https://www.vikubladid.is/is/moya/news/oflugra-sjukrahus-i-heimabyggd",
-    "summary": "Eins og fram hefur komið á vefnum í dag standa Hollvinir Sjúkrahúsins á Akureyri fyrir Sjúkrahúsdeginum n.k laugardag á Glerártorgi. Jóhannes Gunnar Bjarnason formaður samtakana skrifar í Sjúkrahúspóstinn um hollvinasamtökin og reifar lauslega mikilvægi þeirra fyrir okkur og sjúkrahúsið.",
-    "date": "2026-12-08T16:35:00+00:00",
-    "image": "https://www.vikubladid.is/static/news/sm/joinota.jpg",
-    "source": "Vikudagur",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
     ]
   },
   {
