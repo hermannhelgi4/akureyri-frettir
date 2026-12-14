@@ -1,0 +1,57 @@
+{
+ "skyring": {
+  "vika": "sunnudagurinn sem vikan endar á (mælt um kl. 23 að íslenskum tíma, eða næsta morgun ef keyrslan tafðist; sjá 'maelt', UTC)",
+  "fasteignir": "eignir til sölu í 600–607 (ekki leiga), eftir sameiningu sömu eignar hjá fleiri sölum. nyjar/horfnar = miðað við síðustu viku (fyrsta vika: nyjar = sást fyrst síðustu 7 daga, horfnar = null). midgildi_verd í kr. (eignir með verði). midgildi_verd_m2_ibudir í kr./m² (Fjölbýli, Einbýli, Raðhús, Parhús, Hæð; m² ≥ 20).",
+  "storf": "laus störf á 600–607 og 610 eftir sameiningu (sama starf á fleiri stöðum = eitt). ny = birt/fyrst séð síðustu 7 daga. eftir_heimild: starf sem er auglýst á tveimur stöðum telst hjá báðum. eftir_tegund: starf getur haft fleiri en eina tegund.",
+  "fyrsta_vika": "2026-12-13"
+ },
+ "vikur": [
+  {
+   "vika": "2026-12-13",
+   "maelt": "2026-12-14T10:19Z",
+   "fasteignir": {
+    "til_solu": 496,
+    "nyjar": 16,
+    "horfnar": null,
+    "midgildi_verd": 70000000,
+    "midgildi_verd_m2_ibudir": 742331,
+    "eftir_postnumeri": {
+     "600": 205,
+     "603": 204,
+     "604": 45,
+     "605": 16,
+     "606": 14,
+     "607": 9,
+     "601": 3
+    },
+    "eftir_tegund": {
+     "Fjölbýli": 292,
+     "Atvinnuhúsnæði": 66,
+     "Einbýli": 45,
+     "Lóð": 31,
+     "Raðhús": 29,
+     "Sumarhús": 16,
+     "Parhús": 11,
+     "Hæð": 6
+    }
+   },
+   "storf": {
+    "fjoldi": 30,
+    "ny": 9,
+    "eftir_heimild": {
+     "Starfatorg": 14,
+     "Alfreð": 12,
+     "Akureyrarbær": 6
+    },
+    "eftir_tegund": {
+     "Ótilgreint": 14,
+     "Fullt starf": 12,
+     "Hlutastarf": 7,
+     "Vaktavinna": 2,
+     "Jólastarf": 1,
+     "Tímabundið": 1
+    }
+   }
+  }
+ ]
+}
