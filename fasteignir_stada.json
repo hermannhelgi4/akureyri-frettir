@@ -3158,7 +3158,7 @@
      "verd": 89900000,
      "verd_txt": null,
      "leiga": false,
-     "listamynd": "/thumb.php?file=fasteignir/926625/926625_600019_1.jpg&size=560x420",
+     "listamynd": "/thumb.php?file=fasteignir/926625/926625_724934_1.jpg&size=560x420",
      "mynd": "https://www.kasafasteignir.is/thumb.php?file=fasteignir/926625/926625_600019_1.jpg&size=560x420"
     },
     {
@@ -10070,13 +10070,13 @@
   },
   "raw": [
    {
-    "id": 1169069,
-    "titill": "Stapasíða 11e",
+    "id": 1161262,
+    "titill": "Langimói 5 íbúð 101",
     "bær": "603 Akureyri",
-    "teg": "Raðhús/Parhús",
-    "m2": 164.6,
-    "verd_txt": "92.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1169069/c4d3d979f2abbbb8b4c293d05c50d412-640x400.jpg",
+    "teg": "Fjölbýli",
+    "m2": 96.4,
+    "verd_txt": "79.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1161262/003e7d1723dd3e61bbf3e1e7cc048069-640x400.jpg",
     "ag": 87
    },
    {
@@ -10210,6 +10210,16 @@
     "ag": 87
    },
    {
+    "id": 1169069,
+    "titill": "Stapasíða 11e",
+    "bær": "603 Akureyri",
+    "teg": "Raðhús/Parhús",
+    "m2": 164.6,
+    "verd_txt": "92.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1169069/c4d3d979f2abbbb8b4c293d05c50d412-358x224.jpg",
+    "ag": 87
+   },
+   {
     "id": 1169068,
     "titill": "Hafnarstræti 100 íbúð 204",
     "bær": "600 Akureyri",
@@ -10318,16 +10328,6 @@
     "verd_txt": "59.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1169058/08207e191ba6517ead232c25d2ab5f7d-358x224.jpg",
     "ag": 341
-   },
-   {
-    "id": 1161262,
-    "titill": "Langimói 5 íbúð 101",
-    "bær": "603 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 96.4,
-    "verd_txt": "79.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1161262/003e7d1723dd3e61bbf3e1e7cc048069-640x400.jpg",
-    "ag": 87
    },
    {
     "id": 1169057,
@@ -10530,16 +10530,6 @@
     "ag": 372
    },
    {
-    "id": 1167879,
-    "titill": "Hulduholt 2b",
-    "bær": "603 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 131.0,
-    "verd_txt": "110.585.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1167879/5195734080eaa5ab47462757d757251f-358x224.jpg",
-    "ag": 372
-   },
-   {
     "id": 1167880,
     "titill": "Hulduholt 2a",
     "bær": "603 Akureyri",
@@ -10547,6 +10537,16 @@
     "m2": 140.8,
     "verd_txt": "119.680.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1167880/6421254a2d3ceef111f72f949dca8b22-358x224.jpg",
+    "ag": 372
+   },
+   {
+    "id": 1167879,
+    "titill": "Hulduholt 2b",
+    "bær": "603 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 131.0,
+    "verd_txt": "110.585.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1167879/5195734080eaa5ab47462757d757251f-358x224.jpg",
     "ag": 372
    },
    {
@@ -10808,6 +10808,16 @@
     "verd_txt": "66.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1167005/e53189aff8f5b5887051a6cbb78e2775-358x224.jpg",
     "ag": 146
+   },
+   {
+    "id": 1161234,
+    "titill": "Krókeyrarnöf 10",
+    "bær": "600 Akureyri",
+    "teg": "Einbýli",
+    "m2": 246.2,
+    "verd_txt": "167.000.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1161234/62af946a451268c2e5f9b801e134301d-640x400.jpg",
+    "ag": 87
    },
    {
     "id": 1167004,
@@ -11278,16 +11288,6 @@
     "verd_txt": "99.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1164278/58ec741c54e8aadcd0f442cce65159b1-358x224.jpg",
     "ag": 220
-   },
-   {
-    "id": 1161234,
-    "titill": "Krókeyrarnöf 10",
-    "bær": "600 Akureyri",
-    "teg": "Einbýli",
-    "m2": 246.2,
-    "verd_txt": "167.000.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1161234/62af946a451268c2e5f9b801e134301d-640x400.jpg",
-    "ag": 87
    },
    {
     "id": 1164276,
@@ -14336,7 +14336,7 @@
     "teg": "Fjölbýli",
     "m2": 120.3,
     "verd_txt": "89.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1119673/46b5cb84cc02171991c10bb2bbf8a0af-358x224.jpg",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1119673/47653c8fe45ba680fca994b8ad3941ef-358x224.jpg",
     "ag": 146
    },
    {
