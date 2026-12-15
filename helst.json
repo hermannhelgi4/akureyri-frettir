@@ -28,34 +28,6 @@
   ]
  },
  {
-  "id": "6251b5b27a",
-  "title": "KA með stórsigur á Val og lyfti sér upp í annað sæti",
-  "summary": "Þremur leikjum er lokið í 15. umferð Olís deild karla sem heldur áfram göngu sinni í dag. KA vann öflugan sigur á Val, ÍBV vann HK og Víkingur hafði betur gegn Þór.",
-  "image": "https://www.visir.is/i/2AD71C389346FE9B53556B3F29B2AB981253580D05F4711A3F2559F7C8591C75_1600x900.jpg",
-  "first": "2026-12-13T18:49:16+00:00",
-  "last": "2026-12-14T10:00:00+00:00",
-  "sources": [
-   {
-    "source": "Vísir",
-    "title": "KA með stórsigur á Val og lyfti sér upp í annað sæti",
-    "link": "https://www.visir.is/g/20262976821d/ka-med-storsigur-a-val-og-lyfti-ser-upp-i-annad-saeti",
-    "date": "2026-12-13T18:49:16+00:00"
-   },
-   {
-    "source": "RÚV",
-    "title": "KA tók Val í karphúsið",
-    "link": "https://www.ruv.is/frettir/ithrottir/2026-12-13-ka-tok-val-i-karphusid-495874/",
-    "date": "2026-12-13T18:57:13+00:00"
-   },
-   {
-    "source": "Akureyri.net",
-    "title": "Frábærir KA-menn völtuðu yfir Valsara",
-    "link": "https://www.akureyri.net/is/moya/news/frabaerir-ka-menn-voltudu-yfir-valsara",
-    "date": "2026-12-14T10:00:00+00:00"
-   }
-  ]
- },
- {
   "id": "a10738fcc9",
   "title": "Sigurjón Þórðarson skrifar: Raunlækkun gjalda ríkisins",
   "summary": "Samkvæmt fjárlagafrumvarpi næsta árs hækka almenn opinber gjöld um 2,5 prósent sem er töluvert undir hækkunum verðlags. Það má þess vegna segja að ríkisstjórnin standi fyrir raunlækkun gjalda. Því miður eru stór sveitarfélög undir forystu Sjálfstæðisflokksins á Höfuðborgarsvæðinu hins vegar að fara ",
@@ -96,6 +68,28 @@
     "title": "Þingeyjarsveit - Sveitarstjórn styður fasta þyrlustöð á Akureyri",
     "link": "https://www.vikubladid.is/is/moya/news/thingeyjarsveit-sveitarstjorn-stydur-fasta-thyrlustod-a-akureyri",
     "date": "2026-12-14T10:44:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "b0ecc9f765",
+  "title": "Frábærir KA-menn völtuðu yfir Valsara",
+  "summary": "KA-menn fóru á kostum þegar Valsarar komu í heimsókn í gær í Olísdeildinni í handbolta, efstu deild Íslandsmótsins. Liðin voru í þriðja og fjórða sæti deildarinnar fyrir leikinn, KA með 22 stig en Valur 20 og eflaust hafa flestir reiknað með jafnri o...",
+  "image": "https://myndir.ruv.is/eyJidWNrZXQiOiAicnV2LXByb2QtcnV2aXMtcHVibGljIiwgImtleSI6ICJtZWRpYS9wdWJsaWMvb3JpZ2luYWxfaW1hZ2VzL0FfMTA2MjQ3LmpwZyIsICJlZGl0cyI6IHsidG9Gb3JtYXQiOiAid2VicCIsICJ3ZWJwIjogeyJxdWFsaXR5IjogNjB9LCAicmVzaXplIjogeyJ3aWR0aCI6ICIxNjAwIiwgImZpdCI6ICJjb3ZlciIsICJoZWlnaHQiOiAiOTAwIn19fQ==",
+  "first": "2026-12-13T18:57:13+00:00",
+  "last": "2026-12-14T10:00:00+00:00",
+  "sources": [
+   {
+    "source": "RÚV",
+    "title": "KA tók Val í karphúsið",
+    "link": "https://www.ruv.is/frettir/ithrottir/2026-12-13-ka-tok-val-i-karphusid-495874/",
+    "date": "2026-12-13T18:57:13+00:00"
+   },
+   {
+    "source": "Akureyri.net",
+    "title": "Frábærir KA-menn völtuðu yfir Valsara",
+    "link": "https://www.akureyri.net/is/moya/news/frabaerir-ka-menn-voltudu-yfir-valsara",
+    "date": "2026-12-14T10:00:00+00:00"
    }
   ]
  }
