@@ -1581,22 +1581,6 @@
     "kind": "Leiklist"
   },
   {
-    "title": "Þróttur R. – Þór",
-    "source": "Íþróttir",
-    "sport": "Fótbolti",
-    "gender": "Konur",
-    "link": "https://www.ksi.is/oll-mot/mot/?id=8479306&banner-tab=matches-and-results",
-    "start": "2027-02-13",
-    "end": "2027-02-13",
-    "time": "15:00",
-    "image": null,
-    "note": "Útileikur · Lengjubikar kvenna - A deild Riðill 1 · PEPSI völlurinn",
-    "teams": [
-      "Þór"
-    ],
-    "kind": "Íþróttir"
-  },
-  {
     "title": "Þór – ÍBV",
     "source": "Íþróttir",
     "sport": "Handbolti",
@@ -1625,6 +1609,22 @@
     "note": "Útileikur · Unbrokendeild karla · Digranes",
     "teams": [
       "KA"
+    ],
+    "kind": "Íþróttir"
+  },
+  {
+    "title": "Þróttur R. – Þór",
+    "source": "Íþróttir",
+    "sport": "Fótbolti",
+    "gender": "Konur",
+    "link": "https://www.ksi.is/oll-mot/mot/?id=8479306&banner-tab=matches-and-results",
+    "start": "2027-02-13",
+    "end": "2027-02-13",
+    "time": "15:00",
+    "image": null,
+    "note": "Útileikur · Lengjubikar kvenna - A deild Riðill 1 · PEPSI völlurinn",
+    "teams": [
+      "Þór"
     ],
     "kind": "Íþróttir"
   },
