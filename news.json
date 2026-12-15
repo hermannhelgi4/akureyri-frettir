@@ -1,5 +1,17 @@
 [
   {
+    "title": "Frá leikskólastarfi í kennarafræði á Akureyri",
+    "link": "https://www.unak.is/is/samfelagid/frettasafn/frettir/fra-leikskolastarfi-i-kennarafraedi-a-akureyri",
+    "summary": "Pálmi Ragnarsson, stúdent í HA, er næsti viðmælandi í samstarfi Kaffið.is og Háskólans á Akureyri þar sem við fáum að kynnast mannlífinu í skólanum",
+    "date": "2026-12-15T11:31:00+00:00",
+    "image": "https://www.unak.is/static/news/sm/15.12.26-forsida-palmi.png",
+    "source": "Háskólinn á Akureyri",
+    "category": "Menntun",
+    "cats": [
+      "Bærinn"
+    ]
+  },
+  {
     "title": "Lögregla í stríði?",
     "link": "https://www.vikubladid.is/is/moya/news/log-regla-i-stridi",
     "summary": "Hugleiðing um stofnanauppbyggingu varnarmála á Íslandi og tillaga um skýr skil milli ytra og innra öryggis",
@@ -232,6 +244,18 @@
     "date": "2026-12-14T17:30:00+00:00",
     "image": "https://fotbolti.net/images/news/878000/878649/800/image.jpg",
     "source": "Fótbolti.net",
+    "category": "Íþróttir",
+    "cats": [
+      "Íþróttir"
+    ]
+  },
+  {
+    "title": "Sædís Heba Guðmundsdóttir er skautakona ársins 2026",
+    "link": "https://www.sasport.is/is/moya/news/saedis-heba-gudmundsdottir-er-skautakona-arsins-2026",
+    "summary": "Sædís Heba Guðmundsdóttir frá Skautafélagi Akureyrar hefur verið valin skautakona ársins 2026. Snædís er 17 ára gömul og æfir undir leiðsögn Jönu Omelinová.",
+    "date": "2026-12-14T16:35:00+00:00",
+    "image": "https://www.sasport.is/static/news/sm/saedis-heba-gudmundsdottir-og-jana-omelinova.jpeg",
+    "source": "Skautafélag Akureyrar",
     "category": "Íþróttir",
     "cats": [
       "Íþróttir"
@@ -5560,18 +5584,6 @@
     "image": "https://de.cdn-website.com/ac7bdc34795a42df90bcc3febe67d387/dms3rep/multi/H%C3%B3pmynd.png",
     "source": "Glerártorg",
     "category": "Fyrirtæki & félög",
-    "cats": [
-      "Bærinn"
-    ]
-  },
-  {
-    "title": "Karen Mist hlaut viðurkenningu fyrir framúrskarandi BA-ritgerð",
-    "link": "https://www.unak.is/is/samfelagid/frettasafn/frettir/karen-mist-hlaut-vidurkenningu-fyrir-framurskarandi-ba-ritgerd",
-    "summary": "Félagsfræðingafélag Íslands veitti viðurkenningar fyrir framúrskarandi lokaritgerðir á Félagsfræðideginum",
-    "date": "2026-11-04T14:47:00+00:00",
-    "image": "https://www.unak.is/static/news/sm/karen-mist-1.png",
-    "source": "Háskólinn á Akureyri",
-    "category": "Menntun",
     "cats": [
       "Bærinn"
     ]
