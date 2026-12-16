@@ -1,4 +1,4 @@
-# Matur – skýrsla 2026-12-15
+# Matur – skýrsla 2026-12-16
 
 ## Yfirlit
 
@@ -6,9 +6,11 @@
 - Heimasíða staðarins: 20 · handvirk skráning (Google o.fl.): 25 · engin heimild í dag: 1
 - Breytingar í dag: 0 · Stórar breytingar sem bíða: 0 · Tillögur sem bíða samþykkis: 14
 
+> **Áminning:** Hátíðartímar vantar fyrir 46 staði fyrir jól (23.12., 24.12., 25.12., 26.12.). Settu þá í matur_sersok.json. Annars sýnir vefurinn „Óvíst í dag“ hjá þeim.
+
 ## Ekki tókst að lesa nokkra daga í röð
 
-- Akureyri Backpackers: 11 dagar (heimasíða svaraði ekki)
+- Akureyri Backpackers: 12 dagar (heimasíða svaraði ekki)
 
 ## Tillögur sem bíða samþykkis (matur_tillogur.json)
 
