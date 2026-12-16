@@ -960,10 +960,6 @@
    "lm": "2026-11-23T11:55:47Z",
    "ak": false
   },
-  "asetning-lakkvarnarfilmu-og-lakkvarnarefna-a-bifreidar-3": {
-   "lm": "2026-11-19T20:27:38Z",
-   "ak": false
-  },
   "areidanleikaserfrdingur-reliability-engineer": {
    "lm": "2026-12-04T16:24:14Z",
    "ak": false
@@ -1122,10 +1118,6 @@
   },
   "thjonar-barthjonar-i-hlutastarf-49": {
    "lm": "2026-11-17T10:35:54Z",
-   "ak": false
-  },
-  "thjonar-a-la-trattoria-hafnartorg-3": {
-   "lm": "2026-11-18T09:04:06Z",
    "ak": false
   },
   "oskum-eftir-velvirkja-10": {
@@ -2039,7 +2031,7 @@
    "ak": false
   },
   "verkefnastjori-257": {
-   "lm": "2026-12-15T13:14:58Z",
+   "lm": "2026-12-15T16:24:38Z",
    "ak": false
   },
   "markadsstjori-pris-spar-krambudarinnar-og-10-11": {
@@ -2130,7 +2122,7 @@
    "ak": false
   },
   "prentsmid-eda-nema-i-prentsmidi": {
-   "lm": "2026-12-15T14:17:41Z",
+   "lm": "2026-12-15T18:44:59Z",
    "ak": false
   },
   "framleidslustarf-i-koltrefjadeild-kvoldvaktir": {
@@ -2140,9 +2132,25 @@
   "starfsmadur-vatns-og-fraveitu-umhverfis-og-skipulagssvid-1": {
    "lm": "2026-12-15T14:53:55Z",
    "ak": false
+  },
+  "studningsadili-barna-og-ungmenna-lidveisla-4": {
+   "lm": "2026-12-15T15:39:11Z",
+   "ak": false
+  },
+  "sumarstorf-a-keflavikurflugvelli-2027": {
+   "lm": "2026-12-15T16:07:04Z",
+   "ak": false
+  },
+  "rafvirki-i-framleidsluna-okkar": {
+   "lm": "2026-12-15T16:20:36Z",
+   "ak": false
+  },
+  "manager-it-infrastructure": {
+   "lm": "2026-12-15T17:04:57Z",
+   "ak": false
   }
  },
- "fjoldi": 485,
+ "fjoldi": 487,
  "sidast": {
   "alfred": [
    {
@@ -2657,19 +2665,6 @@
     "h": "akureyri"
    },
    {
-    "t": "Oddeyrarskóli: Stuðningsfulltrúi / Starfsmaður í skóla með stuðning á unglingastigi",
-    "f": "Akureyrarbær",
-    "logo": "",
-    "a": "Akureyri",
-    "teg": [
-     "Hlutastarf"
-    ],
-    "birt": null,
-    "frestur": "2026-12-15",
-    "url": "https://jobs.50skills.com/akureyri/46048",
-    "h": "akureyri"
-   },
-   {
     "t": "Tilsjónarstarf: Barnaverndarþjónustan á Norðurlandi eystra",
     "f": "Akureyrarbær",
     "logo": "",
@@ -2685,7 +2680,6 @@
  },
  "sed": {
   "https://alfred.is/starf/jolagsla-akureyri-keflavik-og-selfoss": "",
-  "https://alfred.is/starf/solumadur-serefna-a-akureyri": "",
   "https://alfred.is/starf/starfsmadur-i-bokhaldi-a-akureyri": "",
   "https://alfred.is/starf/icewear-godafossi-solufulltruar": "",
   "https://alfred.is/starf/vertu-med-okkur-i-lidi-serfrdingur-kerfisvarna-2": "",
@@ -2704,7 +2698,6 @@
   "https://island.is/starfatorg/x-a3b10e5b-d392-4a6e-bcc3-0689bae574d2": "",
   "https://island.is/starfatorg/x-577ca744-6d78-479f-b251-bcbbca3cc141": "",
   "https://jobs.50skills.com/akureyri/46108": "",
-  "https://jobs.50skills.com/akureyri/46048": "",
   "https://jobs.50skills.com/akureyri/40828": "",
   "https://alfred.is/starf/amtsbokasafnid-verkefnastjori-ungmennastarfs": "2026-12-11",
   "https://alfred.is/starf/lektor-vid-kennaradeild": "2026-12-15",
