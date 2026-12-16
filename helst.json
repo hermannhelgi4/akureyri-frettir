@@ -1,5 +1,39 @@
 [
  {
+  "id": "80c7824d73",
+  "title": "Arnar Pálmi fyrirliði Völsungs kominn í Þór",
+  "summary": "Knattspyrnudeild Þórs hefur samið við Arnar Pálma Kristjánsson til ársloka 2029. Arnar Pálmi er 24 ára gamall varnarmaður sem kemur til Þórs frá uppeldisfélaginu, Völsungi á Húsavík þar sem hann hefur verið fyrirliði undanfarin fjögur tímabil að þv...",
+  "image": "https://www.thorsport.is/static/news/sm/ap1.jpeg?v=1797373630",
+  "first": "2026-12-15T14:25:00+00:00",
+  "last": "2026-12-16T06:00:00+00:00",
+  "sources": [
+   {
+    "source": "Þór",
+    "title": "Arnar Pálmi í Þór",
+    "link": "https://www.thorsport.is/is/frettir-greinar/arnar-palmi-i-thor",
+    "date": "2026-12-15T14:25:00+00:00"
+   },
+   {
+    "source": "Fótbolti.net",
+    "title": "Fyrirliði Völsungs í Þór (Staðfest)",
+    "link": "https://fotbolti.net/news/15-12-2026/fyrirlidi-volsungs-i-thor-stadfest",
+    "date": "2026-12-15T14:58:00+00:00"
+   },
+   {
+    "source": "Kaffið",
+    "title": "Arnar Pálmi semur við Þór",
+    "link": "https://kaffid.is/arnar-palmi-semur-vid-thor",
+    "date": "2026-12-16T00:00:45+00:00"
+   },
+   {
+    "source": "Akureyri.net",
+    "title": "Arnar Pálmi fyrirliði Völsungs kominn í Þór",
+    "link": "https://www.akureyri.net/is/moya/news/arnar-palmi-fyrirlidi-volsungs-kominn-i-thor",
+    "date": "2026-12-16T06:00:00+00:00"
+   }
+  ]
+ },
+ {
   "id": "4bb82bcbbd",
   "title": "Sædís Heba Guðmundsdóttir frá SA valin skautakona ársins",
   "summary": "Sædís Heba Guðmundsdóttir frá Skautafélagi Akureyrar hefur verið valin skautakona ársins 2026. Sædís er 17 ára gömul og æfir undir leiðsögn Jönu Omelinová.…",
@@ -40,35 +74,35 @@
   ]
  },
  {
-  "id": "d027aefa28",
-  "title": "Fyrirliði Völsungs í Þór (Staðfest)",
-  "summary": "Arnar Pálmi Kristjánsson er genginn í raðir Þórs frá grönnunum í Völsungi. Hann skrifar undir samning sem gildir út tímabilið 2029. Arnar Pálmi er 24 ára vinstri bakvörður og kemur til Þórs frá uppeldisfélaginu Völsungi þar sem hann hefur verið fyrirliði undanfarin fjögur ár.",
-  "image": "https://www.thorsport.is/static/news/sm/ap1.jpeg?v=1797373630",
-  "first": "2026-12-15T14:25:00+00:00",
-  "last": "2026-12-16T00:00:45+00:00",
+  "id": "ec54848619",
+  "title": "Guðjón Ernir semur við KA út leiktíðina 2029",
+  "summary": "Guðjón Ernir Hrafnkelsson hefur skrifað undir nýjan þriggja ára samning við knattspyrnudeild KA og er nú samningsbundinn félaginu út sumarið 2029. Upphaflega átti samningur hans við KA að renna út eftir næsta tímabil en nú er ljóst að hann verður áfr...",
+  "image": "https://www.ka.is/static/news/sm/gudjonernir-2026.jpg",
+  "first": "2026-12-15T16:45:00+00:00",
+  "last": "2026-12-16T06:00:00+00:00",
   "sources": [
    {
-    "source": "Þór",
-    "title": "Arnar Pálmi í Þór",
-    "link": "https://www.thorsport.is/is/frettir-greinar/arnar-palmi-i-thor",
-    "date": "2026-12-15T14:25:00+00:00"
+    "source": "KA",
+    "title": "Guðjón Ernir framlengir út 2029",
+    "link": "https://www.ka.is/knattspyrna/frettir/gudjon-ernir-framlengir-ut-2029",
+    "date": "2026-12-15T16:45:00+00:00"
    },
    {
     "source": "Fótbolti.net",
-    "title": "Fyrirliði Völsungs í Þór (Staðfest)",
-    "link": "https://fotbolti.net/news/15-12-2026/fyrirlidi-volsungs-i-thor-stadfest",
-    "date": "2026-12-15T14:58:00+00:00"
+    "title": "Guðjón Ernir áfram hjá KA (Staðfest)",
+    "link": "https://fotbolti.net/news/15-12-2026/gudjon-ernir-afram-hja-ka-stadfest",
+    "date": "2026-12-15T23:43:00+00:00"
    },
    {
-    "source": "Kaffið",
-    "title": "Arnar Pálmi semur við Þór",
-    "link": "https://kaffid.is/arnar-palmi-semur-vid-thor",
-    "date": "2026-12-16T00:00:45+00:00"
+    "source": "Akureyri.net",
+    "title": "Guðjón Ernir semur við KA út leiktíðina 2029",
+    "link": "https://www.akureyri.net/is/moya/news/gudjon-ernir-semur-vid-ka-ut-leiktidina-2029",
+    "date": "2026-12-16T06:00:00+00:00"
    }
   ]
  },
  {
-  "id": "c5bbbdf91d",
+  "id": "cbbbaef04c",
   "title": "Tryggvi Snær körfuknattleiksmaður ársins þriðja árið í röð",
   "summary": "Þórsarinn Tryggvi Snær Hlinason er körfuknattleiksmaður ársins 2026, þriðja árið í röð. Körfuknattleikssamband Íslands (KKÍ) greinir frá. Körfuknattleikskona…",
   "image": "https://www.thorsport.is/static/news/sm/korfuknattleiksfolk_2026.png?v=1797248087",
@@ -82,16 +116,16 @@
     "date": "2026-12-14T11:28:00+00:00"
    },
    {
-    "source": "Akureyri.net",
-    "title": "Karfa: Tryggvi Snær efstur allra á Spáni",
-    "link": "https://www.akureyri.net/is/moya/news/karfa-tryggvi-snaer-efstur-allra-a-spani",
-    "date": "2026-12-14T17:45:00+00:00"
-   },
-   {
     "source": "Kaffið",
     "title": "Tryggvi Snær körfuknattleiksmaður ársins þriðja árið í röð",
     "link": "https://kaffid.is/tryggvi-snaer-korfuknattleiksmadur-arsins-thridja-arid-i-rod",
     "date": "2026-12-14T20:22:58+00:00"
+   },
+   {
+    "source": "Akureyri.net",
+    "title": "Tryggvi Snær Hlinason valinn þriðja árið í röð",
+    "link": "https://www.akureyri.net/is/moya/news/tryggvi-snaer-hlinason-valinn-thridja-arid-i-rod",
+    "date": "2026-12-15T13:30:00+00:00"
    }
   ]
  },
@@ -114,28 +148,6 @@
     "title": "Frá leikskólastarfi í kennarafræði á Akureyri",
     "link": "https://kaffid.is/fra-leikskolastarfi-i-kennarafraedi-a-akureyri",
     "date": "2026-12-16T00:18:30+00:00"
-   }
-  ]
- },
- {
-  "id": "5a596e3aa7",
-  "title": "Guðjón Ernir áfram hjá KA (Staðfest)",
-  "summary": "Guðjón Ernir Hrafnkelsson hefur framlengt samning sinn við KA til loka árs 2029 en tilkynnt var um nýja samninginn í jóladagatali félagsins í dag.",
-  "image": "https://www.ka.is/static/news/sm/gudjonernir-2026.jpg",
-  "first": "2026-12-15T16:45:00+00:00",
-  "last": "2026-12-15T23:43:00+00:00",
-  "sources": [
-   {
-    "source": "KA",
-    "title": "Guðjón Ernir framlengir út 2029",
-    "link": "https://www.ka.is/knattspyrna/frettir/gudjon-ernir-framlengir-ut-2029",
-    "date": "2026-12-15T16:45:00+00:00"
-   },
-   {
-    "source": "Fótbolti.net",
-    "title": "Guðjón Ernir áfram hjá KA (Staðfest)",
-    "link": "https://fotbolti.net/news/15-12-2026/gudjon-ernir-afram-hja-ka-stadfest",
-    "date": "2026-12-15T23:43:00+00:00"
    }
   ]
  },
