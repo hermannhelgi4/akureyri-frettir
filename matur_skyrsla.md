@@ -10,7 +10,7 @@
 
 ## Ekki tókst að lesa nokkra daga í röð
 
-- Akureyri Backpackers: 12 dagar (heimasíða svaraði ekki)
+- Akureyri Backpackers: 13 dagar (heimasíða svaraði ekki)
 
 ## Tillögur sem bíða samþykkis (matur_tillogur.json)
 
