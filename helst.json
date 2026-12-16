@@ -62,46 +62,6 @@
   ]
  },
  {
-  "id": "4bb82bcbbd",
-  "title": "Sædís Heba Guðmundsdóttir frá SA valin skautakona ársins",
-  "summary": "Sædís Heba Guðmundsdóttir frá Skautafélagi Akureyrar hefur verið valin skautakona ársins 2026. Sædís er 17 ára gömul og æfir undir leiðsögn Jönu Omelinová.…",
-  "image": "https://www.sasport.is/static/news/sm/saedis-heba-gudmundsdottir-og-jana-omelinova.jpeg",
-  "first": "2026-12-14T16:35:00+00:00",
-  "last": "2026-12-15T13:53:00+00:00",
-  "sources": [
-   {
-    "source": "Skautafélag Akureyrar",
-    "title": "Sædís Heba Guðmundsdóttir er skautakona ársins 2026",
-    "link": "https://www.sasport.is/is/moya/news/saedis-heba-gudmundsdottir-er-skautakona-arsins-2026",
-    "date": "2026-12-14T16:35:00+00:00"
-   },
-   {
-    "source": "Akureyrarbær",
-    "title": "Sædís Heba Guðmundsdóttir frá SA valin skautakona ársins",
-    "link": "https://www.akureyri.is/saedis-heba-gudmundsdottir-valin-skautakona-arsins",
-    "date": "2026-12-15T12:56:30+00:00"
-   },
-   {
-    "source": "Akureyri.net",
-    "title": "Sædís Heba úr SA valin skautakona ársins 2026",
-    "link": "https://www.akureyri.net/is/moya/news/saedis-heba-ur-sa-valin-skautakona-arsins-2026",
-    "date": "2026-12-15T09:30:00+00:00"
-   },
-   {
-    "source": "Kaffið",
-    "title": "Sædís Heba Guðmundsdóttir frá SA valin skautakona ársins",
-    "link": "https://kaffid.is/saedis-heba-gudmundsdottir-fra-sa-valin-skautakona-arsins",
-    "date": "2026-12-15T13:28:19+00:00"
-   },
-   {
-    "source": "Vikudagur",
-    "title": "Sædís Heba Guðmundsdóttir frá SA valin skautakona ársins",
-    "link": "https://www.vikubladid.is/is/moya/news/saedis-heba-gudmundsdottir-fra-sa-valin-skautakona-arsins-1",
-    "date": "2026-12-15T13:53:00+00:00"
-   }
-  ]
- },
- {
   "id": "ec54848619",
   "title": "Guðjón Ernir semur við KA út leiktíðina 2029",
   "summary": "Guðjón Ernir Hrafnkelsson hefur skrifað undir nýjan þriggja ára samning við knattspyrnudeild KA og er nú samningsbundinn félaginu út sumarið 2029. Upphaflega átti samningur hans við KA að renna út eftir næsta tímabil en nú er ljóst að hann verður áfr...",
@@ -126,6 +86,40 @@
     "title": "Guðjón Ernir semur við KA út leiktíðina 2029",
     "link": "https://www.akureyri.net/is/moya/news/gudjon-ernir-semur-vid-ka-ut-leiktidina-2029",
     "date": "2026-12-16T06:00:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2d847f83cb",
+  "title": "Sædís Heba Guðmundsdóttir frá SA valin skautakona ársins",
+  "summary": "Sædís Heba Guðmundsdóttir frá Skautafélagi Akureyrar hefur verið valin skautakona ársins 2026. Sædís er 17 ára gömul og æfir undir leiðsögn Jönu Omelinová.…",
+  "image": "https://www.sasport.is/static/news/sm/saedis-heba-gudmundsdottir-og-jana-omelinova.jpeg",
+  "first": "2026-12-14T16:35:00+00:00",
+  "last": "2026-12-15T13:53:00+00:00",
+  "sources": [
+   {
+    "source": "Skautafélag Akureyrar",
+    "title": "Sædís Heba Guðmundsdóttir er skautakona ársins 2026",
+    "link": "https://www.sasport.is/is/moya/news/saedis-heba-gudmundsdottir-er-skautakona-arsins-2026",
+    "date": "2026-12-14T16:35:00+00:00"
+   },
+   {
+    "source": "Akureyrarbær",
+    "title": "Sædís Heba Guðmundsdóttir frá SA valin skautakona ársins",
+    "link": "https://www.akureyri.is/saedis-heba-gudmundsdottir-valin-skautakona-arsins",
+    "date": "2026-12-15T12:56:30+00:00"
+   },
+   {
+    "source": "Kaffið",
+    "title": "Sædís Heba Guðmundsdóttir frá SA valin skautakona ársins",
+    "link": "https://kaffid.is/saedis-heba-gudmundsdottir-fra-sa-valin-skautakona-arsins",
+    "date": "2026-12-15T13:28:19+00:00"
+   },
+   {
+    "source": "Vikudagur",
+    "title": "Sædís Heba Guðmundsdóttir frá SA valin skautakona ársins",
+    "link": "https://www.vikubladid.is/is/moya/news/saedis-heba-gudmundsdottir-fra-sa-valin-skautakona-arsins-1",
+    "date": "2026-12-15T13:53:00+00:00"
    }
   ]
  },
