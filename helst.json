@@ -34,6 +34,34 @@
   ]
  },
  {
+  "id": "2af7af0fb6",
+  "title": "Sókn í þjónustu við eldri borgara á Akureyri",
+  "summary": "Í málefnasamningi meirihluta bæjarstjórnar Akureyrarbæjar settum við okkur skýr markmið um að fjölga íbúðum fyrir eldri borgara, skapa fjölbreyttari búsetuúrræði og skipuleggja lóð undir lífsgæðakjarna þar sem þjónusta, heilsa og félagsleg virkni fara saman.",
+  "image": "https://www.vikubladid.is/static/news/sm/1797419917_lyngmoi-lifsgaedakjarni-2.jpg",
+  "first": "2026-12-16T11:08:00+00:00",
+  "last": "2026-12-16T12:34:34+00:00",
+  "sources": [
+   {
+    "source": "Vikudagur",
+    "title": "Sókn í þjónustu við eldri borgara á Akureyri",
+    "link": "https://www.vikubladid.is/is/moya/news/sokn-i-thjonustu-vid-eldri-borgara-a-akureyri",
+    "date": "2026-12-16T11:08:00+00:00"
+   },
+   {
+    "source": "Akureyri.net",
+    "title": "Sókn í þjónustu við eldri borgara á Akureyri",
+    "link": "https://www.akureyri.net/is/moya/news/sokn-i-thjonustu-vid-eldri-borgara-a-akureyri",
+    "date": "2026-12-16T12:00:00+00:00"
+   },
+   {
+    "source": "Kaffið",
+    "title": "Sókn í þjónustu við eldri borgara á Akureyri",
+    "link": "https://kaffid.is/sokn-i-thjonustu-vid-eldri-borgara-a-akureyri",
+    "date": "2026-12-16T12:34:34+00:00"
+   }
+  ]
+ },
+ {
   "id": "4bb82bcbbd",
   "title": "Sædís Heba Guðmundsdóttir frá SA valin skautakona ársins",
   "summary": "Sædís Heba Guðmundsdóttir frá Skautafélagi Akureyrar hefur verið valin skautakona ársins 2026. Sædís er 17 ára gömul og æfir undir leiðsögn Jönu Omelinová.…",
@@ -98,28 +126,6 @@
     "title": "Guðjón Ernir semur við KA út leiktíðina 2029",
     "link": "https://www.akureyri.net/is/moya/news/gudjon-ernir-semur-vid-ka-ut-leiktidina-2029",
     "date": "2026-12-16T06:00:00+00:00"
-   }
-  ]
- },
- {
-  "id": "159db33679",
-  "title": "Sókn í þjónustu við eldri borgara á Akureyri",
-  "summary": "Í málefnasamningi meirihluta bæjarstjórnar Akureyrarbæjar settum við okkur skýr markmið um að fjölga íbúðum fyrir eldri borgara, skapa fjölbreyttari búsetuúrræði og skipuleggja lóð undir lífsgæðakjarna þar sem þjónusta, heilsa og félagsleg virkni fara saman.",
-  "image": "https://www.vikubladid.is/static/news/sm/1797419917_lyngmoi-lifsgaedakjarni-2.jpg",
-  "first": "2026-12-16T11:08:00+00:00",
-  "last": "2026-12-16T12:00:00+00:00",
-  "sources": [
-   {
-    "source": "Vikudagur",
-    "title": "Sókn í þjónustu við eldri borgara á Akureyri",
-    "link": "https://www.vikubladid.is/is/moya/news/sokn-i-thjonustu-vid-eldri-borgara-a-akureyri",
-    "date": "2026-12-16T11:08:00+00:00"
-   },
-   {
-    "source": "Akureyri.net",
-    "title": "Sókn í þjónustu við eldri borgara á Akureyri",
-    "link": "https://www.akureyri.net/is/moya/news/sokn-i-thjonustu-vid-eldri-borgara-a-akureyri",
-    "date": "2026-12-16T12:00:00+00:00"
    }
   ]
  },
