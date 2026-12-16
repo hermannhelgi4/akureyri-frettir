@@ -23,6 +23,74 @@
  },
  "storf": [
   {
+   "t": "Rekstrarstjóri",
+   "f": "Grand þvottur ehf.",
+   "logo": "https://images.alfred.is/logo/is-49628895-2bc4-42a4-99ea-74e3ba6eb907.jpeg",
+   "a": "Freyjunes 4, 603 Akureyri",
+   "teg": [
+    "Fullt starf"
+   ],
+   "birt": "2026-12-19",
+   "frestur": "2027-01-09",
+   "url": "https://alfred.is/starf/rekstrarstjori-70",
+   "aug": [
+    {
+     "h": "alfred",
+     "url": "https://alfred.is/starf/rekstrarstjori-70"
+    }
+   ]
+  },
+  {
+   "t": "Brekkuskóli: Kennari í dönsku",
+   "f": "Akureyrarbær",
+   "logo": "https://images.alfred.is/logo/4c7cd6c3-5038-4744-b963-39bac8f37b6c.png",
+   "a": "Akureyri",
+   "teg": [
+    "Hlutastarf"
+   ],
+   "birt": "2026-12-16",
+   "frestur": "2026-12-29",
+   "url": "https://jobs.50skills.com/akureyri/46194",
+   "aug": [
+    {
+     "h": "akureyri",
+     "url": "https://jobs.50skills.com/akureyri/46194"
+    }
+   ]
+  },
+  {
+   "t": "Sumarstörf 2027 á göngudeild lyflækninga - Hjúkrunarfræðingur",
+   "f": "Sjúkrahúsið á Akureyri",
+   "logo": "https://images.ctfassets.net/8k0h54kbe6bj/71K3eubkLHBLeGsmKHtoQY/c6d526618c95acb8328ab19eb27ac455/SAk_lit.svg",
+   "a": "Eyrarlandsvegi, 600 Akureyri",
+   "teg": [],
+   "birt": "2026-12-16",
+   "frestur": "2027-01-15",
+   "url": "https://island.is/starfatorg/x-90a3b0ac-4eb8-4ff4-b729-09ae699cbee8",
+   "aug": [
+    {
+     "h": "starfatorg",
+     "url": "https://island.is/starfatorg/x-90a3b0ac-4eb8-4ff4-b729-09ae699cbee8"
+    }
+   ]
+  },
+  {
+   "t": "Sumarstörf 2027 á heimahlynningu - Hjúkrunarfræðingur",
+   "f": "Sjúkrahúsið á Akureyri",
+   "logo": "https://images.ctfassets.net/8k0h54kbe6bj/71K3eubkLHBLeGsmKHtoQY/c6d526618c95acb8328ab19eb27ac455/SAk_lit.svg",
+   "a": "Eyrarlandsvegi, 600 Akureyri",
+   "teg": [],
+   "birt": "2026-12-16",
+   "frestur": "2027-01-15",
+   "url": "https://island.is/starfatorg/x-0c57c284-5ff7-434f-b3cb-c1a7b3b99c29",
+   "aug": [
+    {
+     "h": "starfatorg",
+     "url": "https://island.is/starfatorg/x-0c57c284-5ff7-434f-b3cb-c1a7b3b99c29"
+    }
+   ]
+  },
+  {
    "t": "Velferðarsvið: Starfsfólk í skóla- og skammtímaþjónustuna Þórunnarstræti 99",
    "f": "Akureyrarbær",
    "logo": "https://images.alfred.is/logo/4c7cd6c3-5038-4744-b963-39bac8f37b6c.png",
@@ -147,6 +215,38 @@
     {
      "h": "starfatorg",
      "url": "https://island.is/starfatorg/x-9ce51ce6-8f21-4a10-b2dc-e7e84206a14d"
+    }
+   ]
+  },
+  {
+   "t": "Sumarstörf 2026 á fæðingadeild - Ljósmæður/ljósmæðranemar/hjúkrunarfræðinemar",
+   "f": "Sjúkrahúsið á Akureyri",
+   "logo": "https://images.ctfassets.net/8k0h54kbe6bj/71K3eubkLHBLeGsmKHtoQY/c6d526618c95acb8328ab19eb27ac455/SAk_lit.svg",
+   "a": "v/Eyrarlandsveg, 600 Akureyri",
+   "teg": [],
+   "birt": "2026-12-15",
+   "frestur": "2027-01-15",
+   "url": "https://island.is/starfatorg/x-9a33e26f-63c8-45e0-8fc4-893303f43716",
+   "aug": [
+    {
+     "h": "starfatorg",
+     "url": "https://island.is/starfatorg/x-9a33e26f-63c8-45e0-8fc4-893303f43716"
+    }
+   ]
+  },
+  {
+   "t": "Sumarstörf 2027 á gjörgæsludeild - Sjúkraliðar",
+   "f": "Sjúkrahúsið á Akureyri",
+   "logo": "https://images.ctfassets.net/8k0h54kbe6bj/71K3eubkLHBLeGsmKHtoQY/c6d526618c95acb8328ab19eb27ac455/SAk_lit.svg",
+   "a": "Eyrarlandsvegur, 600 Akureyri",
+   "teg": [],
+   "birt": "2026-12-15",
+   "frestur": "2027-01-15",
+   "url": "https://island.is/starfatorg/x-821f09c7-ecba-44a0-b73c-a3ab4c220ddd",
+   "aug": [
+    {
+     "h": "starfatorg",
+     "url": "https://island.is/starfatorg/x-821f09c7-ecba-44a0-b73c-a3ab4c220ddd"
     }
    ]
   },

@@ -29,7 +29,7 @@
    "ak": false
   },
   "facilities-engineer": {
-   "lm": "2026-12-08T14:48:17Z",
+   "lm": "2026-12-16T14:52:39Z",
    "ak": false
   },
   "velvirki-velstjori-15": {
@@ -48,16 +48,8 @@
    "lm": "2026-12-03T13:12:18Z",
    "ak": false
   },
-  "blikksmidur-23": {
-   "lm": "2026-12-01T10:17:15Z",
-   "ak": false
-  },
   "almenn-umsokn-11": {
    "lm": "2026-03-17T14:26:37Z",
-   "ak": false
-  },
-  "netto-adaltorgi-reykjanesb-oskar-eftir-nturstarfsmonnum": {
-   "lm": "2026-12-08T16:14:04Z",
    "ak": false
   },
   "barthjonar-i-hlutastarf-102": {
@@ -251,14 +243,6 @@
    "lm": "2026-12-03T10:04:18Z",
    "ak": false
   },
-  "hjukrunarfrdingur-a-legudeild-minnisraskana-a-landakoti-1": {
-   "lm": "2026-12-03T08:10:18Z",
-   "ak": false
-  },
-  "ljosid-leitar-ad-idjuthjalfa-til-afleysingar-i-1-ar-1": {
-   "lm": "2026-12-02T14:46:00Z",
-   "ak": false
-  },
   "viltu-dansa-a-med-okkur": {
    "lm": "2026-02-16T12:00:43Z",
    "ak": false
@@ -279,10 +263,6 @@
    "lm": "2024-08-16T11:46:08Z",
    "ak": false
   },
-  "mlingar-og-uppsetningar-a-gluggatjoldum-1": {
-   "lm": "2026-11-23T12:37:46Z",
-   "ak": false
-  },
   "hlutastarf-sem-hentar-med-nami": {
    "lm": "2026-11-20T12:26:49Z",
    "ak": false
@@ -295,16 +275,8 @@
    "lm": "2026-04-21T17:01:01Z",
    "ak": false
   },
-  "starfsmadur-a-rekstrarsvidi-knattspyrnudeildar-breidabliks": {
-   "lm": "2026-12-01T12:58:23Z",
-   "ak": false
-  },
   "framkvmdastjori-1": {
    "lm": "2026-12-04T12:13:52Z",
-   "ak": false
-  },
-  "vidskiptastjori-sjavarutvegs-og-matvla": {
-   "lm": "2026-12-08T14:36:38Z",
    "ak": false
   },
   "thjonustustjori-leigu": {
@@ -319,31 +291,8 @@
    "lm": "2024-01-12T11:58:39Z",
    "ak": false
   },
-  "solumadur-serefna-a-akureyri": {
-   "lm": "2026-12-08T09:59:43Z",
-   "ak": true,
-   "r": {
-    "slug": "solumadur-serefna-a-akureyri",
-    "t": "Sölumaður Sérefna á Akureyri",
-    "f": "Sérefni ehf.",
-    "logo": "https://images.alfred.is/logo/is-0bf260a0-c16f-411e-87c7-8ab2941e93eb.jpeg",
-    "a": "Austursíða 2, 603 Akureyri",
-    "teg": [
-     "Fullt starf"
-    ],
-    "birt": "2026-12-08",
-    "frestur": "2026-12-15",
-    "utrunnid": false,
-    "almenn": false,
-    "fjarvinna": false
-   }
-  },
   "almenn-umsokn-40": {
    "lm": "2026-10-30T09:06:01Z",
-   "ak": false
-  },
-  "kerfisstjori-95": {
-   "lm": "2026-12-03T10:03:09Z",
    "ak": false
   },
   "product-engineer-2": {
@@ -376,10 +325,6 @@
   },
   "byggingatknifrdingur-verkfrdingur": {
    "lm": "2026-12-04T16:41:53Z",
-   "ak": false
-  },
-  "ok-leitar-ad-kerfisstjora-a-saudarkroki": {
-   "lm": "2026-12-01T14:57:52Z",
    "ak": false
   },
   "technical-support-specialist-4": {
@@ -515,7 +460,7 @@
    "ak": false
   },
   "tknistarf-a-austurlandi": {
-   "lm": "2026-12-08T14:59:32Z",
+   "lm": "2026-12-16T10:03:09Z",
    "ak": false
   },
   "solu-og-thjonustufulltrui-thjonustuver": {
@@ -590,16 +535,8 @@
    "lm": "2026-11-27T10:46:00Z",
    "ak": false
   },
-  "viss-vinnu-og-hfingarstod-a-hvolsvelli-leitar-eftir-leidbeinanda": {
-   "lm": "2026-11-23T14:43:23Z",
-   "ak": false
-  },
   "studningsadili-a-velferdarsvidi-42": {
    "lm": "2026-11-10T17:07:36Z",
-   "ak": false
-  },
-  "starfskraftur-i-fristund-i-hjallastefnunni-i-hafnarfirdi-8": {
-   "lm": "2026-11-03T08:40:55Z",
    "ak": false
   },
   "almenn-umsokn-72": {
@@ -764,10 +701,6 @@
    "lm": "2026-11-23T09:42:37Z",
    "ak": false
   },
-  "sumarstorf-i-thjonustu-hja-icelandair-a-keflavikurflugvelli-2027": {
-   "lm": "2026-11-18T12:37:41Z",
-   "ak": false
-  },
   "bifvelavirki-98": {
    "lm": "2026-06-22T16:02:00Z",
    "ak": false
@@ -800,16 +733,8 @@
    "lm": "2026-01-13T13:12:41Z",
    "ak": false
   },
-  "tanntknir-adstodamadur-tannlknis-2": {
-   "lm": "2026-11-30T13:40:57Z",
-   "ak": false
-  },
   "viltu-vera-tulkur-1": {
    "lm": "2026-12-03T21:37:31Z",
-   "ak": false
-  },
-  "afgreidslustarf-i-lyfjavali-reykjanesi-3": {
-   "lm": "2026-11-03T12:10:50Z",
    "ak": false
   },
   "almenn-umsokn-97": {
@@ -828,20 +753,12 @@
    "lm": "2026-12-09T07:50:31Z",
    "ak": false
   },
-  "yfirlknir-svfingadeildar-1": {
-   "lm": "2026-11-30T10:40:14Z",
-   "ak": false
-  },
   "salfrdingur-i-heilbrigdisthjonustu-vid-born-sem-hafa-ordid-fyrir-ofbeldi-og-afollum-1": {
    "lm": "2026-12-09T08:25:41Z",
    "ak": false
   },
   "gdastjori-kjarna-kliniskrar-rannsokna-og-stodthjonustu-1": {
    "lm": "2026-12-11T13:13:05Z",
-   "ak": false
-  },
-  "adstodardeildarstjori-hjukrunar-a-endurhfingardeild-grensas-1": {
-   "lm": "2026-12-01T12:10:31Z",
    "ak": false
   },
   "hjukrunarfrdingur-a-legudeild-gedrofssjukdoma-1": {
@@ -854,14 +771,6 @@
   },
   "hjukrunarfrdingur-heilbrigdisthjonusta-fyrir-born-a-neydarvistun-studla-1": {
    "lm": "2026-11-25T11:10:06Z",
-   "ak": false
-  },
-  "sjukralidar-og-sjukralidanemar-i-starfsnami-spennandi-storf-a-lungnadeild-fossvogi-1": {
-   "lm": "2026-11-23T15:10:19Z",
-   "ak": false
-  },
-  "hjukrunarfrdingar-spennandi-tkifri-a-lungnadeild-1": {
-   "lm": "2026-11-23T16:20:56Z",
    "ak": false
   },
   "hjukrunarnemar-a-1-4-ari-spennandi-hlutastorf-med-nami-a-meltingar-og-nyrnadeild-1": {
@@ -932,10 +841,6 @@
    "lm": "2026-11-04T15:28:11Z",
    "ak": false
   },
-  "matreidslumadur-kitchen-staff-259": {
-   "lm": "2026-11-03T10:55:13Z",
-   "ak": false
-  },
   "chef-wanted-hotel-loa": {
    "lm": "2026-11-29T16:11:00Z",
    "ak": false
@@ -950,10 +855,6 @@
   },
   "matreidslumadur-kokkur-i-reykjanesb-1": {
    "lm": "2026-11-09T11:51:08Z",
-   "ak": false
-  },
-  "bilamalari-rettingamadur-car-painter-12": {
-   "lm": "2026-11-03T11:37:28Z",
    "ak": false
   },
   "bifreidasmidur-bilamalari-bifvelavirki-3": {
@@ -990,10 +891,6 @@
   },
   "vinna-a-dlubil-pump-truck-operator": {
    "lm": "2026-11-04T20:20:32Z",
-   "ak": false
-  },
-  "verka-og-velamenn-7": {
-   "lm": "2026-11-03T08:05:54Z",
    "ak": false
   },
   "rental-service-agent-keflavik-36": {
@@ -1034,14 +931,6 @@
   },
   "velvirkjar-velsmidja": {
    "lm": "2026-11-23T13:51:29Z",
-   "ak": false
-  },
-  "velstjori-a-farthegaskip": {
-   "lm": "2026-11-17T11:37:46Z",
-   "ak": false
-  },
-  "deildarstjori-oskast-23": {
-   "lm": "2026-11-20T10:16:43Z",
    "ak": false
   },
   "kennari-vid-grunnskola-faskrudsfjardar-4": {
@@ -1096,16 +985,8 @@
    "lm": "2026-11-10T15:59:44Z",
    "ak": false
   },
-  "honnun-og-smidi-myndmennt-og-adrar-skapandi-greinar": {
-   "lm": "2026-12-04T11:22:33Z",
-   "ak": false
-  },
   "umsjonarkennari-i-5-bekk-smaraskola": {
    "lm": "2026-12-04T09:01:29Z",
-   "ak": false
-  },
-  "hofsstadaskoli-umsjonarkennari": {
-   "lm": "2026-11-30T12:21:07Z",
    "ak": false
   },
   "starfsmadur-hobby-sport-i-kopavogi-2": {
@@ -1172,10 +1053,6 @@
    "lm": "2026-12-08T14:23:19Z",
    "ak": false
   },
-  "framkvmdastjori-ibv-ithrottafelags": {
-   "lm": "2026-11-19T14:26:17Z",
-   "ak": false
-  },
   "starf-framkvmdastjora-myndstefs": {
    "lm": "2026-11-30T22:17:31Z",
    "ak": false
@@ -1186,10 +1063,6 @@
   },
   "framkvmdastjori-rent-a-party": {
    "lm": "2026-11-26T13:04:43Z",
-   "ak": false
-  },
-  "matradur-vestmannaeyjar": {
-   "lm": "2026-11-20T10:51:33Z",
    "ak": false
   },
   "rafvirki-electrician-17": {
@@ -1218,10 +1091,6 @@
   },
   "metnadarfullur-og-faglrdur-blikksmidur-med-reynslu-experienced-sheet-metal-worker": {
    "lm": "2026-11-21T21:04:20Z",
-   "ak": false
-  },
-  "security-officer-at-keflavik-airport-summer-2027": {
-   "lm": "2026-11-24T12:05:47Z",
    "ak": false
   },
   "leitum-ad-oflugum-starfsmanni": {
@@ -1292,18 +1161,6 @@
    "lm": "2026-12-04T11:00:39Z",
    "ak": false
   },
-  "kranamadur-b-kranarettindi": {
-   "lm": "2026-11-23T14:58:19Z",
-   "ak": false
-  },
-  "viltu-vinna-ad-thvi-ad-folk-stjorni-eigin-lifi": {
-   "lm": "2026-11-26T15:24:28Z",
-   "ak": false
-  },
-  "leitum-ad-tknimentudum-solufulltrua-og-radgjafa": {
-   "lm": "2026-11-25T17:07:10Z",
-   "ak": false
-  },
   "thjorsarskoli-auglysir-eftir-studningsfulltrua-i-fullt-starf-ut-skolaarid": {
    "lm": "2026-12-01T10:00:05Z",
    "ak": false
@@ -1344,10 +1201,6 @@
    "lm": "2026-11-30T10:09:44Z",
    "ak": false
   },
-  "krakkakot-leikskolakennari-2": {
-   "lm": "2026-11-30T11:19:03Z",
-   "ak": false
-  },
   "rafvirki-oskast-42": {
    "lm": "2026-11-25T16:54:29Z",
    "ak": false
@@ -1371,10 +1224,6 @@
     "fjarvinna": false
    }
   },
-  "islenskukennari-a-unglingastigi-7": {
-   "lm": "2026-11-30T16:00:33Z",
-   "ak": false
-  },
   "serfrdingur-i-evropumalum": {
    "lm": "2026-12-01T11:15:43Z",
    "ak": false
@@ -1385,10 +1234,6 @@
   },
   "starf-logfrdings-a-skrifstofu-myndstefs": {
    "lm": "2026-11-30T22:03:35Z",
-   "ak": false
-  },
-  "snemmtk-ihlutun-50-starf-reynisholt": {
-   "lm": "2026-12-01T14:06:57Z",
    "ak": false
   },
   "serfrdingur-i-fristundaklubbnum-kotinu": {
@@ -1403,16 +1248,8 @@
    "lm": "2026-12-04T13:39:07Z",
    "ak": false
   },
-  "serfrdingur-i-vidgerdum-a-rafmagnsverkfrum-byko-leiga": {
-   "lm": "2026-12-04T15:51:04Z",
-   "ak": false
-  },
   "murarar-oskast-masons-wanted": {
    "lm": "2026-12-06T10:35:49Z",
-   "ak": false
-  },
-  "thjalfari-i-sundskola": {
-   "lm": "2026-12-08T14:19:01Z",
    "ak": false
   },
   "nams-og-starfsradgjafi-vid-borgarholtsskola-1": {
@@ -1728,10 +1565,6 @@
    "lm": "2026-12-10T21:18:25Z",
    "ak": false
   },
-  "rekstrarfulltrui-hja-klaka-pipara-80100-starf": {
-   "lm": "2026-12-11T01:07:58Z",
-   "ak": false
-  },
   "amtsbokasafnid-verkefnastjori-ungmennastarfs": {
    "lm": "2026-12-11T08:26:58Z",
    "ak": true,
@@ -1840,15 +1673,15 @@
    "ak": false
   },
   "svidsstjori-nytingar": {
-   "lm": "2026-12-11T15:12:25Z",
+   "lm": "2026-12-15T23:45:36Z",
    "ak": false
   },
   "svidsstjori-umhverfis": {
-   "lm": "2026-12-11T15:24:56Z",
+   "lm": "2026-12-15T23:46:54Z",
    "ak": false
   },
   "svidsstjori-rekstrar": {
-   "lm": "2026-12-11T15:19:45Z",
+   "lm": "2026-12-15T23:45:16Z",
    "ak": false
   },
   "vefstjori-17": {
@@ -1944,7 +1777,7 @@
    "ak": false
   },
   "starfsfolk-i-nidurrif-og-hreinsanir-2": {
-   "lm": "2026-12-14T12:56:09Z",
+   "lm": "2026-12-16T13:19:10Z",
    "ak": false
   },
   "sendibilstjori-og-lagerstarfsmadur-driver-and-warehouse-employee-2": {
@@ -2071,7 +1904,7 @@
    "ak": false
   },
   "leikskolakennari-i-grnatun-1": {
-   "lm": "2026-12-15T11:16:49Z",
+   "lm": "2026-12-16T11:00:22Z",
    "ak": false
   },
   "oskum-eftir-ad-rada-leikskolakennara-eda-starfsmann-konu-a-leikskolann-vifilsholt-i-gardab-2": {
@@ -2113,10 +1946,6 @@
    "lm": "2026-12-15T12:36:32Z",
    "ak": false
   },
-  "vidskiptastjori-140": {
-   "lm": "2026-12-15T12:51:28Z",
-   "ak": false
-  },
   "hjukrunarnemar-a-1-4-ari-hlutastorf-med-nami-a-kvidarhols-og-thvagfraskurddeild-2": {
    "lm": "2026-12-15T13:10:07Z",
    "ak": false
@@ -2148,9 +1977,92 @@
   "manager-it-infrastructure": {
    "lm": "2026-12-15T17:04:57Z",
    "ak": false
+  },
+  "tknimadur-maintenance-technician-3": {
+   "lm": "2026-12-16T14:08:17Z",
+   "ak": false
+  },
+  "svidsstjori-umhverfis-og-eignasvids-isafjardarbjar-2": {
+   "lm": "2026-12-16T10:43:36Z",
+   "ak": false
+  },
+  "donskukennari-oskast-til-starfa-vid-arbjarskola-afleysing-i-eitt-ar-1": {
+   "lm": "2026-12-16T09:26:20Z",
+   "ak": false
+  },
+  "skolasalfrdingur": {
+   "lm": "2026-12-16T08:49:50Z",
+   "ak": false
+  },
+  "yfirmadur-sjukrathjalfunar-a-hjukrunarheimilinu-seltjorn": {
+   "lm": "2026-12-16T09:10:40Z",
+   "ak": false
+  },
+  "adstodardeildarstjori-hjukrunar-22": {
+   "lm": "2026-12-16T09:38:27Z",
+   "ak": false
+  },
+  "adstodardeildarstjori-hjukrunar-23": {
+   "lm": "2026-12-16T13:59:31Z",
+   "ak": false
+  },
+  "npa-adstodarfolk-oskast-30": {
+   "lm": "2026-12-16T09:43:00Z",
+   "ak": false
+  },
+  "spennandi-starf-i-thjonustukjarna-fyrir-folk-med-gedrnar-askoranir": {
+   "lm": "2026-12-16T11:01:30Z",
+   "ak": false
+  },
+  "serfrdingur-i-upplysingatkni": {
+   "lm": "2026-12-16T09:47:23Z",
+   "ak": false
+  },
+  "markadsfulltrui-samfelagsmidla": {
+   "lm": "2026-12-16T12:53:36Z",
+   "ak": false
+  },
+  "global-product-manager-timabundid-starf": {
+   "lm": "2026-12-16T11:59:18Z",
+   "ak": false
+  },
+  "linux-and-infrastructure-operations-specialist": {
+   "lm": "2026-12-16T12:10:03Z",
+   "ak": false
+  },
+  "vidskiptastjori-142": {
+   "lm": "2026-12-16T12:22:35Z",
+   "ak": false
+  },
+  "mottokuritari-heilsugslan-hlidum": {
+   "lm": "2026-12-16T12:25:23Z",
+   "ak": false
+  },
+  "50-starf-hja-sjavarutvegsskola-gro": {
+   "lm": "2026-12-16T14:02:51Z",
+   "ak": false
+  },
+  "rekstrarstjori-70": {
+   "lm": "2026-12-16T13:36:49Z",
+   "ak": true,
+   "r": {
+    "slug": "rekstrarstjori-70",
+    "t": "Rekstrarstjóri",
+    "f": "Grand þvottur ehf.",
+    "logo": "https://images.alfred.is/logo/is-49628895-2bc4-42a4-99ea-74e3ba6eb907.jpeg",
+    "a": "Freyjunes 4, 603 Akureyri",
+    "teg": [
+     "Fullt starf"
+    ],
+    "birt": "2026-12-19",
+    "frestur": "2027-01-09",
+    "utrunnid": false,
+    "almenn": false,
+    "fjarvinna": false
+   }
   }
  },
- "fjoldi": 487,
+ "fjoldi": 465,
  "sidast": {
   "alfred": [
    {
@@ -2168,19 +2080,6 @@
     "birt": "2026-12-03",
     "frestur": "2026-12-17",
     "url": "https://alfred.is/starf/jolagsla-akureyri-keflavik-og-selfoss",
-    "h": "alfred"
-   },
-   {
-    "t": "Sölumaður Sérefna á Akureyri",
-    "f": "Sérefni ehf.",
-    "logo": "https://images.alfred.is/logo/is-0bf260a0-c16f-411e-87c7-8ab2941e93eb.jpeg",
-    "a": "Austursíða 2, 603 Akureyri",
-    "teg": [
-     "Fullt starf"
-    ],
-    "birt": "2026-12-08",
-    "frestur": "2026-12-15",
-    "url": "https://alfred.is/starf/solumadur-serefna-a-akureyri",
     "h": "alfred"
    },
    {
@@ -2314,9 +2213,44 @@
     "frestur": "2027-01-06",
     "url": "https://alfred.is/starf/rstingar-og-fasteignathjonusta-1",
     "h": "alfred"
+   },
+   {
+    "t": "Rekstrarstjóri",
+    "f": "Grand þvottur ehf.",
+    "logo": "https://images.alfred.is/logo/is-49628895-2bc4-42a4-99ea-74e3ba6eb907.jpeg",
+    "a": "Freyjunes 4, 603 Akureyri",
+    "teg": [
+     "Fullt starf"
+    ],
+    "birt": "2026-12-19",
+    "frestur": "2027-01-09",
+    "url": "https://alfred.is/starf/rekstrarstjori-70",
+    "h": "alfred"
    }
   ],
   "starfatorg": [
+   {
+    "t": "Sumarstörf 2027 á göngudeild lyflækninga - Hjúkrunarfræðingur",
+    "f": "Sjúkrahúsið á Akureyri",
+    "logo": "https://images.ctfassets.net/8k0h54kbe6bj/71K3eubkLHBLeGsmKHtoQY/c6d526618c95acb8328ab19eb27ac455/SAk_lit.svg",
+    "a": "Eyrarlandsvegi, 600 Akureyri",
+    "teg": [],
+    "birt": "2026-12-16",
+    "frestur": "2027-01-15",
+    "url": "https://island.is/starfatorg/x-90a3b0ac-4eb8-4ff4-b729-09ae699cbee8",
+    "h": "starfatorg"
+   },
+   {
+    "t": "Sumarstörf 2027 á heimahlynningu - Hjúkrunarfræðingur",
+    "f": "Sjúkrahúsið á Akureyri",
+    "logo": "https://images.ctfassets.net/8k0h54kbe6bj/71K3eubkLHBLeGsmKHtoQY/c6d526618c95acb8328ab19eb27ac455/SAk_lit.svg",
+    "a": "Eyrarlandsvegi, 600 Akureyri",
+    "teg": [],
+    "birt": "2026-12-16",
+    "frestur": "2027-01-15",
+    "url": "https://island.is/starfatorg/x-0c57c284-5ff7-434f-b3cb-c1a7b3b99c29",
+    "h": "starfatorg"
+   },
    {
     "t": "Hjúkrunarfræðingur/Hjúkrunarnemi í heimahjúkrun - HSN Akureyri",
     "f": "Heilbrigðisstofnun Norðurlands",
@@ -2494,6 +2428,28 @@
     "h": "starfatorg"
    },
    {
+    "t": "Sumarstörf 2027 á gjörgæsludeild - Sjúkraliðar",
+    "f": "Sjúkrahúsið á Akureyri",
+    "logo": "https://images.ctfassets.net/8k0h54kbe6bj/71K3eubkLHBLeGsmKHtoQY/c6d526618c95acb8328ab19eb27ac455/SAk_lit.svg",
+    "a": "Eyrarlandsvegur, 600 Akureyri",
+    "teg": [],
+    "birt": "2026-12-15",
+    "frestur": "2027-01-15",
+    "url": "https://island.is/starfatorg/x-821f09c7-ecba-44a0-b73c-a3ab4c220ddd",
+    "h": "starfatorg"
+   },
+   {
+    "t": "Sumarstörf 2026 á fæðingadeild - Ljósmæður/ljósmæðranemar/hjúkrunarfræðinemar",
+    "f": "Sjúkrahúsið á Akureyri",
+    "logo": "https://images.ctfassets.net/8k0h54kbe6bj/71K3eubkLHBLeGsmKHtoQY/c6d526618c95acb8328ab19eb27ac455/SAk_lit.svg",
+    "a": "v/Eyrarlandsveg, 600 Akureyri",
+    "teg": [],
+    "birt": "2026-12-15",
+    "frestur": "2027-01-15",
+    "url": "https://island.is/starfatorg/x-9a33e26f-63c8-45e0-8fc4-893303f43716",
+    "h": "starfatorg"
+   },
+   {
     "t": "Lektor við kennaradeild",
     "f": "Háskólinn á Akureyri",
     "logo": "https://images.ctfassets.net/8k0h54kbe6bj/5VQXDtb3LOctZyWjPf2Sfq/e9d8de59736749d63393a524d86a875d/HA-lo_go_-23.png",
@@ -2628,6 +2584,19 @@
   ],
   "akureyri": [
    {
+    "t": "Brekkuskóli: Kennari í dönsku",
+    "f": "Akureyrarbær",
+    "logo": "",
+    "a": "Akureyri",
+    "teg": [
+     "Hlutastarf"
+    ],
+    "birt": null,
+    "frestur": "2026-12-29",
+    "url": "https://jobs.50skills.com/akureyri/46194",
+    "h": "akureyri"
+   },
+   {
     "t": "Velferðarsvið: Starfsfólk í skóla- og skammtímaþjónustuna Þórunnarstræti 99",
     "f": "Akureyrarbær",
     "logo": "",
@@ -2714,6 +2683,12 @@
   "https://island.is/starfatorg/x-ba761470-2ebb-4f93-96b6-0dc965ec5823": "2026-12-15",
   "https://island.is/starfatorg/x-a23f6bf6-7862-4ee9-8af0-40528bda51b8": "2026-12-15",
   "https://island.is/starfatorg/x-fde9379e-4f51-467e-8f55-440821f86a10": "2026-12-15",
-  "https://jobs.50skills.com/akureyri/46172": "2026-12-15"
+  "https://jobs.50skills.com/akureyri/46172": "2026-12-15",
+  "https://alfred.is/starf/rekstrarstjori-70": "2026-12-16",
+  "https://island.is/starfatorg/x-90a3b0ac-4eb8-4ff4-b729-09ae699cbee8": "2026-12-16",
+  "https://island.is/starfatorg/x-0c57c284-5ff7-434f-b3cb-c1a7b3b99c29": "2026-12-16",
+  "https://island.is/starfatorg/x-821f09c7-ecba-44a0-b73c-a3ab4c220ddd": "2026-12-16",
+  "https://island.is/starfatorg/x-9a33e26f-63c8-45e0-8fc4-893303f43716": "2026-12-16",
+  "https://jobs.50skills.com/akureyri/46194": "2026-12-16"
  }
 }
