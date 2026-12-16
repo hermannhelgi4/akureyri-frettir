@@ -1,5 +1,29 @@
 [
   {
+    "title": "Ágætu sveitungar",
+    "link": "https://www.esveit.is/eyjafjardarsveit/frettir/agaetu-sveitungar-3",
+    "summary": "Ágætu sveitungar Þetta er síðasta opnunarvika bókasafnsins fyrir jól. Við tökum vel á móti ykkur ef ykkur langar að næla ykkur í lesefni fyrir hátíðarnar. Opið fyrir jól: Miðvikudaginn 16. desember kl. 14–17 Föstudaginn 18. desember kl. 14–16",
+    "date": "2026-12-16T11:44:00+00:00",
+    "image": "https://www.esveit.is/static/news/sm/bokasafnid-jol-2026-i-frettir.jpg",
+    "source": "Eyjafjarðarsveit",
+    "category": "Nærsveitir",
+    "cats": [
+      "Nærsveitir"
+    ]
+  },
+  {
+    "title": "Framsókn 110 ára – í þremur orðum",
+    "link": "https://www.vikubladid.is/is/moya/news/framsokn-110-ara-i-thremur-ordum",
+    "summary": "Til hamingju með daginn, Framsóknarfólk um allt land!",
+    "date": "2026-12-16T11:31:00+00:00",
+    "image": "https://www.vikubladid.is/static/news/sm/xb100.jpg",
+    "source": "Vikudagur",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
     "title": "Skötuveisla á Þorláksmessu",
     "link": "https://www.esveit.is/eyjafjardarsveit/frettir/skotuveisla-a-thorlaksmessu-2",
     "summary": "Lionsklúbbarnir Vitaðsgjafi og Sif bjóða til skötuveislu á Þorláksmessu, í matsal Hrafnagilsskóla frá kl. 11:30 til 13:30. Saltfiskur verður til reiðu handa þeim sem ekki þora. Verð er 5.000 kr. á manninn. Allur ágóði rennur til líknarmála. Komið og eigið saman ilmandi góða stund fyrir jólin.",
@@ -1922,19 +1946,6 @@
     ]
   },
   {
-    "title": "Sjálfboðaliði ársins",
-    "link": "https://www.vikubladid.is/is/moya/news/sjalfbodalidi-arsins-1",
-    "summary": "Snæbjörn Kristjánsson hefur verið valinn sjálfboðaliði ársins 2026 á Norðurlandi eystra. Viðurkenningin er veitt árlega af UMFÍ og ÍSÍ í samstarfi við svæðisstöðvar íþróttahéraða í tilefni af alþjóðadegi sjálfboðaliðans þann 5. desember.",
-    "date": "2026-12-11T11:58:00+00:00",
-    "image": "https://www.vikubladid.is/static/news/sm/kokkurinn.jpg",
-    "source": "Vikudagur",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir",
-      "Íþróttir"
-    ]
-  },
-  {
     "title": "Aðalskipulag Eyjafjarðarsveitar 2025-2037 – auglýsing á niðurstöðu sveitarstjórnar",
     "link": "https://www.esveit.is/eyjafjardarsveit/frettir/adalskipulag-eyjafjardarsveitar-2025-2037-auglysing-a-nidurstodu-sveitarstjornar",
     "summary": "Sveitarstjórn Eyjafjarðarsveitar samþykkti á fundi sínum 26.11.2026 tillögu að Aðalskipulagi Eyjafjarðarsveitar 2025-2037 skv. 2. mgr. 32. gr. skipulagslaga nr. 123/2010. Umsagnir og athugasemdir bárust á auglýsingartímabili skipulagstillögunnar og má sjá afgreiðslu sveitarstjórnar í fundargerð á he",
@@ -3352,18 +3363,6 @@
     "summary": "Foreldrafélag Hrafnagilsskóla kom á dögunum færandi hendi í félagsmiðstöðina Hyldýpi og afhenti þar tvo sófa að gjöf. Mikil þörf var á endunýjun húsgagna í Hyldýpi og kemur þessi gjöf sér einkar vel fyrir starfsemina þar. Á myndinni má sjá þá Gunnbjörn Rúnar Ketilsson og Omy Joel Lantigua fulltrúa f",
     "date": "2026-12-02T10:22:00+00:00",
     "image": "https://www.esveit.is/static/news/sm/sofaafhending-foreldrafelagsins.jpg",
-    "source": "Eyjafjarðarsveit",
-    "category": "Nærsveitir",
-    "cats": [
-      "Nærsveitir"
-    ]
-  },
-  {
-    "title": "Íþróttamiðstöðin lokar kl. 17 föstudaginn 4. desember",
-    "link": "https://www.esveit.is/eyjafjardarsveit/frettir/ithrottamidstodin-lokar-kl-17-a-fostudaginn-4-desember",
-    "summary": "Vegna jólagleði starfsfólks Íþróttamiðstöðvar Eyjafjarðarsveitar lokar íþróttamiðstöðin kl. 17 föstudaginn 4. desember. Opnað á nýjan leik kl. 10 laugardaginn 5. desember.",
-    "date": "2026-12-02T10:20:00+00:00",
-    "image": "https://www.esveit.is/static/news/sm/jolagledi-2026.png",
     "source": "Eyjafjarðarsveit",
     "category": "Nærsveitir",
     "cats": [
