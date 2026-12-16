@@ -1,5 +1,29 @@
 [
   {
+    "title": "Frítt inn á síðasta leik ársins",
+    "link": "https://www.thorsport.is/is/frettir-greinar/fritt-inn-a-sidasta-leik-arsins",
+    "summary": "",
+    "date": "2026-12-16T12:49:00+00:00",
+    "image": "https://www.thorsport.is/static/news/1797425390_kathor.jpeg?v=1797424935",
+    "source": "Þór",
+    "category": "Íþróttir",
+    "cats": [
+      "Íþróttir"
+    ]
+  },
+  {
+    "title": "Kara Connect og Háskólinn á Akureyri í samstarf",
+    "link": "https://kaffid.is/kara-connect-og-haskolinn-a-akureyri-i-samstarf",
+    "summary": "Veikindaleyfi vegna geðrænna áskorana geta haft veruleg áhrif á daglegt líf fólks og tengsl þess við vinnumarkaðinn. Þegar einstaklingur fer í veikindaleyfi…",
+    "date": "2026-12-16T12:44:06+00:00",
+    "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/1797412914_unak-frett_-opid-hus-14.-des-16.12-2026-800x450.webp",
+    "source": "Kaffið",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
     "title": "Sókn í þjónustu við eldri borgara á Akureyri",
     "link": "https://kaffid.is/sokn-i-thjonustu-vid-eldri-borgara-a-akureyri",
     "summary": "Sókn í þjónustu við eldri borgara á Akureyri Í málefnasamningi meirihluta bæjarstjórnar Akureyrarbæjar settum við okkur skýr markmið um að fjölga íbúðum fyrir…",
@@ -2302,18 +2326,6 @@
     "summary": "Breytingar verða gerðar á Lýðheilsukorti Akureyrarbæjar frá 1. janúar 2027. Meðal nýjunga er sérstakt Ungmennakort fyrir einstaklinga á aldrinum 18–25 ára og…",
     "date": "2026-12-10T11:35:39+00:00",
     "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/kona-i-sundi-1-2000x1333-800x450.webp",
-    "source": "Kaffið",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
-    ]
-  },
-  {
-    "title": "„Norðurland eystra í fararbroddi næsta hagvaxtarskeiðs\"",
-    "link": "https://kaffid.is/nordurland-eystra-i-fararbroddi-naesta-hagvaxtarskeids",
-    "summary": "Ráðstöfunartekjur íbúa Norðurlands eystra eru nánast á pari við landsmeðaltal, atvinnulíf landshlutans fjölbreytt og mikil tækifæri eru til frekari…",
-    "date": "2026-12-10T11:29:00+00:00",
-    "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/nordurland_er_tilbuid-800x450.webp",
     "source": "Kaffið",
     "category": "Fréttamiðlar",
     "cats": [
@@ -6256,18 +6268,6 @@
     "category": "Menntun",
     "cats": [
       "Bærinn"
-    ]
-  },
-  {
-    "title": "Andlát: Steingrímur Björnsson er látinn",
-    "link": "https://www.thorsport.is/is/frettir-greinar/andlat-steingrimur-bjornsson-er-latinn",
-    "summary": "Í dag er flaggað í hálfa stöng við Hamar. Það er gert í virðingar vegna andláts Steingríms Inga Björnssonar knattpyrnumanns sem lést þann 13. október s.l.",
-    "date": "2026-10-16T11:33:00+00:00",
-    "image": "https://www.thorsport.is/static/news/sm/steingrimur-bjornsson.jfif?v=1",
-    "source": "Þór",
-    "category": "Íþróttir",
-    "cats": [
-      "Íþróttir"
     ]
   },
   {
