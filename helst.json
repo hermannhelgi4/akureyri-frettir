@@ -1,39 +1,5 @@
 [
  {
-  "id": "80c7824d73",
-  "title": "Arnar Pálmi fyrirliði Völsungs kominn í Þór",
-  "summary": "Knattspyrnudeild Þórs hefur samið við Arnar Pálma Kristjánsson til ársloka 2029. Arnar Pálmi er 24 ára gamall varnarmaður sem kemur til Þórs frá uppeldisfélaginu, Völsungi á Húsavík þar sem hann hefur verið fyrirliði undanfarin fjögur tímabil að þv...",
-  "image": "https://www.thorsport.is/static/news/sm/ap1.jpeg?v=1797373630",
-  "first": "2026-12-15T14:25:00+00:00",
-  "last": "2026-12-16T06:00:00+00:00",
-  "sources": [
-   {
-    "source": "Þór",
-    "title": "Arnar Pálmi í Þór",
-    "link": "https://www.thorsport.is/is/frettir-greinar/arnar-palmi-i-thor",
-    "date": "2026-12-15T14:25:00+00:00"
-   },
-   {
-    "source": "Fótbolti.net",
-    "title": "Fyrirliði Völsungs í Þór (Staðfest)",
-    "link": "https://fotbolti.net/news/15-12-2026/fyrirlidi-volsungs-i-thor-stadfest",
-    "date": "2026-12-15T14:58:00+00:00"
-   },
-   {
-    "source": "Kaffið",
-    "title": "Arnar Pálmi semur við Þór",
-    "link": "https://kaffid.is/arnar-palmi-semur-vid-thor",
-    "date": "2026-12-16T00:00:45+00:00"
-   },
-   {
-    "source": "Akureyri.net",
-    "title": "Arnar Pálmi fyrirliði Völsungs kominn í Þór",
-    "link": "https://www.akureyri.net/is/moya/news/arnar-palmi-fyrirlidi-volsungs-kominn-i-thor",
-    "date": "2026-12-16T06:00:00+00:00"
-   }
-  ]
- },
- {
   "id": "2af7af0fb6",
   "title": "Sókn í þjónustu við eldri borgara á Akureyri",
   "summary": "Í málefnasamningi meirihluta bæjarstjórnar Akureyrarbæjar settum við okkur skýr markmið um að fjölga íbúðum fyrir eldri borgara, skapa fjölbreyttari búsetuúrræði og skipuleggja lóð undir lífsgæðakjarna þar sem þjónusta, heilsa og félagsleg virkni fara saman.",
@@ -58,6 +24,34 @@
     "title": "Sókn í þjónustu við eldri borgara á Akureyri",
     "link": "https://kaffid.is/sokn-i-thjonustu-vid-eldri-borgara-a-akureyri",
     "date": "2026-12-16T12:34:34+00:00"
+   }
+  ]
+ },
+ {
+  "id": "26b8ae2167",
+  "title": "Arnar Pálmi fyrirliði Völsungs kominn í Þór",
+  "summary": "Knattspyrnudeild Þórs hefur samið við Arnar Pálma Kristjánsson til ársloka 2029. Arnar Pálmi er 24 ára gamall varnarmaður sem kemur til Þórs frá uppeldisfélaginu, Völsungi á Húsavík þar sem hann hefur verið fyrirliði undanfarin fjögur tímabil að þv...",
+  "image": "https://www.thorsport.is/static/news/sm/ap1.jpeg?v=1797373630",
+  "first": "2026-12-15T14:25:00+00:00",
+  "last": "2026-12-16T06:00:00+00:00",
+  "sources": [
+   {
+    "source": "Þór",
+    "title": "Arnar Pálmi í Þór",
+    "link": "https://www.thorsport.is/is/frettir-greinar/arnar-palmi-i-thor",
+    "date": "2026-12-15T14:25:00+00:00"
+   },
+   {
+    "source": "Kaffið",
+    "title": "Arnar Pálmi semur við Þór",
+    "link": "https://kaffid.is/arnar-palmi-semur-vid-thor",
+    "date": "2026-12-16T00:00:45+00:00"
+   },
+   {
+    "source": "Akureyri.net",
+    "title": "Arnar Pálmi fyrirliði Völsungs kominn í Þór",
+    "link": "https://www.akureyri.net/is/moya/news/arnar-palmi-fyrirlidi-volsungs-kominn-i-thor",
+    "date": "2026-12-16T06:00:00+00:00"
    }
   ]
  },
