@@ -1,5 +1,18 @@
 [
   {
+    "title": "Þórsarar slóu Eyjamenn aftur út úr bikarnum",
+    "link": "https://www.ruv.is/frettir/ithrottir/2026-12-17-thorsarar-slou-eyjamenn-aftur-ut-ur-bikarnum-496308/",
+    "summary": "Þór er fyrsta liðið til að komast í undanúrslit Powerade-bikars karla í handbolta eftir stórsigur á ÍBV í kvöld, 34-27 .",
+    "date": "2026-12-17T21:49:51+00:00",
+    "image": "https://myndir.ruv.is/eyJidWNrZXQiOiAicnV2LXByb2QtcnV2aXMtcHVibGljIiwgImtleSI6ICJtZWRpYS9wdWJsaWMvb3JpZ2luYWxfaW1hZ2VzL0FfOTA1NTQ4LmpwZyIsICJlZGl0cyI6IHsidG9Gb3JtYXQiOiAianBlZyIsICJqcGVnIjogeyJxdWFsaXR5IjogNjB9LCAicmVzaXplIjogeyJ3aWR0aCI6ICIxNjAwIiwgImZpdCI6ICJjb3ZlciIsICJoZWlnaHQiOiAiOTAwIn19fQ==",
+    "source": "RÚV",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir",
+      "Íþróttir"
+    ]
+  },
+  {
     "title": "Þór í Final4 í fyrsta sinn!",
     "link": "https://www.thorsport.is/is/frettir-greinar/thor-i-final4-i-fyrsta-sinn",
     "summary": "Þórsarar verða meðal þátttakenda í bikarúrslitahelgi Handknattleikssambands Íslands 2027.",
@@ -93,6 +106,18 @@
     "date": "2026-12-17T17:30:00+00:00",
     "image": "https://fotbolti.net/images/news/693000/693525/800/image.jpg",
     "source": "Fótbolti.net",
+    "category": "Íþróttir",
+    "cats": [
+      "Íþróttir"
+    ]
+  },
+  {
+    "title": "Karen María semur við Þór",
+    "link": "https://www.thorsport.is/is/frettir-greinar/karen-maria-semur-vid-thor",
+    "summary": "Karen María Sigurgeirsdóttir tekur slaginn með Þór í Bestu deildinni næsta sumar.",
+    "date": "2026-12-17T17:30:00+00:00",
+    "image": "https://www.thorsport.is/static/news/sm/km4.jpeg?v=1797544573",
+    "source": "Þór",
     "category": "Íþróttir",
     "cats": [
       "Íþróttir"
@@ -4929,18 +4954,6 @@
     ]
   },
   {
-    "title": "Samtök sveitarfélaga í landbúnaði funda í Eyjafjarðarsveit",
-    "link": "https://www.ruv.is/frettir/innlent/2026-11-19-samtok-sveitarfelaga-i-landbunadi-funda-i-eyjafjardarsveit-493293/",
-    "summary": "Samtök sveitarfélaga í landbúnaði voru stofnuð 7. október. Að samtökunum standa 26 sveitarfélög og þeim er ætlað að standa vörð um hagsmuni sveitarfélaganna og íbúa þeirra í greininni. „Við erum að hittast í fyrsta skipti. Við erum að marka stefnu samtakanna sem okkur var falið sem stjórn, hvað við ",
-    "date": "2026-11-19T14:29:20+00:00",
-    "image": "https://myndir.ruv.is/eyJidWNrZXQiOiAicnV2LXByb2QtcnV2aXMtcHVibGljIiwgImtleSI6ICJtZWRpYS9wdWJsaWMvb3JpZ2luYWxfaW1hZ2VzL2ZyXzIwMjIwMjE0XzE3MzU3OC5qcGciLCAiZWRpdHMiOiB7InRvRm9ybWF0IjogIndlYnAiLCAid2VicCI6IHsicXVhbGl0eSI6IDYwfSwgInJlc2l6ZSI6IHsid2lkdGgiOiAiMTYwMCIsICJmaXQiOiAiY292ZXIiLCAiaGVpZ2h0IjogIjkwMCJ9fX0=",
-    "source": "RÚV",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
-    ]
-  },
-  {
     "title": "Sagði frá starfi leiðsögumannsins",
     "link": "https://www.vma.is/is/skolinn/frettir/sagdi-fra-starfi-leidsogumannsins",
     "summary": "Útivist",
@@ -6156,18 +6169,6 @@
     "category": "Bærinn",
     "cats": [
       "Bærinn"
-    ]
-  },
-  {
-    "title": "Steingrímur Ingi Björnsson - kveðja",
-    "link": "https://www.thorsport.is/is/frettir-greinar/enginn-titill-18",
-    "summary": "Útför Steingríms Inga Björnssonar fer fram frá Glerárkirkju föstudaginn 23. október klukkan 13",
-    "date": "2026-10-23T06:00:00+00:00",
-    "image": "https://www.thorsport.is/static/news/sm/1792703706_steingrimur-bjornsson.jfif?v=1",
-    "source": "Þór",
-    "category": "Íþróttir",
-    "cats": [
-      "Íþróttir"
     ]
   },
   {
