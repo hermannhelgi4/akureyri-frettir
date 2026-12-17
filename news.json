@@ -1,5 +1,17 @@
 [
   {
+    "title": "Bjöllubandið blæs inn jólin í Möðruvallakirkju",
+    "link": "https://www.akureyri.net/is/moya/news/bjollubandid-blaes-inn-jolin-i-modruvallakirkju",
+    "summary": "Bjöllubandið, sem skipað er sjö nemendum á framhaldsstigi úr Tónlistarskóla Akureyrar, heldur hátíðlega jólatónleika í Möðruvallakirkju í Hörgársveit næstkomandi þriðjudag, 22. desember kl. 19.00. Á efnisskránni verða þekkt og skemmtileg j...",
+    "date": "2026-12-17T15:00:00+00:00",
+    "image": "https://www.akureyri.net/static/news/sm/bjollubandid.jpg",
+    "source": "Akureyri.net",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
     "title": "Karen María skrifar undir hjá Þór",
     "link": "https://kaffid.is/karen-maria-skrifar-undir-hja-thor",
     "summary": "Karen María Sigurgeirsdóttir hefur skrifað undir nýjan eins árs samning við knattspyrnudeild Þórs. Karen María, sem er 25 ára gömul, hefur leikið 250 leiki í…",
@@ -71,6 +83,18 @@
     "category": "Fréttamiðlar",
     "cats": [
       "Fréttir"
+    ]
+  },
+  {
+    "title": "Það er ljótt að stela jólatrjám",
+    "link": "https://www.akureyri.is/thad-er-ljott-ad-stela-jolatrjam",
+    "summary": "Vakin skal athygli á því að alfarið er óheimilt að saga niður tré í leyfisleysi í landi Akureyrarbæjar. Borið hefur á því á aðventunni að fólk fari um bæjarlandið og steli grenitrjám til að hafa heima við um jólin. Að stela jólatrjám er sannarlega ekki í anda jólanna.",
+    "date": "2026-12-17T14:02:57+00:00",
+    "image": "https://akureyri.payload.is/api/media/file/noturlegur-umgangur-i-lundi-af-grenitrjam-i-baejarlandinu-960x720.jpg",
+    "source": "Akureyrarbær",
+    "category": "Bærinn",
+    "cats": [
+      "Bærinn"
     ]
   },
   {
@@ -1316,19 +1340,6 @@
     "summary": "Blaklið Þróttar úr Fjarðabyggð í karla- og kvennaflokki komu norður um nýliðna helgina og mættu KA í efstu deild í blaki, Unbroken-deildunum. KA vann 3:0 sigur í viðureign liðanna í karlaflokki og kvennaliðið vann sömuleiðis öruggan sigur, 3:1. Fyrs...",
     "date": "2026-12-14T18:00:00+00:00",
     "image": "https://www.akureyri.net/static/news/sm/ka-blak_05.12.2026-64.jpg",
-    "source": "Akureyri.net",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir",
-      "Íþróttir"
-    ]
-  },
-  {
-    "title": "Karfa: Tryggvi Snær efstur allra á Spáni",
-    "link": "https://www.akureyri.net/is/moya/news/karfa-tryggvi-snaer-efstur-allra-a-spani",
-    "summary": "Tryggvi Snær Hlinason hefur farið afar vel af stað á þessari leiktíð með Surne Bilbao Basket í efstu deildinni í spænska körfuboltanum, ACB-deildinni. Eftir 11 umferðir var hann framlagshæsti leikmaður deildarinnar með 21,64 framlagsstig að meðaltali...",
-    "date": "2026-12-14T17:45:00+00:00",
-    "image": "https://www.akureyri.net/static/news/sm/tryggvi-snaer-hlinason.jpg",
     "source": "Akureyri.net",
     "category": "Fréttamiðlar",
     "cats": [
@@ -5036,18 +5047,6 @@
     "category": "Íþróttir",
     "cats": [
       "Íþróttir"
-    ]
-  },
-  {
-    "title": "Neyðarstjórn í viðbragðsstöðu vegna hitaveitu",
-    "link": "https://www.akureyri.is/neydarstjorn-i-vidbragdsstodu-vegna-hitaveitu",
-    "summary": "Unnið hefur verið að því að bæta stöðuna og heldur sú vinna áfram eins lengi og þarf. Staðan er viðkvæm og lítið má út af bregða.",
-    "date": "2026-11-18T13:21:42+00:00",
-    "image": "https://akureyri.payload.is/api/media/file/kalt-1920x1440.jpg",
-    "source": "Akureyrarbær",
-    "category": "Bærinn",
-    "cats": [
-      "Bærinn"
     ]
   },
   {
