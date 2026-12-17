@@ -1876,10 +1876,59 @@ def ihi_parse(page, tid, gender, comp, link):
     return out
 
 
+# Leikjadagskrá ÍHÍ á ishokki.is (2026-12-17): stats.iihf.com lokar á okkur, ishokki.is (rekinn af ÍHÍ, robots leyfir allt) birtir
+# alla leiki mótsins (div.row: nr, location, time „11. sep 2026 kl.19:45“, <p>SA</p> … <p>SR</p>, úrslit í <h4>) – með réttum leikstað.
+ISHOKKI_GAMES = {"Karlar": "https://ishokki.is/toppdeild-karla/leikjadagskra/",
+                 "Konur": "https://ishokki.is/toppdeild-kvenna/leikjadagskra/"}
+ISHOKKI_MON = {"jan": 1, "feb": 2, "mar": 3, "apr": 4, "maí": 5, "mai": 5, "jún": 6, "jun": 6, "júl": 7, "jul": 7,
+               "ágú": 8, "agu": 8, "ág": 8, "sep": 9, "okt": 10, "nóv": 11, "nov": 11, "des": 12}
+ISHOKKI_HALL = {"Skautasvellið Egilshöll": "Egilshöll"}  # sama heiti og áður
+
+
+def ishokki_parse(page, gender, comp, link):
+    """Les leikjadagskrá ishokki.is. Úrslit aðeins ef markatalan er birt (<h4>)."""
+    out = []
+    for r in page.split("<div class='row'>")[1:]:
+        tm = re.search(r"class='time'>\s*(\d{1,2})\.\s*([^\s<]+)\s+(\d{4})\s+kl\.?\s*(\d{1,2}):(\d{2})", r)
+        teams = [html.unescape(x).strip() for x in re.findall(r"<p>([^<]*)</p>", r)]
+        if not tm or len(teams) < 2:
+            continue
+        mon = ISHOKKI_MON.get(tm.group(2).lower().rstrip("."))
+        if not mon:
+            continue
+        h, a = IHI_NAMES.get(teams[0], teams[0]), IHI_NAMES.get(teams[1], teams[1])
+        loc = re.search(r"class='location'>([^<]*)<", r)
+        venue = html.unescape(loc.group(1)).strip() if loc else ""
+        venue = ISHOKKI_HALL.get(venue, venue) or IHI_VENUE.get(h, "")
+        rh = ra = ""
+        h4 = re.search(r"(?is)<h4>(.*?)</h4>", r)
+        if h4:
+            sc = re.findall(r"<span[^>]*>\s*(\d{1,2})\s*</span>", h4.group(1))
+            if len(sc) == 2:
+                rh, ra = sc
+        out.append({"sport": "Íshokkí", "gender": gender, "comp": comp,
+                    "date": "%s-%02d-%02d" % (tm.group(3), mon, int(tm.group(1))),
+                    "time": "%02d:%s" % (int(tm.group(4)), tm.group(5)),
+                    "home": h, "away": a, "rh": rh, "ra": ra, "venue": venue, "link": link})
+    return out
+
+
 def read_ihi(today):
     out = []
     for tid, gender, comp in IHI_TOURNAMENTS:
-        url = "https://stats.iihf.com/ihi/%d/index.html" % tid
+        url = ISHOKKI_GAMES[gender]
+        try:
+            rows = ishokki_parse(fetch_page(url), gender, comp, url)
+        except Exception as e:
+            print("X  Íshokkí %s (ishokki.is): tókst ekki (%s)" % (comp, e))
+            rows = []
+        if rows:
+            mine = [r for r in rows if r["home"] in SPORT_TEAMS or r["away"] in SPORT_TEAMS]
+            print("   Íshokkí %s (ishokki.is): %d leikir alls, %d hjá SA, lið: %s" % (
+                comp, len(rows), len(mine), sorted({r["home"] for r in rows} | {r["away"] for r in rows})))
+            out += mine
+            continue
+        url = "https://stats.iihf.com/ihi/%d/index.html" % tid  # varaleið ef IIHF opnar aftur
         try:
             rows = ihi_parse(fetch_page(url), tid, gender, comp, url)
         except Exception as e:
@@ -3140,10 +3189,51 @@ def ihi_table(page):
     return [srow(i + 1, n, r["p"], r["w"], 0, r["l"], "%d-%d" % (r["gf"], r["ga"]), r["pts"]) for i, (n, r) in enumerate(order)]
 
 
+# Stöðutöflur ÍHÍ á ishokki.is (2026-12-17): stats.iihf.com lokar á okkur (robots.txt → 403), en ishokki.is (rekinn af ÍHÍ,
+# robots leyfir allt) birtir opinberu töfluna sem HTML (ihistats-standings__table). Dálkar: L S SF TF T Mörk +/- Stig.
+ISHOKKI_STAND = {"Karlar": "https://ishokki.is/toppdeild-karla/stadan-i-deildinni/",
+                 "Konur": "https://ishokki.is/toppdeild-kvenna/stadan-i-toppdeild-kvenna/"}
+
+
+def ishokki_table(page):
+    """Les stöðutöflu ishokki.is. Sigrar = S + SF, töp = TF + T (eins og IIHF-taflan áður); stigin eins og ÍHÍ gefur þau."""
+    m = re.search(r"(?is)<table[^>]*ihistats-standings__table.*?</table>", page)
+    if not m:
+        return []
+    rows = []
+    for tr in re.findall(r"(?is)<tr\b.*?</tr>", m.group(0)):
+        code = re.search(r"(?is)ihistats-standings__code[^>]*>([^<]*)<", tr)
+        name = re.search(r"(?is)ihistats-standings__name[^>]*>([^<]*)<", tr)
+        if not code and not name:
+            continue
+        team = html.unescape((code or name).group(1)).strip()
+        team = IHI_NAMES.get(team, team)
+        nums = [html.unescape(re.sub(r"<[^>]+>", "", c)).strip()
+                for c in re.findall(r"(?is)<td[^>]*ihistats-standings__num[^>]*>(.*?)</td>", tr)]
+        if len(nums) < 8:
+            continue
+        p, s, sf, tf, t, mork, _, pts = nums[:8]
+        try:
+            w, l = int(s) + int(sf), int(tf) + int(t)
+        except ValueError:
+            continue
+        rows.append(srow(len(rows) + 1, team, p, w, 0, l, mork.replace(":", "-"), pts))
+    return rows
+
+
 def stand_ihi(today):
     out = []
     for tid, gender, comp in IHI_TOURNAMENTS:
-        url = "https://stats.iihf.com/ihi/%d/index.html" % tid
+        url = ISHOKKI_STAND[gender]
+        try:
+            rows = ishokki_table(fetch_page(url))
+            if rows and has_mine(rows):
+                out.append({"sport": "Íshokkí", "gender": gender, "comp": comp, "link": url, "rows": rows})
+                continue
+            print("X  Tafla íshokkí %s (ishokki.is): engin tafla" % gender)
+        except Exception as e:
+            print("X  Tafla íshokkí %s (ishokki.is): tókst ekki (%s)" % (gender, e))
+        url = "https://stats.iihf.com/ihi/%d/index.html" % tid  # varaleið ef IIHF opnar aftur
         try:
             rows = ihi_table(fetch_page(url))
             if rows and has_mine(rows):
