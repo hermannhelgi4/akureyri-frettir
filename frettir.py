@@ -1705,12 +1705,32 @@ def read_freyvangur(today):
     return out
 
 
+# Akureyrarkirkja (2026-12-17, Hermann): tónleikar sem eru hvorki á Tix né öðrum miðasölum – handskráðir hér (ekki í events.json,
+# sem er búin til upp á nýtt í hverri fullri keyrslu). read_kirkja skilar aðeins tónleikum sem eru ekki liðnir.
+KIRKJA_TONLEIKAR = [
+    {"title": "Hátíðlegir orgeltónleikar", "start": "2026-12-20", "time": "16:00", "note": "Ókeypis",
+     "link": "https://www.visitakureyri.is/en/whats-on/hatidlegir-orgeltonleikar-i-akureyrarkirkju",
+     "txt": "Hátíðlegir orgeltónleikar í Akureyrarkirkju. Pétur Nói Stefánsson leikur á orgel."},
+    {"title": "Orgel & trompet", "start": "2026-12-27", "time": "16:00", "note": "2.500 kr.",
+     "link": "https://www.visitakureyri.is/en/whats-on/orgel-trompet",
+     "txt": "Tónleikar í Akureyrarkirkju. Pétur Nói Stefánsson leikur á orgel og Ingunn Erla Sigurðardóttir á trompet."},
+]
+
+
+def read_kirkja(today):
+    """Handskráðir tónleikar í Akureyrarkirkju (KIRKJA_TONLEIKAR) – liðnir tónleikar detta út."""
+    return [{"title": k["title"], "source": "Akureyrarkirkja", "link": k["link"], "start": k["start"], "end": k["start"],
+             "time": k["time"], "image": None, "note": k["note"], "venue": "Akureyrarkirkja", "txt": k["txt"]}
+            for k in KIRKJA_TONLEIKAR if k["start"] >= today.isoformat()]
+
+
 EVENT_SOURCES = [
     ("Lyst", read_lyst, None, 1, 0),  # lyst.is – JSON-viðmót, engin síða hvers viðburðar sótt
     (FREYVANGUR, read_freyvangur, None, 1, 0),  # freyvangur.is → Tix (Eyjafjarðarsveit, alltaf Leiklist)
     ("MAK / Hof", read_mak, mak_detail, 5, 15),  # MAK biður um 5 sek. bil (Crawl-delay)
     ("Græni hatturinn", read_graeni, graeni_detail, 1, 25),
     (MIDASALA, read_midasala, graeni_detail, 1, 20),  # Tix, Midix og Stubb (síður sóttar aðeins fyrir Midix; sama kerfi og Græni hatturinn)
+    ("Akureyrarkirkja", read_kirkja, None, 1, 0),  # handskráðir tónleikar (KIRKJA_TONLEIKAR)
 ]
 
 
@@ -3679,7 +3699,7 @@ def collect_events():
         for e in expanded:
             parts = [x for x in (e.get("note") or "").split(" · ") if x]
             badges = [x for x in parts if "kr" not in x.lower() and x != "Ókeypis"]
-            listprice = [x for x in parts if "kr" in x.lower()]
+            listprice = [x for x in parts if "kr" in x.lower()] or [x for x in parts if x == "Ókeypis"]
             price = det.get(e["link"], {}).get("price") or (listprice[0] if listprice else "")
             e["note"] = " · ".join(badges + ([price] if price else []))
             e["image"] = e.get("image") or det.get(e["link"], {}).get("image") or imgs.get(e["link"]) or None
