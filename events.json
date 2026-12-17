@@ -55,7 +55,7 @@
     "source": "Íþróttir",
     "sport": "Íshokkí",
     "gender": "Konur",
-    "link": "https://stats.iihf.com/ihi/100/index.html",
+    "link": "https://ishokki.is/toppdeild-kvenna/leikjadagskra/",
     "start": "2026-11-27",
     "end": "2026-11-27",
     "time": "19:45",
@@ -89,7 +89,7 @@
     "source": "Íþróttir",
     "sport": "Íshokkí",
     "gender": "Konur",
-    "link": "https://stats.iihf.com/ihi/100/index.html",
+    "link": "https://ishokki.is/toppdeild-kvenna/leikjadagskra/",
     "start": "2026-11-28",
     "end": "2026-11-28",
     "time": "16:45",
@@ -293,7 +293,7 @@
     "source": "Íþróttir",
     "sport": "Íshokkí",
     "gender": "Konur",
-    "link": "https://stats.iihf.com/ihi/100/index.html",
+    "link": "https://ishokki.is/toppdeild-kvenna/leikjadagskra/",
     "start": "2026-12-12",
     "end": "2026-12-12",
     "time": "16:45",
@@ -302,8 +302,8 @@
     "teams": [
       "SA"
     ],
-    "kind": "Íþróttir",
-    "res": "6–1"
+    "res": "6–1",
+    "kind": "Íþróttir"
   },
   {
     "title": "Haukar – KA/Þór",
@@ -344,7 +344,7 @@
     "source": "Íþróttir",
     "sport": "Íshokkí",
     "gender": "Karlar",
-    "link": "https://stats.iihf.com/ihi/99/index.html",
+    "link": "https://ishokki.is/toppdeild-karla/leikjadagskra/",
     "start": "2026-12-12",
     "end": "2026-12-12",
     "time": "19:30",
@@ -353,8 +353,8 @@
     "teams": [
       "SA"
     ],
-    "kind": "Íþróttir",
-    "res": "1–6"
+    "res": "1–6",
+    "kind": "Íþróttir"
   },
   {
     "title": "Þór – Víkingur",
@@ -799,12 +799,12 @@
     "source": "Íþróttir",
     "sport": "Íshokkí",
     "gender": "Karlar",
-    "link": "https://stats.iihf.com/ihi/99/index.html",
+    "link": "https://ishokki.is/toppdeild-karla/leikjadagskra/",
     "start": "2027-01-02",
     "end": "2027-01-02",
     "time": "16:45",
     "image": null,
-    "note": "Útileikur · Toppdeild karla",
+    "note": "Útileikur · Toppdeild karla · Skautahöllin á Akureyri",
     "teams": [
       "SA"
     ],
@@ -827,10 +827,10 @@
     "source": "Íþróttir",
     "sport": "Íshokkí",
     "gender": "Karlar",
-    "link": "https://stats.iihf.com/ihi/99/index.html",
+    "link": "https://ishokki.is/toppdeild-karla/leikjadagskra/",
     "start": "2027-01-03",
     "end": "2027-01-03",
-    "time": "16:45",
+    "time": "19:00",
     "image": null,
     "note": "Heimaleikur · Toppdeild karla · Skautahöllin á Akureyri",
     "teams": [
@@ -879,6 +879,22 @@
     "note": "Heimaleikur · Bæjarins Beztu deild karla · Höllin Ak",
     "teams": [
       "Þór Ak."
+    ],
+    "kind": "Íþróttir"
+  },
+  {
+    "title": "Fjölnir – SA",
+    "source": "Íþróttir",
+    "sport": "Íshokkí",
+    "gender": "Karlar",
+    "link": "https://ishokki.is/toppdeild-karla/leikjadagskra/",
+    "start": "2027-01-08",
+    "end": "2027-01-08",
+    "time": "19:45",
+    "image": null,
+    "note": "Útileikur · Toppdeild karla · Egilshöll",
+    "teams": [
+      "SA"
     ],
     "kind": "Íþróttir"
   },
@@ -947,12 +963,12 @@
     "source": "Íþróttir",
     "sport": "Íshokkí",
     "gender": "Karlar",
-    "link": "https://stats.iihf.com/ihi/99/index.html",
+    "link": "https://ishokki.is/toppdeild-karla/leikjadagskra/",
     "start": "2027-01-09",
     "end": "2027-01-09",
     "time": "16:45",
     "image": null,
-    "note": "Heimaleikur · Toppdeild karla · Skautahöllin á Akureyri",
+    "note": "Heimaleikur · Toppdeild karla · Egilshöll",
     "teams": [
       "SA"
     ],
@@ -1016,22 +1032,6 @@
     "tix": "21870",
     "tixDate": "117202",
     "kind": "Tónlist"
-  },
-  {
-    "title": "Fjölnir – SA",
-    "source": "Íþróttir",
-    "sport": "Íshokkí",
-    "gender": "Karlar",
-    "link": "https://stats.iihf.com/ihi/99/index.html",
-    "start": "2027-01-10",
-    "end": "2027-01-10",
-    "time": "19:45",
-    "image": null,
-    "note": "Útileikur · Toppdeild karla · Egilshöll",
-    "teams": [
-      "SA"
-    ],
-    "kind": "Íþróttir"
   },
   {
     "title": "KA/Þór – Grótta",
@@ -1203,7 +1203,7 @@
     "source": "Íþróttir",
     "sport": "Íshokkí",
     "gender": "Konur",
-    "link": "https://stats.iihf.com/ihi/100/index.html",
+    "link": "https://ishokki.is/toppdeild-kvenna/leikjadagskra/",
     "start": "2027-01-23",
     "end": "2027-01-23",
     "time": "19:45",
@@ -1388,7 +1388,7 @@
     "source": "Íþróttir",
     "sport": "Íshokkí",
     "gender": "Karlar",
-    "link": "https://stats.iihf.com/ihi/99/index.html",
+    "link": "https://ishokki.is/toppdeild-karla/leikjadagskra/",
     "start": "2027-01-31",
     "end": "2027-01-31",
     "time": "16:45",
@@ -1468,7 +1468,7 @@
     "source": "Íþróttir",
     "sport": "Íshokkí",
     "gender": "Konur",
-    "link": "https://stats.iihf.com/ihi/100/index.html",
+    "link": "https://ishokki.is/toppdeild-kvenna/leikjadagskra/",
     "start": "2027-02-06",
     "end": "2027-02-06",
     "time": "17:45",
@@ -1484,7 +1484,7 @@
     "source": "Íþróttir",
     "sport": "Íshokkí",
     "gender": "Karlar",
-    "link": "https://stats.iihf.com/ihi/99/index.html",
+    "link": "https://ishokki.is/toppdeild-karla/leikjadagskra/",
     "start": "2027-02-06",
     "end": "2027-02-06",
     "time": "19:45",
@@ -1653,7 +1653,7 @@
     "source": "Íþróttir",
     "sport": "Íshokkí",
     "gender": "Karlar",
-    "link": "https://stats.iihf.com/ihi/99/index.html",
+    "link": "https://ishokki.is/toppdeild-karla/leikjadagskra/",
     "start": "2027-02-13",
     "end": "2027-02-13",
     "time": "16:45",
@@ -1811,7 +1811,7 @@
     "source": "Íþróttir",
     "sport": "Íshokkí",
     "gender": "Karlar",
-    "link": "https://stats.iihf.com/ihi/99/index.html",
+    "link": "https://ishokki.is/toppdeild-karla/leikjadagskra/",
     "start": "2027-02-19",
     "end": "2027-02-19",
     "time": "16:45",
@@ -1888,7 +1888,7 @@
     "source": "Íþróttir",
     "sport": "Íshokkí",
     "gender": "Karlar",
-    "link": "https://stats.iihf.com/ihi/99/index.html",
+    "link": "https://ishokki.is/toppdeild-karla/leikjadagskra/",
     "start": "2027-02-21",
     "end": "2027-02-21",
     "time": "16:45",
@@ -1952,7 +1952,7 @@
     "source": "Íþróttir",
     "sport": "Íshokkí",
     "gender": "Karlar",
-    "link": "https://stats.iihf.com/ihi/99/index.html",
+    "link": "https://ishokki.is/toppdeild-karla/leikjadagskra/",
     "start": "2027-02-26",
     "end": "2027-02-26",
     "time": "19:45",
@@ -2254,7 +2254,7 @@
     "source": "Íþróttir",
     "sport": "Íshokkí",
     "gender": "Konur",
-    "link": "https://stats.iihf.com/ihi/100/index.html",
+    "link": "https://ishokki.is/toppdeild-kvenna/leikjadagskra/",
     "start": "2027-03-06",
     "end": "2027-03-06",
     "time": "17:45",
@@ -2348,7 +2348,7 @@
     "source": "Íþróttir",
     "sport": "Íshokkí",
     "gender": "Konur",
-    "link": "https://stats.iihf.com/ihi/100/index.html",
+    "link": "https://ishokki.is/toppdeild-kvenna/leikjadagskra/",
     "start": "2027-03-07",
     "end": "2027-03-07",
     "time": "16:45",
@@ -2573,7 +2573,7 @@
     "source": "Íþróttir",
     "sport": "Íshokkí",
     "gender": "Konur",
-    "link": "https://stats.iihf.com/ihi/100/index.html",
+    "link": "https://ishokki.is/toppdeild-kvenna/leikjadagskra/",
     "start": "2027-03-20",
     "end": "2027-03-20",
     "time": "16:45",
@@ -2782,7 +2782,7 @@
     "source": "Íþróttir",
     "sport": "Íshokkí",
     "gender": "Konur",
-    "link": "https://stats.iihf.com/ihi/100/index.html",
+    "link": "https://ishokki.is/toppdeild-kvenna/leikjadagskra/",
     "start": "2027-04-03",
     "end": "2027-04-03",
     "time": "16:45",
@@ -2828,7 +2828,7 @@
     "source": "Íþróttir",
     "sport": "Íshokkí",
     "gender": "Konur",
-    "link": "https://stats.iihf.com/ihi/100/index.html",
+    "link": "https://ishokki.is/toppdeild-kvenna/leikjadagskra/",
     "start": "2027-04-10",
     "end": "2027-04-10",
     "time": "16:45",

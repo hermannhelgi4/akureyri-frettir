@@ -263,27 +263,27 @@
   "sport": "Íshokkí",
   "gender": "Karlar",
   "comp": "Toppdeild karla",
-  "link": "https://stats.iihf.com/ihi/99/index.html",
+  "link": "https://ishokki.is/toppdeild-karla/stadan-i-deildinni/",
   "rows": [
    {
     "n": 1,
     "t": "SR",
-    "p": 9,
-    "w": 7,
+    "p": 12,
+    "w": 10,
     "d": 0,
     "l": 2,
-    "g": "54-26",
-    "pts": 20,
+    "g": "81-31",
+    "pts": 29,
     "me": false
    },
    {
     "n": 2,
     "t": "SA",
-    "p": 9,
+    "p": 10,
     "w": 6,
     "d": 0,
-    "l": 3,
-    "g": "48-29",
+    "l": 4,
+    "g": "49-35",
     "pts": 19,
     "me": true
    },
@@ -301,58 +301,58 @@
    {
     "n": 4,
     "t": "U20",
-    "p": 6,
+    "p": 8,
     "w": 0,
     "d": 0,
-    "l": 6,
-    "g": "6-56",
+    "l": 8,
+    "g": "10-77",
     "pts": 0,
     "me": false
    }
   ],
-  "ts": "2026-12-02"
+  "ts": "2026-12-17"
  },
  {
   "sport": "Íshokkí",
   "gender": "Konur",
   "comp": "Toppdeild kvenna",
-  "link": "https://stats.iihf.com/ihi/100/index.html",
+  "link": "https://ishokki.is/toppdeild-kvenna/stadan-i-toppdeild-kvenna/",
   "rows": [
    {
     "n": 1,
     "t": "SA",
-    "p": 8,
-    "w": 6,
+    "p": 9,
+    "w": 7,
     "d": 0,
     "l": 2,
-    "g": "38-11",
-    "pts": 19,
+    "g": "44-12",
+    "pts": 22,
     "me": true
    },
    {
     "n": 2,
     "t": "Fjölnir",
-    "p": 6,
-    "w": 3,
+    "p": 7,
+    "w": 4,
     "d": 0,
     "l": 3,
-    "g": "13-32",
-    "pts": 6,
+    "g": "14-32",
+    "pts": 9,
     "me": false
    },
    {
     "n": 3,
     "t": "SR",
-    "p": 6,
+    "p": 8,
     "w": 1,
     "d": 0,
-    "l": 5,
-    "g": "10-18",
+    "l": 7,
+    "g": "11-25",
     "pts": 5,
     "me": false
    }
   ],
-  "ts": "2026-12-02"
+  "ts": "2026-12-17"
  },
  {
   "sport": "Blak",
