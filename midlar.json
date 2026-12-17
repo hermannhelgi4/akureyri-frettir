@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-17T09:38:07+00:00",
+ "uppfaert": "2026-12-17T10:20:56+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -134,9 +134,9 @@
    "midill": "VMA",
    "straumur_virkar": true,
    "villa": null,
-   "nyjast": "2026-12-13",
-   "dagar": 4,
-   "vidvorun": true
+   "nyjast": "2026-12-17",
+   "dagar": 0,
+   "vidvorun": false
   },
   {
    "midill": "Menningarfélag Akureyrar",
