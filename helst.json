@@ -1,11 +1,11 @@
 [
  {
-  "id": "d4561d813c",
+  "id": "21aa9ada21",
   "title": "Karen María semur til eins árs við Þór",
   "summary": "Karen María Sigurgeirsdóttir hefur skrifað undir nýjan eins árs samning við knattspyrnudeild Þórs. Karen María, sem er 25 ára gömul, hefur leikið 250 leiki í meistaraflokki, langflesta fyrir Þór/KA en einnig fyrir Hamrana og Breiðablik. Í þessum le...",
   "image": "https://www.thorsport.is/static/news/sm/km4.jpeg?v=1797544573",
   "first": "2026-12-17T14:57:56+00:00",
-  "last": "2026-12-17T20:15:00+00:00",
+  "last": "2026-12-17T23:15:00+00:00",
   "sources": [
    {
     "source": "Þór",
@@ -24,6 +24,12 @@
     "title": "Karen María semur til eins árs við Þór",
     "link": "https://www.akureyri.net/is/moya/news/karen-maria-semur-til-eins-ars-vid-thor",
     "date": "2026-12-17T20:15:00+00:00"
+   },
+   {
+    "source": "Fótbolti.net",
+    "title": "Lykilmaður skrifar undir hjá Þór",
+    "link": "https://fotbolti.net/news/17-12-2026/lykilmadur-skrifar-undir-hja-thor",
+    "date": "2026-12-17T23:15:00+00:00"
    }
   ]
  },
@@ -94,19 +100,13 @@
   ]
  },
  {
-  "id": "2af7af0fb6",
+  "id": "b583e09db9",
   "title": "Sókn í þjónustu við eldri borgara á Akureyri",
-  "summary": "Í málefnasamningi meirihluta bæjarstjórnar Akureyrarbæjar settum við okkur skýr markmið um að fjölga íbúðum fyrir eldri borgara, skapa fjölbreyttari búsetuúrræði og skipuleggja lóð undir lífsgæðakjarna þar sem þjónusta, heilsa og félagsleg virkni fara saman.",
-  "image": "https://www.vikubladid.is/static/news/sm/1797419917_lyngmoi-lifsgaedakjarni-2.jpg",
-  "first": "2026-12-16T11:08:00+00:00",
+  "summary": "Berglind Ósk Guðmundsdóttir, Óðinn Svan Óðinsson og Sunna Hlín Jóhannesdóttir",
+  "image": "https://www.akureyri.net/static/news/sm/oddvitar-2.jpg",
+  "first": "2026-12-16T12:00:00+00:00",
   "last": "2026-12-16T12:34:34+00:00",
   "sources": [
-   {
-    "source": "Vikudagur",
-    "title": "Sókn í þjónustu við eldri borgara á Akureyri",
-    "link": "https://www.vikubladid.is/is/moya/news/sokn-i-thjonustu-vid-eldri-borgara-a-akureyri",
-    "date": "2026-12-16T11:08:00+00:00"
-   },
    {
     "source": "Akureyri.net",
     "title": "Sókn í þjónustu við eldri borgara á Akureyri",
