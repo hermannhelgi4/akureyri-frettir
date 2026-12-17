@@ -1,5 +1,29 @@
 [
   {
+    "title": "Tímamót í tæknifræðinámi á Akureyri",
+    "link": "https://kaffid.is/timamot-i-taeknifraedinami-a-akureyri",
+    "summary": "Fyrstu stúdentarnir í iðnaðar- og orkutæknifræði á Akureyri kynna lokaverkefni sín föstudaginn 18. desember Merkum áfanga er náð í uppbyggingu tæknifræðináms á…",
+    "date": "2026-12-17T14:05:49+00:00",
+    "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/haunak-800x450.webp",
+    "source": "Kaffið",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
+    "title": "Vel heppnuð jólasýning Skautafélags Akureyrar",
+    "link": "https://kaffid.is/vel-heppnud-jolasyning-skautafelags-akureyrar",
+    "summary": "Jólasýning listskautadeildar Skautafélags Akureyrar fór fram síðastliðinn sunnudag undir yfirskriftinni Desember fyrir dyrum. Mánuðir ársins voru þema…",
+    "date": "2026-12-17T14:01:34+00:00",
+    "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/Desember%20fyrir%20dyrum%203_vefur-1600x900.webp",
+    "source": "Kaffið",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
     "title": "Leikhúsglaður hjúkrunarfræðingur með teymisvinnu í fyrirrúmi",
     "link": "https://www.unak.is/is/samfelagid/frettasafn/frettir/leikhusgladur-hjukrunarfraedingur-med-teymisvinnu-i-fyrirrumi",
     "summary": "Vísindafólkið okkar – Ingvar Árni Ingvarsson",
@@ -9,6 +33,18 @@
     "category": "Menntun",
     "cats": [
       "Bærinn"
+    ]
+  },
+  {
+    "title": "Kalli fertugur og þau Rósa opna sýningu",
+    "link": "https://www.akureyri.net/is/moya/news/kalli-fertugur-og-thau-rosa-opna-syningu",
+    "summary": "Karl Guðmundsson og Rósa Kristín Júlíusdóttir opna myndlistarsýninguna „Ýmsar línur“ á Leyni í göngugötunni á Akureyri kl. 20 í kvöld. Til gamans má geta þess að Kalli fagnar fertugsafmæli sínu í dag! „Karl og Rósa hafa unnið saman að myndlist í mör...",
+    "date": "2026-12-17T14:00:00+00:00",
+    "image": "https://www.akureyri.net/static/news/sm/kalli-og-rosa_img_2418.jpg",
+    "source": "Akureyri.net",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
     ]
   },
   {
@@ -142,6 +178,18 @@
     "category": "Nærsveitir",
     "cats": [
       "Nærsveitir"
+    ]
+  },
+  {
+    "title": "KORTER Í JÓL- Félagasýning Myndlistarfélagsins",
+    "link": "https://kaffid.is/korter-i-jol-felagasyning-myndlistarfelagsins",
+    "summary": "Hin árlega sýning félaga í Myndlistarfélaginu var opnuð föstudaginn 11. desember kl. 20.00. Á sýningunni eru verk eftir 45 ólíka myndlistarmenn, því mun…",
+    "date": "2026-12-17T07:00:00+00:00",
+    "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/Screenshot%202026-12-17%20at%2015.08.38.webp",
+    "source": "Kaffið",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
     ]
   },
   {
@@ -1492,19 +1540,6 @@
     ]
   },
   {
-    "title": "Frábærir KA-menn völtuðu yfir Valsara",
-    "link": "https://www.akureyri.net/is/moya/news/frabaerir-ka-menn-voltudu-yfir-valsara",
-    "summary": "KA-menn fóru á kostum þegar Valsarar komu í heimsókn í gær í Olísdeildinni í handbolta, efstu deild Íslandsmótsins. Liðin voru í þriðja og fjórða sæti deildarinnar fyrir leikinn, KA með 22 stig en Valur 20 og eflaust hafa flestir reiknað með jafnri o...",
-    "date": "2026-12-14T10:00:00+00:00",
-    "image": "https://www.akureyri.net/static/news/sm/arm_4470-agust-eli.jpg",
-    "source": "Akureyri.net",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir",
-      "Íþróttir"
-    ]
-  },
-  {
     "title": "Hætt við að selja flugstöðvarbygginguna á Húsavíkurflugvelli",
     "link": "https://www.vikubladid.is/is/moya/news/haett-vid-ad-selja-flugstodvarbygginguna-a-husavikurflugvelli",
     "summary": "Samkvæmt frétt á vef Framsýnar hefur verið fallið frá þvi að selja flugstöðina a Húsavíkuflugvelli en heimild var fyrir því í fjárlagafrumvarpi því sem nú er til umræði á Alþingi.",
@@ -2346,30 +2381,6 @@
     ]
   },
   {
-    "title": "Páll Óskar heimsótti skóla á Norðurlandi",
-    "link": "https://kaffid.is/pall-oskar-heimsotti-skola-a-nordurlandi",
-    "summary": "Það var heldur betur líf og fjör í Þelamerkurskóla þegar sjálfur poppkóngur Íslands, Páll Óskar mætti í heimsókn og hélt uppi stuðinu á alvöru Pallaballi í…",
-    "date": "2026-12-10T20:24:37+00:00",
-    "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/IMG_20261203_130035-1600x900.webp",
-    "source": "Kaffið",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
-    ]
-  },
-  {
-    "title": "Haukur Sindri og Ásgeir gefa út jólalagið „Okkar jól“",
-    "link": "https://kaffid.is/haukur-sindri-og-asgeir-gefa-ut-jolalagid-okkar-jol",
-    "summary": "Akureyringarnir Haukur Sindri Karlsson og Ásgeir Ólafsson Lie gáfu út jólalag sem kom út 4. desember og er að finna á öllum helstu streymisveitum. \" Okkar jól\"…",
-    "date": "2026-12-10T19:45:52+00:00",
-    "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/06C78F8F-E9B6-4288-909B-E2FFDA81C10F-1600x900.webp",
-    "source": "Kaffið",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
-    ]
-  },
-  {
     "title": "Fjárhagsáætlun Eyjafjarðarsveitar 2027 samþykkt",
     "link": "https://www.esveit.is/eyjafjardarsveit/frettir/fjarhagsaaetlun-eyjafjardarsveitar-2027-samthykkt",
     "summary": "Sveitarstjórn hefur lokið síðari umræðu um fjárhagsáætlun Eyjafjarðarsveitar fyrir árið 2027 ásamt þriggja ára áætlun fyrir árin 2028-2030.",
@@ -2552,18 +2563,6 @@
     "category": "Nærsveitir",
     "cats": [
       "Nærsveitir"
-    ]
-  },
-  {
-    "title": "Hildigunnur ráðin sviðsstjóri hjá Rauða krossinum",
-    "link": "https://kaffid.is/hildigunnur-svavarsdottir-radin-svidsstjori-hja-rauda-krossinum",
-    "summary": "Hildigunnur Svavarsdóttir hefur verið ráðin sviðsstjóri aðgerðasviðs hjá Rauða krossinum á Íslandi og mun hefja störf 1. mars næstkomandi. Starfið var auglýst…",
-    "date": "2026-12-10T12:00:00+00:00",
-    "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/Screenshot%202026-12-10%20at%2013.11.53-800x450.webp",
-    "source": "Kaffið",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
     ]
   },
   {
