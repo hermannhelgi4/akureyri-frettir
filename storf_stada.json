@@ -112,10 +112,6 @@
    "lm": "2026-12-02T08:48:21Z",
    "ak": false
   },
-  "gdaeftirlitsmadur-1": {
-   "lm": "2026-12-02T08:44:09Z",
-   "ak": false
-  },
   "bilstjori-91": {
    "lm": "2026-12-01T17:32:49Z",
    "ak": false
@@ -1685,7 +1681,7 @@
    "ak": false
   },
   "skolastjori-breidholtsskola": {
-   "lm": "2026-12-14T10:59:32Z",
+   "lm": "2026-12-17T13:03:10Z",
    "ak": false
   },
   "sjukrathjalfari-taugateymi-2": {
@@ -2056,9 +2052,72 @@
   "bim-stjori-nys-landspitala-ohf-5": {
    "lm": "2026-12-17T10:35:15Z",
    "ak": false
+  },
+  "hlutastorf-vid-rstingar-a-akureyri-1": {
+   "lm": "2026-12-17T12:27:35Z",
+   "ak": true,
+   "r": {
+    "slug": "hlutastorf-vid-rstingar-a-akureyri-1",
+    "t": "Hlutastörf við ræstingar á Akureyri",
+    "f": "Hreint ehf",
+    "logo": "https://images.alfred.is/logo/is-1b18c918-ba07-48be-a3a0-ae9aa4390421.jpeg",
+    "a": "Tryggvabraut 5, 600 Akureyri",
+    "teg": [
+     "Hlutastarf"
+    ],
+    "birt": "2026-12-17",
+    "frestur": null,
+    "utrunnid": false,
+    "almenn": false,
+    "fjarvinna": false
+   }
+  },
+  "sjukralidar-og-sjukralidanemar-i-starfsnami-spennandi-storf-a-smitsjukdomadeild-1": {
+   "lm": "2026-12-17T13:10:11Z",
+   "ak": false
+  },
+  "hjukrunarnemar-spennandi-hlutastorf-med-nami-a-smitsjukdomadeild-1": {
+   "lm": "2026-12-17T13:10:25Z",
+   "ak": false
+  },
+  "forstodulknir-brada-lyflkninga-og-endurhfingarthjonustu-kjarni-2-1": {
+   "lm": "2026-12-17T13:10:20Z",
+   "ak": false
+  },
+  "forstodulknir-brada-lyflkninga-og-endurhfingarthjonustu-kjarni-1-1": {
+   "lm": "2026-12-17T13:10:14Z",
+   "ak": false
+  },
+  "fjarmalastjori-i-hlutastarf": {
+   "lm": "2026-12-17T13:47:05Z",
+   "ak": false
+  },
+  "serfrdingur-i-bokhaldi-hja-ecit-a-hofn": {
+   "lm": "2026-12-17T14:16:23Z",
+   "ak": false
+  },
+  "skola-og-fristundaleidbeinandi-i-horduvallaskola": {
+   "lm": "2026-12-17T13:48:44Z",
+   "ak": false
+  },
+  "studningsfulltrui-i-horduvallaskola-1": {
+   "lm": "2026-12-17T14:52:12Z",
+   "ak": false
+  },
+  "matradur-oskast-til-starfa-i-skyjaborg": {
+   "lm": "2026-12-17T14:48:47Z",
+   "ak": false
+  },
+  "verkefnastjori-lysingarklasa": {
+   "lm": "2026-12-17T14:56:45Z",
+   "ak": false
+  },
+  "ert-thu-reynslumikill-rafvirki-sem-vilt-skila-verki-sem-thu-getur-verid-stolt-ur-af-3": {
+   "lm": "2026-12-17T12:04:10Z",
+   "ak": false
   }
  },
- "fjoldi": 464,
+ "fjoldi": 475,
  "sidast": {
   "alfred": [
    {
@@ -2221,6 +2280,19 @@
     "birt": "2026-12-17",
     "frestur": "2027-01-09",
     "url": "https://alfred.is/starf/rekstrarstjori-70",
+    "h": "alfred"
+   },
+   {
+    "t": "Hlutastörf við ræstingar á Akureyri",
+    "f": "Hreint ehf",
+    "logo": "https://images.alfred.is/logo/is-1b18c918-ba07-48be-a3a0-ae9aa4390421.jpeg",
+    "a": "Tryggvabraut 5, 600 Akureyri",
+    "teg": [
+     "Hlutastarf"
+    ],
+    "birt": "2026-12-17",
+    "frestur": null,
+    "url": "https://alfred.is/starf/hlutastorf-vid-rstingar-a-akureyri-1",
     "h": "alfred"
    }
   ],
@@ -2685,6 +2757,7 @@
   "https://island.is/starfatorg/x-0c57c284-5ff7-434f-b3cb-c1a7b3b99c29": "2026-12-16",
   "https://island.is/starfatorg/x-821f09c7-ecba-44a0-b73c-a3ab4c220ddd": "2026-12-16",
   "https://island.is/starfatorg/x-9a33e26f-63c8-45e0-8fc4-893303f43716": "2026-12-16",
-  "https://jobs.50skills.com/akureyri/46194": "2026-12-16"
+  "https://jobs.50skills.com/akureyri/46194": "2026-12-16",
+  "https://alfred.is/starf/hlutastorf-vid-rstingar-a-akureyri-1": "2026-12-17"
  }
 }
