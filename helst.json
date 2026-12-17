@@ -1,5 +1,27 @@
 [
  {
+  "id": "97bf3d31e5",
+  "title": "A-landsliðskona úr háskólablakinu til KA",
+  "summary": "Kvennaliði KA í blaki hefur borist mikill liðsstyrkur í Húsvíkingnum Sigrúnu Mörtu Jónsdóttur sem spilað hefur með háskólaliði Georgia State University í Bandaríkjunum, þar sem hún spilaði í efstu deild bandaríska háskólablaksins. „Sigrún Marta hefur...",
+  "image": "https://www.ka.is/static/news/sm/sigrunmarta-sida2.jpg",
+  "first": "2026-12-17T14:34:00+00:00",
+  "last": "2026-12-17T20:00:00+00:00",
+  "sources": [
+   {
+    "source": "KA",
+    "title": "Sigrún Marta gengur í raðir KA",
+    "link": "https://www.ka.is/blak/frettir/sigrun-marta-gengur-i-radir-ka",
+    "date": "2026-12-17T14:34:00+00:00"
+   },
+   {
+    "source": "Akureyri.net",
+    "title": "A-landsliðskona úr háskólablakinu til KA",
+    "link": "https://www.akureyri.net/is/moya/news/a-landslidskona-ur-haskolablakinu-til-ka",
+    "date": "2026-12-17T20:00:00+00:00"
+   }
+  ]
+ },
+ {
   "id": "2d527963a9",
   "title": "Tímamót í tæknifræðinámi á Akureyri",
   "summary": "Fyrstu stúdentarnir í iðnaðar- og orkutæknifræði á Akureyri kynna lokaverkefni sín föstudaginn 18. desember Merkum áfanga er náð í uppbyggingu tæknifræðináms á Norðurlandi þegar þeir Kári Gautason og Jón Hafsteinn Einarsson verða fyrstir stúdenta til að verja og kynna lokaverkefni sín í tæknifræði v",
@@ -68,28 +90,6 @@
     "title": "Kara Connect og Háskólinn á Akureyri í samstarf",
     "link": "https://kaffid.is/kara-connect-og-haskolinn-a-akureyri-i-samstarf",
     "date": "2026-12-16T12:44:06+00:00"
-   }
-  ]
- },
- {
-  "id": "971c363481",
-  "title": "Framsókn 110 ára – í þremur orðum",
-  "summary": "Gunnar M. Gunnarsson",
-  "image": "https://www.akureyri.net/static/news/sm/1797407159_gunnar-mar-grein-ny.jpg",
-  "first": "2026-12-16T08:00:00+00:00",
-  "last": "2026-12-16T11:31:00+00:00",
-  "sources": [
-   {
-    "source": "Akureyri.net",
-    "title": "Framsókn 110 ára – í þremur orðum",
-    "link": "https://www.akureyri.net/is/moya/news/framsokn-110-ara-i-thremur-ordum",
-    "date": "2026-12-16T08:00:00+00:00"
-   },
-   {
-    "source": "Vikudagur",
-    "title": "Framsókn 110 ára – í þremur orðum",
-    "link": "https://www.vikubladid.is/is/moya/news/framsokn-110-ara-i-thremur-ordum",
-    "date": "2026-12-16T11:31:00+00:00"
    }
   ]
  }
