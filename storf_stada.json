@@ -2060,9 +2060,37 @@
     "almenn": false,
     "fjarvinna": false
    }
+  },
+  "chefs-cooks-1": {
+   "lm": "2026-12-16T15:04:19Z",
+   "ak": false
+  },
+  "starfsmadur-i-afgreidslu-90": {
+   "lm": "2026-12-16T15:19:20Z",
+   "ak": false
+  },
+  "bokari-visit-group-godo": {
+   "lm": "2026-12-16T16:09:07Z",
+   "ak": false
+  },
+  "serfrdingur-i-upplysingaoryggi": {
+   "lm": "2026-12-16T16:17:24Z",
+   "ak": false
+  },
+  "serfrdingur-i-tknithjonustu": {
+   "lm": "2026-12-16T16:20:09Z",
+   "ak": false
+  },
+  "vidskiptastjori-customer-success-manager": {
+   "lm": "2026-12-16T17:22:02Z",
+   "ak": false
+  },
+  "verkefnastjori-a-fjolskyldusvidi-1": {
+   "lm": "2026-12-16T18:32:40Z",
+   "ak": false
   }
  },
- "fjoldi": 465,
+ "fjoldi": 472,
  "sidast": {
   "alfred": [
    {
