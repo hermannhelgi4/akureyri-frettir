@@ -9729,7 +9729,7 @@
    "teg": "Atvinnuhúsnæði",
    "m2": 76.7,
    "herb": null,
-   "verd": 35000000,
+   "verd": 33500000,
    "nr": 1144627,
    "mynd": "https://api-beta.fasteignir.is/pictures/1144627/d1b0c2eaf9eda37fdac8d5e7ba198b89-358x224.jpg",
    "solur": [
@@ -9737,7 +9737,7 @@
      "s": "v216",
      "id": 1144627,
      "url": "https://fasteignir.visir.is/property/1144627",
-     "verd": 35000000
+     "verd": 33500000
     }
    ],
    "o": 447
