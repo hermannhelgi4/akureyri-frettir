@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-17T03:10:57+00:00",
+ "uppfaert": "2026-12-17T04:11:25+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -37,7 +37,7 @@
   {
    "midill": "Dal.is",
    "straumur_virkar": false,
-   "villa": "HTTP Error 415: Unsupported Media Type [https://dal.is/feed]",
+   "villa": "<urlopen error timed out> [https://dal.is/feed]",
    "nyjast": "2026-12-16",
    "dagar": 1,
    "vidvorun": true
