@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-18T19:41:55+00:00",
+ "uppfaert": "2026-12-18T19:50:58+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -252,7 +252,7 @@
     "www.mbl.is": {
      "tokst": 0,
      "mistokst": 0,
-     "bannad_robots": 127,
+     "bannad_robots": 126,
      "sidasta_villa": null
     }
    },
