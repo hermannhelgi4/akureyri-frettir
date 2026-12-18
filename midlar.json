@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-18T21:41:01+00:00",
+ "uppfaert": "2026-12-18T22:31:02+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -252,7 +252,7 @@
     "www.mbl.is": {
      "tokst": 0,
      "mistokst": 0,
-     "bannad_robots": 127,
+     "bannad_robots": 126,
      "sidasta_villa": null
     }
    },
@@ -282,14 +282,14 @@
   {
    "midill": "Vísir",
    "veitur": {
-    "https://www.visir.is/rss/allt": "ok, 256 fréttir"
+    "https://www.visir.is/rss/allt": "ok, 261 fréttir"
    },
    "robots": {
     "www.visir.is": "lesið (HTTP 200)"
    },
    "lestur": {
     "www.visir.is": {
-     "tokst": 4,
+     "tokst": 7,
      "mistokst": 0,
      "bannad_robots": 0,
      "sidasta_villa": null
