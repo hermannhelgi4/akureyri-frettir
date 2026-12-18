@@ -509,7 +509,7 @@
     "venue": "Hamraborg, Hof",
     "tix": "22176",
     "tixDate": "123376",
-    "kind": "Uppistand"
+    "kind": "Tónlist"
   },
   {
     "title": "KK, Mugison & Jón Jónsson",
@@ -564,7 +564,7 @@
     "venue": "Hamraborg, Hof",
     "tix": "22176",
     "tixDate": "122510",
-    "kind": "Uppistand"
+    "kind": "Tónlist"
   },
   {
     "title": "Krissmas Spesjal",
@@ -943,7 +943,7 @@
     "end": "2027-01-09",
     "time": "16:45",
     "image": null,
-    "note": "Heimaleikur · Toppdeild karla · Egilshöll",
+    "note": "Heimaleikur · Toppdeild karla · Egilshöll · Skautahöllin á Akureyri",
     "teams": [
       "SA"
     ],
@@ -1356,7 +1356,7 @@
     "venue": "Hamrar, Hof",
     "tix": "21853",
     "tixDate": "117173",
-    "kind": "Uppistand"
+    "kind": "Tónlist"
   },
   {
     "title": "SA – Fjölnir",
@@ -2147,7 +2147,7 @@
     "venue": "Hamraborg, Hof",
     "tix": "22772",
     "tixDate": "130285",
-    "kind": "Leiklist"
+    "kind": "Tónlist"
   },
   {
     "title": "PINK FLOYD – 60 ÁRA AFMÆLISTÓNLEIKAR",
@@ -2284,7 +2284,7 @@
     "venue": "Hamraborg, Hof",
     "tix": "22772",
     "tixDate": "130286",
-    "kind": "Leiklist"
+    "kind": "Tónlist"
   },
   {
     "title": "KA – Afturelding",
@@ -2347,7 +2347,7 @@
     "venue": "Hamraborg, Hof",
     "tix": "22772",
     "tixDate": "130287",
-    "kind": "Leiklist"
+    "kind": "Tónlist"
   },
   {
     "title": "Aríur örlaganna",
@@ -2360,7 +2360,7 @@
     "note": "",
     "cat0": "",
     "venue": "Hamrar, Hof",
-    "kind": "Leiklist"
+    "kind": "Tónlist"
   },
   {
     "title": "Skallagrímur – Þór Ak.",
@@ -2926,7 +2926,7 @@
     "venue": "Hamraborg, Hof",
     "tix": "22769",
     "tixDate": "130282",
-    "kind": "Fjölskylda"
+    "kind": "Tónlist"
   },
   {
     "title": "KA – Ægir",
