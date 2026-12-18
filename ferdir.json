@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T14:05:28+00:00",
+ "updated": "2026-12-18T17:54:55+00:00",
  "trips": [
   {
    "kind": "trip",
@@ -15,24 +15,6 @@
    "flag": "🇮🇹",
    "link": "https://kompaniferdir.is/einstaklingsferdir/madonna-skidaferd-akureyri-januar2026",
    "linkText": "Skoða hjá Kompaníferðir ›",
-   "confirmed": true,
-   "soldout": false,
-   "source": "auto"
-  },
-  {
-   "kind": "trip",
-   "to": "Tenerife Frá Akureryi",
-   "short": "Tenerife Frá Akureryi",
-   "operator": "Úrval Útsýn",
-   "agency": "Úrval Útsýn",
-   "start": "2027-01-25",
-   "end": "2027-02-04",
-   "times": "",
-   "price": "Verð á mann frá 180.900 kr.",
-   "note": "",
-   "flag": "🇪🇸",
-   "link": "https://www.uu.is/packages/results.aspx?clp=BEA&destinationID=176137&ages=0505&packageType=packages&originID=181103&endDate=2027-02-04&paxs=22&accion=searchpackages&duration=11&startDate=2027-01-25",
-   "linkText": "Skoða hjá Úrval Útsýn ›",
    "confirmed": true,
    "soldout": false,
    "source": "auto"
@@ -251,7 +233,7 @@
   "Heimsferðir": "ok",
   "Úrval Útsýn": "ok",
   "Kompaníferðir": "ok",
-  "Tripical": "ok",
+  "Tripical": "villa",
   "Atlantis Travel": "ok"
  }
 }
