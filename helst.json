@@ -1,5 +1,33 @@
 [
  {
+  "id": "93f4396387",
+  "title": "A-landsliðskona úr háskólablakinu til KA",
+  "summary": "Kvennaliði KA í blaki hefur borist mikill liðsstyrkur í Húsvíkingnum Sigrúnu Mörtu Jónsdóttur sem spilað hefur með háskólaliði Georgia State University í Bandaríkjunum, þar sem hún spilaði í efstu deild bandaríska háskólablaksins. „Sigrún Marta hefur...",
+  "image": "https://www.ka.is/static/news/sm/sigrunmarta-sida2.jpg",
+  "first": "2026-12-17T14:34:00+00:00",
+  "last": "2026-12-18T10:28:55+00:00",
+  "sources": [
+   {
+    "source": "KA",
+    "title": "Sigrún Marta gengur í raðir KA",
+    "link": "https://www.ka.is/blak/frettir/sigrun-marta-gengur-i-radir-ka",
+    "date": "2026-12-17T14:34:00+00:00"
+   },
+   {
+    "source": "Akureyri.net",
+    "title": "A-landsliðskona úr háskólablakinu til KA",
+    "link": "https://www.akureyri.net/is/moya/news/a-landslidskona-ur-haskolablakinu-til-ka",
+    "date": "2026-12-17T20:00:00+00:00"
+   },
+   {
+    "source": "Kaffið",
+    "title": "Sigrún Marta gengur í raðir KA",
+    "link": "https://kaffid.is/sigrun-marta-gengur-i-radir-ka",
+    "date": "2026-12-18T10:28:55+00:00"
+   }
+  ]
+ },
+ {
   "id": "21aa9ada21",
   "title": "Karen María semur til eins árs við Þór",
   "summary": "Karen María Sigurgeirsdóttir hefur skrifað undir nýjan eins árs samning við knattspyrnudeild Þórs. Karen María, sem er 25 ára gömul, hefur leikið 250 leiki í meistaraflokki, langflesta fyrir Þór/KA en einnig fyrir Hamrana og Breiðablik. Í þessum le...",
@@ -30,28 +58,6 @@
     "title": "Lykilmaður skrifar undir hjá Þór",
     "link": "https://fotbolti.net/news/17-12-2026/lykilmadur-skrifar-undir-hja-thor",
     "date": "2026-12-17T23:15:00+00:00"
-   }
-  ]
- },
- {
-  "id": "97bf3d31e5",
-  "title": "A-landsliðskona úr háskólablakinu til KA",
-  "summary": "Kvennaliði KA í blaki hefur borist mikill liðsstyrkur í Húsvíkingnum Sigrúnu Mörtu Jónsdóttur sem spilað hefur með háskólaliði Georgia State University í Bandaríkjunum, þar sem hún spilaði í efstu deild bandaríska háskólablaksins. „Sigrún Marta hefur...",
-  "image": "https://www.ka.is/static/news/sm/sigrunmarta-sida2.jpg",
-  "first": "2026-12-17T14:34:00+00:00",
-  "last": "2026-12-17T20:00:00+00:00",
-  "sources": [
-   {
-    "source": "KA",
-    "title": "Sigrún Marta gengur í raðir KA",
-    "link": "https://www.ka.is/blak/frettir/sigrun-marta-gengur-i-radir-ka",
-    "date": "2026-12-17T14:34:00+00:00"
-   },
-   {
-    "source": "Akureyri.net",
-    "title": "A-landsliðskona úr háskólablakinu til KA",
-    "link": "https://www.akureyri.net/is/moya/news/a-landslidskona-ur-haskolablakinu-til-ka",
-    "date": "2026-12-17T20:00:00+00:00"
    }
   ]
  },
