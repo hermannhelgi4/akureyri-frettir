@@ -126,6 +126,23 @@ def kr(s):
     return int(d) if d and int(d) >= 1000 else None
 
 
+# Leiga (2026-12-18): sala getur birt söluíbúð í leiguleit (Byggð: Hamratún 4, íb. 201, „65.900.000Kr.“). Verð í milljónum = sala, ekki leiga.
+LEIGA_HAMARK = 1000000
+
+
+def er_leiga(leiga, verd_txt):
+    v = kr(verd_txt)
+    return bool(leiga) and not (v and v >= LEIGA_HAMARK)
+
+
+# Garðhús (2026-12-18): Fastak (Vísir 216) selur „Juliana“-garðhús sem Sumarhús (0–26 m²) – ekki fasteignir á Akureyri
+GARDHUS_RE = re.compile(r"\bjulian[ae]\b", re.I)
+
+
+def er_gardhus(titill, aid, tegund, fermetrar):
+    return bool(GARDHUS_RE.search(titill or "")) or (aid == 216 and tegund == "Sumarhús" and (fermetrar or 0) <= 30)
+
+
 def m2(s):
     m = re.search(r"(\d+(?:[.,]\d+)?)\s*m", s or "")
     return round(float(m.group(1).replace(",", ".")), 1) if m else None
@@ -244,7 +261,7 @@ def build(site, raw, leiga_ids):
     if not pn or int(pn.group(1)) not in POSTNR:
         return None
     gata, nr, staf, ib, birt = address(raw["titill"])
-    leiga = raw["id"] in leiga_ids or bool(re.search(r"\b(til\s+leigu|leiga)\b", raw["titill"], re.I))
+    leiga = er_leiga(raw["id"] in leiga_ids or bool(re.search(r"\b(til\s+leigu|leiga)\b", raw["titill"], re.I)), raw["verd_txt"])
     verd = None if leiga else kr(raw["verd_txt"])
     return {"site": site, "id": raw["id"], "url": SITES[site]["host"] + "/soluskra/eign/%d" % raw["id"],
             "a": birt, "gata": gata, "nr": nr, "staf": staf, "ib": ib, "pn": int(pn.group(1)), "teg": teg(raw["teg"]),
@@ -454,8 +471,10 @@ def visir_items(raw, nofn, direct):
         site = VISIR_BEINT.get(aid) or ("v%d" % aid)
         if site.startswith("v"):
             solur[site] = {"nafn": stutt_nafn(aid, nofn.get(aid)), "url": VISIR_VEFIR.get(aid) or "%s/realestate/view/%d" % (VISIR, aid), "visir": True}
+        if er_gardhus(c["titill"], aid, teg(c["teg"]), c["m2"]):
+            continue
         gata, nr, staf, ib, birt = address(c["titill"])
-        leiga = bool(re.search(r"\b(til\s+leigu|leiga)\b", c["titill"], re.I))
+        leiga = er_leiga(bool(re.search(r"\b(til\s+leigu|leiga)\b", c["titill"], re.I)), c["verd_txt"])
         x = {"site": site, "id": c["id"], "url": "%s/property/%d" % (VISIR, c["id"]), "a": birt, "gata": gata, "nr": nr, "staf": staf, "ib": ib,
              "pn": int(pn.group(1)), "teg": teg(c["teg"]), "m2": c["m2"], "herb": None, "verd": None if leiga else kr(c["verd_txt"]),
              "verd_txt": c["verd_txt"] if leiga else None, "leiga": leiga, "mynd": c.get("mynd") or "", "visir": True}
@@ -787,7 +806,15 @@ def selftest():
     if k != 1 or g[0]["hopur"] != 4 or g[0]["a"] != "Lækjarvellir 1" or len(hop) != 2 or {s["s"] for s in g[0]["solur"]} != {"byggd", "v216", "fs"}:
         bad += 1
         print("VILLA group_units", json.dumps(hop, ensure_ascii=False)[:600])
-    print("Sjálfprófanir: %d villur af %d" % (bad, len(cases) + 8))
+    # leiga með verð í milljónum = sala; Juliana-garðhús Fastak síuð
+    for got, want, nm in ((er_leiga(True, "65.900.000Kr."), False, "leiga 65,9 m.kr."), (er_leiga(True, "250.000 kr."), True, "leiga 250 þús."),
+                          (er_leiga(True, "Tilboð"), True, "leiga Tilboð"),
+                          (er_gardhus("Juliana Veranda", 216, "Sumarhús", 0.0), True, "Juliana 0 m²"),
+                          (er_gardhus("Leifsstaðabrúnir 13", 216, "Sumarhús", 112.6), False, "alvöru sumarhús")):
+        if got != want:
+            bad += 1
+            print("VILLA", nm, got)
+    print("Sjálfprófanir: %d villur af %d" % (bad, len(cases) + 13))
     return 1 if bad else 0
 
 
