@@ -702,6 +702,22 @@ DEEP_BUDGET_FAST = 60  # í hraðri keyrslu (--frettir)
 _robots = {}
 
 
+# Greining landsmiðla (2026-12-18): hvað gerist við veitu, robots.txt og lestur greina í keyrslunni – skrifað í midlar.json
+# („landsmidlar“), því Actions-loggar eru ekki aðgengilegir án innskráningar. Engin efnisgögn, aðeins stöðutextar og talningar.
+DIAG = {"robots": {}, "veitur": {}, "lestur": {}}
+
+
+def _diag_read(url, ok, err=None):
+    d = DIAG["lestur"].setdefault(urlparse(url).netloc, {"tokst": 0, "mistokst": 0, "bannad_robots": 0, "sidasta_villa": None})
+    if ok == "robots":
+        d["bannad_robots"] += 1
+    elif ok:
+        d["tokst"] += 1
+    else:
+        d["mistokst"] += 1
+        d["sidasta_villa"] = str(err)[:200]
+
+
 def allowed(url):
     """Virðir robots.txt: sækir aðeins síður sem vefurinn leyfir sjálfvirkan aðgang að."""
     u = urlparse(url)
@@ -714,13 +730,16 @@ def allowed(url):
             with OPENER.open(req, timeout=10) as r:
                 rp.parse(r.read().decode("utf-8", "ignore").splitlines())
             rp.modified()
+            DIAG["robots"][u.netloc] = "lesið (HTTP 200)"
         except urllib.error.HTTPError as e:
             if e.code in (401, 403):
                 rp.disallow_all = True
             else:
                 rp.allow_all = True
-        except Exception:
+            DIAG["robots"][u.netloc] = "HTTP %d → %s" % (e.code, "allt bannað" if e.code in (401, 403) else "allt leyft")
+        except Exception as e:
             rp.disallow_all = True
+            DIAG["robots"][u.netloc] = "villa → allt bannað (%s)" % str(e)[:150]
         _robots[base] = rp
     return rp.can_fetch("AkureyriFrettir", url)
 
@@ -4049,8 +4068,10 @@ def read_article_paras(url):
         req = urllib.request.Request(url, headers=DEEP_UA)
         with OPENER.open(req, timeout=15) as r:
             page = r.read(2000000).decode("utf-8", "ignore")  # RÚV: textinn er aftarlega í __NEXT_DATA__
-    except Exception:
+    except Exception as e:
+        _diag_read(url, False, e)
         return None
+    _diag_read(url, True)
     return paras_from_page(page)
 
 
@@ -4111,6 +4132,20 @@ def page_item(url):
 STALE_DAYS = 3  # viðvörun ef staðbundinn miðill hefur ekki birt frétt lengur en þetta
 
 
+def _national_diag(by_link):
+    """Staða hvers landsmiðils í þessari keyrslu: veitur, robots.txt, lestur greina og nýjasta frétt á síðunni."""
+    out = []
+    for name in dict.fromkeys(f["name"] for f in FEEDS if not f["local"]):
+        urls = [f["url"] for f in FEEDS if f["name"] == name]
+        hosts = list(dict.fromkeys(urlparse(u).netloc for u in urls))
+        dates = [o["date"][:10] for o in by_link.values() if o.get("source") == name and o.get("date")]
+        out.append({"midill": name, "veitur": {u: DIAG["veitur"].get(u, "ekki sótt") for u in urls},
+                    "robots": {h: DIAG["robots"].get(h, "ekki athugað") for h in hosts},
+                    "lestur": {h: DIAG["lestur"][h] for h in DIAG["lestur"] if any(h.endswith(x.replace("www.", "")) for x in hosts)},
+                    "nyjast_a_sidunni": max(dates) if dates else None})
+    return out
+
+
 def write_source_status(by_link, fetch_status):
     """Nýjasta frétt hvers staðbundins miðils; viðvörun í logga og stöðuskrá midlar.json."""
     today = datetime.now(timezone.utc).date()
@@ -4128,7 +4163,7 @@ def write_source_status(by_link, fetch_status):
             print("VIÐVÖRUN %s: engin ný frétt í %s daga (síðast %s) – %s" % (name, days if days is not None else "?", newest or "aldrei", why))
     with open("midlar.json", "w", encoding="utf-8") as f:
         json.dump({"uppfaert": datetime.now(timezone.utc).isoformat(timespec="seconds"), "dagar_vidvorun": STALE_DAYS,
-                   "midlar": rows}, f, ensure_ascii=False, indent=1)
+                   "midlar": rows, "landsmidlar": _national_diag(by_link)}, f, ensure_ascii=False, indent=1)
     print("Staða miðla: %d staðbundnir, %d með viðvörun (sjá midlar.json)" % (len(rows), warned))
 
 
@@ -4881,14 +4916,17 @@ def main():
         url = feed["url"]
         tries = [(url, UA), (url, BROWSER_UA)]
         err = None
-        for u, h in tries:
+        for n, (u, h) in enumerate(tries):
             try:
                 req = urllib.request.Request(u, headers=h)
                 with OPENER.open(req, timeout=15) as r:
-                    return parse_feed(ET.fromstring(r.read())), None
+                    items = parse_feed(ET.fromstring(r.read()))
+                DIAG["veitur"][url] = "ok, %d fréttir%s" % (len(items), " (aðeins með vafra-haus)" if n else "")
+                return items, None
             except Exception as e:
                 err = "%s [%s]" % (e, u)
                 time.sleep(1)
+        DIAG["veitur"][url] = "villa: %s" % str(err)[:200]
         return None, err
 
     results = pmap(get_feed, FEEDS, workers=8)
@@ -4927,6 +4965,9 @@ def main():
     for l in old_nl + [c[0]["link"] for c in order if c[0]["link"] not in by_link and V + c[0]["link"] not in checked]:
         if l not in todo:
             todo.append(l)
+    for l in todo:
+        if not allowed(l):
+            _diag_read(l, "robots")
     todo = [l for l in todo if allowed(l)][:budget]
     budget -= len(todo)
     t_read = time.time()
