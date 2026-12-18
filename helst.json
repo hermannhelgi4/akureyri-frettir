@@ -1,5 +1,33 @@
 [
  {
+  "id": "5cb7c51ece",
+  "title": "KA hlýtur viðurkenningu sem fyrirmyndarfélag ÍSÍ",
+  "summary": "Knattspyrnufélag Akureyrar fékk í gær afhenta viðurkenningu í KA-Heimilinu sem Fyrirmyndarfélag ÍSÍ, Íþrótta- og Ólympíusambands Íslands, en viðurkenningin nær…",
+  "image": "https://www.ka.is/static/news/sm/fyrirmyndarfelag2026-allir.jpg",
+  "first": "2026-12-18T02:50:00+00:00",
+  "last": "2026-12-18T14:02:59+00:00",
+  "sources": [
+   {
+    "source": "KA",
+    "title": "KA fyrirmyndarfélag ÍSÍ",
+    "link": "https://www.ka.is/is/um-ka/frettir/ka-fyrirmyndarfelag-isi-1",
+    "date": "2026-12-18T02:50:00+00:00"
+   },
+   {
+    "source": "Akureyri.net",
+    "title": "KA fær viðurkenningu: Fyrirmyndarfélag ÍSÍ",
+    "link": "https://www.akureyri.net/is/moya/news/ka-faer-vidurkenningu-fyrirmyndarfelag-isi",
+    "date": "2026-12-18T12:25:00+00:00"
+   },
+   {
+    "source": "Kaffið",
+    "title": "KA hlýtur viðurkenningu sem fyrirmyndarfélag ÍSÍ",
+    "link": "https://kaffid.is/ka-hlytur-vidurkenningu-sem-fyrirmyndarfelag-isi",
+    "date": "2026-12-18T14:02:59+00:00"
+   }
+  ]
+ },
+ {
   "id": "93f4396387",
   "title": "A-landsliðskona úr háskólablakinu til KA",
   "summary": "Kvennaliði KA í blaki hefur borist mikill liðsstyrkur í Húsvíkingnum Sigrúnu Mörtu Jónsdóttur sem spilað hefur með háskólaliði Georgia State University í Bandaríkjunum, þar sem hún spilaði í efstu deild bandaríska háskólablaksins. „Sigrún Marta hefur...",
@@ -58,28 +86,6 @@
     "title": "Lykilmaður skrifar undir hjá Þór",
     "link": "https://fotbolti.net/news/17-12-2026/lykilmadur-skrifar-undir-hja-thor",
     "date": "2026-12-17T23:15:00+00:00"
-   }
-  ]
- },
- {
-  "id": "147f56a8d6",
-  "title": "KA fær viðurkenningu: Fyrirmyndarfélag ÍSÍ",
-  "summary": "Knattspyrnufélag Akureyrar fékk í gær afhenta viðurkenningu sem Fyrirmyndarfélag ÍSÍ, Íþrótta- og Ólympíusambands Íslands. KA hlaut fyrst slíka viðurkenningu árið 2006, sú sem félagið hlaut í gær gildir til næstu fjögurra ára og nær til allra deilda ...",
-  "image": "https://www.ka.is/static/news/sm/fyrirmyndarfelag2026-allir.jpg",
-  "first": "2026-12-18T02:50:00+00:00",
-  "last": "2026-12-18T12:25:00+00:00",
-  "sources": [
-   {
-    "source": "KA",
-    "title": "KA fyrirmyndarfélag ÍSÍ",
-    "link": "https://www.ka.is/is/um-ka/frettir/ka-fyrirmyndarfelag-isi-1",
-    "date": "2026-12-18T02:50:00+00:00"
-   },
-   {
-    "source": "Akureyri.net",
-    "title": "KA fær viðurkenningu: Fyrirmyndarfélag ÍSÍ",
-    "link": "https://www.akureyri.net/is/moya/news/ka-faer-vidurkenningu-fyrirmyndarfelag-isi",
-    "date": "2026-12-18T12:25:00+00:00"
    }
   ]
  },
