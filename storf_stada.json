@@ -20,10 +20,6 @@
    "lm": "2026-11-10T08:47:52Z",
    "ak": false
   },
-  "solumadur-med-serfrdithekkingu-a-varahlutum-i-bifreidar": {
-   "lm": "2026-12-02T11:49:51Z",
-   "ak": false
-  },
   "rafgeymasalan-afgreidsla-og-thjonusta-4": {
    "lm": "2026-12-07T11:00:19Z",
    "ak": false
@@ -72,16 +68,8 @@
    "lm": "2026-12-07T11:50:25Z",
    "ak": false
   },
-  "starfsmadur-i-vefverslun-hja-ilva-kauptuni-hlutastarf": {
-   "lm": "2026-12-07T11:46:00Z",
-   "ak": false
-  },
   "verslunarstjori-i-veidibud-2": {
    "lm": "2026-12-09T20:46:54Z",
-   "ak": false
-  },
-  "jolagsla": {
-   "lm": "2026-12-04T16:40:57Z",
    "ak": false
   },
   "soluradgjafi-hja-fast-parts": {
@@ -140,29 +128,6 @@
    "lm": "2026-06-15T11:54:33Z",
    "ak": false
   },
-  "jolagsla-akureyri-keflavik-og-selfoss": {
-   "lm": "2026-11-25T15:27:34Z",
-   "ak": true,
-   "r": {
-    "slug": "jolagsla-akureyri-keflavik-og-selfoss",
-    "t": "Jólagæsla - Akureyri, Keflavík og Selfoss",
-    "f": "Max Security",
-    "logo": "https://images.alfred.is/logo/is-dbfdb45f-ae1f-41ad-9bcb-4c2b2033daba.jpeg",
-    "a": "Furuvellir 17, 600 Akureyri",
-    "teg": [
-     "Fullt starf",
-     "Hlutastarf",
-     "Tímabundið",
-     "Jólastarf",
-     "Vaktavinna"
-    ],
-    "birt": "2026-12-03",
-    "frestur": "2026-12-17",
-    "utrunnid": false,
-    "almenn": false,
-    "fjarvinna": false
-   }
-  },
   "oskum-eftir-mannesjku-i-thrif-og-umsjon-eigna": {
    "lm": "2026-12-01T12:16:13Z",
    "ak": false
@@ -199,10 +164,6 @@
    "lm": "2021-05-12T17:54:24Z",
    "ak": false
   },
-  "profari-qa-tester": {
-   "lm": "2026-11-26T13:20:56Z",
-   "ak": false
-  },
   "almenn-umsokn-27": {
    "lm": "2021-06-03T16:29:38Z",
    "ak": false
@@ -217,10 +178,6 @@
   },
   "nringarfrdingur-oskast-i-ljosid": {
    "lm": "2026-12-04T13:15:45Z",
-   "ak": false
-  },
-  "hjukrunarfrdingur-a-midstod-sjuklingafrdslu-1": {
-   "lm": "2026-12-04T12:10:12Z",
    "ak": false
   },
   "heimilislknir-gedheilsuteymi-taugathroskaraskana-hh-1": {
@@ -243,10 +200,6 @@
    "lm": "2026-01-05T08:24:01Z",
    "ak": false
   },
-  "standsetning-nyrra-og-notadra-bila-3": {
-   "lm": "2026-12-14T11:09:04Z",
-   "ak": false
-  },
   "almenn-umsokn-36": {
    "lm": "2021-11-19T10:37:13Z",
    "ak": false
@@ -267,10 +220,6 @@
    "lm": "2026-04-21T17:01:01Z",
    "ak": false
   },
-  "director-finance-fish": {
-   "lm": "2026-11-06T09:51:06Z",
-   "ak": false
-  },
   "almenn-umsokn-39": {
    "lm": "2024-01-12T11:58:39Z",
    "ak": false
@@ -289,10 +238,6 @@
   },
   "backend-software-engineer-4": {
    "lm": "2026-11-13T11:34:31Z",
-   "ak": false
-  },
-  "senior-backend-software-engineer-3": {
-   "lm": "2026-11-05T13:51:21Z",
    "ak": false
   },
   "almenn-umsokn-41": {
@@ -339,10 +284,6 @@
    "lm": "2026-12-01T10:58:57Z",
    "ak": false
   },
-  "corporate-services-officer": {
-   "lm": "2026-11-24T12:30:16Z",
-   "ak": false
-  },
   "thad-a-ad-vera-gaman-i-vinnunni-19": {
    "lm": "2026-11-16T17:08:45Z",
    "ak": false
@@ -353,10 +294,6 @@
   },
   "almenn-umsokn-45": {
    "lm": "2025-03-13T09:07:48Z",
-   "ak": false
-  },
-  "framkvmdastjori-skalholtsstadar": {
-   "lm": "2026-12-02T11:04:30Z",
    "ak": false
   },
   "building-leader-team-leader-housekeeping-reykjavik": {
@@ -479,10 +416,6 @@
    "lm": "2026-12-08T15:47:41Z",
    "ak": false
   },
-  "hjukrunarnemar-a-1-4-ari-hlutastorf-med-nami-a-bklunarskurddeild-i-fossvogi-1": {
-   "lm": "2026-12-07T16:10:21Z",
-   "ak": false
-  },
   "timabundin-stoerf-hja-mosfellsbae": {
    "lm": "2025-05-15T14:32:14Z",
    "ak": false
@@ -493,10 +426,6 @@
   },
   "starfsmadur-i-thrif-og-badvorslu-1": {
    "lm": "2026-12-03T07:06:45Z",
-   "ak": false
-  },
-  "badvordur-oskast-i-helgafellsskola": {
-   "lm": "2026-12-02T15:44:39Z",
    "ak": false
   },
   "fristundaleidbeinandi-barnaskoli-karsness": {
@@ -546,24 +475,12 @@
    "lm": "2026-12-07T13:28:40Z",
    "ak": false
   },
-  "kennari-a-yngsta-stig-i-arbjarskola-fra-aramotum-2027": {
-   "lm": "2026-12-02T16:03:17Z",
-   "ak": false
-  },
-  "heimilisfrdikennara-vantar-timabundid-fra-1-januar-til-skolaloka-juni-2027": {
-   "lm": "2026-12-03T13:14:12Z",
-   "ak": false
-  },
   "grunnskolakennarar-6": {
    "lm": "2026-11-30T13:41:59Z",
    "ak": false
   },
   "almenn-umsokn-hja-einingaverksmidjunni": {
    "lm": "2026-07-02T10:41:58Z",
-   "ak": false
-  },
-  "bifvelavirki-a-vorubilaverkstdi-hafnarfirdi-1": {
-   "lm": "2026-11-26T13:24:47Z",
    "ak": false
   },
   "myndbandsvidtal-5": {
@@ -761,10 +678,6 @@
    "lm": "2026-12-02T18:07:28Z",
    "ak": false
   },
-  "it-compliance-engineer": {
-   "lm": "2026-12-03T14:14:49Z",
-   "ak": false
-  },
   "weekday-soluradgjafi-hlutastarf": {
    "lm": "2026-11-30T17:27:31Z",
    "ak": false
@@ -835,18 +748,6 @@
   },
   "mathus-gardbjar-oskar-eftir-thjonum-med-reynslu-i-aukastarf": {
    "lm": "2026-11-16T12:14:22Z",
-   "ak": false
-  },
-  "rental-service-agent-keflavik-36": {
-   "lm": "2026-11-05T12:51:33Z",
-   "ak": false
-  },
-  "matreidslumadur-hja-lux-veitingum-7": {
-   "lm": "2026-11-05T18:44:16Z",
-   "ak": false
-  },
-  "tannlknir-adstodarmanneskja-tannlkni": {
-   "lm": "2026-11-07T14:39:37Z",
    "ak": false
   },
   "adstodarverkstjornandi-oskast-work-leader-assistant-wanted-2": {
@@ -925,10 +826,6 @@
    "lm": "2026-12-07T08:42:01Z",
    "ak": false
   },
-  "lindaskoli-oskar-eftir-smidakennara-i-timabundid-starf": {
-   "lm": "2026-11-10T15:59:44Z",
-   "ak": false
-  },
   "umsjonarkennari-i-5-bekk-smaraskola": {
    "lm": "2026-12-04T09:01:29Z",
    "ak": false
@@ -999,10 +896,6 @@
   },
   "starf-framkvmdastjora-myndstefs": {
    "lm": "2026-11-30T22:17:31Z",
-   "ak": false
-  },
-  "svidsstjori-fjolskyldusvids": {
-   "lm": "2026-12-10T08:12:45Z",
    "ak": false
   },
   "framkvmdastjori-rent-a-party": {
@@ -1081,10 +974,6 @@
    "lm": "2026-11-22T10:38:13Z",
    "ak": false
   },
-  "deildarstjori-velkomin-n-i-hopinn-2": {
-   "lm": "2026-11-20T08:24:40Z",
-   "ak": false
-  },
   "leikskolakennari-357": {
    "lm": "2026-11-18T14:39:58Z",
    "ak": false
@@ -1098,11 +987,7 @@
    "ak": false
   },
   "studningsfulltrui-vid-grunnskola-faskrudsfjardar-9": {
-   "lm": "2026-12-08T10:29:51Z",
-   "ak": false
-  },
-  "stolpi-leitar-ad-adalbokara": {
-   "lm": "2026-12-03T18:14:16Z",
+   "lm": "2026-12-18T09:37:51Z",
    "ak": false
   },
   "rafvirki-253": {
@@ -1134,7 +1019,7 @@
    "ak": false
   },
   "vertu-med-okkur-i-lidi-serfrdingur-kerfisvarna-2": {
-   "lm": "2026-12-04T08:08:19Z",
+   "lm": "2026-12-18T08:32:08Z",
    "ak": true,
    "r": {
     "slug": "vertu-med-okkur-i-lidi-serfrdingur-kerfisvarna-2",
@@ -1170,10 +1055,6 @@
   },
   "ithrotta-og-sundkennari-oskast-til-starfa-2": {
    "lm": "2026-11-30T11:48:24Z",
-   "ak": false
-  },
-  "fjarmala-og-launafulltrui": {
-   "lm": "2026-12-04T13:39:07Z",
    "ak": false
   },
   "murarar-oskast-masons-wanted": {
@@ -1349,14 +1230,6 @@
    "lm": "2026-12-10T10:56:41Z",
    "ak": false
   },
-  "sandblastur-malun-og-vidgerdir-2": {
-   "lm": "2026-12-11T12:56:36Z",
-   "ak": false
-  },
-  "forstodumadur-thjonustusvids": {
-   "lm": "2026-12-09T13:58:29Z",
-   "ak": false
-  },
   "ithrotta-og-lydheilsufulltrui": {
    "lm": "2026-12-17T09:24:18Z",
    "ak": false
@@ -1391,10 +1264,6 @@
   },
   "storf-i-afyllingu-1": {
    "lm": "2026-12-10T15:15:56Z",
-   "ak": false
-  },
-  "meiraprofsbilstjori-91": {
-   "lm": "2026-12-09T22:19:48Z",
    "ak": false
   },
   "vatnsborun-ehf-oskar-eftir-reyndum-borstjora": {
@@ -1501,11 +1370,7 @@
    }
   },
   "serfrdingur-i-gildingum-hja-coripharma": {
-   "lm": "2026-12-11T09:32:25Z",
-   "ak": false
-  },
-  "oflugur-forstodumadur-oskast-a-ibudakjarna-fyrir-fatlad-folk": {
-   "lm": "2026-12-11T08:52:14Z",
+   "lm": "2026-12-18T10:26:21Z",
    "ak": false
   },
   "starfsmadur-oskast-i-busetuthjonustu-a-beykiskogum": {
@@ -1538,10 +1403,6 @@
   },
   "rekstrarstjori-stafrnna-lausna-og-gervigreindar-head-of-digital-operations-ai": {
    "lm": "2026-12-11T12:07:19Z",
-   "ak": false
-  },
-  "solufulltrui-hlutastarf-1": {
-   "lm": "2026-12-11T11:54:36Z",
    "ak": false
   },
   "markadsstjori-timon-og-flota-hlutastarf": {
@@ -2119,28 +1980,75 @@
   "innflutningsfulltrui-1": {
    "lm": "2026-12-17T16:01:54Z",
    "ak": false
+  },
+  "adstodarleikskolastjori-51": {
+   "lm": "2026-12-17T22:34:08Z",
+   "ak": false
+  },
+  "hlutastarf-um-helgar-a-akranesi-foslau-weekend-part-time-akranes-frisat": {
+   "lm": "2026-12-18T07:50:06Z",
+   "ak": false
+  },
+  "hofudborgarsvdid-61-8-starf": {
+   "lm": "2026-12-18T10:01:54Z",
+   "ak": false
+  },
+  "umsjonarmadur-rannsokna-i-barnalkningum-1": {
+   "lm": "2026-12-18T08:10:15Z",
+   "ak": false
+  },
+  "felagsradgjafi-i-heilbrigdisthjonustu-vid-born-sem-hafa-ordid-fyrir-ofbeldi-og-afollum-1": {
+   "lm": "2026-12-18T11:10:11Z",
+   "ak": false
+  },
+  "ahugavert-skrifstofustarf-a-brjostamidstod-1": {
+   "lm": "2026-12-18T08:10:20Z",
+   "ak": false
+  },
+  "ferdafulltrui-i-skipateymi-hja-atlantik": {
+   "lm": "2026-12-18T09:06:45Z",
+   "ak": false
+  },
+  "stolpi-leitar-ad-adalbokara-3": {
+   "lm": "2026-12-18T09:41:22Z",
+   "ak": false
+  },
+  "serfrdingur-i-fjarmalum-og-samningagerd": {
+   "lm": "2026-12-18T09:55:54Z",
+   "ak": false
+  },
+  "lknir-a-medferdarsvidi-1": {
+   "lm": "2026-12-18T10:55:58Z",
+   "ak": false
+  },
+  "verkefnastjori-med-reynslu-af-stalsmidi-og-mannvirkjaverkefnum-2": {
+   "lm": "2026-12-18T11:00:34Z",
+   "ak": false
+  },
+  "verslunarstjori-rv": {
+   "lm": "2026-12-18T11:33:18Z",
+   "ak": false
+  },
+  "tknilegur-vorustjori": {
+   "lm": "2026-12-18T11:51:33Z",
+   "ak": false
+  },
+  "ljosmodir-oskast-til-starfa-a-heilbrigdisstofnun-sudurlands-a-selfossi": {
+   "lm": "2026-12-18T11:56:43Z",
+   "ak": false
+  },
+  "vaktstjori-i-pokkunardeild-shift-manager-in-packaging": {
+   "lm": "2026-12-18T11:59:23Z",
+   "ak": false
+  },
+  "domvordur-2": {
+   "lm": "2026-12-18T09:58:48Z",
+   "ak": false
   }
  },
- "fjoldi": 476,
+ "fjoldi": 462,
  "sidast": {
   "alfred": [
-   {
-    "t": "Jólagæsla - Akureyri, Keflavík og Selfoss",
-    "f": "Max Security",
-    "logo": "https://images.alfred.is/logo/is-dbfdb45f-ae1f-41ad-9bcb-4c2b2033daba.jpeg",
-    "a": "Furuvellir 17, 600 Akureyri",
-    "teg": [
-     "Fullt starf",
-     "Hlutastarf",
-     "Tímabundið",
-     "Jólastarf",
-     "Vaktavinna"
-    ],
-    "birt": "2026-12-03",
-    "frestur": "2026-12-17",
-    "url": "https://alfred.is/starf/jolagsla-akureyri-keflavik-og-selfoss",
-    "h": "alfred"
-   },
    {
     "t": "Starfsmaður í bókhaldi á Akureyri",
     "f": "Frost",
@@ -2634,6 +2542,19 @@
   ],
   "akureyri": [
    {
+    "t": "Slökkvilið Akureyrar: Slökkviliðs- og sjúkraflutningafólk",
+    "f": "Akureyrarbær",
+    "logo": "",
+    "a": "Akureyri",
+    "teg": [
+     "Fullt starf"
+    ],
+    "birt": null,
+    "frestur": "2027-01-11",
+    "url": "https://jobs.50skills.com/akureyri/46211",
+    "h": "akureyri"
+   },
+   {
     "t": "Brekkuskóli: Kennari í dönsku",
     "f": "Akureyrarbær",
     "logo": "",
@@ -2724,6 +2645,7 @@
   "https://island.is/starfatorg/x-821f09c7-ecba-44a0-b73c-a3ab4c220ddd": "2026-12-16",
   "https://island.is/starfatorg/x-9a33e26f-63c8-45e0-8fc4-893303f43716": "2026-12-16",
   "https://jobs.50skills.com/akureyri/46194": "2026-12-16",
-  "https://alfred.is/starf/hlutastorf-vid-rstingar-a-akureyri-1": "2026-12-17"
+  "https://alfred.is/starf/hlutastorf-vid-rstingar-a-akureyri-1": "2026-12-17",
+  "https://jobs.50skills.com/akureyri/46211": "2026-12-18"
  }
 }
