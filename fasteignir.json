@@ -1461,6 +1461,12 @@
      "id": 1167877,
      "url": "https://fasteignir.visir.is/property/1167877",
      "verd": 55900000
+    },
+    {
+     "s": "kaupa",
+     "id": 1145262,
+     "url": "https://fasteignir.visir.is/property/1145262",
+     "verd": 55900000
     }
    ],
    "o": 65
@@ -10765,26 +10771,6 @@
    "o": 498
   },
   {
-   "a": "Juliana Grande Oase 256",
-   "gata": "Juliana Grande Oase",
-   "pn": 600,
-   "teg": "Sumarhús",
-   "m2": 25.6,
-   "herb": null,
-   "verd": 3849000,
-   "nr": 577329,
-   "mynd": "https://api-beta.fasteignir.is/pictures/577329/7fb0b2106e6627ebca9cfef9b22aa695-358x224.jpg",
-   "solur": [
-    {
-     "s": "v216",
-     "id": 577329,
-     "url": "https://fasteignir.visir.is/property/577329",
-     "verd": 3849000
-    }
-   ],
-   "o": 499
-  },
-  {
    "a": "Brekkuhús 28",
    "gata": "Brekkuhús",
    "pn": 604,
@@ -10802,7 +10788,7 @@
      "verd": 8617950
     }
    ],
-   "o": 500
+   "o": 499
   },
   {
    "a": "Brekkuhús 12",
@@ -10822,7 +10808,7 @@
      "verd": 8617950
     }
    ],
-   "o": 501
+   "o": 500
   },
   {
    "a": "Brekkuhús 36",
@@ -10842,7 +10828,7 @@
      "verd": 8617950
     }
    ],
-   "o": 502
+   "o": 501
   },
   {
    "a": "Glerártorg 1",
@@ -10862,7 +10848,7 @@
      "verd": null
     }
    ],
-   "o": 503
+   "o": 502
   },
   {
    "a": "Hafnarstræti 106",
@@ -10882,7 +10868,7 @@
      "verd": 117000000
     }
    ],
-   "o": 504
+   "o": 503
   },
   {
    "a": "Steðji",
@@ -10902,47 +10888,7 @@
      "verd": null
     }
    ],
-   "o": 505
-  },
-  {
-   "a": "Juliana Grand Oase",
-   "gata": "Juliana Grand Oase",
-   "pn": 600,
-   "teg": "Sumarhús",
-   "m2": 13.2,
-   "herb": null,
-   "verd": 1937000,
-   "nr": 222050,
-   "mynd": "https://api-beta.fasteignir.is/pictures/222050/a93a30f8e9d6368d7cb8874f322bc76c-358x224.jpg",
-   "solur": [
-    {
-     "s": "v216",
-     "id": 222050,
-     "url": "https://fasteignir.visir.is/property/222050",
-     "verd": 1937000
-    }
-   ],
-   "o": 506
-  },
-  {
-   "a": "Juliana Veranda",
-   "gata": "Juliana Veranda",
-   "pn": 600,
-   "teg": "Sumarhús",
-   "m2": 0.0,
-   "herb": null,
-   "verd": 1290000,
-   "nr": 87019,
-   "mynd": "https://api-beta.fasteignir.is/pictures/87019/affed05dd763c25408128a0269cf0a5b-358x224.jpg",
-   "solur": [
-    {
-     "s": "v216",
-     "id": 87019,
-     "url": "https://fasteignir.visir.is/property/87019",
-     "verd": 1290000
-    }
-   ],
-   "o": 507
+   "o": 504
   },
   {
    "a": "Hallgilsstaðir",
@@ -10962,7 +10908,7 @@
      "verd": 36000000
     }
    ],
-   "o": 508
+   "o": 505
   }
  ]
 }

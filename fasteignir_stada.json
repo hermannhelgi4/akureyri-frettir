@@ -9497,7 +9497,6 @@
    "1154999": 87,
    "1154996": 87,
    "1153790": 87,
-   "1153292": 87,
    "1153279": 87,
    "1153140": 87,
    "1151105": 87,
@@ -10037,7 +10036,8 @@
    "1171712": 127,
    "1171709": 127,
    "1171706": 127,
-   "1171703": 127
+   "1171703": 127,
+   "1171922": 87
   },
   "raw": [
    {
@@ -10058,6 +10058,16 @@
     "m2": 80.9,
     "verd_txt": "63.250.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1166989/626f034d93a095698a924acf587b4299-640x400.jpg",
+    "ag": 87
+   },
+   {
+    "id": 1171922,
+    "titill": "Óseyri 27 - 109",
+    "bær": "603 Akureyri",
+    "teg": "Atvinnuhúsnæði",
+    "m2": 10.0,
+    "verd_txt": "6.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1171922/98b5bf9246bf9fd458d74abd12357684-358x224.jpg",
     "ag": 87
    },
    {
@@ -10759,6 +10769,16 @@
     "verd_txt": "194.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1048236/93a472b5e9faf684bba0ab450a8fe860-358x224.jpg",
     "ag": 341
+   },
+   {
+    "id": 1161262,
+    "titill": "Langimói 5 íbúð 101",
+    "bær": "603 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 96.4,
+    "verd_txt": "79.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1161262/003e7d1723dd3e61bbf3e1e7cc048069-640x400.jpg",
+    "ag": 87
    },
    {
     "id": 1169106,
@@ -12011,16 +12031,6 @@
     "ag": 87
    },
    {
-    "id": 1161262,
-    "titill": "Langimói 5 íbúð 101",
-    "bær": "603 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 96.4,
-    "verd_txt": "79.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1161262/003e7d1723dd3e61bbf3e1e7cc048069-358x224.jpg",
-    "ag": 87
-   },
-   {
     "id": 1161260,
     "titill": "Langimói 5 íbúð 201",
     "bær": "603 Akureyri",
@@ -12475,7 +12485,7 @@
     "titill": "Heiðarmói 24",
     "bær": "603 Akureyri",
     "teg": "Raðhús/Parhús",
-    "m2": 144.3,
+    "m2": 259.1,
     "verd_txt": "117.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1155317/dd92663b97fbeb0ad3e125cfae126fb9-358x224.jpg",
     "ag": 87
@@ -12659,16 +12669,6 @@
     "verd_txt": "179.000.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1153473/2a89a738993aca31b76481b8b2297ba0-358x224.jpg",
     "ag": 146
-   },
-   {
-    "id": 1153292,
-    "titill": "Óseyri 27 - 109",
-    "bær": "603 Akureyri",
-    "teg": "Atvinnuhúsnæði",
-    "m2": 10.0,
-    "verd_txt": "6.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1153292/dcf0d78490c673a412401ae86282012a-358x224.jpg",
-    "ag": 87
    },
    {
     "id": 1153279,
@@ -13212,7 +13212,7 @@
    },
    {
     "id": 1145262,
-    "titill": "Austurbrú 2 íbúð 205",
+    "titill": "Austurbrú 2",
     "bær": "600 Akureyri",
     "teg": "Fjölbýli",
     "m2": 53.0,
@@ -16695,9 +16695,6 @@
   "v216:683767": 0,
   "v216:683766": 0,
   "v40:644669": 0,
-  "v216:87019": 0,
-  "v216:577329": 0,
-  "v216:222050": 0,
   "v216:534996": 0,
   "v216:534994": 0,
   "v216:534993": 0,
@@ -16795,6 +16792,7 @@
   "byggd:951882": 1797612199,
   "v274:1171878": 1797612199,
   "v274:1171875": 1797612199,
-  "v274:1171874": 1797612199
+  "v274:1171874": 1797612199,
+  "kaupa:1145262": 1797626950
  }
 }
