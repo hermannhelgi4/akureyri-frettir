@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-18T09:00:56+00:00",
+ "uppfaert": "2026-12-18T09:20:57+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -198,9 +198,9 @@
    "midill": "Hlíðarfjall",
    "straumur_virkar": true,
    "villa": null,
-   "nyjast": "2026-12-09",
-   "dagar": 9,
-   "vidvorun": true
+   "nyjast": "2026-12-17",
+   "dagar": 1,
+   "vidvorun": false
   },
   {
    "midill": "Samherji",
