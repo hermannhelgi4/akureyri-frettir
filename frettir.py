@@ -2958,6 +2958,14 @@ FD_READERS = [("Aventura", fd_aventura), ("Verdi Travel", fd_verdi), ("Heimsfer�
               ("Úrval Útsýn", fd_uu), ("Kompaníferðir", fd_kompani), ("Tripical", fd_tripical), ("Atlantis Travel", fd_atlantis)]
 
 
+# „Tenerife Frá Akureryi“ (Úrval Útsýn, 2026-12-18): „Frá Akureyri“ (líka innsláttarvillur, t.d. Akureryi) er ekki hluti áfangastaðar
+FD_FROM_AK = re.compile(r"(?i)\s*[-–,]?\s*fr[áa]\s+akur\w*\s*$")
+
+
+def fd_clean_to(to):
+    return FD_FROM_AK.sub("", to or "").strip() or (to or "")
+
+
 def collect_ferdir(today, force=False):
     from datetime import timedelta as _td
     old = _load("ferdir.json", {}) or {}
@@ -2975,7 +2983,10 @@ def collect_ferdir(today, force=False):
     trips, packages, unclear, skipped, notes, status = [], [], [], [], [], {}
     seen = set()
 
+    seen_link = set()
+
     def add_trip(r, to, d0, d1, sold, airline="", note="", price="", days=None):
+        to = fd_clean_to(to)
         last = d1 if days else d0     # röð vikulegra fluga: helst inni fram að síðasta flugi
         if last < today:
             return
@@ -2983,9 +2994,11 @@ def collect_ferdir(today, force=False):
             skipped.append("%s · %s %s: er þegar handskráð í flug.json" % (r["agency"], to, fd_dmy(d0)))
             return
         k = (fd_norm(to), d0.isoformat())
-        if k in seen:
+        kl = (r["link"], d0.isoformat(), d1.isoformat())  # sama slóð + sömu dagar = sama ferð (þótt heitið sé ólíkt)
+        if k in seen or kl in seen_link:
             return
         seen.add(k)
+        seen_link.add(kl)
         t = {"kind": "trip", "to": to, "short": to, "operator": ("%s (%s)" % (airline, r["agency"])) if airline else r["agency"],
              "agency": r["agency"], "start": d0.isoformat(), "end": d1.isoformat(), "times": "", "price": price,
              "note": note, "flag": fd_flag(to), "link": r["link"], "linkText": "Skoða hjá %s ›" % r["agency"],
@@ -3007,6 +3020,7 @@ def collect_ferdir(today, force=False):
     def one(r, to, d0, d1, sold, airline="", note="", price="", days=None, title=None):
         """Ein ferð með upphafs- og lokadegi: pakkaferð ef hún passar við áætlunarflug, annars eigið spjald."""
         ment = fd_mentions(r.get("text", ""))
+        to = fd_clean_to(to)
         cal, via = fd_match(to, [d0], cals, ment, notes)
         if cal:
             nm = re.sub(r"(?i)\s*frá akureyri\s*$", "", title or r.get("title") or to)
