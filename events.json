@@ -1,39 +1,5 @@
 [
   {
-    "title": "KA – HK",
-    "source": "Íþróttir",
-    "sport": "Handbolti",
-    "gender": "Karlar",
-    "link": "https://www.hsi.is/match/111505",
-    "start": "2026-11-26",
-    "end": "2026-11-26",
-    "time": "18:30",
-    "image": null,
-    "note": "Heimaleikur · Olís deild karla · KA heimilið",
-    "teams": [
-      "KA"
-    ],
-    "res": "36–25",
-    "kind": "Íþróttir"
-  },
-  {
-    "title": "Þór – Fram",
-    "source": "Íþróttir",
-    "sport": "Handbolti",
-    "gender": "Karlar",
-    "link": "https://www.hsi.is/match/111504",
-    "start": "2026-11-26",
-    "end": "2026-11-26",
-    "time": "19:00",
-    "image": null,
-    "note": "Heimaleikur · Olís deild karla · Höllin Akureyri",
-    "teams": [
-      "Þór"
-    ],
-    "res": "27–34",
-    "kind": "Íþróttir"
-  },
-  {
     "title": "Þór Ak. – Selfoss",
     "source": "Íþróttir",
     "sport": "Körfubolti",
@@ -421,23 +387,8 @@
     "teams": [
       "KA/Þór"
     ],
-    "live": "https://www.hbstatz.is/?live=13134",
     "res": "25–27",
     "kind": "Íþróttir"
-  },
-  {
-    "title": "Stjörnublik Jólatónleikar",
-    "source": "Miðasala",
-    "site": "Tix",
-    "link": "https://tix.is/event/22688/stjornublik-jolatonleikar",
-    "start": "2026-12-17",
-    "end": "2026-12-17",
-    "time": "20:00",
-    "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22688.jpg",
-    "note": "6.000 kr.",
-    "venue": "Glerárkirkja",
-    "cat0": "Jól, Jólatónleikar",
-    "kind": "Tónlist"
   },
   {
     "title": "Þór – ÍBV",
@@ -453,7 +404,6 @@
     "teams": [
       "Þór"
     ],
-    "live": "https://www.hbstatz.is/?live=13138",
     "res": "34–27",
     "kind": "Íþróttir"
   },
@@ -681,6 +631,18 @@
     "kind": "Leiklist"
   },
   {
+    "title": "Hátíðlegir orgeltónleikar",
+    "source": "Akureyrarkirkja",
+    "link": "https://www.visitakureyri.is/en/whats-on/hatidlegir-orgeltonleikar-i-akureyrarkirkju",
+    "start": "2026-12-20",
+    "end": "2026-12-20",
+    "time": "16:00",
+    "image": null,
+    "note": "Ókeypis",
+    "venue": "Akureyrarkirkja",
+    "kind": "Tónlist"
+  },
+  {
     "title": "Hátíð. Hymnodía og Þórhildur Örvarsdóttir.",
     "source": "Miðasala",
     "site": "Tix",
@@ -730,6 +692,18 @@
     "note": "6.490 kr.",
     "venue": "Sjallinn",
     "cat0": "Tónlist",
+    "kind": "Tónlist"
+  },
+  {
+    "title": "Orgel & trompet",
+    "source": "Akureyrarkirkja",
+    "link": "https://www.visitakureyri.is/en/whats-on/orgel-trompet",
+    "start": "2026-12-27",
+    "end": "2026-12-27",
+    "time": "16:00",
+    "image": null,
+    "note": "2.500 kr.",
+    "venue": "Akureyrarkirkja",
     "kind": "Tónlist"
   },
   {
