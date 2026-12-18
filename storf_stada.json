@@ -2610,28 +2610,6 @@
     "h": "starfatorg"
    },
    {
-    "t": "Sérfræðilæknir í lyflækningum við Sjúkrahúsið á Akureyri",
-    "f": "Sjúkrahúsið á Akureyri",
-    "logo": "https://images.ctfassets.net/8k0h54kbe6bj/71K3eubkLHBLeGsmKHtoQY/c6d526618c95acb8328ab19eb27ac455/SAk_lit.svg",
-    "a": "Eyrarlandsvegi, 600 Akureyri",
-    "teg": [],
-    "birt": "2026-11-30",
-    "frestur": "2026-12-17",
-    "url": "https://island.is/starfatorg/x-754f5ccd-63b7-4776-b757-1a22b83f67e8",
-    "h": "starfatorg"
-   },
-   {
-    "t": "Sérfræðilæknir í lyflækningum við Sjúkrahúsið á Akureyri",
-    "f": "Sjúkrahúsið á Akureyri",
-    "logo": "https://images.ctfassets.net/8k0h54kbe6bj/71K3eubkLHBLeGsmKHtoQY/c6d526618c95acb8328ab19eb27ac455/SAk_lit.svg",
-    "a": "Eyrarlandsvegi, 600 Akureyri",
-    "teg": [],
-    "birt": "2026-11-30",
-    "frestur": "2026-12-17",
-    "url": "https://island.is/starfatorg/x-479a35e6-2132-4a5c-bdcf-ee7b93d662b8",
-    "h": "starfatorg"
-   },
-   {
     "t": "Hjúkrunarfræðingur á endurhæfingardeild Sjúkrahússins á Akureyri",
     "f": "Sjúkrahúsið á Akureyri",
     "logo": "https://images.ctfassets.net/8k0h54kbe6bj/71K3eubkLHBLeGsmKHtoQY/c6d526618c95acb8328ab19eb27ac455/SAk_lit.svg",
@@ -2693,19 +2671,6 @@
     "h": "akureyri"
    },
    {
-    "t": "Giljaskóli: Kennari, stærðfræði og náttúrufræði",
-    "f": "Akureyrarbær",
-    "logo": "",
-    "a": "Akureyri",
-    "teg": [
-     "Hlutastarf"
-    ],
-    "birt": null,
-    "frestur": "2026-12-17",
-    "url": "https://jobs.50skills.com/akureyri/46108",
-    "h": "akureyri"
-   },
-   {
     "t": "Tilsjónarstarf: Barnaverndarþjónustan á Norðurlandi eystra",
     "f": "Akureyrarbær",
     "logo": "",
@@ -2720,7 +2685,6 @@
   "vmst": []
  },
  "sed": {
-  "https://alfred.is/starf/jolagsla-akureyri-keflavik-og-selfoss": "",
   "https://alfred.is/starf/starfsmadur-i-bokhaldi-a-akureyri": "",
   "https://alfred.is/starf/icewear-godafossi-solufulltruar": "",
   "https://alfred.is/starf/vertu-med-okkur-i-lidi-serfrdingur-kerfisvarna-2": "",
@@ -2735,10 +2699,8 @@
   "https://island.is/starfatorg/x-1179de9c-f1de-48cb-bbab-92e9c4036d8a": "",
   "https://island.is/starfatorg/x-e99ea55b-edbc-4771-9d56-eabcbd16671a": "",
   "https://island.is/starfatorg/x-11e1ef94-7c7a-465b-a500-34989f48ec27": "",
-  "https://island.is/starfatorg/x-754f5ccd-63b7-4776-b757-1a22b83f67e8": "",
   "https://island.is/starfatorg/x-a3b10e5b-d392-4a6e-bcc3-0689bae574d2": "",
   "https://island.is/starfatorg/x-577ca744-6d78-479f-b251-bcbbca3cc141": "",
-  "https://jobs.50skills.com/akureyri/46108": "",
   "https://jobs.50skills.com/akureyri/40828": "",
   "https://alfred.is/starf/amtsbokasafnid-verkefnastjori-ungmennastarfs": "2026-12-11",
   "https://alfred.is/starf/lektor-vid-kennaradeild": "2026-12-15",
