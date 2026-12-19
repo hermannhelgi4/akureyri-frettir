@@ -426,21 +426,6 @@
     "kind": "Íþróttir"
   },
   {
-    "title": "Ari Eldjárn: Áramótaskop 2026",
-    "source": "MAK / Hof",
-    "link": "https://menningarfelag.is/vidburdir/ari-eldjarn-aramotaskop-2026/",
-    "start": "2026-12-19",
-    "end": "2026-12-19",
-    "time": "18:00",
-    "image": "https://menningarfelag.is/wp-content/uploads/2026/08/Poster_22176-3.jpg.webp",
-    "note": "9.990 kr.",
-    "cat0": "",
-    "venue": "Hamraborg, Hof",
-    "tix": "22176",
-    "tixDate": "123376",
-    "kind": "Tónlist"
-  },
-  {
     "title": "Teitur Magnússon – Hátíðartónleikar",
     "source": "Lyst",
     "link": "https://lyst.is/vidburdir/teitur-magnusson-hatidartonleikar/",
@@ -450,21 +435,6 @@
     "image": "https://lyst.is/wp-content/uploads/2026/10/2-1.png",
     "note": "3.990 kr.",
     "venue": "Lyst í Lystigarðinum",
-    "kind": "Tónlist"
-  },
-  {
-    "title": "Ari Eldjárn: Áramótaskop 2026",
-    "source": "MAK / Hof",
-    "link": "https://menningarfelag.is/vidburdir/ari-eldjarn-aramotaskop-2026/",
-    "start": "2026-12-19",
-    "end": "2026-12-19",
-    "time": "21:00",
-    "image": "https://menningarfelag.is/wp-content/uploads/2026/08/Poster_22176-3.jpg.webp",
-    "note": "9.990 kr.",
-    "cat0": "",
-    "venue": "Hamraborg, Hof",
-    "tix": "22176",
-    "tixDate": "122510",
     "kind": "Tónlist"
   },
   {
@@ -483,11 +453,11 @@
     "title": "Drag Show Akureyri",
     "source": "Miðasala",
     "site": "Midix",
-    "link": "https://www.midix.is/is/drag-show-akureyri-19-dec-2026/eid/1299",
+    "link": "https://www.midix.is/index.php/is/drag-show-akureyri-19-dec-2026/eid/1299",
     "start": "2026-12-19",
     "end": "2026-12-19",
     "time": "21:00",
-    "image": "https://www.midix.is/storage/event/poster/main/7i4nW2m4qDrbXEfPEsmZixjLAapqRz-metaRHJhZyBTaG93X0FrdXJleXJpX1htYXNfNDY2WDU0NS5qcGc=-.jpg",
+    "image": "https://www.midix.is/index.php/storage/event/poster/main/7i4nW2m4qDrbXEfPEsmZixjLAapqRz-metaRHJhZyBTaG93X0FrdXJleXJpX1htYXNfNDY2WDU0NS5qcGc=-.jpg",
     "note": "3.900 kr.",
     "venue": "Múlaberg",
     "kind": "Tónlist"
@@ -844,7 +814,7 @@
     "end": "2027-01-09",
     "time": "16:45",
     "image": null,
-    "note": "Heimaleikur · Toppdeild karla · Egilshöll · Skautahöllin á Akureyri",
+    "note": "Heimaleikur · Toppdeild karla · Egilshöll",
     "teams": [
       "SA"
     ],
@@ -1257,7 +1227,7 @@
     "venue": "Hamrar, Hof",
     "tix": "21853",
     "tixDate": "117173",
-    "kind": "Tónlist"
+    "kind": "Uppistand"
   },
   {
     "title": "SA – Fjölnir",
@@ -2048,7 +2018,7 @@
     "venue": "Hamraborg, Hof",
     "tix": "22772",
     "tixDate": "130285",
-    "kind": "Tónlist"
+    "kind": "Leiklist"
   },
   {
     "title": "PINK FLOYD – 60 ÁRA AFMÆLISTÓNLEIKAR",
@@ -2185,7 +2155,7 @@
     "venue": "Hamraborg, Hof",
     "tix": "22772",
     "tixDate": "130286",
-    "kind": "Tónlist"
+    "kind": "Leiklist"
   },
   {
     "title": "KA – Afturelding",
@@ -2248,7 +2218,7 @@
     "venue": "Hamraborg, Hof",
     "tix": "22772",
     "tixDate": "130287",
-    "kind": "Tónlist"
+    "kind": "Leiklist"
   },
   {
     "title": "Aríur örlaganna",
@@ -2261,7 +2231,7 @@
     "note": "",
     "cat0": "",
     "venue": "Hamrar, Hof",
-    "kind": "Tónlist"
+    "kind": "Leiklist"
   },
   {
     "title": "Skallagrímur – Þór Ak.",
@@ -2827,7 +2797,7 @@
     "venue": "Hamraborg, Hof",
     "tix": "22769",
     "tixDate": "130282",
-    "kind": "Tónlist"
+    "kind": "Fjölskylda"
   },
   {
     "title": "KA – Ægir",
