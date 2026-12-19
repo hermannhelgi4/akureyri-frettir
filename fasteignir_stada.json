@@ -9448,13 +9448,11 @@
    "1166985": 87,
    "1166984": 87,
    "1165782": 87,
-   "1165585": 87,
    "1165157": 87,
    "1163927": 87,
    "1163926": 87,
    "1163816": 87,
    "1163814": 87,
-   "1163636": 87,
    "1162975": 87,
    "1162085": 87,
    "1162083": 87,
@@ -9469,12 +9467,10 @@
    "1161263": 87,
    "1161262": 87,
    "1161260": 87,
-   "1161236": 87,
    "1161234": 87,
    "1161233": 87,
    "1161228": 87,
    "1160884": 87,
-   "1159476": 87,
    "1158425": 87,
    "1157250": 87,
    "1156825": 87,
@@ -9501,7 +9497,6 @@
    "1153140": 87,
    "1151105": 87,
    "1149711": 87,
-   "1148779": 87,
    "1148247": 87,
    "1146382": 87,
    "1145509": 87,
@@ -9514,7 +9509,6 @@
    "1144243": 87,
    "1144079": 87,
    "1142333": 87,
-   "1142113": 87,
    "1141516": 87,
    "1141515": 87,
    "1141513": 87,
@@ -9525,7 +9519,6 @@
    "1141248": 87,
    "1140316": 87,
    "1140198": 87,
-   "1140125": 87,
    "1139767": 87,
    "1136921": 87,
    "1136243": 87,
@@ -10037,17 +10030,24 @@
    "1171709": 127,
    "1171706": 127,
    "1171703": 127,
-   "1171922": 87
+   "1171922": 87,
+   "1171944": 87,
+   "1171943": 87,
+   "1171942": 87,
+   "1171941": 87,
+   "1171940": 87,
+   "1171939": 87,
+   "1171938": 87
   },
   "raw": [
    {
-    "id": 1161234,
-    "titill": "Krókeyrarnöf 10",
-    "bær": "600 Akureyri",
-    "teg": "Einbýli",
-    "m2": 246.2,
-    "verd_txt": "167.000.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1161234/62af946a451268c2e5f9b801e134301d-640x400.jpg",
+    "id": 1171565,
+    "titill": "Stapasíða 11e",
+    "bær": "603 Akureyri",
+    "teg": "Raðhús/Parhús",
+    "m2": 164.6,
+    "verd_txt": "92.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1171565/cbfd8fcb0256d578dafe61a8fec79a26-640x400.jpg",
     "ag": 87
    },
    {
@@ -10058,6 +10058,76 @@
     "m2": 80.9,
     "verd_txt": "63.250.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1166989/626f034d93a095698a924acf587b4299-640x400.jpg",
+    "ag": 87
+   },
+   {
+    "id": 1171944,
+    "titill": "Furulundur 49",
+    "bær": "600 Akureyri",
+    "teg": "Raðhús/Parhús",
+    "m2": 121.4,
+    "verd_txt": "95.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1171944/3e67a9027bb627a9181d8d41f3e260e6-358x224.jpg",
+    "ag": 87
+   },
+   {
+    "id": 1171943,
+    "titill": "Arnarsíða 12b",
+    "bær": "603 Akureyri",
+    "teg": "Raðhús/Parhús",
+    "m2": 114.7,
+    "verd_txt": "79.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1171943/31976eb91761b9d51054e258c1e855f2-358x224.jpg",
+    "ag": 87
+   },
+   {
+    "id": 1171942,
+    "titill": "Þórunnarstræti 121",
+    "bær": "600 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 181.5,
+    "verd_txt": "79.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1171942/b205e1c015111596cdab0cd198ffceed-358x224.jpg",
+    "ag": 87
+   },
+   {
+    "id": 1171941,
+    "titill": "Lækjarvellir 1c eign 112",
+    "bær": "604 Akureyri",
+    "teg": "Atvinnuhúsnæði",
+    "m2": 47.5,
+    "verd_txt": "21.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1171941/87213a4dbca7233300ee720c4bc16e78-358x224.jpg",
+    "ag": 87
+   },
+   {
+    "id": 1171940,
+    "titill": "Ásatún 6 íbúð 302",
+    "bær": "600 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 66.8,
+    "verd_txt": "49.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1171940/9dbc8a20271883a5804bfb02fb6b35f1-358x224.jpg",
+    "ag": 87
+   },
+   {
+    "id": 1171939,
+    "titill": "Stórholt 3 efri hæð",
+    "bær": "603 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 173.9,
+    "verd_txt": "86.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1171939/d307d42d192fd9bcc6a0081dfa7e6ae0-358x224.jpg",
+    "ag": 87
+   },
+   {
+    "id": 1171938,
+    "titill": "Borgarsíða 21",
+    "bær": "603 Akureyri",
+    "teg": "Einbýli",
+    "m2": 138.8,
+    "verd_txt": "93.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1171938/bdedb6ce5ecea4229e40aab0fff98d1d-358x224.jpg",
     "ag": 87
    },
    {
@@ -10141,16 +10211,6 @@
     "ag": 127
    },
    {
-    "id": 1171565,
-    "titill": "Stapasíða 11e",
-    "bær": "603 Akureyri",
-    "teg": "Raðhús/Parhús",
-    "m2": 164.6,
-    "verd_txt": "92.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1171565/cbfd8fcb0256d578dafe61a8fec79a26-358x224.jpg",
-    "ag": 87
-   },
-   {
     "id": 1171545,
     "titill": "Lónsvegur 11 íbúð 101",
     "bær": "604 Akureyri",
@@ -10221,6 +10281,16 @@
     "ag": 341
    },
    {
+    "id": 1171278,
+    "titill": "Lónsvegur",
+    "bær": "604 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 87.5,
+    "verd_txt": "66.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1171278/bf72ec10af7f59f941cb4318c22df543-640x400.jpg",
+    "ag": 146
+   },
+   {
     "id": 1171399,
     "titill": "Grænagata 10 101",
     "bær": "600 Akureyri",
@@ -10288,16 +10358,6 @@
     "m2": 87.5,
     "verd_txt": "66.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1171279/b3b69d8e879cb3c7c3a4b4f3207ad849-358x224.jpg",
-    "ag": 146
-   },
-   {
-    "id": 1171278,
-    "titill": "Lónsvegur 9 203",
-    "bær": "604 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 87.5,
-    "verd_txt": "66.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1171278/bf72ec10af7f59f941cb4318c22df543-358x224.jpg",
     "ag": 146
    },
    {
@@ -10769,16 +10829,6 @@
     "verd_txt": "194.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1048236/93a472b5e9faf684bba0ab450a8fe860-358x224.jpg",
     "ag": 341
-   },
-   {
-    "id": 1161262,
-    "titill": "Langimói 5 íbúð 101",
-    "bær": "603 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 96.4,
-    "verd_txt": "79.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1161262/003e7d1723dd3e61bbf3e1e7cc048069-640x400.jpg",
-    "ag": 87
    },
    {
     "id": 1169106,
@@ -11401,16 +11451,6 @@
     "ag": 38
    },
    {
-    "id": 1165585,
-    "titill": "Borgarsíða 21",
-    "bær": "603 Akureyri",
-    "teg": "Einbýli",
-    "m2": 138.8,
-    "verd_txt": "93.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1165585/0a31395633b0fe6d13aacc41799914ea-358x224.jpg",
-    "ag": 87
-   },
-   {
     "id": 1165428,
     "titill": "Lautarmói 3 íbúð 305",
     "bær": "603 Akureyri",
@@ -11741,16 +11781,6 @@
     "ag": 87
    },
    {
-    "id": 1163636,
-    "titill": "Ásatún 6 íbúð 302",
-    "bær": "600 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 66.8,
-    "verd_txt": "49.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1163636/277c549f6e35ff2a8e2262afc1b838d6-358x224.jpg",
-    "ag": 87
-   },
-   {
     "id": 1163585,
     "titill": "Brekkugata 14 - 001",
     "bær": "600 Akureyri",
@@ -12031,6 +12061,16 @@
     "ag": 87
    },
    {
+    "id": 1161262,
+    "titill": "Langimói 5 íbúð 101",
+    "bær": "603 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 96.4,
+    "verd_txt": "79.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1161262/003e7d1723dd3e61bbf3e1e7cc048069-358x224.jpg",
+    "ag": 87
+   },
+   {
     "id": 1161260,
     "titill": "Langimói 5 íbúð 201",
     "bær": "603 Akureyri",
@@ -12041,13 +12081,13 @@
     "ag": 87
    },
    {
-    "id": 1161236,
-    "titill": "Þórunnarstræti 121",
+    "id": 1161234,
+    "titill": "Krókeyrarnöf 10",
     "bær": "600 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 181.5,
-    "verd_txt": "79.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1161236/b21a300247ab358cb0d31f3a72bf9fd9-358x224.jpg",
+    "teg": "Einbýli",
+    "m2": 246.2,
+    "verd_txt": "167.000.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1161234/62af946a451268c2e5f9b801e134301d-358x224.jpg",
     "ag": 87
    },
    {
@@ -12119,16 +12159,6 @@
     "verd_txt": "105.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/505319/99bf284bf63da4ef2e9155612abc15b3-358x224.jpg",
     "ag": 220
-   },
-   {
-    "id": 1159476,
-    "titill": "Lækjarvellir 1c eign 112",
-    "bær": "604 Akureyri",
-    "teg": "Atvinnuhúsnæði",
-    "m2": 47.5,
-    "verd_txt": "21.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1159476/6984249c244da7c6e7a307a657ac8a01-358x224.jpg",
-    "ag": 87
    },
    {
     "id": 366761,
@@ -12981,16 +13011,6 @@
     "ag": 127
    },
    {
-    "id": 1148779,
-    "titill": "Arnarsíða 12b",
-    "bær": "603 Akureyri",
-    "teg": "Raðhús/Parhús",
-    "m2": 114.7,
-    "verd_txt": "79.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1148779/b8e0d34118a47f473082ef89c699a8c8-358x224.jpg",
-    "ag": 87
-   },
-   {
     "id": 1148771,
     "titill": "Grenivellir 30 eh",
     "bær": "600 Akureyri",
@@ -13461,16 +13481,6 @@
     "ag": 127
    },
    {
-    "id": 1142113,
-    "titill": "Stórholt 3 efri hæð",
-    "bær": "603 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 173.9,
-    "verd_txt": "86.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1142113/7d93ffa29904418e65e72ad709ce7c6a-358x224.jpg",
-    "ag": 87
-   },
-   {
     "id": 1141955,
     "titill": "Þórunnarstræti 108 B",
     "bær": "600 Akureyri",
@@ -13638,16 +13648,6 @@
     "m2": 167.0,
     "verd_txt": "65.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1140198/b4cae87d558448b809096eda9d0cdf28-358x224.jpg",
-    "ag": 87
-   },
-   {
-    "id": 1140125,
-    "titill": "Furulundur 49",
-    "bær": "600 Akureyri",
-    "teg": "Raðhús/Parhús",
-    "m2": 121.4,
-    "verd_txt": "95.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1140125/d50239bd79d351e6514b9770540c3208-358x224.jpg",
     "ag": 87
    },
    {
@@ -16593,7 +16593,6 @@
   "v38:1161886": 0,
   "kaupa:1161759": 0,
   "v216:1160905": 0,
-  "kaupa:1159476": 0,
   "v216:1158783": 0,
   "v380:1158418": 0,
   "v301:1158016": 0,
@@ -16793,6 +16792,7 @@
   "v274:1171878": 1797612199,
   "v274:1171875": 1797612199,
   "v274:1171874": 1797612199,
-  "kaupa:1145262": 1797626950
+  "kaupa:1145262": 1797626950,
+  "kaupa:1171941": 1797662590
  }
 }
