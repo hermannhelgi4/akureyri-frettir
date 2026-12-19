@@ -56,40 +56,6 @@
   ]
  },
  {
-  "id": "21aa9ada21",
-  "title": "Karen María semur til eins árs við Þór",
-  "summary": "Karen María Sigurgeirsdóttir hefur skrifað undir nýjan eins árs samning við knattspyrnudeild Þórs. Karen María, sem er 25 ára gömul, hefur leikið 250 leiki í meistaraflokki, langflesta fyrir Þór/KA en einnig fyrir Hamrana og Breiðablik. Í þessum le...",
-  "image": "https://www.thorsport.is/static/news/sm/km4.jpeg?v=1797544573",
-  "first": "2026-12-17T14:57:56+00:00",
-  "last": "2026-12-17T23:15:00+00:00",
-  "sources": [
-   {
-    "source": "Þór",
-    "title": "Karen María semur við Þór",
-    "link": "https://www.thorsport.is/is/frettir-greinar/karen-maria-semur-vid-thor",
-    "date": "2026-12-17T17:30:00+00:00"
-   },
-   {
-    "source": "Kaffið",
-    "title": "Karen María skrifar undir hjá Þór",
-    "link": "https://kaffid.is/karen-maria-skrifar-undir-hja-thor",
-    "date": "2026-12-17T14:57:56+00:00"
-   },
-   {
-    "source": "Akureyri.net",
-    "title": "Karen María semur til eins árs við Þór",
-    "link": "https://www.akureyri.net/is/moya/news/karen-maria-semur-til-eins-ars-vid-thor",
-    "date": "2026-12-17T20:15:00+00:00"
-   },
-   {
-    "source": "Fótbolti.net",
-    "title": "Lykilmaður skrifar undir hjá Þór",
-    "link": "https://fotbolti.net/news/17-12-2026/lykilmadur-skrifar-undir-hja-thor",
-    "date": "2026-12-17T23:15:00+00:00"
-   }
-  ]
- },
- {
   "id": "f554d10786",
   "title": "Nöfn þeirra sem létust í slysinu við Blönduós - Söfnun hrundið af stað",
   "summary": "Eins og fram hefur komið létust tveir og einn slasaðist alvarlega í bílslysi sunnan Blönduós á miðvikudagskvöld, sextán ára drengur Kevin Prince Eshun búsettur á Akureyri og Kandarp Manishkumar Rajyaguru, 27 ára karlmaður frá Indlandi, hann bjó hér á landi og lauk meistaranámi í matvælafræði við HÍ ",
@@ -108,6 +74,34 @@
     "title": "Nöfn þeirra sem létust í slysinu við Blönduós - Söfnun hrundið af stað",
     "link": "https://www.vikubladid.is/is/moya/news/nofn-theirra-sem-letust-i-slysinu-vid-blonduos-sofnun-hrundid-af-stad",
     "date": "2026-12-18T18:34:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "4bf2a8f981",
+  "title": "Karen María semur til eins árs við Þór",
+  "summary": "Karen María Sigurgeirsdóttir hefur skrifað undir nýjan eins árs samning við knattspyrnudeild Þórs. Karen María, sem er 25 ára gömul, hefur leikið 250 leiki í meistaraflokki, langflesta fyrir Þór/KA en einnig fyrir Hamrana og Breiðablik. Í þessum le...",
+  "image": "https://www.thorsport.is/static/news/sm/km4.jpeg?v=1797544573",
+  "first": "2026-12-17T17:30:00+00:00",
+  "last": "2026-12-17T23:15:00+00:00",
+  "sources": [
+   {
+    "source": "Þór",
+    "title": "Karen María semur við Þór",
+    "link": "https://www.thorsport.is/is/frettir-greinar/karen-maria-semur-vid-thor",
+    "date": "2026-12-17T17:30:00+00:00"
+   },
+   {
+    "source": "Akureyri.net",
+    "title": "Karen María semur til eins árs við Þór",
+    "link": "https://www.akureyri.net/is/moya/news/karen-maria-semur-til-eins-ars-vid-thor",
+    "date": "2026-12-17T20:15:00+00:00"
+   },
+   {
+    "source": "Fótbolti.net",
+    "title": "Lykilmaður skrifar undir hjá Þór",
+    "link": "https://fotbolti.net/news/17-12-2026/lykilmadur-skrifar-undir-hja-thor",
+    "date": "2026-12-17T23:15:00+00:00"
    }
   ]
  }
