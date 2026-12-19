@@ -9945,7 +9945,6 @@
    "1168328": 87,
    "1168724": 50,
    "1168723": 50,
-   "1168681": 50,
    "1169647": 87,
    "1169583": 87,
    "1169582": 87,
@@ -10037,7 +10036,8 @@
    "1171941": 87,
    "1171940": 87,
    "1171939": 87,
-   "1171938": 87
+   "1171938": 87,
+   "1171980": 50
   },
   "raw": [
    {
@@ -10059,6 +10059,16 @@
     "verd_txt": "63.250.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1166989/626f034d93a095698a924acf587b4299-640x400.jpg",
     "ag": 87
+   },
+   {
+    "id": 1171980,
+    "titill": "Bjarmastígur 3",
+    "bær": "600 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 101.6,
+    "verd_txt": "59.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1171980/437b97ad2e4d9f05c20a3a1170c66da6-358x224.jpg",
+    "ag": 50
    },
    {
     "id": 1171944,
@@ -10281,16 +10291,6 @@
     "ag": 341
    },
    {
-    "id": 1171278,
-    "titill": "Lónsvegur",
-    "bær": "604 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 87.5,
-    "verd_txt": "66.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1171278/bf72ec10af7f59f941cb4318c22df543-640x400.jpg",
-    "ag": 146
-   },
-   {
     "id": 1171399,
     "titill": "Grænagata 10 101",
     "bær": "600 Akureyri",
@@ -10358,6 +10358,16 @@
     "m2": 87.5,
     "verd_txt": "66.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1171279/b3b69d8e879cb3c7c3a4b4f3207ad849-358x224.jpg",
+    "ag": 146
+   },
+   {
+    "id": 1171278,
+    "titill": "Lónsvegur 9 203",
+    "bær": "604 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 87.5,
+    "verd_txt": "66.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1171278/bf72ec10af7f59f941cb4318c22df543-358x224.jpg",
     "ag": 146
    },
    {
@@ -10509,6 +10519,16 @@
     "verd_txt": "90.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1170401/f334a2259b55cb6a29022b0a81e5f819-358x224.jpg",
     "ag": 341
+   },
+   {
+    "id": 1161262,
+    "titill": "Langimói 5 íbúð 101",
+    "bær": "603 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 96.4,
+    "verd_txt": "79.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1161262/003e7d1723dd3e61bbf3e1e7cc048069-640x400.jpg",
+    "ag": 87
    },
    {
     "id": 1170400,
@@ -10751,6 +10771,16 @@
     "ag": 87
    },
    {
+    "id": 1161234,
+    "titill": "Krókeyrarnöf 10",
+    "bær": "600 Akureyri",
+    "teg": "Einbýli",
+    "m2": 246.2,
+    "verd_txt": "167.000.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1161234/62af946a451268c2e5f9b801e134301d-640x400.jpg",
+    "ag": 87
+   },
+   {
     "id": 1169583,
     "titill": "Fossagil 6",
     "bær": "603 Akureyri",
@@ -10988,16 +11018,6 @@
     "m2": 0.0,
     "verd_txt": "19.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1168723/932f2aa24eeb98f16479bbacc1bf5e06-358x224.jpg",
-    "ag": 50
-   },
-   {
-    "id": 1168681,
-    "titill": "Bjarmastígur 3",
-    "bær": "600 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 101.6,
-    "verd_txt": "59.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1168681/0140c2140808f2b695646cdb2fa640c6-358x224.jpg",
     "ag": 50
    },
    {
@@ -12061,16 +12081,6 @@
     "ag": 87
    },
    {
-    "id": 1161262,
-    "titill": "Langimói 5 íbúð 101",
-    "bær": "603 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 96.4,
-    "verd_txt": "79.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1161262/003e7d1723dd3e61bbf3e1e7cc048069-358x224.jpg",
-    "ag": 87
-   },
-   {
     "id": 1161260,
     "titill": "Langimói 5 íbúð 201",
     "bær": "603 Akureyri",
@@ -12078,16 +12088,6 @@
     "m2": 96.4,
     "verd_txt": "80.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1161260/6904a9eb67ffd6032f0de03903a66ff9-358x224.jpg",
-    "ag": 87
-   },
-   {
-    "id": 1161234,
-    "titill": "Krókeyrarnöf 10",
-    "bær": "600 Akureyri",
-    "teg": "Einbýli",
-    "m2": 246.2,
-    "verd_txt": "167.000.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1161234/62af946a451268c2e5f9b801e134301d-358x224.jpg",
     "ag": 87
    },
    {
@@ -12515,7 +12515,7 @@
     "titill": "Heiðarmói 24",
     "bær": "603 Akureyri",
     "teg": "Raðhús/Parhús",
-    "m2": 259.1,
+    "m2": 144.3,
     "verd_txt": "117.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1155317/dd92663b97fbeb0ad3e125cfae126fb9-358x224.jpg",
     "ag": 87
@@ -16716,7 +16716,6 @@
   "kaupa:950260": 1797110333,
   "v50:1168724": 1797144176,
   "v50:1168723": 1797144176,
-  "v50:1168681": 1797144176,
   "fs:950855": 1797266670,
   "fs:950802": 1797266670,
   "fs:950801": 1797266670,
@@ -16793,6 +16792,7 @@
   "v274:1171875": 1797612199,
   "v274:1171874": 1797612199,
   "kaupa:1145262": 1797626950,
-  "kaupa:1171941": 1797662590
+  "kaupa:1171941": 1797662590,
+  "v50:1171980": 1797684404
  }
 }
