@@ -516,38 +516,6 @@
    ]
   },
   {
-   "t": "Iðjuþjálfi við Sjúkrahúsið á Akureyri",
-   "f": "Sjúkrahúsið á Akureyri",
-   "logo": "https://images.ctfassets.net/8k0h54kbe6bj/71K3eubkLHBLeGsmKHtoQY/c6d526618c95acb8328ab19eb27ac455/SAk_lit.svg",
-   "a": "v/Eyrarlandsveg, 600 Akureyri",
-   "teg": [],
-   "birt": "2026-12-08",
-   "frestur": "2026-12-18",
-   "url": "https://island.is/starfatorg/x-4247559f-7c11-4bcd-bc1a-87a7a20c6ee4",
-   "aug": [
-    {
-     "h": "starfatorg",
-     "url": "https://island.is/starfatorg/x-4247559f-7c11-4bcd-bc1a-87a7a20c6ee4"
-    }
-   ]
-  },
-  {
-   "t": "Aðstoðardeildarstjóri á legudeild geðdeildar við Sjúkrahúsið á Akureyri",
-   "f": "Sjúkrahúsið á Akureyri",
-   "logo": "https://images.ctfassets.net/8k0h54kbe6bj/71K3eubkLHBLeGsmKHtoQY/c6d526618c95acb8328ab19eb27ac455/SAk_lit.svg",
-   "a": "Eyrarlandsvegi, 600 Akureyri",
-   "teg": [],
-   "birt": "2026-12-08",
-   "frestur": "2026-12-18",
-   "url": "https://island.is/starfatorg/x-42136d20-7457-4223-ac37-00eb0daf9a17",
-   "aug": [
-    {
-     "h": "starfatorg",
-     "url": "https://island.is/starfatorg/x-42136d20-7457-4223-ac37-00eb0daf9a17"
-    }
-   ]
-  },
-  {
    "t": "Starfsmaður í bókhaldi á Akureyri",
    "f": "Frost",
    "logo": "https://images.alfred.is/logo/is-077b00e5-0dd1-4823-8528-8a128c145cfa.jpeg",
@@ -562,22 +530,6 @@
     {
      "h": "alfred",
      "url": "https://alfred.is/starf/starfsmadur-i-bokhaldi-a-akureyri"
-    }
-   ]
-  },
-  {
-   "t": "Hjúkrunarfræðingur á Göngudeild lyflækninga",
-   "f": "Sjúkrahúsið á Akureyri",
-   "logo": "https://images.ctfassets.net/8k0h54kbe6bj/71K3eubkLHBLeGsmKHtoQY/c6d526618c95acb8328ab19eb27ac455/SAk_lit.svg",
-   "a": "Eyrarlandsvegi, 600 Akureyri",
-   "teg": [],
-   "birt": "2026-12-04",
-   "frestur": "2026-12-18",
-   "url": "https://island.is/starfatorg/x-bc5b2c35-2133-4cf3-9e4e-185d38718a29",
-   "aug": [
-    {
-     "h": "starfatorg",
-     "url": "https://island.is/starfatorg/x-bc5b2c35-2133-4cf3-9e4e-185d38718a29"
     }
    ]
   },

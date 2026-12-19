@@ -9,7 +9,7 @@
    "ak": false
   },
   "bifvelavirki-kia-honda-og-xpeng-2": {
-   "lm": "2026-12-08T10:52:23Z",
+   "lm": "2026-12-18T18:46:23Z",
    "ak": false
   },
   "bifvelavirki-volvo-polestar": {
@@ -1382,7 +1382,7 @@
    "ak": false
   },
   "bifvelavirki-mercedes-benz-og-smart": {
-   "lm": "2026-12-11T10:26:31Z",
+   "lm": "2026-12-18T18:41:49Z",
    "ak": false
   },
   "tknilegur-bokari-1": {
@@ -2108,9 +2108,25 @@
   "distribution-logistics-manager": {
    "lm": "2026-12-18T17:10:39Z",
    "ak": false
+  },
+  "umsjonarmadur-veitna-2": {
+   "lm": "2026-12-18T19:04:16Z",
+   "ak": false
+  },
+  "serfrdingur-a-fjarmala-og-stjornsyslusvidi": {
+   "lm": "2026-12-18T18:34:13Z",
+   "ak": false
+  },
+  "umsjonarmadur-umhverfis-og-gardyrkjumala": {
+   "lm": "2026-12-18T18:22:18Z",
+   "ak": false
+  },
+  "verkstjori-thjonustumidstodvar": {
+   "lm": "2026-12-18T18:53:14Z",
+   "ak": false
   }
  },
- "fjoldi": 478,
+ "fjoldi": 482,
  "sidast": {
   "alfred": [
    {
@@ -2516,28 +2532,6 @@
     "h": "starfatorg"
    },
    {
-    "t": "Aðstoðardeildarstjóri á legudeild geðdeildar við Sjúkrahúsið á Akureyri",
-    "f": "Sjúkrahúsið á Akureyri",
-    "logo": "https://images.ctfassets.net/8k0h54kbe6bj/71K3eubkLHBLeGsmKHtoQY/c6d526618c95acb8328ab19eb27ac455/SAk_lit.svg",
-    "a": "Eyrarlandsvegi, 600 Akureyri",
-    "teg": [],
-    "birt": "2026-12-08",
-    "frestur": "2026-12-18",
-    "url": "https://island.is/starfatorg/x-42136d20-7457-4223-ac37-00eb0daf9a17",
-    "h": "starfatorg"
-   },
-   {
-    "t": "Iðjuþjálfi við Sjúkrahúsið á Akureyri",
-    "f": "Sjúkrahúsið á Akureyri",
-    "logo": "https://images.ctfassets.net/8k0h54kbe6bj/71K3eubkLHBLeGsmKHtoQY/c6d526618c95acb8328ab19eb27ac455/SAk_lit.svg",
-    "a": "v/Eyrarlandsveg, 600 Akureyri",
-    "teg": [],
-    "birt": "2026-12-08",
-    "frestur": "2026-12-18",
-    "url": "https://island.is/starfatorg/x-4247559f-7c11-4bcd-bc1a-87a7a20c6ee4",
-    "h": "starfatorg"
-   },
-   {
     "t": "Deildarritari á fæðingadeild Sjúkrahússins á Akureyri",
     "f": "Sjúkrahúsið á Akureyri",
     "logo": "https://images.ctfassets.net/8k0h54kbe6bj/71K3eubkLHBLeGsmKHtoQY/c6d526618c95acb8328ab19eb27ac455/SAk_lit.svg",
@@ -2546,17 +2540,6 @@
     "birt": "2026-12-08",
     "frestur": "2027-01-04",
     "url": "https://island.is/starfatorg/x-efd867ff-5001-45f9-8a66-173eeb56b5a5",
-    "h": "starfatorg"
-   },
-   {
-    "t": "Hjúkrunarfræðingur á Göngudeild lyflækninga",
-    "f": "Sjúkrahúsið á Akureyri",
-    "logo": "https://images.ctfassets.net/8k0h54kbe6bj/71K3eubkLHBLeGsmKHtoQY/c6d526618c95acb8328ab19eb27ac455/SAk_lit.svg",
-    "a": "Eyrarlandsvegi, 600 Akureyri",
-    "teg": [],
-    "birt": "2026-12-04",
-    "frestur": "2026-12-18",
-    "url": "https://island.is/starfatorg/x-bc5b2c35-2133-4cf3-9e4e-185d38718a29",
     "h": "starfatorg"
    },
    {
@@ -2688,10 +2671,7 @@
   "https://alfred.is/starf/apotekarinn-glerartorgi-akureyri-framtidarstarf": "",
   "https://alfred.is/starf/serfrdingur-i-stjorn-og-eftirlitskerfum-control-sme": "",
   "https://alfred.is/starf/verkefnastjori-framkvmda": "",
-  "https://island.is/starfatorg/x-42136d20-7457-4223-ac37-00eb0daf9a17": "",
-  "https://island.is/starfatorg/x-4247559f-7c11-4bcd-bc1a-87a7a20c6ee4": "",
   "https://island.is/starfatorg/x-efd867ff-5001-45f9-8a66-173eeb56b5a5": "",
-  "https://island.is/starfatorg/x-bc5b2c35-2133-4cf3-9e4e-185d38718a29": "",
   "https://island.is/starfatorg/x-1179de9c-f1de-48cb-bbab-92e9c4036d8a": "",
   "https://island.is/starfatorg/x-e99ea55b-edbc-4771-9d56-eabcbd16671a": "",
   "https://island.is/starfatorg/x-11e1ef94-7c7a-465b-a500-34989f48ec27": "",
