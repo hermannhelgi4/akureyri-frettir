@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-19T18:01:20+00:00",
+ "uppfaert": "2026-12-19T18:11:31+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -141,7 +141,7 @@
   {
    "midill": "Menningarfélag Akureyrar",
    "straumur_virkar": false,
-   "villa": "not well-formed (invalid token): line 5, column 169 [https://www.mak.is/is/feed]",
+   "villa": "HTTP Error 415: Unsupported Media Type [https://www.mak.is/is/feed]",
    "nyjast": "2026-10-13",
    "dagar": 67,
    "vidvorun": true
@@ -252,7 +252,7 @@
     "www.mbl.is": {
      "tokst": 0,
      "mistokst": 0,
-     "bannad_robots": 126,
+     "bannad_robots": 127,
      "sidasta_villa": null
     }
    },
@@ -275,12 +275,19 @@
   {
    "midill": "Vísir",
    "veitur": {
-    "https://www.visir.is/rss/allt": "ok, 190 fréttir"
+    "https://www.visir.is/rss/allt": "ok, 192 fréttir"
    },
    "robots": {
-    "www.visir.is": "ekki athugað"
+    "www.visir.is": "lesið (HTTP 200)"
    },
-   "lestur": {},
+   "lestur": {
+    "www.visir.is": {
+     "tokst": 2,
+     "mistokst": 0,
+     "bannad_robots": 0,
+     "sidasta_villa": null
+    }
+   },
    "nyjast_a_sidunni": "2026-12-19"
   }
  ]
