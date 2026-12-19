@@ -327,3 +327,15 @@ table.fltab tr.next td:first-child{box-shadow:inset 3px 0 0 var(--green)}
   .nav::-webkit-scrollbar{display:none}
   .nav a{flex:none}
 }
+
+/* Auglýsingaborði efst á öllum síðum (2026-12-19, site.js topBanner, auglysingar.json svaedi „efst“).
+   Mest 600px og fyrir miðju á tölvu (Hermann 19.12.: minna en 900); full breidd innan hliðarbilsins (.wrap) í síma; 2:1, ekkert skorið. */
+.tb{max-width:600px;margin:18px auto 0}
+@media (max-width:767px){ .tb{max-width:none} } /* sími: full breidd innan hliðarbilsins */
+.tb a{display:block;position:relative;background:var(--ad)}
+.tb picture,.tb img{display:block;width:100%;height:auto;aspect-ratio:2/1}
+.tb a:focus-visible{outline-offset:3px}
+.tb-l{position:absolute;top:6px;right:6px;font:600 10px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;
+  color:#4A4A46;background:rgba(255,255,255,.82);padding:3px 6px;border-radius:4px;pointer-events:none}
+/* Dökkt: myndin er ljós – mjúk horn og þunnur rammi svo hún stingi ekki í stúf */
+:root.dark .tb a{border-radius:10px;overflow:hidden;box-shadow:0 0 0 1px var(--hair)}

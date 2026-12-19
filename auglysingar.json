@@ -1,6 +1,29 @@
 {
- "_lesa": "Auglýsingar á vefnum. Hver auglýsing birtist aðeins frá \"fra\" til og með \"til\" (íslenskur dagur). Til að taka auglýsingu út: eyddu færslunni, eða settu \"til\" á dag sem er liðinn. \"stadur\": \"allt\" = hægri dálkurinn á öllum síðum, \"forsida\" = aðeins forsíðan, eða listi af síðum, t.d. [\"matur\", \"storf\"]. Myndin er efst í repo-inu (verdi-anfield-840.jpg).",
+ "_lesa": "Auglýsingar á vefnum. \"svaedi\": \"efst\" = borði efst á síðunni (undir flipaslánni, eins á öllum síðum, mest 600 px á tölvu, hlutföll 2:1), \"hlid\" (eða ekkert) = hægri dálkurinn. \"virk\": false slekkur á auglýsingu. Hver auglýsing birtist aðeins frá \"fra\" til og með \"til\" (íslenskur dagur; tómt = engin mörk). \"flipar\" (eða \"stadur\"): \"allt\" = allar síður, eða listi, t.d. [\"forsida\", \"frettir\", \"vidburdir\", \"ithrottir\", \"flug\", \"matur\", \"storf\", \"fasteignir\"]. \"mynd\" = JPG (til vara), \"webp\" = þjappaðar útgáfur (\"skrá breidd w\", með kommu á milli). Myndirnar eru efst í repo-inu. \"id\" = auðkenni í smellatölunum á /stats (breyttu því ekki meðan auglýsingin er í gangi). Til að taka auglýsingu út: settu \"virk\": false eða eyddu færslunni.",
  "auglysingar": [
+  {
+   "id": "hvammur-gunnar",
+   "svaedi": "efst",
+   "virk": true,
+   "flipar": [
+    "frettir",
+    "vidburdir",
+    "ithrottir",
+    "flug",
+    "matur",
+    "fasteignir",
+    "storf"
+   ],
+   "auglysandi": "Hvammur fasteignasala",
+   "mynd": "hvammur-auglysing.jpg",
+   "webp": "hvammur-auglysing-900.webp 900w, hvammur-auglysing.webp 1774w",
+   "breidd": 1774,
+   "haed": 887,
+   "tengill": "https://kaupa.is",
+   "alt": "Hvammur fasteignasala – Gunnar Aðalgeir Arason, löggiltur fasteignasali. Sími 618-7325, gunnar@kaupa.is",
+   "fra": "2026-12-19",
+   "til": ""
+  },
   {
    "id": "verdi-anfield",
    "stadur": "allt",

@@ -147,6 +147,7 @@ AB.page = function (opt) {
   }
   mountTeamsDialog();
   visit(opt.view || "news");
+  topBanner(page);
   sponsor(page);
 };
 
@@ -201,16 +202,56 @@ try {
 // "stadur": "allt" = allar síður, "forsida" = aðeins forsíðan, eða listi af síðum (t.d. ["matur", "storf"]).
 // Birtist aðeins frá "fra" til og með "til" (íslenskur dagur = UTC). Kemur í stað auða auglýsingareitsins (.ad-mrec) í hægri dálkinum.
 // Á tölvu fylgir hún með þegar skrunað er (neðst í dálkinum). Engin rakning, engin kex, engar utanaðkomandi skriftur.
+// Auglýsing í gildi? (auglysingar.json: virk, fra/til, síður). svaedi „efst“ = borði efst á síðu, annars hægri dálkur.
+function adOk(x, page, svaedi, dag) {
+  if (!x || !x.mynd || !x.tengill || x.virk === false || (x.fra && x.fra > dag) || (x.til && dag > x.til)) return false;
+  if ((x.svaedi || "hlid") !== svaedi) return false;
+  var st = x.flipar || x.stadur || "allt";
+  return st === "allt" || st === page || (st === "forsida" && page === "index") ||
+    (Array.isArray(st) && (st.indexOf(page) >= 0 || (page === "index" && st.indexOf("forsida") >= 0)));
+}
+
+// ================= Auglýsingaborði efst (2026-12-19) =================
+// Fyrsta auglýsing með svaedi „efst“ birtist sem borði efst í efnissvæðinu (undir flipaslánni), eins á öllum síðum.
+// Síðasta auglýsing er geymd í vafranum svo borðinn birtist strax (ekkert stökk); fersk auglysingar.json staðfestir/fjarlægir.
+// Smellur telst í Worker /click sem „ad:<id>“ (sér í /stats, ekki í „Mest lesið“).
+function topBanner(page) {
+  var main = document.querySelector("main.wrap"); if (!main) return;
+  var box = null;
+  function show(a) {
+    if (box) box.remove();
+    box = el("aside", "tb"); box.setAttribute("aria-label", "Auglýsing");
+    var link = el("a"); link.href = a.tengill; link.target = "_blank"; link.rel = "sponsored noopener";
+    link.setAttribute("data-ad", a.id || "auglysing");
+    var pic = el("picture");
+    if (a.webp) { var so = el("source"); so.type = "image/webp"; so.srcset = a.webp; so.sizes = "(max-width: 767px) calc(100vw - 32px), 600px"; pic.appendChild(so); }
+    var img = el("img"); img.src = a.mynd; img.alt = a.alt || ("Auglýsing frá " + (a.auglysandi || "")); img.decoding = "async";
+    if (a.breidd && a.haed) { img.width = a.breidd; img.height = a.haed; }
+    img.onerror = function () { box.remove(); box = null; placeholders(false); };
+    pic.appendChild(img); link.appendChild(pic);
+    var lab = el("span", "tb-l", "Auglýsing"); lab.setAttribute("aria-hidden", "true"); link.appendChild(lab);
+    box.appendChild(link); main.insertBefore(box, main.firstChild);
+    placeholders(true);
+  }
+  // auði grái borðinn (.ad-top) víkur meðan raunverulegur borði er sýndur
+  function placeholders(on) { document.querySelectorAll(".ad.ad-top").forEach(function (p) { if (p.dataset.tbHid === undefined) p.dataset.tbHid = p.hidden ? "1" : ""; p.hidden = on || p.dataset.tbHid === "1"; }); }
+  var dag = new Date(nowUTC()).toISOString().slice(0, 10), cached = null;
+  try { cached = JSON.parse(localStorage.getItem("tb") || "null"); } catch (e) {}
+  if (cached && adOk(cached, page, "efst", dag)) show(cached);
+  getJSON("auglysingar.json").then(function (d) {
+    var a = ((d && d.auglysingar) || []).filter(function (x) { return adOk(x, page, "efst", dag); })[0];
+    try { var all = ((d && d.auglysingar) || []).filter(function (x) { return adOk(Object.assign({}, x, { flipar: "allt", stadur: "allt" }), page, "efst", dag); })[0]; if (all) localStorage.setItem("tb", JSON.stringify(all)); else localStorage.removeItem("tb"); } catch (e) {}
+    if (!a) { if (box) { box.remove(); box = null; placeholders(false); } return; }
+    if (!cached || JSON.stringify(cached) !== JSON.stringify(a)) show(a);
+  }).catch(function () {});
+}
+
 function sponsor(page) {
   var slot = document.querySelector("#adside .ad-mrec") || document.querySelector(".side .ad-mrec");
   if (!slot) return;
   getJSON("auglysingar.json").then(function (d) {
     var dag = new Date(nowUTC()).toISOString().slice(0, 10);
-    var a = ((d && d.auglysingar) || []).filter(function (x) {
-      if (!x || !x.mynd || !x.tengill || (x.fra && x.fra > dag) || (x.til && dag > x.til)) return false;
-      var st = x.stadur || "allt";
-      return st === "allt" || st === page || (st === "forsida" && page === "index") || (Array.isArray(st) && st.indexOf(page) >= 0);
-    })[0];
+    var a = ((d && d.auglysingar) || []).filter(function (x) { return adOk(x, page, "hlid", dag); })[0];
     if (!a) return; // engin auglýsing í gildi → auði reiturinn helst
     var box = el("aside", "spons"); box.setAttribute("aria-label", "Auglýsing");
     box.appendChild(el("p", "spons-l", "Auglýsing"));
@@ -250,9 +291,9 @@ function alertBar(msg) {
 }
 // Smellur á frétt telst í „Mest lesið“ (sami teljari og appið)
 document.addEventListener("click", function (e) {
-  var a = e.target.closest && e.target.closest("a[data-track]"); if (!a) return;
+  var a = e.target.closest && e.target.closest("a[data-track], a[data-ad]"); if (!a) return;
   try { if (localStorage.getItem("ekkitelja") === "1") return; } catch (x) {}
-  try { navigator.sendBeacon(API + "/click", a.href); } catch (x) {}
+  try { navigator.sendBeacon(API + "/click", a.hasAttribute("data-ad") ? "ad:" + a.getAttribute("data-ad") : a.href); } catch (x) {}
 });
 
 // ================= Liðaval („Mín lið“) =================
