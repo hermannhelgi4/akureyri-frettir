@@ -1,5 +1,33 @@
 [
  {
+  "id": "71c58295c7",
+  "title": "Bjarni Aðalsteinsson kominn heim til KA",
+  "summary": "Knattspyrnumaðurinn Bjarni Aðalsteinsson er kominn til KA á ný eftir eins árs dvöl í Danmörku þar sem hann lék með FC Roskilde í þriðju efstu deild. Bjarni er 27 ára miðjumaður, uppalinn hjá KA. Bjarni lék sinn fyrsta meistaraflokksleik fyrir KA sum...",
+  "image": "https://www.ka.is/static/news/sm/bjarniadalsteins2026.jpg",
+  "first": "2026-12-18T13:43:00+00:00",
+  "last": "2026-12-19T08:00:00+00:00",
+  "sources": [
+   {
+    "source": "KA",
+    "title": "Bjarni Aðalsteins snýr aftur heim",
+    "link": "https://www.ka.is/knattspyrna/frettir/bjarni-adalsteins-snyr-aftur-heim",
+    "date": "2026-12-18T13:43:00+00:00"
+   },
+   {
+    "source": "Fótbolti.net",
+    "title": "Bjarni mættur heim í KA (Staðfest)",
+    "link": "https://fotbolti.net/news/18-12-2026/bjarni-maettur-heim-i-ka-stadfest",
+    "date": "2026-12-18T13:53:00+00:00"
+   },
+   {
+    "source": "Akureyri.net",
+    "title": "Bjarni Aðalsteinsson kominn heim til KA",
+    "link": "https://www.akureyri.net/is/moya/news/bjarni-adalsteinsson-kominn-heim-til-ka",
+    "date": "2026-12-19T08:00:00+00:00"
+   }
+  ]
+ },
+ {
   "id": "5cb7c51ece",
   "title": "KA hlýtur viðurkenningu sem fyrirmyndarfélag ÍSÍ",
   "summary": "Knattspyrnufélag Akureyrar fékk í gær afhenta viðurkenningu í KA-Heimilinu sem Fyrirmyndarfélag ÍSÍ, Íþrótta- og Ólympíusambands Íslands, en viðurkenningin nær…",
@@ -24,34 +52,6 @@
     "title": "KA hlýtur viðurkenningu sem fyrirmyndarfélag ÍSÍ",
     "link": "https://kaffid.is/ka-hlytur-vidurkenningu-sem-fyrirmyndarfelag-isi",
     "date": "2026-12-18T14:02:59+00:00"
-   }
-  ]
- },
- {
-  "id": "93f4396387",
-  "title": "A-landsliðskona úr háskólablakinu til KA",
-  "summary": "Kvennaliði KA í blaki hefur borist mikill liðsstyrkur í Húsvíkingnum Sigrúnu Mörtu Jónsdóttur sem spilað hefur með háskólaliði Georgia State University í Bandaríkjunum, þar sem hún spilaði í efstu deild bandaríska háskólablaksins. „Sigrún Marta hefur...",
-  "image": "https://www.ka.is/static/news/sm/sigrunmarta-sida2.jpg",
-  "first": "2026-12-17T14:34:00+00:00",
-  "last": "2026-12-18T10:28:55+00:00",
-  "sources": [
-   {
-    "source": "KA",
-    "title": "Sigrún Marta gengur í raðir KA",
-    "link": "https://www.ka.is/blak/frettir/sigrun-marta-gengur-i-radir-ka",
-    "date": "2026-12-17T14:34:00+00:00"
-   },
-   {
-    "source": "Akureyri.net",
-    "title": "A-landsliðskona úr háskólablakinu til KA",
-    "link": "https://www.akureyri.net/is/moya/news/a-landslidskona-ur-haskolablakinu-til-ka",
-    "date": "2026-12-17T20:00:00+00:00"
-   },
-   {
-    "source": "Kaffið",
-    "title": "Sigrún Marta gengur í raðir KA",
-    "link": "https://kaffid.is/sigrun-marta-gengur-i-radir-ka",
-    "date": "2026-12-18T10:28:55+00:00"
    }
   ]
  },
