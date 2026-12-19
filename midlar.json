@@ -1,13 +1,13 @@
 {
- "uppfaert": "2026-12-19T05:50:54+00:00",
+ "uppfaert": "2026-12-19T06:00:56+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
    "midill": "Akureyri.net",
    "straumur_virkar": true,
    "villa": null,
-   "nyjast": "2026-12-18",
-   "dagar": 1,
+   "nyjast": "2026-12-19",
+   "dagar": 0,
    "vidvorun": false
   },
   {
@@ -269,7 +269,14 @@
    "robots": {
     "www.ruv.is": "lesið (HTTP 200)"
    },
-   "lestur": {},
+   "lestur": {
+    "www.ruv.is": {
+     "tokst": 1,
+     "mistokst": 0,
+     "bannad_robots": 0,
+     "sidasta_villa": null
+    }
+   },
    "nyjast_a_sidunni": "2026-12-18"
   },
   {
