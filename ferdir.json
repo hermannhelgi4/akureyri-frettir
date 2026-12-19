@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:45:14+00:00",
+ "updated": "2026-12-19T01:34:57+00:00",
  "trips": [
   {
    "kind": "trip",
@@ -130,18 +130,6 @@
   },
   {
    "operator": "easyJet",
-   "to": "Manchester",
-   "agency": "Aventura",
-   "title": "Manchester – flug og hótel",
-   "dest": "Manchester",
-   "dates": "Allir flugdagar 18.12.2026 – 22.3.2027",
-   "first": "2026-12-18",
-   "last": "2027-03-22",
-   "link": "https://aventura.is/is/manchesteraey",
-   "soldout": false
-  },
-  {
-   "operator": "easyJet",
    "to": "London",
    "agency": "Aventura",
    "title": "London – flug og hótel",
@@ -162,6 +150,18 @@
    "first": "2026-12-19",
    "last": "2027-04-20",
    "link": "https://aventura.is/is/brightonaey",
+   "soldout": false
+  },
+  {
+   "operator": "easyJet",
+   "to": "Manchester",
+   "agency": "Aventura",
+   "title": "Manchester – flug og hótel",
+   "dest": "Manchester",
+   "dates": "Allir flugdagar 21.12.2026 – 22.3.2027",
+   "first": "2026-12-21",
+   "last": "2027-03-22",
+   "link": "https://aventura.is/is/manchesteraey",
    "soldout": false
   },
   {
@@ -192,18 +192,6 @@
    "operator": "easyJet",
    "to": "Manchester",
    "agency": "Verdi Travel",
-   "title": "Liverpool - Tottenham",
-   "dest": "Liverpool",
-   "dates": "Flogið til Manchester · 18.–21.12.2026",
-   "first": "2026-12-18",
-   "last": "2026-12-18",
-   "link": "https://www.verditravel.is/is/ferdir/liverpool-tottenham-aey",
-   "soldout": true
-  },
-  {
-   "operator": "easyJet",
-   "to": "Manchester",
-   "agency": "Verdi Travel",
    "title": "Liverpool - Coventry",
    "dest": "Liverpool",
    "dates": "Flogið til Manchester · 1.–4.1.2027",
@@ -216,6 +204,7 @@
  "unclear": [
   "Verdi Travel · Man. Utd 22.1.2027: nefnir easyJet en passar ekki við dagatal",
   "Verdi Travel · Man. Utd 26.2.2027: nefnir easyJet en passar ekki við dagatal",
+  "Verdi Travel · Liverpool 18.12.2026: nefnir easyJet en passar ekki við dagatal",
   "Verdi Travel · Manchester frá Akureyri: engar dagsetningar á síðunni",
   "Verdi Travel · London frá Akureyri: engar dagsetningar á síðunni",
   "Verdi Travel · Brighton frá Akureyri: engar dagsetningar á síðunni"

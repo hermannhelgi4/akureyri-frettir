@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-19T00:30:59+00:00",
+ "uppfaert": "2026-12-19T01:30:58+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -252,7 +252,7 @@
     "www.mbl.is": {
      "tokst": 0,
      "mistokst": 0,
-     "bannad_robots": 128,
+     "bannad_robots": 127,
      "sidasta_villa": null
     }
    },
@@ -269,14 +269,7 @@
    "robots": {
     "www.ruv.is": "lesið (HTTP 200)"
    },
-   "lestur": {
-    "www.ruv.is": {
-     "tokst": 1,
-     "mistokst": 0,
-     "bannad_robots": 0,
-     "sidasta_villa": null
-    }
-   },
+   "lestur": {},
    "nyjast_a_sidunni": "2026-12-18"
   },
   {
