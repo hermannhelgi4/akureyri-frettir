@@ -1,16 +1,16 @@
-# Matur – skýrsla 2026-12-18
+# Matur – skýrsla 2026-12-19
 
 ## Yfirlit
 
 - Staðfestir opnunartímar síðustu 120 daga: **46 af 46**
-- Heimasíða staðarins: 16 · handvirk skráning (Google o.fl.): 25 · engin heimild í dag: 5
+- Heimasíða staðarins: 20 · handvirk skráning (Google o.fl.): 25 · engin heimild í dag: 1
 - Breytingar í dag: 0 · Stórar breytingar sem bíða: 0 · Tillögur sem bíða samþykkis: 14
 
 > **Áminning:** Hátíðartímar vantar fyrir 46 staði fyrir jól (23.12., 24.12., 25.12., 26.12.). Settu þá í matur_sersok.json. Annars sýnir vefurinn „Óvíst í dag“ hjá þeim.
 
 ## Ekki tókst að lesa nokkra daga í röð
 
-- Akureyri Backpackers: 18 dagar (heimasíða svaraði ekki)
+- Akureyri Backpackers: 19 dagar (heimasíða svaraði ekki)
 
 ## Tillögur sem bíða samþykkis (matur_tillogur.json)
 
@@ -31,8 +31,8 @@
 
 ## Upptök hvers staðar
 
-- **Heimasíða:** Bautinn, Eyja Vínbar & Bistro, Greifinn, Iðunn mathöll, North, Rub23, Terían Brasserie, Ak-inn, Leirunesti, Pizzasmiðjan, Bakaríið við Brúna, Berlín, Kaffipressan, Sykurverk, Brynjuís, Ísbúðin Akureyri
+- **Heimasíða:** Bautinn, Eyja Vínbar & Bistro, Greifinn, Iðunn mathöll, Krua Siam, North, Presley bar & grill, Rub23, Terían Brasserie, Ak-inn, Leirunesti, Pizzasmiðjan, Bakaríið við Brúna, Berlín, Kaffipressan, LYST, LYST í Pennanum Eymundsson, Sykurverk, Brynjuís, Ísbúðin Akureyri
 - **Handvirk skráning:** 600 mathús í Hrísalundi (Google-skráning), Aurora (heimasíða), Centrum Kitchen & Bar (Google-skráning), Indian Curry House (heimasíða), Majó í Hofi (Google-skráning), Múlaberg (Google-skráning), Strikið (Google-skráning), Verksmiðjan (Google-skráning), Vitinn mathús (Google-skráning), Astro Pizza (Google-skráning), DJ Grill (heimasíða), Domino's (Google-skráning), Malik Kebab & Pizza (Google-skráning), Pylsuvagninn (Google-skráning), Saffran (Google-skráning), Serrano (Google-skráning), Sprettur-Inn (heimasíða), Subway (Google-skráning), Axel's bakarí (Google-skráning), Bláa kannan (Google-skráning), Brauðgerðarhús Akureyrar (Google-skráning), Kaffi Ilmur (Google-skráning), Ketilkaffi (Google-skráning), Ís- & Salatgerðin (Google-skráning), Ísbúð Huppu (Google-skráning)
-- **Engin heimild í dag:** Akureyri Backpackers, Krua Siam, Presley bar & grill, LYST, LYST í Pennanum Eymundsson
+- **Engin heimild í dag:** Akureyri Backpackers
 - **Óstaðfestir núna (vefurinn sýnir „Opnunartími óstaðfestur“):** –
 
