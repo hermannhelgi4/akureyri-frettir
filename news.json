@@ -1,5 +1,29 @@
 [
   {
+    "title": "VMA brautskráði 120 nemendur í dag",
+    "link": "https://www.vma.is/is/skolinn/frettir/vma-brautskradi-120-nemendur-i-dag",
+    "summary": "Brautskráning",
+    "date": "2026-12-19T12:30:00+00:00",
+    "image": "https://www.vma.is/static/news/sm/brautskraningarhopur.jpg",
+    "source": "VMA",
+    "category": "Menntun",
+    "cats": [
+      "Bærinn"
+    ]
+  },
+  {
+    "title": "Ávarp brautskráningarnema",
+    "link": "https://www.vma.is/is/skolinn/frettir/avarp-brautskraningarnema-3",
+    "summary": "Ávarp",
+    "date": "2026-12-19T12:28:00+00:00",
+    "image": "https://www.vma.is/static/news/sm/daniel-raeda-brautskraningarnema-19.12.2026.jpg",
+    "source": "VMA",
+    "category": "Menntun",
+    "cats": [
+      "Bærinn"
+    ]
+  },
+  {
     "title": "Kótilettukvöld skilaði 900 þúsund krónum til Samheldni",
     "link": "https://kaffid.is/kotilettukvold-skiladi-900-thusund-kronum-til-samheldni",
     "summary": "Góður matur, gleði og samfélagsleg ábyrgð sameinuðust á árlegu Kótilettukvöldi Hvítasunnukirkjunnar á Akureyri. Alls söfnuðust 900 þúsund krónur sem renna til…",
@@ -5359,18 +5383,6 @@
     ]
   },
   {
-    "title": "Miðbæjar-Darri og Þriðja augað",
-    "link": "https://www.vma.is/is/skolinn/frettir/midbaejar-darri-og-thridja-augad",
-    "summary": "Smásögur",
-    "date": "2026-11-17T07:00:00+00:00",
-    "image": "https://www.vma.is/static/news/sm/1794867305_for2.jpg",
-    "source": "VMA",
-    "category": "Menntun",
-    "cats": [
-      "Bærinn"
-    ]
-  },
-  {
     "title": "Sýnir lífið í Grímsey á veggjum Hérna",
     "link": "https://www.mbl.is/frettir/innlent/2026/11/16/synir_lifid_i_grimsey_a_veggjum_herna/",
     "summary": "Ljósmyndir frá Grímsey eftir Ítalann Leonardo Piccione prýða nú veggi kaffihússins Hérna á Húsavík.",
@@ -5462,18 +5474,6 @@
     "date": "2026-11-16T08:21:00+00:00",
     "image": "https://www.ma.is/static/news/sm/dagur-islenskrar-tungu-2026.png",
     "source": "Menntaskólinn á Akureyri",
-    "category": "Menntun",
-    "cats": [
-      "Bærinn"
-    ]
-  },
-  {
-    "title": "Söngurinn er stóra áhugamálið",
-    "link": "https://www.vma.is/is/skolinn/frettir/songurinn-er-stora-ahugamalid",
-    "summary": "Ólafur Árni",
-    "date": "2026-11-16T07:00:00+00:00",
-    "image": "https://www.vma.is/static/news/sm/olafur-arni-haraldsson.jpg",
-    "source": "VMA",
     "category": "Menntun",
     "cats": [
       "Bærinn"
