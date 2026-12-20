@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-20T09:51:42+00:00",
+ "uppfaert": "2026-12-20T10:50:57+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -22,8 +22,8 @@
    "midill": "Vikudagur",
    "straumur_virkar": true,
    "villa": null,
-   "nyjast": "2026-12-19",
-   "dagar": 1,
+   "nyjast": "2026-12-20",
+   "dagar": 0,
    "vidvorun": false
   },
   {
@@ -37,7 +37,7 @@
   {
    "midill": "Dal.is",
    "straumur_virkar": false,
-   "villa": "<urlopen error timed out> [https://dal.is/feed]",
+   "villa": "HTTP Error 415: Unsupported Media Type [https://dal.is/feed]",
    "nyjast": "2026-12-16",
    "dagar": 4,
    "vidvorun": true
@@ -252,7 +252,7 @@
     "www.mbl.is": {
      "tokst": 0,
      "mistokst": 0,
-     "bannad_robots": 127,
+     "bannad_robots": 126,
      "sidasta_villa": null
     }
    },
@@ -282,7 +282,7 @@
   {
    "midill": "Vísir",
    "veitur": {
-    "https://www.visir.is/rss/allt": "ok, 96 fréttir"
+    "https://www.visir.is/rss/allt": "ok, 101 fréttir"
    },
    "robots": {
     "www.visir.is": "lesið (HTTP 200)"
