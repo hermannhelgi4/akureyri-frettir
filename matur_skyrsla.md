@@ -1,4 +1,4 @@
-# Matur – skýrsla 2026-12-19
+# Matur – skýrsla 2026-12-20
 
 ## Yfirlit
 
@@ -10,7 +10,7 @@
 
 ## Ekki tókst að lesa nokkra daga í röð
 
-- Akureyri Backpackers: 20 dagar (heimasíða svaraði ekki)
+- Akureyri Backpackers: 21 dagar (heimasíða svaraði ekki)
 
 ## Tillögur sem bíða samþykkis (matur_tillogur.json)
 
