@@ -1,9 +1,9 @@
 {
- "upd": "20.12 10:52",
+ "upd": "20.12 11:52",
  "now": {
-  "T": -7.5,
+  "T": -7.9,
   "F": 3.0,
-  "D": "SSV",
+  "D": "S",
   "W": "Léttskýjað",
   "R": 0.0,
   "night": true
@@ -13,16 +13,16 @@
    "date": "2026-12-21",
    "T": 1.0,
    "F": 5.0,
-   "D": "NNA",
-   "W": "Lítils háttar snjókoma",
+   "D": "NA",
+   "W": "Lítils háttar slydda",
    "R": null
   },
   {
    "date": "2026-12-22",
    "T": 0.0,
-   "F": 2.0,
-   "D": "SA",
-   "W": "Skýjað",
+   "F": 1.0,
+   "D": "S",
+   "W": "Alskýjað",
    "R": null
   },
   {
