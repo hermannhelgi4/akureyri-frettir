@@ -9929,7 +9929,6 @@
    "889871": 341,
    "888797": 341,
    "676974": 341,
-   "1142703": 345,
    "987537": 356,
    "1158418": 380,
    "1168310": 87,
@@ -10037,19 +10036,10 @@
    "1171940": 87,
    "1171939": 87,
    "1171938": 87,
-   "1171980": 50
+   "1171980": 50,
+   "1172484": 345
   },
   "raw": [
-   {
-    "id": 1161234,
-    "titill": "Krókeyrarnöf 10",
-    "bær": "600 Akureyri",
-    "teg": "Einbýli",
-    "m2": 246.2,
-    "verd_txt": "167.000.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1161234/62af946a451268c2e5f9b801e134301d-640x400.jpg",
-    "ag": 87
-   },
    {
     "id": 1166989,
     "titill": "Lónsvegur 9 íbúð 202",
@@ -10059,6 +10049,16 @@
     "verd_txt": "63.250.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1166989/626f034d93a095698a924acf587b4299-640x400.jpg",
     "ag": 87
+   },
+   {
+    "id": 1172484,
+    "titill": "Lækjargata 4",
+    "bær": "600 Akureyri",
+    "teg": "Einbýli",
+    "m2": 247.7,
+    "verd_txt": "105.000.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1172484/066f84c72489d7d56316d92bef68d17d-358x224.jpg",
+    "ag": 345
    },
    {
     "id": 1171980,
@@ -10291,16 +10291,6 @@
     "ag": 341
    },
    {
-    "id": 1161262,
-    "titill": "Langimói 5 íbúð 101",
-    "bær": "603 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 96.4,
-    "verd_txt": "79.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1161262/003e7d1723dd3e61bbf3e1e7cc048069-640x400.jpg",
-    "ag": 87
-   },
-   {
     "id": 1171400,
     "titill": "Hulduholt 11",
     "bær": "603 Akureyri",
@@ -10529,6 +10519,16 @@
     "verd_txt": "47.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1170402/b5bf83bf826f63ca8168c06426be3a7b-358x224.jpg",
     "ag": 341
+   },
+   {
+    "id": 1161262,
+    "titill": "Langimói 5 íbúð 101",
+    "bær": "603 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 96.4,
+    "verd_txt": "79.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1161262/003e7d1723dd3e61bbf3e1e7cc048069-640x400.jpg",
+    "ag": 87
    },
    {
     "id": 1170401,
@@ -10769,6 +10769,16 @@
     "verd_txt": "95.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1169804/5285bc4584bcd1578e37180ba7f44faf-358x224.jpg",
     "ag": 220
+   },
+   {
+    "id": 1161234,
+    "titill": "Krókeyrarnöf 10",
+    "bær": "600 Akureyri",
+    "teg": "Einbýli",
+    "m2": 246.2,
+    "verd_txt": "167.000.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1161234/62af946a451268c2e5f9b801e134301d-640x400.jpg",
+    "ag": 87
    },
    {
     "id": 1169647,
@@ -11091,16 +11101,6 @@
     "ag": 372
    },
    {
-    "id": 1167880,
-    "titill": "Hulduholt 2a",
-    "bær": "603 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 140.8,
-    "verd_txt": "119.680.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1167880/6421254a2d3ceef111f72f949dca8b22-358x224.jpg",
-    "ag": 372
-   },
-   {
     "id": 1167879,
     "titill": "Hulduholt 2b",
     "bær": "603 Akureyri",
@@ -11108,6 +11108,16 @@
     "m2": 131.0,
     "verd_txt": "110.585.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1167879/5195734080eaa5ab47462757d757251f-358x224.jpg",
+    "ag": 372
+   },
+   {
+    "id": 1167880,
+    "titill": "Hulduholt 2a",
+    "bær": "603 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 140.8,
+    "verd_txt": "119.680.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1167880/6421254a2d3ceef111f72f949dca8b22-358x224.jpg",
     "ag": 372
    },
    {
@@ -13409,16 +13419,6 @@
     "verd_txt": "67.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1143431/056447408004f4e21a5f982904c5546f-358x224.jpg",
     "ag": 220
-   },
-   {
-    "id": 1142703,
-    "titill": "Lækjargata 4",
-    "bær": "600 Akureyri",
-    "teg": "Einbýli",
-    "m2": 247.7,
-    "verd_txt": "105.000.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1142703/7684391e7cdc234f99fc640ab1653f52-358x224.jpg",
-    "ag": 345
    },
    {
     "id": 1142333,
@@ -16618,7 +16618,6 @@
   "v230:1144540": 0,
   "v230:1144539": 0,
   "eignaver:1144306": 0,
-  "v345:1142703": 0,
   "v216:993673": 0,
   "kaupa:1140316": 0,
   "kasa:1137361": 0,
@@ -16793,6 +16792,7 @@
   "v274:1171874": 1797612199,
   "kaupa:1145262": 1797626950,
   "kaupa:1171941": 1797662590,
-  "v50:1171980": 1797684404
+  "v50:1171980": 1797684404,
+  "v345:1172484": 1797771165
  }
 }

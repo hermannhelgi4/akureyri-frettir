@@ -20,6 +20,11 @@
    "nafn": "Hvammur",
    "url": "https://www.kaupa.is/soluskra"
   },
+  "v345": {
+   "nafn": "Betri Stofan",
+   "url": "https://fasteignir.visir.is/realestate/view/345",
+   "visir": true
+  },
   "v50": {
    "nafn": "TORG",
    "url": "https://fstorg.is",
@@ -73,11 +78,6 @@
   "v230": {
    "nafn": "Atvinnueign",
    "url": "https://fasteignir.visir.is/realestate/view/230",
-   "visir": true
-  },
-  "v345": {
-   "nafn": "Betri Stofan",
-   "url": "https://fasteignir.visir.is/realestate/view/345",
    "visir": true
   },
   "v40": {
@@ -8913,8 +8913,8 @@
     },
     {
      "s": "v345",
-     "id": 1142703,
-     "url": "https://fasteignir.visir.is/property/1142703",
+     "id": 1172484,
+     "url": "https://fasteignir.visir.is/property/1172484",
      "verd": 105000000
     }
    ],
