@@ -1,13 +1,13 @@
 {
- "uppfaert": "2026-12-20T11:30:59+00:00",
+ "uppfaert": "2026-12-20T11:40:59+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
    "midill": "Akureyri.net",
    "straumur_virkar": true,
    "villa": null,
-   "nyjast": "2026-12-19",
-   "dagar": 1,
+   "nyjast": "2026-12-20",
+   "dagar": 0,
    "vidvorun": false
   },
   {
@@ -275,7 +275,7 @@
   {
    "midill": "Vísir",
    "veitur": {
-    "https://www.visir.is/rss/allt": "ok, 105 fréttir"
+    "https://www.visir.is/rss/allt": "ok, 106 fréttir"
    },
    "robots": {
     "www.visir.is": "lesið (HTTP 200)"
