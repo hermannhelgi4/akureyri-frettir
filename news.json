@@ -1,5 +1,29 @@
 [
   {
+    "title": "Ísbirnir á Skagaströnd",
+    "link": "https://www.ruv.is/frettir/innlent/2026-12-20-isbirnir-a-skagastrond-496500/",
+    "summary": "Lögreglan á Norðurlandi Vestra tilkynnti rétt eftir hádegi að ísbirnir hefðu sést á Skaga norðan Skagastrandar. Dýrin sáust við bæinn Tjörn á Skaga. Talið er líklegast að dýrin séu tvö, birna með hún. Íbúar á Skagaströnd eru hvattir til að halda sig innandyra. Enginn ætti að fara nærri dýrunum. Leit",
+    "date": "2026-12-20T12:30:45+00:00",
+    "image": "https://myndir.ruv.is/eyJidWNrZXQiOiAicnV2LXByb2QtcnV2aXMtcHVibGljIiwgImtleSI6ICJtZWRpYS9wdWJsaWMvb3JpZ2luYWxfaW1hZ2VzL255ZnJldHQucG5nIiwgImVkaXRzIjogeyJ0b0Zvcm1hdCI6ICJqcGVnIiwgImpwZWciOiB7InF1YWxpdHkiOiA2MH0sICJyZXNpemUiOiB7IndpZHRoIjogIjE2MDAiLCAiZml0IjogImNvdmVyIiwgImhlaWdodCI6ICI5MDAifX19",
+    "source": "RÚV",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
+    "title": "120 nemendur brautskráðir frá VMA",
+    "link": "https://www.vikubladid.is/is/moya/news/120-nemendur-brautskradir-fra-vma-1",
+    "summary": "Verkmenntaskólinn á Akureyri brautskráði í gær 120 nemendur með 128 skírteini af bóklegum og verklegum brautum auk meistaraskóla, við hátíðlega athöfn í Menningarhúsinu Hofi á Akureyri",
+    "date": "2026-12-20T12:24:00+00:00",
+    "image": "https://www.vikubladid.is/static/news/sm/vma2.jpg",
+    "source": "Vikudagur",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
     "title": "Ísbirnir sáust á Skagaströnd",
     "link": "https://www.ruv.is/frettir/innlent/2026-12-20-isbirnir-saust-a-skagastrond-496498/",
     "summary": "Tveir ísbirnir, líklegast birna með hún, sáust á Skaga norðan Skagastrandar í dag. Lögreglan á Norðurlandi vestra segir mikilvægt að allir haldi sig innandyra.",
@@ -2101,18 +2125,6 @@
     ]
   },
   {
-    "title": "Þingeyjarsveit - 30 gjaldfrjálsar stundir í leikskólum",
-    "link": "https://www.vikubladid.is/is/moya/news/thingeyjarsveit-30-gjaldfrjalsar-stundir-i-leikskolum",
-    "summary": "Frá og með 1. febrúar 2027 verða fyrstu 30 stundirnar á viku í leikskólum Þingeyjarsveitar gjaldfrjálsar. Sveitarstjórn hefur samþykkt nýja gjaldskrá leikskóla og fyrir fjölskyldur sem nýta 30 stunda vistun þýðir það að leikskólagjaldið fer úr 23.610 kr. á mánuði í 0 kr. Frá þessu segir á heimasíðu ",
-    "date": "2026-12-15T15:08:00+00:00",
-    "image": "https://www.vikubladid.is/static/news/sm/thingeyjarveit.jpg",
-    "source": "Vikudagur",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
-    ]
-  },
-  {
     "title": "Átta teymi kynntu lausnir sínar á uppskeruhátíð Snjallræðis",
     "link": "https://www.unak.is/is/samfelagid/frettasafn/frettir/atta-teymi-kynntu-lausnir-sinar-a-uppskeruhatid-snjallraedis",
     "summary": "Fjölnota fiskikassar sem eiga að leysa frauðplast af hólmi, rannsóknarsloppar sniðnir að konum og hljóðfæri sem nýtir gervigreind voru meðal verkefna sem átta frumkvöðlateymi kynntu á uppskeruhátíð Snjallræðis",
@@ -3820,18 +3832,6 @@
     "category": "Menntun",
     "cats": [
       "Bærinn"
-    ]
-  },
-  {
-    "title": "Náttúrugrið kærir stækkun gagnavers á Akureyri",
-    "link": "https://www.ruv.is/frettir/innlent/2026-12-02-natturugrid-kaerir-staekkun-gagnavers-a-akureyri-494756/",
-    "summary": "Náttúrugrið hefur kært ákvörðun HMS að leyfa stækkun gagnavers án umhverfismats. Þetta er í annað sinn sem samtökin kæra vegna fyrirhugaðrar stækkunar gagnavers.",
-    "date": "2026-12-02T20:44:56+00:00",
-    "image": "https://myndir.ruv.is/eyJidWNrZXQiOiAicnV2LXByb2QtcnV2aXMtcHVibGljIiwgImtleSI6ICJtZWRpYS9wdWJsaWMvb3JpZ2luYWxfaW1hZ2VzL0F0Tm9ydGhfQWt1cmV5cmktOS5qcGciLCAiZWRpdHMiOiB7InRvRm9ybWF0IjogIndlYnAiLCAid2VicCI6IHsicXVhbGl0eSI6IDYwfSwgInJlc2l6ZSI6IHsid2lkdGgiOiAiMTYwMCIsICJmaXQiOiAiY292ZXIiLCAiaGVpZ2h0IjogIjkwMCJ9fX0=",
-    "source": "RÚV",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
     ]
   },
   {
