@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-20T20:01:01+00:00",
+ "uppfaert": "2026-12-20T20:10:59+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -36,8 +36,8 @@
   },
   {
    "midill": "Dal.is",
-   "straumur_virkar": false,
-   "villa": "HTTP Error 500: Internal Server Error [https://dal.is/feed]",
+   "straumur_virkar": true,
+   "villa": null,
    "nyjast": "2026-12-16",
    "dagar": 4,
    "vidvorun": true
@@ -269,25 +269,25 @@
    "robots": {
     "www.ruv.is": "lesið (HTTP 200)"
    },
+   "lestur": {},
+   "nyjast_a_sidunni": "2026-12-20"
+  },
+  {
+   "midill": "Vísir",
+   "veitur": {
+    "https://www.visir.is/rss/allt": "ok, 141 fréttir"
+   },
+   "robots": {
+    "www.visir.is": "lesið (HTTP 200)"
+   },
    "lestur": {
-    "www.ruv.is": {
+    "www.visir.is": {
      "tokst": 1,
      "mistokst": 0,
      "bannad_robots": 0,
      "sidasta_villa": null
     }
    },
-   "nyjast_a_sidunni": "2026-12-20"
-  },
-  {
-   "midill": "Vísir",
-   "veitur": {
-    "https://www.visir.is/rss/allt": "ok, 140 fréttir"
-   },
-   "robots": {
-    "www.visir.is": "ekki athugað"
-   },
-   "lestur": {},
    "nyjast_a_sidunni": "2026-12-19"
   }
  ]
