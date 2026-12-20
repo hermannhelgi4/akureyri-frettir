@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-20T17:21:39+00:00",
+ "uppfaert": "2026-12-20T18:21:12+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -37,7 +37,7 @@
   {
    "midill": "Dal.is",
    "straumur_virkar": false,
-   "villa": "<urlopen error timed out> [https://dal.is/feed]",
+   "villa": "HTTP Error 415: Unsupported Media Type [https://dal.is/feed]",
    "nyjast": "2026-12-16",
    "dagar": 4,
    "vidvorun": true
@@ -282,7 +282,7 @@
   {
    "midill": "Vísir",
    "veitur": {
-    "https://www.visir.is/rss/allt": "ok, 133 fréttir"
+    "https://www.visir.is/rss/allt": "ok, 135 fréttir"
    },
    "robots": {
     "www.visir.is": "lesið (HTTP 200)"
