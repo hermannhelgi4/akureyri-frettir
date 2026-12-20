@@ -1,14 +1,14 @@
 {
- "uppfaert": "2026-12-20T13:10:57+00:00",
+ "uppfaert": "2026-12-20T13:21:00+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
    "midill": "Akureyri.net",
-   "straumur_virkar": true,
-   "villa": null,
+   "straumur_virkar": false,
+   "villa": "HTTP Error 403: Forbidden [https://www.akureyri.net/feed]",
    "nyjast": "2026-12-20",
    "dagar": 0,
-   "vidvorun": false
+   "vidvorun": true
   },
   {
    "midill": "Kaffið",
@@ -20,11 +20,11 @@
   },
   {
    "midill": "Vikudagur",
-   "straumur_virkar": true,
-   "villa": null,
+   "straumur_virkar": false,
+   "villa": "HTTP Error 403: Forbidden [https://www.vikudagur.is/feed]",
    "nyjast": "2026-12-20",
    "dagar": 0,
-   "vidvorun": false
+   "vidvorun": true
   },
   {
    "midill": "Trölli.is",
@@ -44,51 +44,51 @@
   },
   {
    "midill": "SBA-Norðurleið",
-   "straumur_virkar": true,
-   "villa": null,
+   "straumur_virkar": false,
+   "villa": "HTTP Error 403: Forbidden [https://www.sba.is/feed]",
    "nyjast": "2026-09-30",
    "dagar": 81,
    "vidvorun": true
   },
   {
    "midill": "Fjallabyggð",
-   "straumur_virkar": true,
-   "villa": null,
+   "straumur_virkar": false,
+   "villa": "HTTP Error 403: Forbidden [https://www.fjallabyggd.is/is/moya/feed]",
    "nyjast": "2026-12-18",
    "dagar": 2,
-   "vidvorun": false
+   "vidvorun": true
   },
   {
    "midill": "Eyjafjarðarsveit",
-   "straumur_virkar": true,
-   "villa": null,
+   "straumur_virkar": false,
+   "villa": "HTTP Error 403: Forbidden [https://www.esveit.is/feed]",
    "nyjast": "2026-12-18",
    "dagar": 2,
-   "vidvorun": false
+   "vidvorun": true
   },
   {
    "midill": "Hörgársveit",
-   "straumur_virkar": true,
-   "villa": null,
+   "straumur_virkar": false,
+   "villa": "HTTP Error 403: Forbidden [https://www.horgarsveit.is/feed]",
    "nyjast": "2026-12-16",
    "dagar": 4,
    "vidvorun": true
   },
   {
    "midill": "Grýtubakkahreppur",
-   "straumur_virkar": true,
-   "villa": null,
+   "straumur_virkar": false,
+   "villa": "HTTP Error 403: Forbidden [https://www.grenivik.is/feed]",
    "nyjast": "2026-12-18",
    "dagar": 2,
-   "vidvorun": false
+   "vidvorun": true
   },
   {
    "midill": "Svalbarðsstrandarhreppur",
-   "straumur_virkar": true,
-   "villa": null,
+   "straumur_virkar": false,
+   "villa": "HTTP Error 403: Forbidden [https://www.svalbardsstrond.is/feed]",
    "nyjast": "2026-12-18",
    "dagar": 2,
-   "vidvorun": false
+   "vidvorun": true
   },
   {
    "midill": "Akureyrarbær",
@@ -100,43 +100,43 @@
   },
   {
    "midill": "Norðurorka",
-   "straumur_virkar": true,
-   "villa": null,
+   "straumur_virkar": false,
+   "villa": "HTTP Error 403: Forbidden [https://www.no.is/is/feed]",
    "nyjast": "2026-12-09",
    "dagar": 11,
    "vidvorun": true
   },
   {
    "midill": "Vistorka",
-   "straumur_virkar": true,
-   "villa": null,
-   "nyjast": "2024-09-04",
-   "dagar": 837,
+   "straumur_virkar": false,
+   "villa": "HTTP Error 403: Forbidden [https://www.vistorka.is/is/moya/feed]",
+   "nyjast": null,
+   "dagar": null,
    "vidvorun": true
   },
   {
    "midill": "Háskólinn á Akureyri",
-   "straumur_virkar": true,
-   "villa": null,
+   "straumur_virkar": false,
+   "villa": "HTTP Error 403: Forbidden [https://www.unak.is/is/feed]",
    "nyjast": "2026-12-18",
    "dagar": 2,
-   "vidvorun": false
+   "vidvorun": true
   },
   {
    "midill": "Menntaskólinn á Akureyri",
-   "straumur_virkar": true,
-   "villa": null,
+   "straumur_virkar": false,
+   "villa": "HTTP Error 403: Forbidden [https://www.ma.is/is/feed]",
    "nyjast": "2026-12-18",
    "dagar": 2,
-   "vidvorun": false
+   "vidvorun": true
   },
   {
    "midill": "VMA",
-   "straumur_virkar": true,
-   "villa": null,
+   "straumur_virkar": false,
+   "villa": "HTTP Error 403: Forbidden [https://www.vma.is/is/feed]",
    "nyjast": "2026-12-19",
    "dagar": 1,
-   "vidvorun": false
+   "vidvorun": true
   },
   {
    "midill": "Menningarfélag Akureyrar",
@@ -148,64 +148,64 @@
   },
   {
    "midill": "Listasafnið á Akureyri",
-   "straumur_virkar": true,
-   "villa": null,
+   "straumur_virkar": false,
+   "villa": "HTTP Error 403: Forbidden [https://www.listak.is/is/feed]",
    "nyjast": "2026-12-14",
    "dagar": 6,
    "vidvorun": true
   },
   {
    "midill": "Minjasafnið á Akureyri",
-   "straumur_virkar": true,
-   "villa": null,
+   "straumur_virkar": false,
+   "villa": "HTTP Error 403: Forbidden [https://www.minjasafnid.is/is/feed]",
    "nyjast": "2026-12-09",
    "dagar": 11,
    "vidvorun": true
   },
   {
    "midill": "Visit Akureyri",
-   "straumur_virkar": true,
-   "villa": null,
-   "nyjast": "2026-09-14",
-   "dagar": 97,
+   "straumur_virkar": false,
+   "villa": "HTTP Error 403: Forbidden [https://www.visitakureyri.is/is/feed]",
+   "nyjast": null,
+   "dagar": null,
    "vidvorun": true
   },
   {
    "midill": "KA",
-   "straumur_virkar": true,
-   "villa": null,
+   "straumur_virkar": false,
+   "villa": "HTTP Error 403: Forbidden [https://www.ka.is/is/feed]",
    "nyjast": "2026-12-19",
    "dagar": 1,
-   "vidvorun": false
+   "vidvorun": true
   },
   {
    "midill": "Þór",
-   "straumur_virkar": true,
-   "villa": null,
+   "straumur_virkar": false,
+   "villa": "HTTP Error 403: Forbidden [https://www.thorsport.is/is/feed]",
    "nyjast": "2026-12-20",
    "dagar": 0,
-   "vidvorun": false
+   "vidvorun": true
   },
   {
    "midill": "Skautafélag Akureyrar",
-   "straumur_virkar": true,
-   "villa": null,
+   "straumur_virkar": false,
+   "villa": "HTTP Error 403: Forbidden [https://www.sasport.is/is/feed]",
    "nyjast": "2026-12-14",
    "dagar": 6,
    "vidvorun": true
   },
   {
    "midill": "Hlíðarfjall",
-   "straumur_virkar": true,
-   "villa": null,
+   "straumur_virkar": false,
+   "villa": "HTTP Error 403: Forbidden [https://www.hlidarfjall.is/is/feed]",
    "nyjast": "2026-12-17",
    "dagar": 3,
-   "vidvorun": false
+   "vidvorun": true
   },
   {
    "midill": "Samherji",
-   "straumur_virkar": true,
-   "villa": null,
+   "straumur_virkar": false,
+   "villa": "HTTP Error 403: Forbidden [https://www.samherji.is/is/moya/feed]",
    "nyjast": "2026-12-15",
    "dagar": 5,
    "vidvorun": true
@@ -220,10 +220,10 @@
   },
   {
    "midill": "Norlandair",
-   "straumur_virkar": true,
-   "villa": null,
-   "nyjast": "2025-12-04",
-   "dagar": 381,
+   "straumur_virkar": false,
+   "villa": "HTTP Error 403: Forbidden [https://www.norlandair.is/is/feed]",
+   "nyjast": null,
+   "dagar": null,
    "vidvorun": true
   },
   {
@@ -252,7 +252,7 @@
     "www.mbl.is": {
      "tokst": 0,
      "mistokst": 0,
-     "bannad_robots": 127,
+     "bannad_robots": 128,
      "sidasta_villa": null
     }
    },
@@ -271,7 +271,7 @@
    },
    "lestur": {
     "www.ruv.is": {
-     "tokst": 2,
+     "tokst": 1,
      "mistokst": 0,
      "bannad_robots": 0,
      "sidasta_villa": null
@@ -282,14 +282,14 @@
   {
    "midill": "Vísir",
    "veitur": {
-    "https://www.visir.is/rss/allt": "ok, 113 fréttir"
+    "https://www.visir.is/rss/allt": "ok, 115 fréttir"
    },
    "robots": {
     "www.visir.is": "lesið (HTTP 200)"
    },
    "lestur": {
     "www.visir.is": {
-     "tokst": 3,
+     "tokst": 5,
      "mistokst": 0,
      "bannad_robots": 0,
      "sidasta_villa": null
