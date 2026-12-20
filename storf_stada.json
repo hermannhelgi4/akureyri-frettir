@@ -1929,10 +1929,6 @@
    "lm": "2026-12-18T09:06:45Z",
    "ak": false
   },
-  "stolpi-leitar-ad-adalbokara-3": {
-   "lm": "2026-12-18T09:41:22Z",
-   "ak": false
-  },
   "serfrdingur-i-fjarmalum-og-samningagerd": {
    "lm": "2026-12-18T09:55:54Z",
    "ak": false
@@ -2064,6 +2060,25 @@
   "vaktstjori-87": {
    "lm": "2026-12-19T20:28:59Z",
    "ak": false
+  },
+  "starf-a-rannsoknarstofu-4": {
+   "lm": "2026-12-19T21:09:03Z",
+   "ak": true,
+   "r": {
+    "slug": "starf-a-rannsoknarstofu-4",
+    "t": "Starf á rannsóknarstofum Arctic Therapeutics",
+    "f": "Arctic Therapeutics ehf.",
+    "logo": "https://images.alfred.is/logo/is-18a901ed-c82a-4ee9-b038-a7a92ebfb7d6.jpeg",
+    "a": "Strandgata 3, 600 Akureyri",
+    "teg": [
+     "Fullt starf"
+    ],
+    "birt": "2026-12-19",
+    "frestur": "2027-01-11",
+    "utrunnid": false,
+    "almenn": false,
+    "fjarvinna": false
+   }
   }
  },
  "fjoldi": 467,
@@ -2225,6 +2240,19 @@
     "birt": "2026-12-17",
     "frestur": null,
     "url": "https://alfred.is/starf/hlutastorf-vid-rstingar-a-akureyri-1",
+    "h": "alfred"
+   },
+   {
+    "t": "Starf á rannsóknarstofum Arctic Therapeutics",
+    "f": "Arctic Therapeutics ehf.",
+    "logo": "https://images.alfred.is/logo/is-18a901ed-c82a-4ee9-b038-a7a92ebfb7d6.jpeg",
+    "a": "Strandgata 3, 600 Akureyri",
+    "teg": [
+     "Fullt starf"
+    ],
+    "birt": "2026-12-19",
+    "frestur": "2027-01-11",
+    "url": "https://alfred.is/starf/starf-a-rannsoknarstofu-4",
     "h": "alfred"
    }
   ],
@@ -2642,6 +2670,7 @@
   "https://jobs.50skills.com/akureyri/46194": "2026-12-16",
   "https://alfred.is/starf/hlutastorf-vid-rstingar-a-akureyri-1": "2026-12-17",
   "https://jobs.50skills.com/akureyri/46211": "2026-12-18",
-  "https://island.is/starfatorg/x-cbf257b3-d51f-492e-ae62-abe68e361266": "2026-12-18"
+  "https://island.is/starfatorg/x-cbf257b3-d51f-492e-ae62-abe68e361266": "2026-12-18",
+  "https://alfred.is/starf/starf-a-rannsoknarstofu-4": "2026-12-20"
  }
 }
