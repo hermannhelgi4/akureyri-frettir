@@ -1,5 +1,17 @@
 [
   {
+    "title": "Jólatónleikar i Möðruvallakirkju",
+    "link": "https://www.vikubladid.is/is/moya/news/jolatonleikar-i-modruvallakirkju",
+    "summary": "Bjöllubandið verður með hátíðlega jólatónleika í Möðruvallakirkju í Hörgársveit n.k. þriðjudagskvöld og hefjast þeir kl 19. Á efnisskránni verða þekkt og skemmtileg jólalög. Boðið verður uppá léttar veitingar og kakó að lokinni dagskrá.",
+    "date": "2026-12-20T12:54:00+00:00",
+    "image": "https://www.vikubladid.is/static/news/sm/morduvallakirkja.jpg",
+    "source": "Vikudagur",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
     "title": "Afbragðs rekstur á Golfklúbbi Akureyrar",
     "link": "https://www.vikubladid.is/is/moya/news/afbragds-rekstur-a-golfklubbi-akureyrar",
     "summary": "Hagnaður af rekstri Golfklúbbs Akureyrar nam um 28,5 milljónum króna, þetta kom fram á aðalfundi klúbbsins sem fram fór 17 des.s.l.",
@@ -2095,18 +2107,6 @@
     "date": "2026-12-15T15:36:40+00:00",
     "image": "https://myndir.ruv.is/eyJidWNrZXQiOiAicnV2LXByb2QtcnV2aXMtcHVibGljIiwgImtleSI6ICJtZWRpYS9wdWJsaWMvb3JpZ2luYWxfaW1hZ2VzL3ZsY3NuYXAtMjAyNS0xMC0xNS0xNmg0OG01N3M1NDEucG5nIiwgImVkaXRzIjogeyJ0b0Zvcm1hdCI6ICJqcGVnIiwgImpwZWciOiB7InF1YWxpdHkiOiA2MH0sICJyZXNpemUiOiB7IndpZHRoIjogIjE2MDAiLCAiZml0IjogImNvdmVyIiwgImhlaWdodCI6ICI5MDAifX19",
     "source": "RÚV",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
-    ]
-  },
-  {
-    "title": "Eining Iðja Mikil ánægja með þjónustu og starfsemi félagsins",
-    "link": "https://www.vikubladid.is/is/moya/news/eining-idja-mikil-anaegja-med-thjonustu-og-starfsemi-felagsins",
-    "summary": "Mikil ánægja með þjónustu Einingar-Iðju og félagið sjálft. 96,0% svarenda sögðust vera sáttir eða hvorki né er spurt var hvort viðkomandi væri sáttur eða ósáttur við Einingu-Iðju, þar af merktu 77,3% við að þau væru sátt við félagið. 96,8% merktu við ánægður eða hvorki né er spurt var hversu ánægður",
-    "date": "2026-12-15T15:36:00+00:00",
-    "image": "https://www.vikubladid.is/static/news/sm/einingidja.jpg",
-    "source": "Vikudagur",
     "category": "Fréttamiðlar",
     "cats": [
       "Fréttir"
@@ -4846,6 +4846,18 @@
     "category": "Menntun",
     "cats": [
       "Bærinn"
+    ]
+  },
+  {
+    "title": "„Engan ferðamann að sækja til Tenerife til þess að koma hingað norður“",
+    "link": "https://www.ruv.is/frettir/innlent/2026-11-25-engan-ferdamann-ad-saekja-til-tenerife-til-thess-ad-koma-hingad-nordur-493678",
+    "summary": "Framkvæmdastjóri Markaðsstofu Norðurlands segir að ákvörðun Icelandair um að hefja flug frá Akureyri til Tenerife komi ferðaþjónustunni fyrir norðan að litlu gagni. Þvert á móti geti þetta skaðað uppbyggingu á millilandaflugi um Akureyrarflugvöll.",
+    "date": "2026-11-25T06:31:38.592000+00:00",
+    "image": "https://myndir.ruv.is/eyJidWNrZXQiOiAicnV2LXByb2QtcnV2aXMtcHVibGljIiwgImtleSI6ICJtZWRpYS9wdWJsaWMvb3JpZ2luYWxfaW1hZ2VzL2ZyXzIwMjIwNTIwXzE3ODk3Ny5qcGciLCAiZWRpdHMiOiB7InRvRm9ybWF0IjogImpwZWciLCAianBlZyI6IHsicXVhbGl0eSI6IDYwfSwgInJlc2l6ZSI6IHsid2lkdGgiOiAiMTIwMCIsICJmaXQiOiAiY292ZXIiLCAiaGVpZ2h0IjogIjYzMCJ9fX0=",
+    "source": "RÚV",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
     ]
   },
   {
