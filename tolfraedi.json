@@ -52,6 +52,50 @@
      "Tímabundið": 1
     }
    }
+  },
+  {
+   "vika": "2026-12-20",
+   "maelt": "2026-12-21T01:39Z",
+   "fasteignir": {
+    "til_solu": 496,
+    "nyjar": 51,
+    "horfnar": 50,
+    "midgildi_verd": 70450000,
+    "midgildi_verd_m2_ibudir": 743320,
+    "eftir_postnumeri": {
+     "600": 208,
+     "603": 202,
+     "604": 45,
+     "605": 16,
+     "606": 14,
+     "607": 8,
+     "601": 3
+    },
+    "eftir_tegund": {
+     "Fjölbýli": 296,
+     "Atvinnuhúsnæði": 67,
+     "Einbýli": 45,
+     "Lóð": 31,
+     "Raðhús": 29,
+     "Sumarhús": 12,
+     "Parhús": 10,
+     "Hæð": 6
+    }
+   },
+   "storf": {
+    "fjoldi": 40,
+    "ny": 25,
+    "eftir_heimild": {
+     "Starfatorg": 24,
+     "Alfreð": 13,
+     "Akureyrarbær": 5
+    },
+    "eftir_tegund": {
+     "Ótilgreint": 25,
+     "Fullt starf": 13,
+     "Hlutastarf": 4
+    }
+   }
   }
  ]
 }
