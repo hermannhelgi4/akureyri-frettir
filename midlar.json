@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-21T20:50:57+00:00",
+ "uppfaert": "2026-12-21T21:40:59+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -282,12 +282,19 @@
   {
    "midill": "Vísir",
    "veitur": {
-    "https://www.visir.is/rss/allt": "ok, 167 fréttir"
+    "https://www.visir.is/rss/allt": "ok, 173 fréttir"
    },
    "robots": {
-    "www.visir.is": "ekki athugað"
+    "www.visir.is": "lesið (HTTP 200)"
    },
-   "lestur": {},
+   "lestur": {
+    "www.visir.is": {
+     "tokst": 7,
+     "mistokst": 0,
+     "bannad_robots": 0,
+     "sidasta_villa": null
+    }
+   },
    "nyjast_a_sidunni": "2026-12-21"
   }
  ]
