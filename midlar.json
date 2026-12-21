@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-21T04:20:54+00:00",
+ "uppfaert": "2026-12-21T05:20:31+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -271,7 +271,7 @@
    },
    "lestur": {
     "www.ruv.is": {
-     "tokst": 2,
+     "tokst": 1,
      "mistokst": 0,
      "bannad_robots": 0,
      "sidasta_villa": null
