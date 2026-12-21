@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-20T23:50:57+00:00",
+ "uppfaert": "2026-12-21T00:00:58+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -7,7 +7,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-20",
-   "dagar": 0,
+   "dagar": 1,
    "vidvorun": false
   },
   {
@@ -15,7 +15,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-20",
-   "dagar": 0,
+   "dagar": 1,
    "vidvorun": false
   },
   {
@@ -23,7 +23,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-20",
-   "dagar": 0,
+   "dagar": 1,
    "vidvorun": false
   },
   {
@@ -31,7 +31,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-20",
-   "dagar": 0,
+   "dagar": 1,
    "vidvorun": false
   },
   {
@@ -39,7 +39,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-20",
-   "dagar": 0,
+   "dagar": 1,
    "vidvorun": false
   },
   {
@@ -47,7 +47,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-09-30",
-   "dagar": 81,
+   "dagar": 82,
    "vidvorun": true
   },
   {
@@ -55,7 +55,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-18",
-   "dagar": 2,
+   "dagar": 3,
    "vidvorun": false
   },
   {
@@ -63,7 +63,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-18",
-   "dagar": 2,
+   "dagar": 3,
    "vidvorun": false
   },
   {
@@ -71,7 +71,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-16",
-   "dagar": 4,
+   "dagar": 5,
    "vidvorun": true
   },
   {
@@ -79,7 +79,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-18",
-   "dagar": 2,
+   "dagar": 3,
    "vidvorun": false
   },
   {
@@ -87,7 +87,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-18",
-   "dagar": 2,
+   "dagar": 3,
    "vidvorun": false
   },
   {
@@ -95,15 +95,15 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-17",
-   "dagar": 3,
-   "vidvorun": false
+   "dagar": 4,
+   "vidvorun": true
   },
   {
    "midill": "Norðurorka",
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-09",
-   "dagar": 11,
+   "dagar": 12,
    "vidvorun": true
   },
   {
@@ -111,7 +111,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2024-09-04",
-   "dagar": 837,
+   "dagar": 838,
    "vidvorun": true
   },
   {
@@ -119,7 +119,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-18",
-   "dagar": 2,
+   "dagar": 3,
    "vidvorun": false
   },
   {
@@ -127,7 +127,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-18",
-   "dagar": 2,
+   "dagar": 3,
    "vidvorun": false
   },
   {
@@ -135,7 +135,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-19",
-   "dagar": 1,
+   "dagar": 2,
    "vidvorun": false
   },
   {
@@ -143,7 +143,7 @@
    "straumur_virkar": false,
    "villa": "not well-formed (invalid token): line 5, column 169 [https://www.mak.is/is/feed]",
    "nyjast": "2026-10-13",
-   "dagar": 68,
+   "dagar": 69,
    "vidvorun": true
   },
   {
@@ -151,7 +151,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-14",
-   "dagar": 6,
+   "dagar": 7,
    "vidvorun": true
   },
   {
@@ -159,7 +159,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-09",
-   "dagar": 11,
+   "dagar": 12,
    "vidvorun": true
   },
   {
@@ -167,7 +167,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-09-14",
-   "dagar": 97,
+   "dagar": 98,
    "vidvorun": true
   },
   {
@@ -175,7 +175,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-20",
-   "dagar": 0,
+   "dagar": 1,
    "vidvorun": false
   },
   {
@@ -183,7 +183,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-20",
-   "dagar": 0,
+   "dagar": 1,
    "vidvorun": false
   },
   {
@@ -191,7 +191,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-14",
-   "dagar": 6,
+   "dagar": 7,
    "vidvorun": true
   },
   {
@@ -199,15 +199,15 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-17",
-   "dagar": 3,
-   "vidvorun": false
+   "dagar": 4,
+   "vidvorun": true
   },
   {
    "midill": "Samherji",
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-15",
-   "dagar": 5,
+   "dagar": 6,
    "vidvorun": true
   },
   {
@@ -215,7 +215,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-15",
-   "dagar": 5,
+   "dagar": 6,
    "vidvorun": true
   },
   {
@@ -223,7 +223,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2025-12-04",
-   "dagar": 381,
+   "dagar": 382,
    "vidvorun": true
   },
   {
@@ -231,7 +231,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-08",
-   "dagar": 12,
+   "dagar": 13,
    "vidvorun": true
   }
  ],
@@ -269,14 +269,7 @@
    "robots": {
     "www.ruv.is": "lesið (HTTP 200)"
    },
-   "lestur": {
-    "www.ruv.is": {
-     "tokst": 1,
-     "mistokst": 0,
-     "bannad_robots": 0,
-     "sidasta_villa": null
-    }
-   },
+   "lestur": {},
    "nyjast_a_sidunni": "2026-12-20"
   },
   {
@@ -285,16 +278,9 @@
     "https://www.visir.is/rss/allt": "ok, 153 fréttir"
    },
    "robots": {
-    "www.visir.is": "lesið (HTTP 200)"
+    "www.visir.is": "ekki athugað"
    },
-   "lestur": {
-    "www.visir.is": {
-     "tokst": 1,
-     "mistokst": 0,
-     "bannad_robots": 0,
-     "sidasta_villa": null
-    }
-   },
+   "lestur": {},
    "nyjast_a_sidunni": "2026-12-19"
   }
  ]
