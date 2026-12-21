@@ -9444,7 +9444,6 @@
    "1161262": 87,
    "1161260": 87,
    "1161234": 87,
-   "1161233": 87,
    "1161228": 87,
    "1160884": 87,
    "1158425": 87,
@@ -10014,7 +10013,8 @@
    "1172709": 341,
    "1172708": 341,
    "1172707": 341,
-   "1172700": 87
+   "1172700": 87,
+   "1173365": 87
   },
   "raw": [
    {
@@ -10035,6 +10035,16 @@
     "m2": 80.9,
     "verd_txt": "63.250.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1166989/626f034d93a095698a924acf587b4299-640x400.jpg",
+    "ag": 87
+   },
+   {
+    "id": 1173365,
+    "titill": "Jóninnuhagi 2 íbúð 203",
+    "bær": "600 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 86.8,
+    "verd_txt": "69.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1173365/12b43dd1960a737d726c0c093b923ec3-358x224.jpg",
     "ag": 87
    },
    {
@@ -10258,6 +10268,16 @@
     "ag": 87
    },
    {
+    "id": 1161262,
+    "titill": "Langimói 5 íbúð 101",
+    "bær": "603 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 96.4,
+    "verd_txt": "79.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1161262/bab93a568f5aaa81e75f22fcf9b42a47-640x400.jpg",
+    "ag": 87
+   },
+   {
     "id": 1171941,
     "titill": "Lækjarvellir 1c eign 112",
     "bær": "604 Akureyri",
@@ -10265,16 +10285,6 @@
     "m2": 47.5,
     "verd_txt": "21.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1171941/87213a4dbca7233300ee720c4bc16e78-358x224.jpg",
-    "ag": 87
-   },
-   {
-    "id": 1161234,
-    "titill": "Krókeyrarnöf 10",
-    "bær": "600 Akureyri",
-    "teg": "Einbýli",
-    "m2": 246.2,
-    "verd_txt": "167.000.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1161234/62af946a451268c2e5f9b801e134301d-640x400.jpg",
     "ag": 87
    },
    {
@@ -10394,7 +10404,7 @@
     "teg": "Fjölbýli",
     "m2": 58.5,
     "verd_txt": "49.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1171545/70bfc1b9aba75594f360e3baf9c4f597-358x224.jpg",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1171545/629d0b91115e4fb0e8817db8364c36d6-358x224.jpg",
     "ag": 87
    },
    {
@@ -10506,16 +10516,6 @@
     "verd_txt": "45.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1171281/c5760f3732d86afbc14ea36dceab05eb-358x224.jpg",
     "ag": 146
-   },
-   {
-    "id": 1161262,
-    "titill": "Langimói 5 íbúð 101",
-    "bær": "603 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 96.4,
-    "verd_txt": "79.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1161262/003e7d1723dd3e61bbf3e1e7cc048069-640x400.jpg",
-    "ag": 87
    },
    {
     "id": 1171280,
@@ -11128,16 +11128,6 @@
     "ag": 372
    },
    {
-    "id": 1167879,
-    "titill": "Hulduholt 2b",
-    "bær": "603 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 131.0,
-    "verd_txt": "110.585.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1167879/5195734080eaa5ab47462757d757251f-358x224.jpg",
-    "ag": 372
-   },
-   {
     "id": 1167880,
     "titill": "Hulduholt 2a",
     "bær": "603 Akureyri",
@@ -11145,6 +11135,16 @@
     "m2": 140.8,
     "verd_txt": "119.680.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1167880/6421254a2d3ceef111f72f949dca8b22-358x224.jpg",
+    "ag": 372
+   },
+   {
+    "id": 1167879,
+    "titill": "Hulduholt 2b",
+    "bær": "603 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 131.0,
+    "verd_txt": "110.585.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1167879/5195734080eaa5ab47462757d757251f-358x224.jpg",
     "ag": 372
    },
    {
@@ -11938,6 +11938,16 @@
     "ag": 87
    },
    {
+    "id": 1161234,
+    "titill": "Krókeyrarnöf 10",
+    "bær": "600 Akureyri",
+    "teg": "Einbýli",
+    "m2": 246.2,
+    "verd_txt": "167.000.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1161234/62af946a451268c2e5f9b801e134301d-640x400.jpg",
+    "ag": 87
+   },
+   {
     "id": 1162007,
     "titill": "Melasíða 10 íbúð 201",
     "bær": "603 Akureyri",
@@ -12075,16 +12085,6 @@
     "m2": 96.4,
     "verd_txt": "80.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1161260/6904a9eb67ffd6032f0de03903a66ff9-358x224.jpg",
-    "ag": 87
-   },
-   {
-    "id": 1161233,
-    "titill": "Jóninnuhagi 2 íbúð 203",
-    "bær": "600 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 86.8,
-    "verd_txt": "69.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1161233/0b3a20e1ac2da4447569a251b7302f98-358x224.jpg",
     "ag": 87
    },
    {
