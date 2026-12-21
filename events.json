@@ -1,22 +1,5 @@
 [
   {
-    "title": "Breiðablik – Þór Ak.",
-    "source": "Íþróttir",
-    "sport": "Körfubolti",
-    "gender": "Konur",
-    "link": "https://www.kki.is/motamal/leikir-og-urslit/motayfirlit/Leikur?league_id=231&season_id=132570&game_id=6156229",
-    "start": "2026-11-29",
-    "end": "2026-11-29",
-    "time": "16:30",
-    "image": null,
-    "note": "Útileikur · Bæjarins Beztu deild kvenna · Smárinn",
-    "teams": [
-      "Þór Ak."
-    ],
-    "res": "73–106",
-    "kind": "Íþróttir"
-  },
-  {
     "title": "Völsungur – KA",
     "source": "Íþróttir",
     "sport": "Blak",
@@ -390,30 +373,6 @@
     ],
     "res": "3–2",
     "kind": "Íþróttir"
-  },
-  {
-    "title": "Marísól og leitin að gleðinni",
-    "source": "Freyvangsleikhúsið",
-    "link": "https://tix.is/event/22590/marisol-og-leitin-ad-gledinni",
-    "start": "2026-12-20",
-    "end": "2026-12-20",
-    "time": "13:00",
-    "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22590.jpg",
-    "note": "2.500 kr.",
-    "venue": "Freyvangur, Eyjafjarðarsveit",
-    "kind": "Leiklist"
-  },
-  {
-    "title": "Hátíðlegir orgeltónleikar",
-    "source": "Akureyrarkirkja",
-    "link": "https://www.visitakureyri.is/en/whats-on/hatidlegir-orgeltonleikar-i-akureyrarkirkju",
-    "start": "2026-12-20",
-    "end": "2026-12-20",
-    "time": "16:00",
-    "image": null,
-    "note": "Ókeypis",
-    "venue": "Akureyrarkirkja",
-    "kind": "Tónlist"
   },
   {
     "title": "Hátíð. Hymnodía og Þórhildur Örvarsdóttir.",
