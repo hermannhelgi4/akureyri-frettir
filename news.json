@@ -1,5 +1,17 @@
 [
   {
+    "title": "Jólasveinarnir gáfu 1.171 klementínu á Ráðhústorgi",
+    "link": "https://www.akureyri.is/jolasveinarnir-gafu-1171-klementinu-a-radhustorgi",
+    "summary": "Síðasti dagur Jólatorgsins var í gær og má með sanni segja að það hafi mælst vel fyrir og sé að festa sig í sessi.",
+    "date": "2026-12-21T16:57:29+00:00",
+    "image": "https://akureyri.payload.is/api/media/file/jolatorgid-2026-mynd-axel-thorhallsson-2000x1124.jpg",
+    "source": "Akureyrarbær",
+    "category": "Bærinn",
+    "cats": [
+      "Bærinn"
+    ]
+  },
+  {
     "title": "Heilbrigðiseftirlit, breytingar um áramót",
     "link": "https://www.grenivik.is/is/moya/news/heilbrigdiseftirlit-breytingar-um-aramot",
     "summary": "Um áramótin breytast lög um heilbrigðiseftirlit. Heilbrigðiseftirlit sveitarfélaga er lagt af, verkefni færast að hluta til nýrrar Stofnunar atvinnuveganna og að hluta til Umhverfis- og orkustofnunar. Þá verða ýmis verkefni áfram á forræði svei...",
@@ -9,6 +21,18 @@
     "category": "Nærsveitir",
     "cats": [
       "Nærsveitir"
+    ]
+  },
+  {
+    "title": "Mokar snjó af götum á sextugsafmælinu",
+    "link": "https://www.akureyri.net/is/moya/news/mokar-snjo-af-gotum-a-sextugsafmaelinu",
+    "summary": "Finnur Aðalbjörnsson, verktaki og athafnamaður á Akureyri fagnar sextugsafmæli í dag – með því að moka snjó af götum bæjarins. Hann segir stórafmælisdaga ekki verri en aðra til að sinna verkefninu! „Ég vil reyndar ekki sjá þennan snjó, að minn...",
+    "date": "2026-12-21T16:30:00+00:00",
+    "image": "https://www.akureyri.net/static/news/sm/finnur-adalbjornsson_bj5a0732.jpg",
+    "source": "Akureyri.net",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
     ]
   },
   {
@@ -1915,19 +1939,6 @@
     "category": "Fréttamiðlar",
     "cats": [
       "Fréttir"
-    ]
-  },
-  {
-    "title": "Jónatan: „Biðla til allra að mæta og styðja liðið“",
-    "link": "https://www.akureyri.net/is/moya/news/jonatan-bidla-til-allra-ad-maeta-og-stydja-lidid",
-    "summary": "Þórsarar eru einum sigri frá því að tryggja sér sæti í undanúrslitum bikarkeppninnar í handbolta í fyrsta skipti – bikarúrslitahelginni, sem svo er kölluð, en hún fer fram í byrjun apríl. Þeir fá Vestmannaeyinga í heimsókn í Íþróttahöllina í kvöld og...",
-    "date": "2026-12-17T14:30:00+00:00",
-    "image": "https://www.akureyri.net/static/news/sm/jonatan-magnusson_arm_2646.jpg",
-    "source": "Akureyri.net",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir",
-      "Íþróttir"
     ]
   },
   {
@@ -5279,18 +5290,6 @@
     "image": "https://www.vma.is/static/news/sm/heart-signals-in-snowy-akureyri.png",
     "source": "VMA",
     "category": "Menntun",
-    "cats": [
-      "Bærinn"
-    ]
-  },
-  {
-    "title": "Hagasteinn verður stærsti leikskóli Akureyrar",
-    "link": "https://www.akureyri.is/hagasteinn-verdur-staersti-leikskoli-akureyrar",
-    "summary": "Það er eitthvað róandi við leikskólann Hagastein. Hlýlegir litir, náttúruleg efni og góð hljóðvist einkenna rýmin, sem eru björt, opin og skapa notalegt umhverfi fyrir börn og starfsfólk.",
-    "date": "2026-11-19T14:30:00+00:00",
-    "image": "https://akureyri.payload.is/api/media/file/hagasteinn-2000x1500.jpg",
-    "source": "Akureyrarbær",
-    "category": "Bærinn",
     "cats": [
       "Bærinn"
     ]
