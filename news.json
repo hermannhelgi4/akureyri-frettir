@@ -1,5 +1,18 @@
 [
   {
+    "title": "Vél easyJet gat ekki lent á Akureyri í dag",
+    "link": "https://www.akureyri.net/is/moya/news/vel-easyjet-gat-ekki-lent-a-akureyri-i-dag",
+    "summary": "Þota breska flugfélagsins easyJet sem kom frá Manchester gat ekki lent á Akureyrarflugvelli í morgun vegna lélegs skyggnis. Mjög þétt snjókoma var í morgun og er reyndar enn þegar þetta er skrifað, og skýjahæð í lágmarki. Farþegar í vélinni frá ...",
+    "date": "2026-12-21T09:45:00+00:00",
+    "image": "https://www.akureyri.net/static/news/sm/easy-21-12-26.jpg",
+    "source": "Akureyri.net",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir",
+      "Íþróttir"
+    ]
+  },
+  {
     "title": "Miðasala hafin á sýningu LMA",
     "link": "https://www.ma.is/is/frettir/midasala-hafin-a-syningu-lma",
     "summary": "Miðasala er hafin á Matthildi, sýningu Leikfélags MA, sem verður frumsýnd 5. mars. Hægt er að kaupa miða á mak.is og tix.is. Miði á sýninguna gæti verið tilvalin jólagjöf!",
@@ -1824,18 +1837,6 @@
     "date": "2026-12-17T07:00:00+00:00",
     "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/Screenshot%202026-12-17%20at%2015.08.38.webp",
     "source": "Kaffið",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
-    ]
-  },
-  {
-    "title": "Tónlist í hávegum í Gilsbakkavegi 5",
-    "link": "https://www.akureyri.net/is/moya/news/tonlist-i-havegum-i-gilsbakkavegi-5",
-    "summary": "Arnór Bliki Hallmundsson heldur uppteknum hætti og fjallar í dag, eins og undanfarnar vikur í geysivinsælum Hús dagsins pistlum, um hús sem verður 100 ára á árinu. Að þessu sinni segir hann frá Gilsbakkavegi 5. „Snemma árs 1925 sendu þeir Ingimar Ey...",
-    "date": "2026-12-17T06:00:00+00:00",
-    "image": "https://www.akureyri.net/static/news/sm/hus-dagsins-gilsbakkavegur-5.jpg",
-    "source": "Akureyri.net",
     "category": "Fréttamiðlar",
     "cats": [
       "Fréttir"
