@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-21T15:21:04+00:00",
+ "uppfaert": "2026-12-21T15:31:01+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -54,8 +54,8 @@
    "midill": "Fjallabyggð",
    "straumur_virkar": true,
    "villa": null,
-   "nyjast": "2026-12-18",
-   "dagar": 3,
+   "nyjast": "2026-12-21",
+   "dagar": 0,
    "vidvorun": false
   },
   {
@@ -94,9 +94,9 @@
    "midill": "Akureyrarbær",
    "straumur_virkar": true,
    "villa": null,
-   "nyjast": "2026-12-17",
-   "dagar": 4,
-   "vidvorun": true
+   "nyjast": "2026-12-21",
+   "dagar": 0,
+   "vidvorun": false
   },
   {
    "midill": "Norðurorka",
@@ -269,13 +269,20 @@
    "robots": {
     "www.ruv.is": "lesið (HTTP 200)"
    },
-   "lestur": {},
+   "lestur": {
+    "www.ruv.is": {
+     "tokst": 2,
+     "mistokst": 0,
+     "bannad_robots": 0,
+     "sidasta_villa": null
+    }
+   },
    "nyjast_a_sidunni": "2026-12-21"
   },
   {
    "midill": "Vísir",
    "veitur": {
-    "https://www.visir.is/rss/allt": "ok, 142 fréttir"
+    "https://www.visir.is/rss/allt": "ok, 143 fréttir"
    },
    "robots": {
     "www.visir.is": "lesið (HTTP 200)"
