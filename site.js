@@ -153,13 +153,14 @@ AB.page = function (opt) {
 
 // ================= Textar í fætinum (áður meira.html) =================
 var EMAIL = AB.EMAIL = "hjarta@hjartaakureyrar.is";
+var AD_EMAIL = AB.AD_EMAIL = "auglysingar@hjartaakureyrar.is";  // auglýsingafyrirspurnir (Cloudflare Email Routing → Gmail)
 var MAIL = '<a href="mailto:' + EMAIL + '">' + EMAIL + '</a>';
 var INFO = {
   um: ["Um Hjarta Akureyrar", '<h3>Um Hjarta Akureyrar</h3><p>Hjarta Akureyrar safnar á einn stað fréttum, viðburðum, íþróttaleikjum, flugi, veðri, mat, lausum störfum og fasteignum á Akureyri og nágrenni. Efnið kemur frá staðbundnum miðlum, sveitarfélögum, félögum og fyrirtækjum, og frá landsmiðlum þegar frétt fjallar um Akureyri. Hver frétt vísar á upprunalegu greinina hjá miðlinum sem birti hana. Við afritum ekki efnið. Vefurinn er rekinn af Hjarta Akureyrar ehf.</p>' +
     '<h3>Appið</h3><p>App Hjarta Akureyrar fyrir iPhone er væntanlegt í App Store. Þar verður sama efni og hér, auk tilkynninga á leikdögum þinna liða.</p>'],
   samband: ["Hafa samband", '<h3>Hafa samband</h3><p>Ábendingar, leiðréttingar og spurningar: ' + MAIL + '</p><p>Ef þú átt efni sem birtist hér og vilt að það sé leiðrétt eða fjarlægt, sendu okkur línu og við bregðumst fljótt við.</p>'],
   personuvernd: ["Persónuvernd", '<h3>Persónuvernd</h3><p>Við biðjum ekki um nafn, netfang eða innskráningu, vistum ekki IP-tölur og notum engar auglýsinga- eða rakningarkökur.</p><p><a href="personuvernd.html">Lesa alla persónuverndarstefnuna ›</a></p>'],
-  auglysa: ["Auglýsa á vefnum", '<h3>Auglýsa á vefnum</h3><p>Auglýsingar á Hjarta Akureyrar koma beint frá fyrirtækjum, eru merktar sem auglýsingar og byggja ekki á því hvað notendur hafa skoðað.</p><p>Auglýsingapláss eru í þremur stöðluðum stærðum: <b>970×90</b> (borði efst; 728×90 á spjaldtölvum og 320×100 í símum), <b>300×250</b> og <b>300×600</b> (hliðardálkur). Sendu fyrirspurn á <a href="mailto:' + EMAIL + '?subject=Augl%C3%BDsing%20%C3%A1%20Hjarta%20Akureyrar">' + EMAIL + '</a>.</p>'],
+  auglysa: ["Auglýsa á vefnum", '<h3>Auglýsa á vefnum</h3><p>Auglýsingar á Hjarta Akureyrar koma beint frá fyrirtækjum, eru merktar sem auglýsingar og byggja ekki á því hvað notendur hafa skoðað.</p><p>Auglýsingapláss eru í þremur stöðluðum stærðum: <b>970×90</b> (borði efst; 728×90 á spjaldtölvum og 320×100 í símum), <b>300×250</b> og <b>300×600</b> (hliðardálkur). Sendu fyrirspurn á <a href="mailto:' + AD_EMAIL + '?subject=Augl%C3%BDsing%20%C3%A1%20Hjarta%20Akureyrar">' + AD_EMAIL + '</a>.</p>'],
   fyrirvari: ["Fyrirvari", '<h3>Fyrirvari</h3><p>Upplýsingar um viðburði, leiki, flug, opnunartíma, störf og fasteignir eru sóttar sjálfkrafa af vefjum annarra og geta breyst án fyrirvara. Staðfestu alltaf tíma og verð hjá viðkomandi áður en þú bókar, kaupir eða mætir.</p>'],
   midlar: ["Miðlarnir", '<h3>Miðlarnir sem eru lesnir</h3><ul class="media-list"></ul>']
 };
