@@ -2118,6 +2118,28 @@ def kki_name(lg, fallback):
 KKI_DATE = re.compile(r"(\d{2})-(\d{2})-(\d{4}) (\d{2}):(\d{2})")
 
 
+KKI_PARAMS = [("league_link_visible", "1"), ("team_link_visible", "1"), ("game_link_visible", "1"), ("player_link_visible", "1"),
+              ("game_link_type", "3"), ("game_link_handler", "navigateGame"), ("team_link_type", "3"), ("team_link_handler", "navigateTeam"),
+              ("date_range_selector", "1"), ("stage_levels_visible", "2"), ("show_channel_logo", "1"), ("channel_logo_size", "40x40")]
+
+
+def kki_fresh_state():
+    """„state“ er undirritað af baskethotel og fastur lykill hættir að gilda (gerðist ~mið. des. 2026: allar deildir tómar).
+    Sækjum nýjan í hverri keyrslu með sömu stillingum og KKÍ notar; fasti KKI_STATE er aðeins varaleið."""
+    global KKI_STATE
+    try:
+        kw = {"container": "6-510-container", "widget": 510}
+        kw.update({"param__" + k: v for k, v in KKI_PARAMS})
+        st = re.search(r"state:\s*'([^']+)'", kki_unesc(kki_fetch(kki_stand_url(**kw))))
+        if st:
+            KKI_STATE = st.group(1)
+            return True
+        print("X  Körfubolti: fann ekki nýjan state – nota fastann")
+    except Exception as e:
+        print("X  Körfubolti: nýr state tókst ekki (%s) – nota fastann" % e)
+    return False
+
+
 def kki_url(league, page, d_from, d_to):
     return ("https://widgets.baskethotel.com/widget-service/show?&api=%s&lang=is&nnav=1&nav_object=0&hide_full_birth_date=0"
             "&flash=0&request[0][container]=6-510-container&request[0][widget]=510&request[0][part]=schedule_and_results"
@@ -2165,6 +2187,7 @@ def read_kki(today):
     start_year = today.year if today.month >= 8 else today.year - 1
     d_from, d_to = "%d-08-01" % start_year, "%d-07-31" % (start_year + 1)
     out = []
+    kki_fresh_state()
     for lg in KKI_LEAGUES:
         rows = []
         for page in range(1, 6):
@@ -4928,6 +4951,11 @@ def main():
     def get_feed(feed):
         # Fyrst venjulega; ef það bregst reynum við aftur með vafra-haus og öðrum slóðum (sumar síður loka á vélmenni)
         url = feed["url"]
+        # robots.txt gildir líka um veiturnar (2026-12-18, Hermann): mbl.is svarar robots.txt með 403 til GitHub → telst bann,
+        # veitan er ekki sótt. Ef vefurinn opnar aftur kemur hún sjálfkrafa inn.
+        if not allowed(url):
+            DIAG["veitur"][url] = "robots.txt bannar – ekki sótt"
+            return None, "robots.txt bannar aðgang [%s]" % url
         tries = [(url, UA), (url, BROWSER_UA)]
         err = None
         for n, (u, h) in enumerate(tries):
