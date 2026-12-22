@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-22T13:50:58+00:00",
+ "uppfaert": "2026-12-22T14:01:00+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -198,9 +198,9 @@
    "midill": "Hlíðarfjall",
    "straumur_virkar": true,
    "villa": null,
-   "nyjast": "2026-12-17",
-   "dagar": 5,
-   "vidvorun": true
+   "nyjast": "2026-12-22",
+   "dagar": 0,
+   "vidvorun": false
   },
   {
    "midill": "Samherji",
@@ -289,7 +289,7 @@
    },
    "lestur": {
     "www.visir.is": {
-     "tokst": 4,
+     "tokst": 1,
      "mistokst": 0,
      "bannad_robots": 0,
      "sidasta_villa": null
