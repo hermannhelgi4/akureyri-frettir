@@ -1,17 +1,17 @@
 {
- "upd": "22.12 13:22",
+ "upd": "22.12 14:24",
  "now": {
-  "T": -1.2,
+  "T": -1.3,
   "F": 3.0,
   "D": "SSA",
   "W": "Heiðskírt",
   "R": 0.0,
-  "night": false
+  "night": true
  },
  "days": [
   {
    "date": "2026-12-23",
-   "T": -1.0,
+   "T": 0.0,
    "F": 2.0,
    "D": "VSV",
    "W": "Alskýjað",
@@ -19,18 +19,18 @@
   },
   {
    "date": "2026-12-24",
-   "T": 0.0,
-   "F": 3.0,
-   "D": "SSV",
-   "W": "Snjókoma",
+   "T": 1.0,
+   "F": 4.0,
+   "D": "VSV",
+   "W": "Lítils háttar slydda",
    "R": null
   },
   {
    "date": "2026-12-25",
-   "T": 6.0,
-   "F": 4.0,
-   "D": "SV",
-   "W": "Lítils háttar rigning",
+   "T": 1.0,
+   "F": 18.0,
+   "D": "VSV",
+   "W": "Lítils háttar snjókoma",
    "R": null
   }
  ]
