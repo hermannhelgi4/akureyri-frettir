@@ -814,10 +814,36 @@ def decide(v, res, t, stale_days):
     return "halda", "heimasíðan svaraði ekki í dag" if v.get("h") else "engin heimild"
 
 
+def _hatid_prefix(lykill):
+    """„hatid:bautinn:b257b702“ → „hatid:bautinn:“ (sami staður, óháð texta). Annars None."""
+    m = re.match(r"(hatid:[^:]+:)", lykill or "")
+    return m.group(1) if m else None
+
+
+def dedupe_hatid(till):
+    """Aðeins EIN hátíðartillaga á stað bíður: sú nýjasta (síðust í listanum). Áður bættist ný við í hvert sinn sem
+    heimasíðan bætti við línu (t.d. 31.12., svo 1.1.) og eldri sátu eftir – sama tillagan birtist þrisvar. Ósvaraðar eldri eru felldar út."""
+    bida = till.get("bida", [])
+    last = {}
+    for i, x in enumerate(bida):
+        pre = _hatid_prefix(x.get("lykill"))
+        if pre:
+            last[pre] = i
+    keep = [x for i, x in enumerate(bida)
+            if not _hatid_prefix(x.get("lykill")) or last[_hatid_prefix(x["lykill"])] == i or str(x.get("svar", "")).strip()]
+    n = len(bida) - len(keep)
+    till["bida"] = keep
+    return n
+
+
 def propose(till, p):
-    """Bætir við tillögu nema hún bíði þegar eða hafi verið afgreidd áður."""
+    """Bætir við tillögu nema hún bíði þegar eða hafi verið afgreidd áður.
+    Hátíðartillaga kemur Í STAÐ eldri ósvaraðrar tillögu sama staðar (texti heimasíðunnar breyttist)."""
     if p["lykill"] in till.get("hafnad", []) or any(x["lykill"] == p["lykill"] for x in till.get("bida", [])):
         return False
+    pre = _hatid_prefix(p["lykill"])
+    if pre:
+        till["bida"] = [x for x in till.get("bida", []) if not (x.get("lykill", "").startswith(pre) and not str(x.get("svar", "")).strip())]
     p.setdefault("svar", "")
     till.setdefault("bida", []).append(p)
     return True
@@ -842,6 +868,9 @@ def run(net):
     changes = []
 
     rep["afgreitt"] = apply_answers(data, till, sersok, changes, t)
+    n_dup = dedupe_hatid(till)
+    if n_dup:
+        print("   Eldri hátíðartillögur felldar út (ný útgáfa sama staðar): %d" % n_dup)
 
     # ---- Hver staður: heimasíða (sjálfvirkt) → handvirk skráning (Google o.fl.) → annars óstaðfestur ----
     news = load("news.json", []) or []

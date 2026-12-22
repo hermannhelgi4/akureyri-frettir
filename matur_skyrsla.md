@@ -4,26 +4,17 @@
 
 - Staðfestir opnunartímar síðustu 120 daga: **46 af 46**
 - Heimasíða staðarins: 17 · handvirk skráning (Google o.fl.): 25 · engin heimild í dag: 4
-- Breytingar í dag: 0 · Stórar breytingar sem bíða: 0 · Tillögur sem bíða samþykkis: 14
+- Breytingar í dag: 0 · Stórar breytingar sem bíða: 0 · Tillögur sem bíða samþykkis: 5
 
-> **Áminning:** Hátíðartímar vantar fyrir 46 staði fyrir jól (23.12., 24.12., 25.12., 26.12.). Settu þá í matur_sersok.json. Annars sýnir vefurinn „Óvíst í dag“ hjá þeim.
+> **Áminning:** Hátíðartímar vantar fyrir 21 stað fyrir jól (23.12., 24.12., 25.12., 26.12.). Settu þá í matur_sersok.json. Annars sýnir vefurinn „Óvíst í dag“ hjá þeim.
 
 ## Tillögur sem bíða samþykkis (matur_tillogur.json)
 
-- hátíð: Bautinn: hátíðartímar á heimasíðu
-- hátíð: Rub23: hátíðartímar á heimasíðu
-- hátíð: Pizzasmiðjan: hátíðartímar á heimasíðu
 - nýr: Flugkaffi Backpackers (nýr á lista Visit Akureyri)
 - nýr: Jaðar Bistro (nýr á lista Visit Akureyri)
 - nýr: Kurdo Kebab (nýr á lista Visit Akureyri)
 - nýr: Leyni (nýr á lista Visit Akureyri)
 - nýr: Veganesti (nýr á lista Visit Akureyri)
-- hátíð: Bautinn: hátíðartímar á heimasíðu
-- hátíð: Rub23: hátíðartímar á heimasíðu
-- hátíð: Pizzasmiðjan: hátíðartímar á heimasíðu
-- hátíð: Bautinn: hátíðartímar á heimasíðu
-- hátíð: Rub23: hátíðartímar á heimasíðu
-- hátíð: Pizzasmiðjan: hátíðartímar á heimasíðu
 
 ## Upptök hvers staðar
 
