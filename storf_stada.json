@@ -970,7 +970,7 @@
    "ak": false
   },
   "vatnsborun-ehf-oskar-eftir-reyndum-borstjora": {
-   "lm": "2026-12-10T12:40:25Z",
+   "lm": "2026-12-22T13:03:07Z",
    "ak": false
   },
   "data-ai-governance-lead": {
@@ -1892,7 +1892,7 @@
    "ak": false
   },
   "vefstjori-18": {
-   "lm": "2026-12-21T13:48:54Z",
+   "lm": "2026-12-22T14:03:59Z",
    "ak": false
   },
   "skurdhjukrunarfrdingur-hjukrunarfrdingur-a-skurdstofu": {
@@ -2087,9 +2087,45 @@
   "gefandi-starf-i-reykjanesb": {
    "lm": "2026-12-22T11:38:10Z",
    "ak": false
+  },
+  "sala-og-afgreidsla-a-thjonustustod-olis-hellu-1": {
+   "lm": "2026-12-22T12:15:24Z",
+   "ak": false
+  },
+  "starfsmadur-oskast-a-lager-tiltekt-5": {
+   "lm": "2026-12-22T13:49:28Z",
+   "ak": false
+  },
+  "senior-fullstack-engineer-ai": {
+   "lm": "2026-12-22T12:52:05Z",
+   "ak": false
+  },
+  "deildarstjori-258": {
+   "lm": "2026-12-22T13:35:17Z",
+   "ak": false
+  },
+  "fjolbreytt-og-gefandi-starf-i-reykjavik": {
+   "lm": "2026-12-22T13:49:51Z",
+   "ak": false
+  },
+  "forstodumadur-hnotuberg": {
+   "lm": "2026-12-22T14:13:10Z",
+   "ak": false
+  },
+  "tanntknir-i-tannlknadeild-1": {
+   "lm": "2026-12-22T14:19:40Z",
+   "ak": false
+  },
+  "sumarstorf-2027-hjukrunar-og-lknanemar-i-vaktstjorastodur-soltuni-i-reykjavik": {
+   "lm": "2026-12-22T14:33:16Z",
+   "ak": false
+  },
+  "sumarstorf-2027-hjukrunar-og-lknanemar-i-vaktstjorastodur-soltuni-solvangi-i-hafnarfirdi": {
+   "lm": "2026-12-22T14:37:22Z",
+   "ak": false
   }
  },
- "fjoldi": 469,
+ "fjoldi": 478,
  "sidast": {
   "alfred": [
    {
