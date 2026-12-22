@@ -592,40 +592,6 @@
    ]
   },
   {
-   "t": "Starfsmaður í bókhaldi á Akureyri",
-   "f": "Frost",
-   "logo": "https://images.alfred.is/logo/is-077b00e5-0dd1-4823-8528-8a128c145cfa.jpeg",
-   "a": "Fjölnisgata 4B, 603 Akureyri",
-   "teg": [
-    "Fullt starf"
-   ],
-   "birt": "2026-12-07",
-   "frestur": "2026-12-21",
-   "url": "https://alfred.is/starf/starfsmadur-i-bokhaldi-a-akureyri",
-   "aug": [
-    {
-     "h": "alfred",
-     "url": "https://alfred.is/starf/starfsmadur-i-bokhaldi-a-akureyri"
-    }
-   ]
-  },
-  {
-   "t": "Verkefnastjóri sviðsskrifstofu",
-   "f": "Háskólinn á Akureyri",
-   "logo": "https://images.ctfassets.net/8k0h54kbe6bj/5VQXDtb3LOctZyWjPf2Sfq/e9d8de59736749d63393a524d86a875d/HA-lo_go_-23.png",
-   "a": "Norðurslóð 2, 600 Akureyri",
-   "teg": [],
-   "birt": "2026-12-03",
-   "frestur": "2026-12-21",
-   "url": "https://island.is/starfatorg/x-1179de9c-f1de-48cb-bbab-92e9c4036d8a",
-   "aug": [
-    {
-     "h": "starfatorg",
-     "url": "https://island.is/starfatorg/x-1179de9c-f1de-48cb-bbab-92e9c4036d8a"
-    }
-   ]
-  },
-  {
    "t": "Sumarafleysingar lækna og læknanema hjá Heilbrigðisstofnun Norðurlands (HSN) - Heilsugæslustöðin á Akureyri, Sunnuhlíð",
    "f": "Heilbrigðisstofnun Norðurlands",
    "logo": "https://images.ctfassets.net/8k0h54kbe6bj/6GDzLOjPmYDFHOOFAuyxGX/169f5e27b1e6e2267124e202600c1f6d/hsnlogo.png",
@@ -654,40 +620,6 @@
     {
      "h": "starfatorg",
      "url": "https://island.is/starfatorg/x-11e1ef94-7c7a-465b-a500-34989f48ec27"
-    }
-   ]
-  },
-  {
-   "t": "Microsoft 365 sérfræðingur",
-   "f": "Advania",
-   "logo": "https://images.alfred.is/logo/bcff9ff7-89f3-4ae1-8491-6ea5340b0cf6.png",
-   "a": "Austursíða 6, 603 Akureyri",
-   "teg": [
-    "Fullt starf"
-   ],
-   "birt": "2026-11-30",
-   "frestur": "2026-12-21",
-   "url": "https://alfred.is/starf/microsoft-365-serfrdingur",
-   "aug": [
-    {
-     "h": "alfred",
-     "url": "https://alfred.is/starf/microsoft-365-serfrdingur"
-    }
-   ]
-  },
-  {
-   "t": "Hjúkrunarfræðingur á endurhæfingardeild Sjúkrahússins á Akureyri",
-   "f": "Sjúkrahúsið á Akureyri",
-   "logo": "https://images.ctfassets.net/8k0h54kbe6bj/71K3eubkLHBLeGsmKHtoQY/c6d526618c95acb8328ab19eb27ac455/SAk_lit.svg",
-   "a": "v/Eyrarlandsveg, 600 Akureyri",
-   "teg": [],
-   "birt": "2026-11-26",
-   "frestur": "2026-12-21",
-   "url": "https://island.is/starfatorg/x-a3b10e5b-d392-4a6e-bcc3-0689bae574d2",
-   "aug": [
-    {
-     "h": "starfatorg",
-     "url": "https://island.is/starfatorg/x-a3b10e5b-d392-4a6e-bcc3-0689bae574d2"
     }
    ]
   },

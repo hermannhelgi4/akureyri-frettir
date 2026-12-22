@@ -2590,17 +2590,6 @@
     "h": "starfatorg"
    },
    {
-    "t": "Verkefnastjóri sviðsskrifstofu",
-    "f": "Háskólinn á Akureyri",
-    "logo": "https://images.ctfassets.net/8k0h54kbe6bj/5VQXDtb3LOctZyWjPf2Sfq/e9d8de59736749d63393a524d86a875d/HA-lo_go_-23.png",
-    "a": "Norðurslóð 2, 600 Akureyri",
-    "teg": [],
-    "birt": "2026-12-03",
-    "frestur": "2026-12-21",
-    "url": "https://island.is/starfatorg/x-1179de9c-f1de-48cb-bbab-92e9c4036d8a",
-    "h": "starfatorg"
-   },
-   {
     "t": "Sumarafleysingar lækna og læknanema hjá Heilbrigðisstofnun Norðurlands (HSN) - Heilsugæslustöðin á Akureyri, Sunnuhlíð",
     "f": "Heilbrigðisstofnun Norðurlands",
     "logo": "https://images.ctfassets.net/8k0h54kbe6bj/6GDzLOjPmYDFHOOFAuyxGX/169f5e27b1e6e2267124e202600c1f6d/hsnlogo.png",
@@ -2620,17 +2609,6 @@
     "birt": "2026-12-01",
     "frestur": "2027-01-11",
     "url": "https://island.is/starfatorg/x-11e1ef94-7c7a-465b-a500-34989f48ec27",
-    "h": "starfatorg"
-   },
-   {
-    "t": "Hjúkrunarfræðingur á endurhæfingardeild Sjúkrahússins á Akureyri",
-    "f": "Sjúkrahúsið á Akureyri",
-    "logo": "https://images.ctfassets.net/8k0h54kbe6bj/71K3eubkLHBLeGsmKHtoQY/c6d526618c95acb8328ab19eb27ac455/SAk_lit.svg",
-    "a": "v/Eyrarlandsveg, 600 Akureyri",
-    "teg": [],
-    "birt": "2026-11-26",
-    "frestur": "2026-12-21",
-    "url": "https://island.is/starfatorg/x-a3b10e5b-d392-4a6e-bcc3-0689bae574d2",
     "h": "starfatorg"
    },
    {
@@ -2724,17 +2702,13 @@
   "vmst": []
  },
  "sed": {
-  "https://alfred.is/starf/starfsmadur-i-bokhaldi-a-akureyri": "",
   "https://alfred.is/starf/icewear-godafossi-solufulltruar": "",
-  "https://alfred.is/starf/microsoft-365-serfrdingur": "",
   "https://alfred.is/starf/apotekarinn-glerartorgi-akureyri-framtidarstarf": "",
   "https://alfred.is/starf/serfrdingur-i-stjorn-og-eftirlitskerfum-control-sme": "",
   "https://alfred.is/starf/verkefnastjori-framkvmda": "",
   "https://island.is/starfatorg/x-efd867ff-5001-45f9-8a66-173eeb56b5a5": "",
-  "https://island.is/starfatorg/x-1179de9c-f1de-48cb-bbab-92e9c4036d8a": "",
   "https://island.is/starfatorg/x-e99ea55b-edbc-4771-9d56-eabcbd16671a": "",
   "https://island.is/starfatorg/x-11e1ef94-7c7a-465b-a500-34989f48ec27": "",
-  "https://island.is/starfatorg/x-a3b10e5b-d392-4a6e-bcc3-0689bae574d2": "",
   "https://island.is/starfatorg/x-577ca744-6d78-479f-b251-bcbbca3cc141": "",
   "https://jobs.50skills.com/akureyri/40828": "",
   "https://alfred.is/starf/amtsbokasafnid-verkefnastjori-ungmennastarfs": "2026-12-11",
