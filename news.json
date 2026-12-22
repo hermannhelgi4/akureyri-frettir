@@ -1,5 +1,41 @@
 [
   {
+    "title": "Róbert Elís Hlynsson í Þór",
+    "link": "https://www.thorsport.is/is/frettir-greinar/robert-elis-hlynsson-i-thor",
+    "summary": "Knattspyrnudeild Þórs hefur gert þriggja ára samning við Róbert Elís Hlynsson en hann gengur til liðs við Þór frá KR. Róbert Elís er 19 ára gamall fjölhæfur leikmaður og hefur þrátt fyrir ungan aldur leikið 85 leiki í meistaraflokki og þar af 31 lei...",
+    "date": "2026-12-22T15:00:00+00:00",
+    "image": "https://www.thorsport.is/static/news/sm/screenshot-2026-12-22-at-14.42.26.png?v=1",
+    "source": "Þór",
+    "category": "Íþróttir",
+    "cats": [
+      "Íþróttir"
+    ]
+  },
+  {
+    "title": "Opnað í Hlíðarfjalli í fyrramálið kl. 10",
+    "link": "https://www.akureyri.is/opnad-i-hlidarfjalli-i-fyrramalid-kl-10",
+    "summary": "Það markmið að opna skíðasvæðið í Hlíðarfjalli á Þorláksmessu mun nást því neðra svæðið verður opnað á morgun, 23. desember, og verður opið frá kl. 10-16.",
+    "date": "2026-12-22T14:53:03+00:00",
+    "image": "https://akureyri.payload.is/api/media/file/hlidarfjall-desember-2026-1536x2048.jpg",
+    "source": "Akureyrarbær",
+    "category": "Bærinn",
+    "cats": [
+      "Bærinn"
+    ]
+  },
+  {
+    "title": "Jólakveðja 2026",
+    "link": "https://www.svalbardsstrond.is/is/mannlifid/frettir/jolakvedja-2026",
+    "summary": "Svalbarðsstrandarhreppur óskar starfsmönnum sínum og landsmönnum öllum gleðilegra jóla og farsældar á nýju ári. Þökkum ánægjulegt samstarf á árinu.",
+    "date": "2026-12-22T14:50:00+00:00",
+    "image": "https://www.svalbardsstrond.is/static/news/sm/1797951092_jolakvedja2026.png",
+    "source": "Svalbarðsstrandarhreppur",
+    "category": "Nærsveitir",
+    "cats": [
+      "Nærsveitir"
+    ]
+  },
+  {
     "title": "Hallland og Meyjarhóll íbúðarsvæði ÍB22, Svalbarðsstrandarhreppi – kynning tillögu á vinnslustigi",
     "link": "https://www.svalbardsstrond.is/is/mannlifid/frettir/hallland-og-meyjarholl-ibudarsvaedi-ib22-svalbardsstrandarhreppi-kynning-tillogu-a-vinnslustigi",
     "summary": "Sveitarstjórn Svalbarðsstrandarhrepps samþykkti á fundi sínum 1. desember sl. að kynna vinnslutillögu að deiliskipulagi fyrir íbúðarsvæði ÍB22 í landi Halllands og Meyjarhóls skv. 4 mgr. 40 gr. skipulagslaga nr. 123/2010.",
@@ -2423,18 +2459,6 @@
     "category": "Menntun",
     "cats": [
       "Bærinn"
-    ]
-  },
-  {
-    "title": "Jólakveðja 2026",
-    "link": "https://www.svalbardsstrond.is/is/mannlifid/frettir/jolakvedja-2026",
-    "summary": "Svalbarðsstrandarhreppur óskar starfsmönnum sínum og landsmönnum öllum gleðilegra jóla og farsældar á nýju ári. Þökkum ánægjulegt samstarf á árinu.",
-    "date": "2026-12-16T13:48:00+00:00",
-    "image": "https://www.svalbardsstrond.is/static/news/sm/jolakvedja2026.png",
-    "source": "Svalbarðsstrandarhreppur",
-    "category": "Nærsveitir",
-    "cats": [
-      "Nærsveitir"
     ]
   },
   {
@@ -5326,18 +5350,6 @@
     ]
   },
   {
-    "title": "Uppfærsla á bókhaldskerfi hefur áhrif á þjónustugátt",
-    "link": "https://www.akureyri.is/uppfaersla-a-bokhaldskerfi-hefur-ahrif-a-thjonustugatt",
-    "summary": "Vegna uppfærslu á bókhaldskerfi Akureyrarbæjar verður ekki hægt að fletta upp viðskiptastöðu og reikningum eða skoða stöðu á Frístundastyrkjum í þjónustugátt Akureyrarbæjar.",
-    "date": "2026-11-20T09:36:38+00:00",
-    "image": "https://akureyri.payload.is/api/media/file/radhus-akureyrar-2000x1333.jpg",
-    "source": "Akureyrarbær",
-    "category": "Bærinn",
-    "cats": [
-      "Bærinn"
-    ]
-  },
-  {
     "title": "Hjartaljósin á borði innviðaráðuneytsins",
     "link": "https://www.vma.is/is/skolinn/frettir/hjartaljosin-a-bordi-innvidaraduneytsins",
     "summary": "Hjartalaga ljós",
@@ -5982,18 +5994,6 @@
     "category": "Menntun",
     "cats": [
       "Bærinn"
-    ]
-  },
-  {
-    "title": "Fjórir Þórsarar í æfingahópum U15-U17",
-    "link": "https://www.thorsport.is/is/frettir-greinar/fjorir-thorsarar-i-aefingahopum-u15-u17",
-    "summary": "Landsliðsþjálfarar U17, U16 og U15 hafa valið æfingahópa sem koma saman til æfinga síðar í þessum mánuði. Í hópunum þremur eru fjórir leikmenn úr yngri flokka starfi Þórs.",
-    "date": "2026-11-06T13:15:00+00:00",
-    "image": "https://www.thorsport.is/static/news/sm/ksiu17rett.jpg?v=1793971302",
-    "source": "Þór",
-    "category": "Íþróttir",
-    "cats": [
-      "Íþróttir"
     ]
   },
   {
