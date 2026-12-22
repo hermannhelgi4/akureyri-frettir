@@ -1,13 +1,13 @@
 {
- "uppfaert": "2026-12-22T05:40:59+00:00",
+ "uppfaert": "2026-12-22T06:00:58+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
    "midill": "Akureyri.net",
    "straumur_virkar": true,
    "villa": null,
-   "nyjast": "2026-12-21",
-   "dagar": 1,
+   "nyjast": "2026-12-22",
+   "dagar": 0,
    "vidvorun": false
   },
   {
@@ -252,7 +252,7 @@
     "www.mbl.is": {
      "tokst": 0,
      "mistokst": 0,
-     "bannad_robots": 127,
+     "bannad_robots": 128,
      "sidasta_villa": null
     }
    },
@@ -271,7 +271,7 @@
    },
    "lestur": {
     "www.ruv.is": {
-     "tokst": 1,
+     "tokst": 2,
      "mistokst": 0,
      "bannad_robots": 0,
      "sidasta_villa": null
