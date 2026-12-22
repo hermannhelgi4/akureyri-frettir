@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-22T16:11:00+00:00",
+ "uppfaert": "2026-12-22T16:21:35+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -36,11 +36,11 @@
   },
   {
    "midill": "Dal.is",
-   "straumur_virkar": true,
-   "villa": null,
+   "straumur_virkar": false,
+   "villa": "<urlopen error timed out> [https://dal.is/feed]",
    "nyjast": "2026-12-20",
    "dagar": 2,
-   "vidvorun": false
+   "vidvorun": true
   },
   {
    "midill": "SBA-Norðurleið",
@@ -141,7 +141,7 @@
   {
    "midill": "Menningarfélag Akureyrar",
    "straumur_virkar": false,
-   "villa": "not well-formed (invalid token): line 5, column 169 [https://www.mak.is/is/feed]",
+   "villa": "HTTP Error 415: Unsupported Media Type [https://www.mak.is/is/feed]",
    "nyjast": "2026-10-13",
    "dagar": 70,
    "vidvorun": true
@@ -269,7 +269,14 @@
    "robots": {
     "www.ruv.is": "lesið (HTTP 200)"
    },
-   "lestur": {},
+   "lestur": {
+    "www.ruv.is": {
+     "tokst": 1,
+     "mistokst": 0,
+     "bannad_robots": 0,
+     "sidasta_villa": null
+    }
+   },
    "nyjast_a_sidunni": "2026-12-22"
   },
   {
@@ -278,16 +285,9 @@
     "https://www.visir.is/rss/allt": "ok, 195 fréttir"
    },
    "robots": {
-    "www.visir.is": "lesið (HTTP 200)"
+    "www.visir.is": "ekki athugað"
    },
-   "lestur": {
-    "www.visir.is": {
-     "tokst": 5,
-     "mistokst": 0,
-     "bannad_robots": 0,
-     "sidasta_villa": null
-    }
-   },
+   "lestur": {},
    "nyjast_a_sidunni": "2026-12-22"
   }
  ]
