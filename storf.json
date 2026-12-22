@@ -23,6 +23,92 @@
  },
  "storf": [
   {
+   "t": "Sumarstörf: Velferðarsvið Akureyrarbæjar",
+   "f": "Akureyrarbær",
+   "logo": "https://images.alfred.is/logo/4c7cd6c3-5038-4744-b963-39bac8f37b6c.png",
+   "a": "Akureyri",
+   "teg": [],
+   "birt": "2026-12-22",
+   "frestur": "2027-01-24",
+   "url": "https://jobs.50skills.com/akureyri/46272",
+   "aug": [
+    {
+     "h": "akureyri",
+     "url": "https://jobs.50skills.com/akureyri/46272"
+    }
+   ]
+  },
+  {
+   "t": "Brekkuskóli: Umsjónarkennari á miðstigi",
+   "f": "Akureyrarbær",
+   "logo": "https://images.alfred.is/logo/4c7cd6c3-5038-4744-b963-39bac8f37b6c.png",
+   "a": "Akureyri",
+   "teg": [
+    "Fullt starf"
+   ],
+   "birt": "2026-12-22",
+   "frestur": "2027-01-04",
+   "url": "https://jobs.50skills.com/akureyri/46263",
+   "aug": [
+    {
+     "h": "akureyri",
+     "url": "https://jobs.50skills.com/akureyri/46263"
+    }
+   ]
+  },
+  {
+   "t": "Íþróttamannvirki Akureyrarbæjar: Starfsmaður í íþróttamannvirkjum",
+   "f": "Akureyrarbær",
+   "logo": "https://images.alfred.is/logo/4c7cd6c3-5038-4744-b963-39bac8f37b6c.png",
+   "a": "Akureyri",
+   "teg": [
+    "Hlutastarf"
+   ],
+   "birt": "2026-12-22",
+   "frestur": "2027-01-10",
+   "url": "https://jobs.50skills.com/akureyri/46241",
+   "aug": [
+    {
+     "h": "akureyri",
+     "url": "https://jobs.50skills.com/akureyri/46241"
+    }
+   ]
+  },
+  {
+   "t": "Aðjúnkt II í klínískri sálfræði",
+   "f": "Háskólinn á Akureyri",
+   "logo": "https://images.ctfassets.net/8k0h54kbe6bj/5VQXDtb3LOctZyWjPf2Sfq/e9d8de59736749d63393a524d86a875d/HA-lo_go_-23.png",
+   "a": "Norðurslóð 2, 600 Akureyri",
+   "teg": [],
+   "birt": "2026-12-22",
+   "frestur": "2027-01-04",
+   "url": "https://island.is/starfatorg/x-84a293f7-59cd-49e9-903e-3280dcff23b3",
+   "aug": [
+    {
+     "h": "starfatorg",
+     "url": "https://island.is/starfatorg/x-84a293f7-59cd-49e9-903e-3280dcff23b3"
+    }
+   ]
+  },
+  {
+   "t": "Starfsmaður í verksmiðju TDK Foil Iceland ehf á Akureyri",
+   "f": "TDK Foil Iceland ehf",
+   "logo": "https://images.alfred.is/logo/02aabec5-c54f-4735-8045-7dc74a9b2ca6.png",
+   "a": "Krossanes 4, 603 Akureyri",
+   "teg": [
+    "Fullt starf"
+   ],
+   "birt": "2026-12-22",
+   "frestur": "2027-01-15",
+   "url": "https://alfred.is/starf/starfsmadur-i-verksmidju-tdk-foil-iceland-ehf-a-akureyri-4",
+   "aug": [
+    {
+     "h": "alfred",
+     "url": "https://alfred.is/starf/starfsmadur-i-verksmidju-tdk-foil-iceland-ehf-a-akureyri-4"
+    }
+   ]
+  },
+  {
    "t": "Giljaskóli: Íþróttakennari",
    "f": "Akureyrarbær",
    "logo": "https://images.alfred.is/logo/4c7cd6c3-5038-4744-b963-39bac8f37b6c.png",
@@ -620,6 +706,38 @@
     {
      "h": "starfatorg",
      "url": "https://island.is/starfatorg/x-11e1ef94-7c7a-465b-a500-34989f48ec27"
+    }
+   ]
+  },
+  {
+   "t": "Hjúkrunarfræðingur á gjörgæsludeild Sjúkrahússins á Akureyri",
+   "f": "Sjúkrahúsið á Akureyri",
+   "logo": "https://images.ctfassets.net/8k0h54kbe6bj/71K3eubkLHBLeGsmKHtoQY/c6d526618c95acb8328ab19eb27ac455/SAk_lit.svg",
+   "a": "Eyrarlandsvegur, 600 Akureyri",
+   "teg": [],
+   "birt": "2026-12-01",
+   "frestur": "2027-01-04",
+   "url": "https://island.is/starfatorg/x-03deee9b-a44a-42b2-9490-9196061d21e7",
+   "aug": [
+    {
+     "h": "starfatorg",
+     "url": "https://island.is/starfatorg/x-03deee9b-a44a-42b2-9490-9196061d21e7"
+    }
+   ]
+  },
+  {
+   "t": "Sérfræðilæknir í lyflækningum við Sjúkrahúsið á Akureyri",
+   "f": "Sjúkrahúsið á Akureyri",
+   "logo": "https://images.ctfassets.net/8k0h54kbe6bj/71K3eubkLHBLeGsmKHtoQY/c6d526618c95acb8328ab19eb27ac455/SAk_lit.svg",
+   "a": "Eyrarlandsvegi, 600 Akureyri",
+   "teg": [],
+   "birt": "2026-11-30",
+   "frestur": "2027-01-18",
+   "url": "https://island.is/starfatorg/x-754f5ccd-63b7-4776-b757-1a22b83f67e8",
+   "aug": [
+    {
+     "h": "starfatorg",
+     "url": "https://island.is/starfatorg/x-754f5ccd-63b7-4776-b757-1a22b83f67e8"
     }
    ]
   },
