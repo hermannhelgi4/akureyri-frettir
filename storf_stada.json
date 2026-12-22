@@ -1188,10 +1188,6 @@
    "lm": "2026-12-14T14:10:09Z",
    "ak": false
   },
-  "experienced-chef-available-to-start-right-away": {
-   "lm": "2026-12-14T08:11:38Z",
-   "ak": false
-  },
   "tonmenntakennari-skardshlidarskoli-5": {
    "lm": "2026-12-14T09:42:13Z",
    "ak": false
@@ -2123,9 +2119,17 @@
   "sumarstorf-2027-hjukrunar-og-lknanemar-i-vaktstjorastodur-soltuni-solvangi-i-hafnarfirdi": {
    "lm": "2026-12-22T14:37:22Z",
    "ak": false
+  },
+  "markadsmanneskja-med-tknidellu": {
+   "lm": "2026-12-22T15:19:46Z",
+   "ak": false
+  },
+  "adstodarforstodumadur-i-felagsmidstodinni-kjarnanum-1": {
+   "lm": "2026-12-22T15:26:07Z",
+   "ak": false
   }
  },
- "fjoldi": 478,
+ "fjoldi": 479,
  "sidast": {
   "alfred": [
    {
