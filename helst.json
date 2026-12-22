@@ -28,6 +28,34 @@
   ]
  },
  {
+  "id": "f4e17ee1e7",
+  "title": "Opnað í Hlíðarfjalli í fyrramálið kl. 10",
+  "summary": "Það markmið að opna skíðasvæðið í Hlíðarfjalli á Þorláksmessu mun nást því neðra svæðið verður opnað á morgun, 23. desember, og verður opið frá kl. 10-16.",
+  "image": "https://akureyri.payload.is/api/media/file/hlidarfjall-desember-2026-1536x2048.jpg",
+  "first": "2026-12-22T14:16:10+00:00",
+  "last": "2026-12-22T15:15:00+00:00",
+  "sources": [
+   {
+    "source": "Akureyrarbær",
+    "title": "Opnað í Hlíðarfjalli í fyrramálið kl. 10",
+    "link": "https://www.akureyri.is/opnad-i-hlidarfjalli-i-fyrramalid-kl-10",
+    "date": "2026-12-22T14:53:03+00:00"
+   },
+   {
+    "source": "RÚV",
+    "title": "Opna Hlíðarfjall á morgun",
+    "link": "https://www.ruv.is/frettir/innlent/2026-12-22-opna-hlidarfjall-a-morgun-496726/",
+    "date": "2026-12-22T14:16:10+00:00"
+   },
+   {
+    "source": "Akureyri.net",
+    "title": "Fyrsti dagurinn í Hlíðarfjalli á morgun",
+    "link": "https://www.akureyri.net/is/moya/news/fyrsti-dagurinn-i-hlidarfjalli-a-morgun",
+    "date": "2026-12-22T15:15:00+00:00"
+   }
+  ]
+ },
+ {
   "id": "f5527ddf14",
   "title": "Jólasveinarnir gáfu 1.171 klementínur á Jólatorginu",
   "summary": "Síðasti dagur Jólatorgsins var í gær og má með sanni segja að það hafi mælst vel fyrir og sé að festa sig í sessi. Torgið var að þessu sinni opið í 10 daga með…",
@@ -52,28 +80,6 @@
     "title": "Jólasveinarnir gáfu 1.171 klementínu á Ráðhústorgi",
     "link": "https://www.vikubladid.is/is/moya/news/jolasveinarnir-gafu-1171-klementinu-a-radhustorgi",
     "date": "2026-12-22T11:14:00+00:00"
-   }
-  ]
- },
- {
-  "id": "2f616c4347",
-  "title": "Opnað í Hlíðarfjalli í fyrramálið kl. 10",
-  "summary": "Það markmið að opna skíðasvæðið í Hlíðarfjalli á Þorláksmessu mun nást því neðra svæðið verður opnað á morgun, 23. desember, og verður opið frá kl. 10-16.",
-  "image": "https://akureyri.payload.is/api/media/file/hlidarfjall-desember-2026-1536x2048.jpg",
-  "first": "2026-12-22T14:16:10+00:00",
-  "last": "2026-12-22T14:53:03+00:00",
-  "sources": [
-   {
-    "source": "Akureyrarbær",
-    "title": "Opnað í Hlíðarfjalli í fyrramálið kl. 10",
-    "link": "https://www.akureyri.is/opnad-i-hlidarfjalli-i-fyrramalid-kl-10",
-    "date": "2026-12-22T14:53:03+00:00"
-   },
-   {
-    "source": "RÚV",
-    "title": "Opna Hlíðarfjall á morgun",
-    "link": "https://www.ruv.is/frettir/innlent/2026-12-22-opna-hlidarfjall-a-morgun-496726/",
-    "date": "2026-12-22T14:16:10+00:00"
    }
   ]
  },
