@@ -1,5 +1,30 @@
 [
   {
+    "title": "Róbert frá KR til Þórs",
+    "link": "https://www.visir.is/g/20262981392d/robert-fra-kr-til-thors",
+    "summary": "Þórsarar hafa fest kaup á Róberti Elís Hlynssyni frá KR. Hann mun því leika á Akureyri í Bestu deild karla næsta sumar.",
+    "date": "2026-12-22T15:30:14+00:00",
+    "image": "https://www.visir.is/i/75EED69470BC2C18D348D0AEFDCA5A427EC5AEC4A98C58E99B81B17315158093_1600x900.jpg",
+    "source": "Vísir",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir",
+      "Íþróttir"
+    ]
+  },
+  {
+    "title": "Móeiður og Embla skrifa undir hjá KA",
+    "link": "https://www.ka.is/knattspyrna/frettir/embla-og-moeidur-skrifa-undir-hja-ka",
+    "summary": "Penninn er áfram sjóðheitur hjá nýstofnuðu kvennaliði KA í knattspyrnu en í dag skrifuðu þær Embla Mist Steingrímsdóttir og Móeiður Alma Gísladóttir undir samning hjá liðinu. Síðar í dag leikur liðið sinn fyrsta æfingaleik er stelpurnar sækja Tindastól heim á Sauðárkrók",
+    "date": "2026-12-22T15:25:00+00:00",
+    "image": "https://www.ka.is/static/news/sm/fotbolti-kvk2026-emblamoa.jpg",
+    "source": "KA",
+    "category": "Íþróttir",
+    "cats": [
+      "Íþróttir"
+    ]
+  },
+  {
     "title": "Róbert Elís gerði þriggja ára samning við Þór (Staðfest) - Sendi kveðju frá Flórída",
     "link": "https://fotbolti.net/news/22-12-2026/robert-elis-gerdi-thriggja-ara-samning-vid-thor-stadfest-sendi-kvedju-fra-florida",
     "summary": "Þór Akureyri hefur keypt Róbert Elís Hlynsson sem lék á láni frá KR hjá ÍBV í sumar. Hann gerði þriggja ára samning við Þór.",
@@ -86,7 +111,7 @@
   {
     "title": "Jólakveðja",
     "link": "https://www.esveit.is/eyjafjardarsveit/frettir/jolakvedja-4",
-    "summary": "Kæru íbúar og landsmenn allir, sveitarstjórn og starfsmenn Eyjafjarðarsveitar óska ykkur gleðilegra jóla og farsældar á nýju ári.",
+    "summary": "Kæru íbúar og landsmenn allir. Sveitarstjórn og starfsmenn Eyjafjarðarsveitar óska ykkur gleðilegra jóla og farsældar á nýju ári.",
     "date": "2026-12-22T13:40:00+00:00",
     "image": "https://www.esveit.is/static/news/sm/1-gledileg-jol-esveit.jpg",
     "source": "Eyjafjarðarsveit",
@@ -4854,19 +4879,6 @@
     ]
   },
   {
-    "title": "Þór - Fram | Funheitir Framarar á Akureyri",
-    "link": "https://www.visir.is/g/20262968657d/thor-fram-funheitir-framarar-a-akureyri",
-    "summary": "Fram vann risasigur í Vestmannaeyjum í síðustu umferð og mætir nú Þór á Akureyri, í Olís-deild karla í handbolta.",
-    "date": "2026-11-26T18:17:43+00:00",
-    "image": "https://www.visir.is/i/528CE6C3704EBE1BE97143D7D1D73768FE9F85AA3137F81936ADF4A396B8A73B_1600x900.jpg",
-    "source": "Vísir",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir",
-      "Íþróttir"
-    ]
-  },
-  {
     "title": "Gervigreind: Frá samtali til aðgerða",
     "link": "https://www.unak.is/is/samfelagid/frettasafn/frettir/gervigreind-fra-samtali-til-adgerda",
     "summary": "Mikil þátttaka, lifandi umræður og nýtt samstarf um framtíð svæðisins á tímum gervigreindar",
@@ -6660,18 +6672,6 @@
     "summary": "KA varð bæði Íslands- og Bikarmeistari í blaki karla árið 1991 og var þetta í annað sinn sem KA varð Íslandsmeistari í blaki. Í tilefni að 35 ár eru frá þessu magnaða afreki hittust nokkrir góðir aðilar úr hópnum og rifjuðu upp þessa mögnuðu tíma",
     "date": "2026-10-09T16:17:00+00:00",
     "image": "https://www.ka.is/static/news/sm/1791562949_1991-kablak.jpg",
-    "source": "KA",
-    "category": "Íþróttir",
-    "cats": [
-      "Íþróttir"
-    ]
-  },
-  {
-    "title": "Þrenn silfurverðlaun hjá KA á Haustmóti JSÍ",
-    "link": "https://www.ka.is/judo/frettir/haustmot26",
-    "summary": "Haustmót Júdósambands Íslands í flokkum U13, U15 og U21 fór fram laugardaginn 3. október í íþróttahúsi Vallaskóla á Selfossi. Keppendur Júdódeildar KA stóðu sig með prýði og komu heim með þrenn silfurverðlaun.",
-    "date": "2026-10-08T22:57:00+00:00",
-    "image": "https://www.ka.is/static/news/sm/1791500398_2.jpg",
     "source": "KA",
     "category": "Íþróttir",
     "cats": [
