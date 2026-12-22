@@ -674,7 +674,7 @@
     "end": "2027-01-09",
     "time": "16:45",
     "image": null,
-    "note": "Heimaleikur · Toppdeild karla · Egilshöll · Skautahöllin á Akureyri",
+    "note": "Heimaleikur · Toppdeild karla · Egilshöll",
     "teams": [
       "SA"
     ],
@@ -889,6 +889,22 @@
     "kind": "Leiklist"
   },
   {
+    "title": "KA – HK",
+    "source": "Íþróttir",
+    "sport": "Blak",
+    "gender": "Konur",
+    "link": "https://bli-web.dataproject.com/CompetitionMatches.aspx?ID=144&PID=214",
+    "start": "2027-01-23",
+    "end": "2027-01-23",
+    "time": "14:00",
+    "image": null,
+    "note": "Heimaleikur · Kjörísbikar kvenna · KA-heimilið",
+    "teams": [
+      "KA"
+    ],
+    "kind": "Íþróttir"
+  },
+  {
     "title": "KV – Þór Ak.",
     "source": "Íþróttir",
     "sport": "Körfubolti",
@@ -1087,7 +1103,7 @@
     "venue": "Hamrar, Hof",
     "tix": "21853",
     "tixDate": "117173",
-    "kind": "Tónlist"
+    "kind": "Uppistand"
   },
   {
     "title": "SA – Fjölnir",
@@ -1150,6 +1166,22 @@
     "note": "Heimaleikur · Olís deild karla · Höllin Akureyri",
     "teams": [
       "Þór"
+    ],
+    "kind": "Íþróttir"
+  },
+  {
+    "title": "Afturelding – KA",
+    "source": "Íþróttir",
+    "sport": "Blak",
+    "gender": "Karlar",
+    "link": "https://bli-web.dataproject.com/CompetitionMatches.aspx?ID=151&PID=222",
+    "start": "2027-02-05",
+    "end": "2027-02-05",
+    "time": "19:30",
+    "image": null,
+    "note": "Útileikur · Bikarkeppni karla · Myntkauphöllin (Varmá)",
+    "teams": [
+      "KA"
     ],
     "kind": "Íþróttir"
   },
@@ -1878,7 +1910,7 @@
     "venue": "Hamraborg, Hof",
     "tix": "22772",
     "tixDate": "130285",
-    "kind": "Tónlist"
+    "kind": "Leiklist"
   },
   {
     "title": "PINK FLOYD – 60 ÁRA AFMÆLISTÓNLEIKAR",
@@ -2015,7 +2047,7 @@
     "venue": "Hamraborg, Hof",
     "tix": "22772",
     "tixDate": "130286",
-    "kind": "Tónlist"
+    "kind": "Leiklist"
   },
   {
     "title": "KA – Afturelding",
@@ -2078,7 +2110,7 @@
     "venue": "Hamraborg, Hof",
     "tix": "22772",
     "tixDate": "130287",
-    "kind": "Tónlist"
+    "kind": "Leiklist"
   },
   {
     "title": "Aríur örlaganna",
@@ -2091,7 +2123,7 @@
     "note": "",
     "cat0": "",
     "venue": "Hamrar, Hof",
-    "kind": "Tónlist"
+    "kind": "Leiklist"
   },
   {
     "title": "Skallagrímur – Þór Ak.",
@@ -2669,7 +2701,7 @@
     "venue": "Hamraborg, Hof",
     "tix": "22769",
     "tixDate": "130282",
-    "kind": "Tónlist"
+    "kind": "Fjölskylda"
   },
   {
     "title": "KA – Ægir",
