@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-22T21:50:59+00:00",
+ "uppfaert": "2026-12-22T22:11:04+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -239,11 +239,11 @@
   {
    "midill": "mbl.is",
    "veitur": {
-    "https://www.mbl.is/feeds/innlent/": "ok, 20 fréttir",
-    "https://www.mbl.is/feeds/nyjast/": "ok, 60 fréttir",
-    "https://www.mbl.is/feeds/200milur/": "ok, 20 fréttir",
-    "https://www.mbl.is/feeds/sport/": "ok, 20 fréttir",
-    "https://www.mbl.is/feeds/menning/": "ok, 20 fréttir"
+    "https://www.mbl.is/feeds/innlent/": "robots.txt bannar – ekki sótt",
+    "https://www.mbl.is/feeds/nyjast/": "robots.txt bannar – ekki sótt",
+    "https://www.mbl.is/feeds/200milur/": "robots.txt bannar – ekki sótt",
+    "https://www.mbl.is/feeds/sport/": "robots.txt bannar – ekki sótt",
+    "https://www.mbl.is/feeds/menning/": "robots.txt bannar – ekki sótt"
    },
    "robots": {
     "www.mbl.is": "HTTP 403 → allt bannað"
@@ -252,7 +252,7 @@
     "www.mbl.is": {
      "tokst": 0,
      "mistokst": 0,
-     "bannad_robots": 126,
+     "bannad_robots": 30,
      "sidasta_villa": null
     }
    },
@@ -269,27 +269,20 @@
    "robots": {
     "www.ruv.is": "lesið (HTTP 200)"
    },
-   "lestur": {
-    "www.ruv.is": {
-     "tokst": 2,
-     "mistokst": 0,
-     "bannad_robots": 0,
-     "sidasta_villa": null
-    }
-   },
+   "lestur": {},
    "nyjast_a_sidunni": "2026-12-22"
   },
   {
    "midill": "Vísir",
    "veitur": {
-    "https://www.visir.is/rss/allt": "ok, 224 fréttir"
+    "https://www.visir.is/rss/allt": "ok, 226 fréttir"
    },
    "robots": {
     "www.visir.is": "lesið (HTTP 200)"
    },
    "lestur": {
     "www.visir.is": {
-     "tokst": 4,
+     "tokst": 2,
      "mistokst": 0,
      "bannad_robots": 0,
      "sidasta_villa": null
