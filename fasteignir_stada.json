@@ -9966,7 +9966,6 @@
    "1171940": 87,
    "1171939": 87,
    "1171938": 87,
-   "1171980": 50,
    "1172484": 345,
    "1173282": 87,
    "1173281": 87,
@@ -10016,7 +10015,8 @@
    "1173491": 341,
    "1173490": 341,
    "1173489": 341,
-   "1173866": 87
+   "1173866": 87,
+   "1173985": 50
   },
   "raw": [
    {
@@ -10028,6 +10028,16 @@
     "verd_txt": "63.250.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1166989/626f034d93a095698a924acf587b4299-640x400.jpg",
     "ag": 87
+   },
+   {
+    "id": 1173985,
+    "titill": "Bjarmastígur 3",
+    "bær": "600 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 101.6,
+    "verd_txt": "59.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1173985/3fd55a243365274f88992bf2b4096228-358x224.jpg",
+    "ag": 50
    },
    {
     "id": 1173866,
@@ -10270,16 +10280,6 @@
     "ag": 341
    },
    {
-    "id": 1171278,
-    "titill": "Lónsvegur",
-    "bær": "604 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 87.5,
-    "verd_txt": "66.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1171278/bf72ec10af7f59f941cb4318c22df543-640x400.jpg",
-    "ag": 146
-   },
-   {
     "id": 1173494,
     "titill": "Lækjarmói 6 501",
     "bær": "603 Akureyri",
@@ -10510,16 +10510,6 @@
     "ag": 341
    },
    {
-    "id": 1161262,
-    "titill": "Langimói 5 íbúð 101",
-    "bær": "603 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 96.4,
-    "verd_txt": "79.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1161262/bab93a568f5aaa81e75f22fcf9b42a47-640x400.jpg",
-    "ag": 87
-   },
-   {
     "id": 1172707,
     "titill": "Álfabyggð 20 101",
     "bær": "600 Akureyri",
@@ -10548,16 +10538,6 @@
     "verd_txt": "105.000.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1172484/066f84c72489d7d56316d92bef68d17d-358x224.jpg",
     "ag": 345
-   },
-   {
-    "id": 1171980,
-    "titill": "Bjarmastígur 3",
-    "bær": "600 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 101.6,
-    "verd_txt": "59.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1171980/437b97ad2e4d9f05c20a3a1170c66da6-358x224.jpg",
-    "ag": 50
    },
    {
     "id": 1171944,
@@ -10760,14 +10740,14 @@
     "ag": 341
    },
    {
-    "id": 1161234,
-    "titill": "Krókeyrarnöf 10",
-    "bær": "600 Akureyri",
-    "teg": "Einbýli",
-    "m2": 246.2,
-    "verd_txt": "167.000.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1161234/62af946a451268c2e5f9b801e134301d-640x400.jpg",
-    "ag": 87
+    "id": 1171278,
+    "titill": "Lónsvegur",
+    "bær": "604 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 87.5,
+    "verd_txt": "66.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1171278/bf72ec10af7f59f941cb4318c22df543-640x400.jpg",
+    "ag": 146
    },
    {
     "id": 1171401,
@@ -10998,6 +10978,16 @@
     "verd_txt": "47.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1170402/b5bf83bf826f63ca8168c06426be3a7b-358x224.jpg",
     "ag": 341
+   },
+   {
+    "id": 1161262,
+    "titill": "Langimói 5 íbúð 101",
+    "bær": "603 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 96.4,
+    "verd_txt": "79.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1161262/bab93a568f5aaa81e75f22fcf9b42a47-640x400.jpg",
+    "ag": 87
    },
    {
     "id": 1170401,
@@ -11948,6 +11938,16 @@
     "verd_txt": "49.500.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1163585/33538731d7a8724ad334885d9075f13c-358x224.jpg",
     "ag": 127
+   },
+   {
+    "id": 1161234,
+    "titill": "Krókeyrarnöf 10",
+    "bær": "600 Akureyri",
+    "teg": "Einbýli",
+    "m2": 246.2,
+    "verd_txt": "167.000.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1161234/62af946a451268c2e5f9b801e134301d-640x400.jpg",
+    "ag": 87
    },
    {
     "id": 1163582,
@@ -16718,7 +16718,6 @@
   "v274:1171874": 1797612199,
   "kaupa:1145262": 1797626950,
   "kaupa:1171941": 1797662590,
-  "v50:1171980": 1797684404,
   "v345:1172484": 1797771165,
   "fs:952170": 1797869569,
   "fs:952168": 1797869569,
@@ -16762,6 +16761,7 @@
   "fs:952680": 1797950444,
   "kaupa:694462": 1797950444,
   "eignaver:1173500": 1797950444,
-  "kaupa:1173866": 1797975722
+  "kaupa:1173866": 1797975722,
+  "v50:1173985": 1798008168
  }
 }
