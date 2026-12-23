@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-23T11:01:08+00:00",
+ "uppfaert": "2026-12-23T11:11:07+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -102,9 +102,9 @@
    "midill": "Norðurorka",
    "straumur_virkar": true,
    "villa": null,
-   "nyjast": "2026-12-09",
-   "dagar": 14,
-   "vidvorun": true
+   "nyjast": "2026-12-23",
+   "dagar": 0,
+   "vidvorun": false
   },
   {
    "midill": "Vistorka",
@@ -275,14 +275,14 @@
   {
    "midill": "Vísir",
    "veitur": {
-    "https://www.visir.is/rss/allt": "ok, 158 fréttir"
+    "https://www.visir.is/rss/allt": "ok, 160 fréttir"
    },
    "robots": {
     "www.visir.is": "lesið (HTTP 200)"
    },
    "lestur": {
     "www.visir.is": {
-     "tokst": 1,
+     "tokst": 2,
      "mistokst": 0,
      "bannad_robots": 0,
      "sidasta_villa": null
