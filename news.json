@@ -1,11 +1,61 @@
 [
   {
+    "title": "Silvía Rán og Heiðar Gauti íþróttafólk ársins hjá hokkídeild SA",
+    "link": "https://kaffid.is/silvia-ran-og-heidar-gauti-ithrottafolk-arsins-hja-hokkideild-sa",
+    "summary": "Á dögunum var tilkynnt um val á íþróttafólki hokkídeildar Skautafélags Akureyrar fyrir árið 2026. Það eru þau Silvía Rán Björgvinsdóttir og Heiðar Gauti…",
+    "date": "2026-12-23T15:58:00+00:00",
+    "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/Screenshot%202026-12-23%20at%2015.57.16-800x450.webp",
+    "source": "Kaffið",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir",
+      "Íþróttir"
+    ]
+  },
+  {
     "title": "Öll skip Samherja í höfn og komin í jólabúning",
     "link": "https://kaffid.is/oll-skip-samherja-i-hofn-og-komin-i-jolabuning",
     "summary": "Öll skip Samherja eru komin í land og áhafnir eru komnar í jólaleyfi. Skipin, sem liggja við bryggju á Akureyri og Dalvík, eru venju samkvæmt ljósum prýdd í…",
-    "date": "2026-12-23T15:48:54+00:00",
+    "date": "2026-12-23T15:52:58+00:00",
     "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/bjorgulfur-og-bjorg-thorgeir-baldursson-800x450.webp",
     "source": "Kaffið",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
+    "title": "Skautasvell opnað á Hrafnagili",
+    "link": "https://kaffid.is/skautasvell-opnad-a-hrafnagili",
+    "summary": "Sunnudaginn 20. desember, opnaði Ungmennafélagið skautasvell á hlaupabrautinni í kringum íþróttavöllinn á Hrafnagili. Það var einstaklega skemmtilegt að sjá…",
+    "date": "2026-12-23T15:52:46+00:00",
+    "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/skautasvell-1600x900.webp",
+    "source": "Kaffið",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir",
+      "Íþróttir"
+    ]
+  },
+  {
+    "title": "Kær jólakveðja frá vinabænum Randers í Danmörku",
+    "link": "https://www.akureyri.is/kaer-jolakvedja-fra-vinabaenum-randers-i-danmorku",
+    "summary": "Hefð er fyrir því að vinabæirnir Randers í Danmörku og Akureyrarbær planti árlega trjám í bæjarland sitt sem tákn um vináttusambandið og sendi hvor öðrum myndband með jólakveðju.",
+    "date": "2026-12-23T15:51:43+00:00",
+    "image": "https://akureyri.payload.is/api/media/file/jolakvedja-fra-randers-1332x747.png",
+    "source": "Akureyrarbær",
+    "category": "Bærinn",
+    "cats": [
+      "Bærinn"
+    ]
+  },
+  {
+    "title": "Skip Samherja í höfn og komin í jólabúning",
+    "link": "https://www.vikubladid.is/is/moya/news/skip-samherja-i-hofn-og-komin-i-jolabuning",
+    "summary": "Öll skip Samherja eru komin í land og áhafnir eru komnar í jólaleyfi. Skipin, sem liggja við bryggju á Akureyri og Dalvík, eru venju samkvæmt ljósum prýdd í tilefni jólanna eins og meðfylgjandi myndir sýna.",
+    "date": "2026-12-23T15:48:00+00:00",
+    "image": "https://www.vikubladid.is/static/news/sm/bjorgulfur-og-bjorg-thorgeir-baldursson.jpg",
+    "source": "Vikudagur",
     "category": "Fréttamiðlar",
     "cats": [
       "Fréttir"
@@ -1607,18 +1657,6 @@
     ]
   },
   {
-    "title": "Jólatónleikar i Möðruvallakirkju",
-    "link": "https://www.vikubladid.is/is/moya/news/jolatonleikar-i-modruvallakirkju",
-    "summary": "Bjöllubandið verður með hátíðlega jólatónleika í Möðruvallakirkju í Hörgársveit n.k. þriðjudagskvöld og hefjast þeir kl 19. Á efnisskránni verða þekkt og skemmtileg jólalög. Boðið verður uppá léttar veitingar og kakó að lokinni dagskrá.",
-    "date": "2026-12-20T12:54:00+00:00",
-    "image": "https://www.vikubladid.is/static/news/sm/morduvallakirkja.jpg",
-    "source": "Vikudagur",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
-    ]
-  },
-  {
     "title": "Ísbirnir á Skaga: Búið að fella húninn en birnan ófundin",
     "link": "https://www.ruv.is/frettir/innlent/2026-12-20-isbirnir-a-skaga-buid-ad-fella-huninn-en-birnan-ofundin-496500/",
     "summary": "Lögreglan á Norðurlandi Vestra tilkynnti rétt eftir hádegi að ísbirnir hefðu sést á Skaga norðan Skagastrandar. Dýrin sáust við bæinn Tjörn á Skaga. Talið er líklegast að dýrin séu tvö, birna með hún. Íbúar á Skagaströnd eru hvattir til að halda sig innandyra. Enginn ætti að fara nærri dýrunum. Leit",
@@ -2799,30 +2837,6 @@
     "category": "Íþróttir",
     "cats": [
       "Íþróttir"
-    ]
-  },
-  {
-    "title": "Kara Connect og Háskólinn á Akureyri í samstarf",
-    "link": "https://kaffid.is/kara-connect-og-haskolinn-a-akureyri-i-samstarf",
-    "summary": "Veikindaleyfi vegna geðrænna áskorana geta haft veruleg áhrif á daglegt líf fólks og tengsl þess við vinnumarkaðinn. Þegar einstaklingur fer í veikindaleyfi…",
-    "date": "2026-12-16T12:44:06+00:00",
-    "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/1797412914_unak-frett_-opid-hus-14.-des-16.12-2026-800x450.webp",
-    "source": "Kaffið",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
-    ]
-  },
-  {
-    "title": "Sókn í þjónustu við eldri borgara á Akureyri",
-    "link": "https://kaffid.is/sokn-i-thjonustu-vid-eldri-borgara-a-akureyri",
-    "summary": "Sókn í þjónustu við eldri borgara á Akureyri Í málefnasamningi meirihluta bæjarstjórnar Akureyrarbæjar settum við okkur skýr markmið um að fjölga íbúðum fyrir…",
-    "date": "2026-12-16T12:34:34+00:00",
-    "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/odi%20sunna%20berglind-800x450.webp",
-    "source": "Kaffið",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
     ]
   },
   {
@@ -5423,18 +5437,6 @@
     "summary": "Laugardaginn 21. nóvember kl. 15 verður Jólatorgið opnað og sama dag kl. 16 verða ljósin á jólatrénu á Ráðhústorgi tendruð. Til að allt gangi snurðulaust fyrir sig verður nokkuð um götulokanir í miðbænum.",
     "date": "2026-11-20T11:18:36+00:00",
     "image": "https://akureyri.payload.is/api/media/file/gotulokanir-i-midbaenum-i-desember-1075x880.jpg",
-    "source": "Akureyrarbær",
-    "category": "Bærinn",
-    "cats": [
-      "Bærinn"
-    ]
-  },
-  {
-    "title": "Verður opnað í Hlíðarfjalli 10. desember eða fyrr?",
-    "link": "https://www.akureyri.is/verdur-opnad-i-hlidarfjalli-10-desember",
-    "summary": "Forsala vetrarkorta í Hlíðarfjall er hafin og stendur til 10. desember. Stefnt er að því að opna skíðasvæðið þann dag en fyrr ef aðstæður leyfa.",
-    "date": "2026-11-20T11:00:00+00:00",
-    "image": "https://akureyri.payload.is/api/media/file/forsala-vetrarkorta-1200x1500.jpg",
     "source": "Akureyrarbær",
     "category": "Bærinn",
     "cats": [
