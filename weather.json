@@ -1,9 +1,9 @@
 {
- "upd": "23.12 16:42",
+ "upd": "23.12 17:44",
  "now": {
-  "T": 1.2,
-  "F": 0.0,
-  "D": "Logn",
+  "T": 1.4,
+  "F": 1.0,
+  "D": "VNV",
   "W": "Lítils háttar snjókoma",
   "R": 0.1,
   "night": true
@@ -13,16 +13,16 @@
    "date": "2026-12-24",
    "T": 1.0,
    "F": 3.0,
-   "D": "V",
+   "D": "VSV",
    "W": "Slydda",
    "R": null
   },
   {
    "date": "2026-12-25",
    "T": 1.0,
-   "F": 12.0,
+   "F": 13.0,
    "D": "SV",
-   "W": "Alskýjað",
+   "W": "Lítils háttar snjókoma",
    "R": null
   },
   {
