@@ -1,10 +1,5 @@
 {
- "villur": {
-  "krua-siam": 1,
-  "presley": 1,
-  "lyst": 1,
-  "lyst-penninn": 1
- },
+ "villur": {},
  "va_listi": "2026-12-20",
  "va_skodad": {
   "va:braudgerdahus-akureyrar-bakery": "líklega sami og staður sem er þegar inni",
@@ -18,5 +13,5 @@
   "va:veganesti": "tillaga",
   "va:sjanghae": "lokaður – tekinn út 2026-12-06 (kemur ekki aftur sem tillaga)"
  },
- "keyrt": "2026-12-22"
+ "keyrt": "2026-12-23"
 }
