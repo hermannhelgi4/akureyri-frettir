@@ -9748,7 +9748,6 @@
    "1090261": 216,
    "1080713": 216,
    "1073949": 216,
-   "1067243": 216,
    "1040600": 216,
    "1040598": 216,
    "1028523": 216,
@@ -9918,7 +9917,6 @@
    "1169647": 87,
    "1169583": 87,
    "1169582": 87,
-   "1169545": 87,
    "1169543": 87,
    "323061": 87,
    "1169275": 213,
@@ -10301,16 +10299,6 @@
     "ag": 146
    },
    {
-    "id": 1171278,
-    "titill": "Lónsvegur",
-    "bær": "604 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 87.5,
-    "verd_txt": "66.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1171278/bf72ec10af7f59f941cb4318c22df543-640x400.jpg",
-    "ag": 146
-   },
-   {
     "id": 1173710,
     "titill": "Fornagil 5",
     "bær": "603 Akureyri",
@@ -10539,6 +10527,16 @@
     "verd_txt": "113.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1172716/05130d9cc77f3ec148f5c38757813358-358x224.jpg",
     "ag": 341
+   },
+   {
+    "id": 1161262,
+    "titill": "Langimói 5 íbúð 101",
+    "bær": "603 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 96.4,
+    "verd_txt": "79.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1161262/bab93a568f5aaa81e75f22fcf9b42a47-640x400.jpg",
+    "ag": 87
    },
    {
     "id": 1172715,
@@ -10779,6 +10777,16 @@
     "verd_txt": "84.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1171709/a63e8040f111904b3ca992e932ac393e-358x224.jpg",
     "ag": 127
+   },
+   {
+    "id": 1171278,
+    "titill": "Lónsvegur",
+    "bær": "604 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 87.5,
+    "verd_txt": "66.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1171278/bf72ec10af7f59f941cb4318c22df543-640x400.jpg",
+    "ag": 146
    },
    {
     "id": 1171706,
@@ -11198,16 +11206,6 @@
     "m2": 161.9,
     "verd_txt": "106.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1169582/3d2ace15d6f06632020aa968a6d8c1b0-358x224.jpg",
-    "ag": 87
-   },
-   {
-    "id": 1169545,
-    "titill": "Lónsvegur 11 íbúð 103",
-    "bær": "604 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 72.1,
-    "verd_txt": "57.250.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1169545/4cd20270c6424e1246a490a953b31f4f-358x224.jpg",
     "ag": 87
    },
    {
@@ -12198,16 +12196,6 @@
     "m2": 107.5,
     "verd_txt": "89.500.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1161263/6b369393b9d857443ef46a37041f8408-358x224.jpg",
-    "ag": 87
-   },
-   {
-    "id": 1161262,
-    "titill": "Langimói 5 íbúð 101",
-    "bær": "603 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 96.4,
-    "verd_txt": "79.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1161262/bab93a568f5aaa81e75f22fcf9b42a47-358x224.jpg",
     "ag": 87
    },
    {
@@ -15191,16 +15179,6 @@
     "ag": 127
    },
    {
-    "id": 1067243,
-    "titill": "Leifsstaðabrúnir 13",
-    "bær": "605 Akureyri",
-    "teg": "Sumarhús",
-    "m2": 112.6,
-    "verd_txt": "64.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1067243/f246df76c19bbc845d96b56c5cdc21c1-358x224.jpg",
-    "ag": 216
-   },
-   {
     "id": 1065636,
     "titill": "Goðanes 1b eign 102",
     "bær": "603 Akureyri",
@@ -16644,7 +16622,6 @@
   "v216:1073949": 0,
   "eignaver:1072639": 0,
   "eignaver:1072521": 0,
-  "v216:1067243": 0,
   "v40:1060205": 0,
   "v40:1060203": 0,
   "v40:1060201": 0,
@@ -16693,7 +16670,6 @@
   "kaupa:950263": 1797110333,
   "kaupa:950260": 1797110333,
   "kaupa:1169647": 1797266670,
-  "kaupa:1169545": 1797266670,
   "kaupa:1169543": 1797266670,
   "kaupa:323061": 1797266670,
   "v213:1169275": 1797266670,
