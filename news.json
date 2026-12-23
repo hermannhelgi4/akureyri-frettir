@@ -1,10 +1,22 @@
 [
   {
-    "title": "„Neytendur sitja uppi með pappírinn“",
-    "link": "https://kaffid.is/neytendur-sitja-uppi-med-pappirinn",
-    "summary": "Nýtt íslenskt app, Inneign, geymir inneignarnótur og gjafabréf í símanum. Höfundur þess, Akureyringurinn Sigmar Bjarni Sigurðsson, segir verslanir gera…",
-    "date": "2026-12-23T15:42:09+00:00",
-    "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/sigmarmynd.jpg",
+    "title": "Öll skip Samherja í höfn og komin í jólabúning",
+    "link": "https://kaffid.is/oll-skip-samherja-i-hofn-og-komin-i-jolabuning",
+    "summary": "Öll skip Samherja eru komin í land og áhafnir eru komnar í jólaleyfi. Skipin, sem liggja við bryggju á Akureyri og Dalvík, eru venju samkvæmt ljósum prýdd í…",
+    "date": "2026-12-23T15:48:54+00:00",
+    "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/bjorgulfur-og-bjorg-thorgeir-baldursson-800x450.webp",
+    "source": "Kaffið",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
+    "title": "SAk og HSN hvetja til sérstakrar aðgátar yfir hátíðarnar",
+    "link": "https://kaffid.is/sak-og-hsn-hvetja-til-serstakrar-adgatar-yfir-hatidarnar",
+    "summary": "Sjúkrahúsið á Akureyri (SAk) og Heilbrigðisstofnun Norðurlands (HSN) hvetja almenning til að sýna sérstaka aðgát yfir hátíðarnar í ljósi þess að mislingar hafa…",
+    "date": "2026-12-23T15:46:27+00:00",
+    "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/SAk-HSN-Jol-An-kirkju-800x450.webp",
     "source": "Kaffið",
     "category": "Fréttamiðlar",
     "cats": [
@@ -22,6 +34,18 @@
     "cats": [
       "Fréttir",
       "Nærsveitir"
+    ]
+  },
+  {
+    "title": "„Neytendur sitja uppi með pappírinn“",
+    "link": "https://kaffid.is/neytendur-sitja-uppi-med-pappirinn",
+    "summary": "Nýtt íslenskt app, Inneign, geymir inneignarnótur og gjafabréf í símanum. Höfundur þess, Akureyringurinn Sigmar Bjarni Sigurðsson, segir verslanir gera…",
+    "date": "2026-12-23T15:30:00+00:00",
+    "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/sigmarmynd.jpg",
+    "source": "Kaffið",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
     ]
   },
   {
@@ -2847,30 +2871,6 @@
     "category": "Menntun",
     "cats": [
       "Bærinn"
-    ]
-  },
-  {
-    "title": "Kennari við VMA býr til vefsíðu um Magnús Eiríksson",
-    "link": "https://kaffid.is/kennari-vid-vma-byr-til-vefsidu-um-magnus-eiriksson",
-    "summary": "Björn Hreinsson, kennari í rafiðndeild VMA, hefur smíðað afar áhugaverða vefsíðu um Magnús Eiríksson, þann stórbrotna tónlistarmann, sem lést 9. janúar sl.…",
-    "date": "2026-12-16T00:31:17+00:00",
-    "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/vma-1-800x450.webp",
-    "source": "Kaffið",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
-    ]
-  },
-  {
-    "title": "Frá leikskólastarfi í kennarafræði á Akureyri",
-    "link": "https://kaffid.is/fra-leikskolastarfi-i-kennarafraedi-a-akureyri",
-    "summary": "Pálmi Ragnarsson, stúdent í HA, er næsti viðmælandi í samstarfi Kaffið.is og Háskólans á Akureyri þar sem við fáum að kynnast mannlífinu í skólanum",
-    "date": "2026-12-16T00:18:30+00:00",
-    "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/4%20(2)-1600x900.webp",
-    "source": "Kaffið",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
     ]
   },
   {

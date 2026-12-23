@@ -40,6 +40,34 @@
   ]
  },
  {
+  "id": "aa55173782",
+  "title": "SAk og HSN hvetja til sérstakrar aðgátar yfir hátíðarnar",
+  "summary": "Sjúkrahúsið á Akureyri (SAk) og Heilbrigðisstofnun Norðurlands (HSN) hvetja almenning til að sýna sérstaka aðgát yfir hátíðarnar í ljósi þess að mislingar hafa greinst hér á landi og innanlandssmit verið staðfest.",
+  "image": "https://www.vikubladid.is/static/news/sm/mird.jpg",
+  "first": "2026-12-23T11:56:00+00:00",
+  "last": "2026-12-23T15:46:27+00:00",
+  "sources": [
+   {
+    "source": "Vikudagur",
+    "title": "SAk og HSN hvetja til sérstakrar aðgátar yfir hátíðarnar",
+    "link": "https://www.vikubladid.is/is/moya/news/sak-og-hsn-hvetja-til-serstakrar-adgatar-yfir-hatidarnar",
+    "date": "2026-12-23T11:56:00+00:00"
+   },
+   {
+    "source": "Akureyri.net",
+    "title": "SAk og HSN hvetja til aðgátar vegna mislinga",
+    "link": "https://www.akureyri.net/is/moya/news/sak-og-hsn-hvetja-til-adgatar-vegna-mislinga",
+    "date": "2026-12-23T14:00:00+00:00"
+   },
+   {
+    "source": "Kaffið",
+    "title": "SAk og HSN hvetja til sérstakrar aðgátar yfir hátíðarnar",
+    "link": "https://kaffid.is/sak-og-hsn-hvetja-til-serstakrar-adgatar-yfir-hatidarnar",
+    "date": "2026-12-23T15:46:27+00:00"
+   }
+  ]
+ },
+ {
   "id": "74c62ce172",
   "title": "Róbert Elís gerði þriggja ára samning við Þór (Staðfest) - Sendi kveðju frá Flórída",
   "summary": "Þór Akureyri hefur keypt Róbert Elís Hlynsson sem lék á láni frá KR hjá ÍBV í sumar. Hann gerði þriggja ára samning við Þór.",
@@ -80,24 +108,24 @@
   ]
  },
  {
-  "id": "ae1c83185f",
-  "title": "SAk og HSN hvetja til sérstakrar aðgátar yfir hátíðarnar",
-  "summary": "Sjúkrahúsið á Akureyri (SAk) og Heilbrigðisstofnun Norðurlands (HSN) hvetja almenning til að sýna sérstaka aðgát yfir hátíðarnar í ljósi þess að mislingar hafa greinst hér á landi og innanlandssmit verið staðfest.",
-  "image": "https://www.vikubladid.is/static/news/sm/mird.jpg",
-  "first": "2026-12-23T11:56:00+00:00",
-  "last": "2026-12-23T14:00:00+00:00",
+  "id": "829993521a",
+  "title": "Öll skip Samherja í höfn og komin í jólabúning",
+  "summary": "Öll skip Samherja eru komin í land og áhafnir eru komnar í jólaleyfi. Skipin, sem liggja við bryggju á Akureyri og Dalvík, eru venju samkvæmt ljósum prýdd í…",
+  "image": "https://www.samherji.is/static/news/sm/bjorgulfur-og-bjorg-thorgeir-baldursson.jpg",
+  "first": "2026-12-23T10:47:00+00:00",
+  "last": "2026-12-23T15:48:54+00:00",
   "sources": [
    {
-    "source": "Vikudagur",
-    "title": "SAk og HSN hvetja til sérstakrar aðgátar yfir hátíðarnar",
-    "link": "https://www.vikubladid.is/is/moya/news/sak-og-hsn-hvetja-til-serstakrar-adgatar-yfir-hatidarnar",
-    "date": "2026-12-23T11:56:00+00:00"
+    "source": "Samherji",
+    "title": "Skip Samherja í höfn og komin í jólabúning",
+    "link": "https://www.samherji.is/is/frettir/skip-samherja-i-hofn-og-komin-i-jolabuning",
+    "date": "2026-12-23T10:47:00+00:00"
    },
    {
-    "source": "Akureyri.net",
-    "title": "SAk og HSN hvetja til aðgátar vegna mislinga",
-    "link": "https://www.akureyri.net/is/moya/news/sak-og-hsn-hvetja-til-adgatar-vegna-mislinga",
-    "date": "2026-12-23T14:00:00+00:00"
+    "source": "Kaffið",
+    "title": "Öll skip Samherja í höfn og komin í jólabúning",
+    "link": "https://kaffid.is/oll-skip-samherja-i-hofn-og-komin-i-jolabuning",
+    "date": "2026-12-23T15:48:54+00:00"
    }
   ]
  },
