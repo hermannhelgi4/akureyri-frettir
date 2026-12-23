@@ -1,5 +1,45 @@
 [
  {
+  "id": "70f2ad8a5d",
+  "title": "Opnað í Hlíðarfjalli í fyrramálið",
+  "summary": "Það markmið að opna skíðasvæðið í Hlíðarfjalli á Þorláksmessu mun nást því neðra svæðið verður opnað á morgun, 23. desember, og verður opið frá kl. 10-16.…",
+  "image": "https://akureyri.payload.is/api/media/file/hlidarfjall-desember-2026-1536x2048.jpg",
+  "first": "2026-12-22T14:16:10+00:00",
+  "last": "2026-12-23T12:59:00+00:00",
+  "sources": [
+   {
+    "source": "Akureyrarbær",
+    "title": "Opnað í Hlíðarfjalli í fyrramálið kl. 10",
+    "link": "https://www.akureyri.is/opnad-i-hlidarfjalli-i-fyrramalid-kl-10",
+    "date": "2026-12-22T14:53:03+00:00"
+   },
+   {
+    "source": "RÚV",
+    "title": "Opna Hlíðarfjall á morgun",
+    "link": "https://www.ruv.is/frettir/innlent/2026-12-22-opna-hlidarfjall-a-morgun-496726/",
+    "date": "2026-12-22T14:16:10+00:00"
+   },
+   {
+    "source": "Akureyri.net",
+    "title": "Fyrsti dagurinn í Hlíðarfjalli á morgun",
+    "link": "https://www.akureyri.net/is/moya/news/fyrsti-dagurinn-i-hlidarfjalli-a-morgun",
+    "date": "2026-12-22T15:15:00+00:00"
+   },
+   {
+    "source": "Kaffið",
+    "title": "Opnað í Hlíðarfjalli í fyrramálið",
+    "link": "https://kaffid.is/opnad-i-hlidarfjalli-i-fyrramalid",
+    "date": "2026-12-22T19:17:26+00:00"
+   },
+   {
+    "source": "Vikudagur",
+    "title": "Skíðasvæðið í Hlíðarfjalli opið",
+    "link": "https://www.vikubladid.is/is/moya/news/skidasvaedid-i-hlidarfjalli-opid-1",
+    "date": "2026-12-23T12:59:00+00:00"
+   }
+  ]
+ },
+ {
   "id": "74c62ce172",
   "title": "Róbert Elís gerði þriggja ára samning við Þór (Staðfest) - Sendi kveðju frá Flórída",
   "summary": "Þór Akureyri hefur keypt Róbert Elís Hlynsson sem lék á láni frá KR hjá ÍBV í sumar. Hann gerði þriggja ára samning við Þór.",
@@ -36,40 +76,6 @@
     "title": "Róbert Elís Hlynsson kominn til Þórs frá KR",
     "link": "https://www.akureyri.net/is/moya/news/robert-elis-hlynsson-kominn-til-thors-fra-kr",
     "date": "2026-12-22T22:00:00+00:00"
-   }
-  ]
- },
- {
-  "id": "eff11ccfbb",
-  "title": "Opnað í Hlíðarfjalli í fyrramálið",
-  "summary": "Það markmið að opna skíðasvæðið í Hlíðarfjalli á Þorláksmessu mun nást því neðra svæðið verður opnað á morgun, 23. desember, og verður opið frá kl. 10-16.…",
-  "image": "https://akureyri.payload.is/api/media/file/hlidarfjall-desember-2026-1536x2048.jpg",
-  "first": "2026-12-22T14:16:10+00:00",
-  "last": "2026-12-22T19:17:26+00:00",
-  "sources": [
-   {
-    "source": "Akureyrarbær",
-    "title": "Opnað í Hlíðarfjalli í fyrramálið kl. 10",
-    "link": "https://www.akureyri.is/opnad-i-hlidarfjalli-i-fyrramalid-kl-10",
-    "date": "2026-12-22T14:53:03+00:00"
-   },
-   {
-    "source": "RÚV",
-    "title": "Opna Hlíðarfjall á morgun",
-    "link": "https://www.ruv.is/frettir/innlent/2026-12-22-opna-hlidarfjall-a-morgun-496726/",
-    "date": "2026-12-22T14:16:10+00:00"
-   },
-   {
-    "source": "Akureyri.net",
-    "title": "Fyrsti dagurinn í Hlíðarfjalli á morgun",
-    "link": "https://www.akureyri.net/is/moya/news/fyrsti-dagurinn-i-hlidarfjalli-a-morgun",
-    "date": "2026-12-22T15:15:00+00:00"
-   },
-   {
-    "source": "Kaffið",
-    "title": "Opnað í Hlíðarfjalli í fyrramálið",
-    "link": "https://kaffid.is/opnad-i-hlidarfjalli-i-fyrramalid",
-    "date": "2026-12-22T19:17:26+00:00"
    }
   ]
  },
