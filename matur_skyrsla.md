@@ -19,8 +19,6 @@
 - hátíð: Rub23: hátíðartímar á heimasíðu
 - hátíð: Pizzasmiðjan: hátíðartímar á heimasíðu
 
-Nýjar tillögur í dag: Hátíðartímar á heimasíðu Bautinn; Hátíðartímar á heimasíðu Rub23; Hátíðartímar á heimasíðu Pizzasmiðjan
-
 ## Upptök hvers staðar
 
 - **Heimasíða:** Akureyri Backpackers, Bautinn, Eyja Vínbar & Bistro, Greifinn, Iðunn mathöll, Krua Siam, North, Presley bar & grill, Rub23, Terían Brasserie, Ak-inn, Leirunesti, Pizzasmiðjan, Bakaríið við Brúna, Berlín, Kaffipressan, LYST, LYST í Pennanum Eymundsson, Sykurverk, Brynjuís, Ísbúðin Akureyri
