@@ -23,15 +23,43 @@
  },
  "storf": [
   {
-   "t": "Sumarstörf: Velferðarsvið Akureyrarbæjar",
+   "t": "Síðuskóli: Húsvörður",
    "f": "Akureyrarbær",
    "logo": "https://images.alfred.is/logo/4c7cd6c3-5038-4744-b963-39bac8f37b6c.png",
    "a": "Akureyri",
-   "teg": [],
-   "birt": "2026-12-22",
-   "frestur": "2027-01-24",
-   "url": "https://jobs.50skills.com/akureyri/46272",
+   "teg": [
+    "Fullt starf"
+   ],
+   "birt": "2026-12-23",
+   "frestur": "2027-01-05",
+   "url": "https://jobs.50skills.com/akureyri/46264",
    "aug": [
+    {
+     "h": "akureyri",
+     "url": "https://jobs.50skills.com/akureyri/46264"
+    }
+   ]
+  },
+  {
+   "t": "Sumarstörf á velferðarsvið Akureyrarbæjar",
+   "f": "Akureyrarbær",
+   "logo": "https://images.alfred.is/logo/4c7cd6c3-5038-4744-b963-39bac8f37b6c.png",
+   "a": "Glerárgata 26, 600 Akureyri",
+   "teg": [
+    "Fullt starf",
+    "Hlutastarf",
+    "Sumarstarf",
+    "Tímabundið",
+    "Vaktavinna"
+   ],
+   "birt": "2026-12-23",
+   "frestur": "2027-01-24",
+   "url": "https://alfred.is/starf/sumarstorf-a-velferdarsvid-akureyrarbjar",
+   "aug": [
+    {
+     "h": "alfred",
+     "url": "https://alfred.is/starf/sumarstorf-a-velferdarsvid-akureyrarbjar"
+    },
     {
      "h": "akureyri",
      "url": "https://jobs.50skills.com/akureyri/46272"
@@ -47,7 +75,7 @@
     "Fullt starf"
    ],
    "birt": "2026-12-22",
-   "frestur": "2027-01-04",
+   "frestur": "2027-01-03",
    "url": "https://jobs.50skills.com/akureyri/46263",
    "aug": [
     {
