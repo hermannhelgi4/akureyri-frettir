@@ -1,5 +1,17 @@
 [
   {
+    "title": "Gleðileg jól!",
+    "link": "https://www.vikubladid.is/is/moya/news/gledileg-jol-27",
+    "summary": "Vikublaðið óskar lesendum sínum gleðilegrar hátíðar, lifið heil!",
+    "date": "2026-12-24T18:00:00+00:00",
+    "image": "https://www.vikubladid.is/static/news/sm/1798117404_jol.jpg",
+    "source": "Vikudagur",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
     "title": "Gleðileg jól",
     "link": "https://www.thorsport.is/is/frettir-greinar/jolakvedja-fra-ithrottafelaginu-thor",
     "summary": "",
@@ -1741,19 +1753,6 @@
     "category": "Fréttamiðlar",
     "cats": [
       "Fréttir"
-    ]
-  },
-  {
-    "title": "Umfangsmiklar framkvæmdir fram undan í Norðurþingi",
-    "link": "https://www.vikubladid.is/is/moya/news/umfangsmiklar-framkvaemdir-fram-undan-i-nordurthingi",
-    "summary": "Ný sundlaug við Lund í Öxarfirði, endurbætur á íþróttahöllinni á Húsavík og framkvæmdir við Húsavíkurhöfn eru meðal helstu verkefna sem gert er ráð fyrir í nýsamþykktri fjárhagsáætlun Norðurþings fyrir árið 2027.",
-    "date": "2026-12-21T11:31:00+00:00",
-    "image": "https://www.vikubladid.is/static/news/sm/husavik-hjalli.jpg",
-    "source": "Vikudagur",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir",
-      "Íþróttir"
     ]
   },
   {
