@@ -1,5 +1,29 @@
 [
   {
+    "title": "KA óskar ykkur gleðilegra jóla",
+    "link": "https://www.ka.is/is/um-ka/frettir/ka-oskar-ykkur-gledilegra-jola-7",
+    "summary": "Knattspyrnufélag Akureyrar óskar félagsmönnum sínum gleðilegra jóla og farsældar á komandi ári",
+    "date": "2026-12-24T12:00:00+00:00",
+    "image": "https://www.ka.is/static/news/sm/jol2026-sida2.jpg",
+    "source": "KA",
+    "category": "Íþróttir",
+    "cats": [
+      "Íþróttir"
+    ]
+  },
+  {
+    "title": "Lögreglan biður fólk að skoða vel færð og veður séu ferðalög fyrirhuguð",
+    "link": "https://www.vikubladid.is/is/moya/news/logreglan-bidur-folk-ad-skoda-vel-faerd-og-vedur-seu-ferdalog-fyrirhugud",
+    "summary": "Lögreglan á Norðurlandi eystra hefur sent út tilkynningu til vegfarenda um að sýna aðgát og fylgjast vel með færð á vegum og taka vel eftir veðurspám.",
+    "date": "2026-12-24T11:47:00+00:00",
+    "image": "https://www.vikubladid.is/static/news/sm/faerdin.jpg",
+    "source": "Vikudagur",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
     "title": "Enginn fer svangur frá jólaborðinu á Húsavík",
     "link": "https://www.vikubladid.is/is/moya/news/enginn-fer-svangur-fra-jolabordinu-a-husavik",
     "summary": "Það verður sannkölluð jólaveisla hjá skjólstæðingum Heilbrigðisstofnunar Norðurlands á Húsavík um hátíðarnar. Ásbjörn Pálsson matreiðslumeistari og samstarfsfólk hans í eldhúsi stofnunarinnar sjá til þess að hefðbundinn jólamatur verði á borðum og eftirréttirnir eru ekki af verri endanum.",
@@ -1824,18 +1848,6 @@
     "date": "2026-12-20T15:30:00+00:00",
     "image": "https://www.akureyri.net/static/news/sm/1797782429_njall-trausti-fridbertsson-2026-grein.jpg",
     "source": "Akureyri.net",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
-    ]
-  },
-  {
-    "title": "Hóhóhó!!! Gleðileg, fitusnauð prakkarajól",
-    "link": "https://www.vikubladid.is/is/moya/news/hohoho-gledileg-fitusnaud-prakkarajol",
-    "summary": "Flesta hlakkar til jólanna, það er samveran, maturinn, spennan og erillinn. En oft verður stressið of mikið, við erum að reyna að rembast við að hafa jólin fullkomin.",
-    "date": "2026-12-20T15:16:00+00:00",
-    "image": "https://www.vikubladid.is/static/news/sm/1797779938_heidddda-nota.jpg",
-    "source": "Vikudagur",
     "category": "Fréttamiðlar",
     "cats": [
       "Fréttir"
@@ -6455,18 +6467,6 @@
     "cats": [
       "Fréttir",
       "Nærsveitir"
-    ]
-  },
-  {
-    "title": "Kæru KA menn og stuðningsfólk!",
-    "link": "https://www.ka.is/knattspyrna/frettir/kaeru-ka-menn-og-studningsfolk",
-    "summary": "Fyrir hönd stjórnar knattspyrnudeildar KA viljum við færa ykkur öllum innilegar þakkir fyrir frábæran stuðning í sumar. Stuðningur ykkar hefur verið ómetanlegur, bæði innan vallar sem utan, og gefur okkur kraft og orku fyrir þau verkefni sem framundan eru",
-    "date": "2026-10-26T14:39:00+00:00",
-    "image": "https://www.ka.is/static/news/sm/hjorvar-2026-sida.jpg",
-    "source": "KA",
-    "category": "Íþróttir",
-    "cats": [
-      "Íþróttir"
     ]
   },
   {
