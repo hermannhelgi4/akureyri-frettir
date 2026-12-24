@@ -142,26 +142,6 @@
    "svar": ""
   },
   {
-   "lykill": "hatid:bautinn:a5155ba0",
-   "tegund": "hátíð",
-   "stadur": "bautinn",
-   "lysing": "Bautinn: hátíðartímar á heimasíðu",
-   "texti": [
-    "23. desember (Þorláksmessa): 11:30-22:00",
-    "24. til 25. desember (Aðfangadagur og jóladagur): lokað",
-    "26. desember (Annar í jólum): 16:00-22:00",
-    "31. desember (Gamlársdagur): lokað",
-    "1. janúar (Nýársdagur): 16:00-21:00"
-   ],
-   "slod": "https://bautinn.is/stadurinn/",
-   "tillaga": {
-    "2026-12-31": "lokað",
-    "2027-01-01": "16-21"
-   },
-   "hvad_gerist": "já = dagarnir í \"tillaga\" fara í matur_sersok.json og birtast á vefnum. Lagaðu \"tillaga\" fyrst ef lesturinn er rangur. nei = ekkert gerist.",
-   "svar": ""
-  },
-  {
    "lykill": "hatid:rub23:001608f9",
    "tegund": "hátíð",
    "stadur": "rub23",
@@ -181,12 +161,30 @@
    "svar": ""
   },
   {
-   "lykill": "hatid:pizzasmidjan:a5155ba0",
+   "lykill": "hatid:bautinn:754a9e01",
+   "tegund": "hátíð",
+   "stadur": "bautinn",
+   "lysing": "Bautinn: hátíðartímar á heimasíðu",
+   "texti": [
+    "24. til 25. desember (Aðfangadagur og jóladagur): lokað",
+    "26. desember (Annar í jólum): 16:00-22:00",
+    "31. desember (Gamlársdagur): lokað",
+    "1. janúar (Nýársdagur): 16:00-21:00"
+   ],
+   "slod": "https://bautinn.is/stadurinn/",
+   "tillaga": {
+    "2026-12-31": "lokað",
+    "2027-01-01": "16-21"
+   },
+   "hvad_gerist": "já = dagarnir í \"tillaga\" fara í matur_sersok.json og birtast á vefnum. Lagaðu \"tillaga\" fyrst ef lesturinn er rangur. nei = ekkert gerist.",
+   "svar": ""
+  },
+  {
+   "lykill": "hatid:pizzasmidjan:754a9e01",
    "tegund": "hátíð",
    "stadur": "pizzasmidjan",
    "lysing": "Pizzasmiðjan: hátíðartímar á heimasíðu",
    "texti": [
-    "23. desember (Þorláksmessa): 11:30-22:00",
     "24. til 25. desember (Aðfangadagur og jóladagur): lokað",
     "26. desember (Annar í jólum): 16:00-22:00",
     "31. desember (Gamlársdagur): lokað",

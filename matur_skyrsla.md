@@ -15,9 +15,11 @@
 - nýr: Kurdo Kebab (nýr á lista Visit Akureyri)
 - nýr: Leyni (nýr á lista Visit Akureyri)
 - nýr: Veganesti (nýr á lista Visit Akureyri)
-- hátíð: Bautinn: hátíðartímar á heimasíðu
 - hátíð: Rub23: hátíðartímar á heimasíðu
+- hátíð: Bautinn: hátíðartímar á heimasíðu
 - hátíð: Pizzasmiðjan: hátíðartímar á heimasíðu
+
+Nýjar tillögur í dag: Hátíðartímar á heimasíðu Bautinn; Hátíðartímar á heimasíðu Pizzasmiðjan
 
 ## Upptök hvers staðar
 
