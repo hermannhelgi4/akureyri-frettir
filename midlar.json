@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-24T08:31:08+00:00",
+ "uppfaert": "2026-12-24T09:01:14+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -174,8 +174,8 @@
    "midill": "KA",
    "straumur_virkar": true,
    "villa": null,
-   "nyjast": "2026-12-23",
-   "dagar": 1,
+   "nyjast": "2026-12-24",
+   "dagar": 0,
    "vidvorun": false
   },
   {
@@ -282,7 +282,7 @@
   {
    "midill": "Vísir",
    "veitur": {
-    "https://www.visir.is/rss/allt": "ok, 98 fréttir"
+    "https://www.visir.is/rss/allt": "ok, 99 fréttir"
    },
    "robots": {
     "www.visir.is": "lesið (HTTP 200)"
