@@ -10905,7 +10905,7 @@
     "teg": "Fjölbýli",
     "m2": 79.5,
     "verd_txt": "51.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1171288/4377283ec4f1a23b2998a59a560be77a-358x224.jpg",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1171288/4af54722eb9e6ee7904420d5c926e2ba-358x224.jpg",
     "ag": 87
    },
    {
@@ -11007,6 +11007,16 @@
     "verd_txt": "89.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1171269/a2335f6fceb2d49edde7560a23446f8b-358x224.jpg",
     "ag": 341
+   },
+   {
+    "id": 1161262,
+    "titill": "Langimói 5 íbúð 101",
+    "bær": "603 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 96.4,
+    "verd_txt": "79.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1161262/bab93a568f5aaa81e75f22fcf9b42a47-640x400.jpg",
+    "ag": 87
    },
    {
     "id": 1171206,
@@ -12186,16 +12196,6 @@
     "m2": 107.5,
     "verd_txt": "89.500.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1161263/6b369393b9d857443ef46a37041f8408-358x224.jpg",
-    "ag": 87
-   },
-   {
-    "id": 1161262,
-    "titill": "Langimói 5 íbúð 101",
-    "bær": "603 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 96.4,
-    "verd_txt": "79.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1161262/bab93a568f5aaa81e75f22fcf9b42a47-358x224.jpg",
     "ag": 87
    },
    {
