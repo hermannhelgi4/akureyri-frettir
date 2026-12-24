@@ -1,5 +1,17 @@
 [
   {
+    "title": "Gleðileg jól",
+    "link": "https://www.thorsport.is/is/frettir-greinar/jolakvedja-fra-ithrottafelaginu-thor",
+    "summary": "",
+    "date": "2026-12-24T17:00:00+00:00",
+    "image": "https://www.thorsport.is/static/news/sm/jolakvedja-thors.png?v=1",
+    "source": "Þór",
+    "category": "Íþróttir",
+    "cats": [
+      "Íþróttir"
+    ]
+  },
+  {
     "title": "Andri Snær skrifar undir nýjan samning við KA",
     "link": "https://kaffid.is/andri-snaer-skrifar-undir-nyjan-samning-vid-ka",
     "summary": "Andri Snær var sjálfur hæstánægður með að framlengja við uppeldisfélagið: „Ég er mjög ánægður að halda áfram með okkar vinnu í handboltanum í KA enda er þetta…",
@@ -6002,18 +6014,6 @@
     "category": "Menning",
     "cats": [
       "Bærinn"
-    ]
-  },
-  {
-    "title": "Táp og fjör á 87. og 88. Goðamóti Þórs",
-    "link": "https://www.thorsport.is/is/frettir-greinar/tap-og-fjor-a-87-og-88-godamoti-thors",
-    "summary": "Goðamótaröðin hefur verið í gangi í Boganum síðustu tvær helgar.",
-    "date": "2026-11-08T22:11:00+00:00",
-    "image": "https://www.thorsport.is/static/news/sm/1794176541_godamot.png?v=1",
-    "source": "Þór",
-    "category": "Íþróttir",
-    "cats": [
-      "Íþróttir"
     ]
   },
   {
