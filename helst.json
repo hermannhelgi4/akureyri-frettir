@@ -1,39 +1,5 @@
 [
  {
-  "id": "3d2073abe6",
-  "title": "Opnað í Hlíðarfjalli í fyrramálið",
-  "summary": "Það markmið að opna skíðasvæðið í Hlíðarfjalli á Þorláksmessu mun nást því neðra svæðið verður opnað á morgun, 23. desember, og verður opið frá kl. 10-16.…",
-  "image": "https://akureyri.payload.is/api/media/file/hlidarfjall-desember-2026-1536x2048.jpg",
-  "first": "2026-12-22T14:53:03+00:00",
-  "last": "2026-12-23T12:59:00+00:00",
-  "sources": [
-   {
-    "source": "Akureyrarbær",
-    "title": "Opnað í Hlíðarfjalli í fyrramálið kl. 10",
-    "link": "https://www.akureyri.is/opnad-i-hlidarfjalli-i-fyrramalid-kl-10",
-    "date": "2026-12-22T14:53:03+00:00"
-   },
-   {
-    "source": "Akureyri.net",
-    "title": "Fyrsti dagurinn í Hlíðarfjalli á morgun",
-    "link": "https://www.akureyri.net/is/moya/news/fyrsti-dagurinn-i-hlidarfjalli-a-morgun",
-    "date": "2026-12-22T15:15:00+00:00"
-   },
-   {
-    "source": "Kaffið",
-    "title": "Opnað í Hlíðarfjalli í fyrramálið",
-    "link": "https://kaffid.is/opnad-i-hlidarfjalli-i-fyrramalid",
-    "date": "2026-12-22T19:17:26+00:00"
-   },
-   {
-    "source": "Vikudagur",
-    "title": "Skíðasvæðið í Hlíðarfjalli opið",
-    "link": "https://www.vikubladid.is/is/moya/news/skidasvaedid-i-hlidarfjalli-opid-1",
-    "date": "2026-12-23T12:59:00+00:00"
-   }
-  ]
- },
- {
   "id": "32014eea8d",
   "title": "Silvía Rán og Heiðar Gauti íþróttafólk ársins hjá hokkídeild SA",
   "summary": "Á dögunum var tilkynnt um val á íþróttafólki hokkídeildar Skautafélags Akureyrar fyrir árið 2026. Það eru þau Silvía Rán Björgvinsdóttir og Heiðar Gauti…",
@@ -118,9 +84,37 @@
   ]
  },
  {
-  "id": "74c62ce172",
-  "title": "Róbert Elís gerði þriggja ára samning við Þór (Staðfest) - Sendi kveðju frá Flórída",
-  "summary": "Þór Akureyri hefur keypt Róbert Elís Hlynsson sem lék á láni frá KR hjá ÍBV í sumar. Hann gerði þriggja ára samning við Þór.",
+  "id": "49fe8ab6e7",
+  "title": "Opnað í Hlíðarfjalli í fyrramálið",
+  "summary": "Það markmið að opna skíðasvæðið í Hlíðarfjalli á Þorláksmessu mun nást því neðra svæðið verður opnað á morgun, 23. desember, og verður opið frá kl. 10-16.…",
+  "image": "https://akureyri.payload.is/api/media/file/hlidarfjall-desember-2026-1536x2048.jpg",
+  "first": "2026-12-22T14:53:03+00:00",
+  "last": "2026-12-23T12:59:00+00:00",
+  "sources": [
+   {
+    "source": "Akureyrarbær",
+    "title": "Opnað í Hlíðarfjalli í fyrramálið kl. 10",
+    "link": "https://www.akureyri.is/opnad-i-hlidarfjalli-i-fyrramalid-kl-10",
+    "date": "2026-12-22T14:53:03+00:00"
+   },
+   {
+    "source": "Kaffið",
+    "title": "Opnað í Hlíðarfjalli í fyrramálið",
+    "link": "https://kaffid.is/opnad-i-hlidarfjalli-i-fyrramalid",
+    "date": "2026-12-22T19:17:26+00:00"
+   },
+   {
+    "source": "Vikudagur",
+    "title": "Skíðasvæðið í Hlíðarfjalli opið",
+    "link": "https://www.vikubladid.is/is/moya/news/skidasvaedid-i-hlidarfjalli-opid-1",
+    "date": "2026-12-23T12:59:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "1fbbcc281d",
+  "title": "Róbert Elís Hlynsson kominn til Þórs frá KR",
+  "summary": "Knattspyrnudeild Þórs hefur samið til þriggja ára við Róbert Elís Hlynsson sem gengur til liðs við Þór frá KR. „Róbert Elís er 19 ára gamall fjölhæfur leikmaður og hefur þrátt fyrir ungan aldur leikið 85 leiki í meistaraflokki og þar af 31 leik í Be...",
   "image": "https://www.thorsport.is/static/news/sm/screenshot-2026-12-22-at-14.42.26.png?v=1797952049",
   "first": "2026-12-22T15:00:00+00:00",
   "last": "2026-12-22T22:00:00+00:00",
@@ -130,12 +124,6 @@
     "title": "Róbert Elís Hlynsson í Þór",
     "link": "https://www.thorsport.is/is/frettir-greinar/robert-elis-hlynsson-i-thor",
     "date": "2026-12-22T15:00:00+00:00"
-   },
-   {
-    "source": "Fótbolti.net",
-    "title": "Róbert Elís gerði þriggja ára samning við Þór (Staðfest) - Sendi kveðju frá Flórída",
-    "link": "https://fotbolti.net/news/22-12-2026/robert-elis-gerdi-thriggja-ara-samning-vid-thor-stadfest-sendi-kvedju-fra-florida",
-    "date": "2026-12-22T15:08:00+00:00"
    },
    {
     "source": "Vísir",
