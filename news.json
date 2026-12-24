@@ -25,6 +25,18 @@
     ]
   },
   {
+    "title": "Himnamóðirin bjarta",
+    "link": "https://www.akureyri.net/is/moya/news/adfangadagskvold-johanna",
+    "summary": "Jóhanna Gísladóttir",
+    "date": "2026-12-24T18:00:00+00:00",
+    "image": "https://www.akureyri.net/static/news/sm/predikun-johanna-gisladottir_bj5a0435-2.jpg",
+    "source": "Akureyri.net",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
     "title": "Gleðileg jól",
     "link": "https://www.thorsport.is/is/frettir-greinar/jolakvedja-fra-ithrottafelaginu-thor",
     "summary": "",
@@ -76,7 +88,7 @@
   {
     "title": "Reynir syngur í 70. jólamessunni í röð",
     "link": "https://www.akureyri.net/is/moya/news/reynir-syngur-i-70-jolamessunni-i-rod",
-    "summary": "Reynir Schiöth í Hólshúsum í Eyjafirði syngur við jólamessuna í Grundarkirkju sjötugasta árið í röð um þessi jól. Reynir var aðeins 15 ára þegar hann gekk fyrst til liðs við Kór Grundarkirkju eins og hann kallaðist þá, og hefur verið þar allar götur ...",
+    "summary": "Reynir Schiöth í Hólshúsum í Eyjafjarðarsveit syngur við jólamessuna í Grundarkirkju sjötugasta árið í röð um þessi jól. Reynir var aðeins 15 ára þegar hann gekk fyrst til liðs við Kór Grundarkirkju eins og hann kallaðist þá, og hefur verið þar allar...",
     "date": "2026-12-24T14:30:00+00:00",
     "image": "https://www.akureyri.net/static/news/sm/reynir-nota_0g7a1804.jpg",
     "source": "Akureyri.net",
@@ -2119,18 +2131,6 @@
     "date": "2026-12-19T17:33:42+00:00",
     "image": "https://myndir.ruv.is/eyJidWNrZXQiOiAicnV2LXByb2QtcnV2aXMtcHVibGljIiwgImtleSI6ICJtZWRpYS9wdWJsaWMvb3JpZ2luYWxfaW1hZ2VzL1NjcmVlbnNob3RfMjAyNi0xMi0xOF8yMTMzNTQucG5nIiwgImVkaXRzIjogeyJ0b0Zvcm1hdCI6ICJqcGVnIiwgImpwZWciOiB7InF1YWxpdHkiOiA2MH0sICJyZXNpemUiOiB7IndpZHRoIjogIjE2MDAiLCAiZml0IjogImNvdmVyIiwgImhlaWdodCI6ICI5MDAifX19",
     "source": "RÚV",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
-    ]
-  },
-  {
-    "title": "Bókin um Kóka líklega gefin út í Þýskalandi",
-    "link": "https://www.akureyri.net/is/moya/news/bokin-um-koka-liklega-gefin-ut-i-thyskalandi",
-    "summary": "Bókin Aftur á bak, ævisaga Herberts Ólasonar sem kom út hjá Sögum útgáfu í haust, verður að öllum líkindum gefin út í Þýskalandi að sögn höfundarins, Loga Bergmanns Eiðssonar. Herbert var kunnur athafnamaður á Akureyri á árum áður – þekktur se...",
-    "date": "2026-12-19T17:00:00+00:00",
-    "image": "https://www.akureyri.net/static/news/sm/koki-utgafuhof-staerri.jpg",
-    "source": "Akureyri.net",
     "category": "Fréttamiðlar",
     "cats": [
       "Fréttir"
