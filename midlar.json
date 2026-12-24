@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-23T23:11:01+00:00",
+ "uppfaert": "2026-12-24T00:01:19+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -7,7 +7,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-23",
-   "dagar": 0,
+   "dagar": 1,
    "vidvorun": false
   },
   {
@@ -15,7 +15,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-23",
-   "dagar": 0,
+   "dagar": 1,
    "vidvorun": false
   },
   {
@@ -23,7 +23,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-23",
-   "dagar": 0,
+   "dagar": 1,
    "vidvorun": false
   },
   {
@@ -31,23 +31,23 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-23",
-   "dagar": 0,
+   "dagar": 1,
    "vidvorun": false
   },
   {
    "midill": "Dal.is",
-   "straumur_virkar": true,
-   "villa": null,
+   "straumur_virkar": false,
+   "villa": "HTTP Error 415: Unsupported Media Type [https://dal.is/feed]",
    "nyjast": "2026-12-20",
-   "dagar": 3,
-   "vidvorun": false
+   "dagar": 4,
+   "vidvorun": true
   },
   {
    "midill": "SBA-Norðurleið",
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-09-30",
-   "dagar": 84,
+   "dagar": 85,
    "vidvorun": true
   },
   {
@@ -55,7 +55,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-21",
-   "dagar": 2,
+   "dagar": 3,
    "vidvorun": false
   },
   {
@@ -63,7 +63,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-22",
-   "dagar": 1,
+   "dagar": 2,
    "vidvorun": false
   },
   {
@@ -71,7 +71,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-21",
-   "dagar": 2,
+   "dagar": 3,
    "vidvorun": false
   },
   {
@@ -79,7 +79,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-23",
-   "dagar": 0,
+   "dagar": 1,
    "vidvorun": false
   },
   {
@@ -87,7 +87,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-22",
-   "dagar": 1,
+   "dagar": 2,
    "vidvorun": false
   },
   {
@@ -95,7 +95,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-23",
-   "dagar": 0,
+   "dagar": 1,
    "vidvorun": false
   },
   {
@@ -103,7 +103,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-23",
-   "dagar": 0,
+   "dagar": 1,
    "vidvorun": false
   },
   {
@@ -111,7 +111,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2024-09-04",
-   "dagar": 840,
+   "dagar": 841,
    "vidvorun": true
   },
   {
@@ -119,7 +119,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-23",
-   "dagar": 0,
+   "dagar": 1,
    "vidvorun": false
   },
   {
@@ -127,7 +127,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-22",
-   "dagar": 1,
+   "dagar": 2,
    "vidvorun": false
   },
   {
@@ -135,15 +135,15 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-23",
-   "dagar": 0,
+   "dagar": 1,
    "vidvorun": false
   },
   {
    "midill": "Menningarfélag Akureyrar",
    "straumur_virkar": false,
-   "villa": "not well-formed (invalid token): line 5, column 169 [https://www.mak.is/is/feed]",
+   "villa": "HTTP Error 415: Unsupported Media Type [https://www.mak.is/is/feed]",
    "nyjast": "2026-10-13",
-   "dagar": 71,
+   "dagar": 72,
    "vidvorun": true
   },
   {
@@ -151,7 +151,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-22",
-   "dagar": 1,
+   "dagar": 2,
    "vidvorun": false
   },
   {
@@ -159,7 +159,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-09",
-   "dagar": 14,
+   "dagar": 15,
    "vidvorun": true
   },
   {
@@ -167,7 +167,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-09-14",
-   "dagar": 100,
+   "dagar": 101,
    "vidvorun": true
   },
   {
@@ -175,7 +175,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-23",
-   "dagar": 0,
+   "dagar": 1,
    "vidvorun": false
   },
   {
@@ -183,14 +183,14 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-22",
-   "dagar": 1,
+   "dagar": 2,
    "vidvorun": false
   },
   {
    "midill": "Skautafélag Akureyrar",
    "straumur_virkar": true,
    "villa": null,
-   "nyjast": "2026-12-23",
+   "nyjast": "2026-12-24",
    "dagar": 0,
    "vidvorun": false
   },
@@ -199,7 +199,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-23",
-   "dagar": 0,
+   "dagar": 1,
    "vidvorun": false
   },
   {
@@ -207,7 +207,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-23",
-   "dagar": 0,
+   "dagar": 1,
    "vidvorun": false
   },
   {
@@ -215,7 +215,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-15",
-   "dagar": 8,
+   "dagar": 9,
    "vidvorun": true
   },
   {
@@ -223,7 +223,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2025-12-04",
-   "dagar": 384,
+   "dagar": 385,
    "vidvorun": true
   },
   {
@@ -231,7 +231,7 @@
    "straumur_virkar": true,
    "villa": null,
    "nyjast": "2026-12-08",
-   "dagar": 15,
+   "dagar": 16,
    "vidvorun": true
   }
  ],
@@ -282,14 +282,14 @@
   {
    "midill": "Vísir",
    "veitur": {
-    "https://www.visir.is/rss/allt": "ok, 216 fréttir"
+    "https://www.visir.is/rss/allt": "ok, 218 fréttir"
    },
    "robots": {
     "www.visir.is": "lesið (HTTP 200)"
    },
    "lestur": {
     "www.visir.is": {
-     "tokst": 1,
+     "tokst": 2,
      "mistokst": 0,
      "bannad_robots": 0,
      "sidasta_villa": null
