@@ -1,5 +1,17 @@
 [
   {
+    "title": "Jólakveðja frá bæjarstjórn Akureyrarbæjar",
+    "link": "https://www.akureyri.is/jolakvedja-fra-baejarstjorn-akureyrarbaejar",
+    "summary": "Bjartsýni um framtíð sveitarfélagsins ríkir í jólakveðju frá bæjarstjórn Akureyrarbæjar:",
+    "date": "2026-12-24T10:21:18+00:00",
+    "image": "https://akureyri.payload.is/api/media/file/mynd-maria-helena-tryggvadottir-3-2000x1500.jpg",
+    "source": "Akureyrarbær",
+    "category": "Bærinn",
+    "cats": [
+      "Bærinn"
+    ]
+  },
+  {
     "title": "Andri Snær stýrir KA út tímabilið 2028-2029",
     "link": "https://www.ka.is/handbolti/frettir/andri-snaer-styrir-ka-ut-timabilid-2028-2029",
     "summary": "Það er alvöru jólapakki sem við KA menn fáum í dag, aðfangadag, en Andri Snær Stefánsson hefur skrifað undir nýjan samning við handknattleiksdeild KA sem aðalþjálfari meistaraflokks karla sem gildir út tímabilið 2028-2029",
@@ -5477,18 +5489,6 @@
     "cats": [
       "Fréttir",
       "Íþróttir"
-    ]
-  },
-  {
-    "title": "Ný haugsuga eykur öryggi í Kjarnaskógi",
-    "link": "https://www.akureyri.is/ny-haugsuga-eykur-oryggi-i-kjarnaskogi",
-    "summary": "Skógræktarfélag Eyfirðinga hefur fengið afhenta nýja haugsugu sem er sérútbúin til slökkvistarfa í skógi.",
-    "date": "2026-11-20T13:28:42+00:00",
-    "image": "https://akureyri.payload.is/api/media/file/stutfridur-1800x1044.png",
-    "source": "Akureyrarbær",
-    "category": "Bærinn",
-    "cats": [
-      "Bærinn"
     ]
   },
   {
