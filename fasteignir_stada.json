@@ -10027,7 +10027,6 @@
    "1174147": 341,
    "1174146": 341,
    "1174145": 341,
-   "1174060": 50,
    "1174377": 87,
    "1174373": 341,
    "1174371": 341,
@@ -10036,7 +10035,8 @@
    "1174368": 341,
    "1174367": 341,
    "1174366": 341,
-   "1174446": 50
+   "1174446": 50,
+   "1174485": 50
   },
   "raw": [
    {
@@ -10048,6 +10048,16 @@
     "verd_txt": "63.250.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1166989/626f034d93a095698a924acf587b4299-640x400.jpg",
     "ag": 87
+   },
+   {
+    "id": 1174485,
+    "titill": "Vaðlabyggð 8",
+    "bær": "606 Akureyri",
+    "teg": "Jörð/lóð",
+    "m2": 3814.0,
+    "verd_txt": "19.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1174485/12dd592165a030d497f906f29e5517fd-358x224.jpg",
+    "ag": 50
    },
    {
     "id": 1174446,
@@ -10198,16 +10208,6 @@
     "verd_txt": "47.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1174145/dfc6397ee0c649a03af3e6d500f753e4-358x224.jpg",
     "ag": 341
-   },
-   {
-    "id": 1174060,
-    "titill": "Vaðlabyggð 8",
-    "bær": "606 Akureyri",
-    "teg": "Jörð/lóð",
-    "m2": 3814.0,
-    "verd_txt": "19.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1174060/9b9b259829df215e4e6bcf378838db41-358x224.jpg",
-    "ag": 50
    },
    {
     "id": 1173866,
@@ -10770,6 +10770,16 @@
     "ag": 87
    },
    {
+    "id": 1171278,
+    "titill": "Lónsvegur",
+    "bær": "604 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 87.5,
+    "verd_txt": "66.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1171278/bf72ec10af7f59f941cb4318c22df543-640x400.jpg",
+    "ag": 146
+   },
+   {
     "id": 1171939,
     "titill": "Stórholt 3 efri hæð",
     "bær": "603 Akureyri",
@@ -11007,16 +11017,6 @@
     "m2": 87.5,
     "verd_txt": "66.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1171279/b3b69d8e879cb3c7c3a4b4f3207ad849-358x224.jpg",
-    "ag": 146
-   },
-   {
-    "id": 1171278,
-    "titill": "Lónsvegur 9 203",
-    "bær": "604 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 87.5,
-    "verd_txt": "66.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1171278/bf72ec10af7f59f941cb4318c22df543-358x224.jpg",
     "ag": 146
    },
    {
@@ -16773,7 +16773,6 @@
   "fs:952981": 1798035707,
   "fs:952980": 1798035707,
   "fs:952979": 1798035707,
-  "v50:1174060": 1798035707,
   "fs:953056": 1798130612,
   "fs:953054": 1798130612,
   "fs:953053": 1798130612,
@@ -16782,6 +16781,7 @@
   "fs:953050": 1798130612,
   "fs:953049": 1798130612,
   "kaupa:1174377": 1798130612,
-  "v50:1174446": 1798180970
+  "v50:1174446": 1798180970,
+  "v50:1174485": 1798208288
  }
 }
