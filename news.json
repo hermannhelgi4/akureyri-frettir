@@ -1,5 +1,17 @@
 [
   {
+    "title": "Gjafir og ábyrgð mennskunnar",
+    "link": "https://www.akureyri.net/is/moya/news/gjafir-og-abyrgd-mennskunnar",
+    "summary": "Sindri Geir Óskarsson",
+    "date": "2026-12-25T10:00:00+00:00",
+    "image": "https://www.akureyri.net/static/news/sm/predikun-sindri-geir_0g7a1771.jpg",
+    "source": "Akureyri.net",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
     "title": "Gamla myndin: veistu hvar þetta er?",
     "link": "https://www.akureyri.net/is/moya/news/gamla-myndin-veistu-hvar-thetta-er-288",
     "summary": "Vikulega birtist gömul ljósmynd á akureyri.net í samstarfi við Minjasafnið á Akureyri. Þetta er 320. gamla myndin frá safninu sem birtist hér, ekki er ofsagt að þær njóti gríðarlegra vinsælda á meðal lesenda víða um land; nýjustu tölur frá Minjasafni...",
@@ -1969,18 +1981,6 @@
     "date": "2026-12-20T16:02:29+00:00",
     "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/PXL11_20260717_223555115.MP-1600x900.webp",
     "source": "Kaffið",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
-    ]
-  },
-  {
-    "title": "Landhelgisgæslan á Akureyrarflugvelli",
-    "link": "https://www.akureyri.net/is/moya/news/landhelgisgaeslan-a-akureyrarflugvelli",
-    "summary": "Njáll Trausti Friðbertsson",
-    "date": "2026-12-20T15:30:00+00:00",
-    "image": "https://www.akureyri.net/static/news/sm/1797782429_njall-trausti-fridbertsson-2026-grein.jpg",
-    "source": "Akureyri.net",
     "category": "Fréttamiðlar",
     "cats": [
       "Fréttir"
