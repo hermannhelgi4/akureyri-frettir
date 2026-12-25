@@ -36,10 +36,6 @@
    "lm": "2026-12-08T15:47:55Z",
    "ak": false
   },
-  "verslunarstjori-fullt-starf-4": {
-   "lm": "2026-12-08T15:13:53Z",
-   "ak": false
-  },
   "olis-varmahlid-leitar-ad-hressum-og-krafmiklum-mannskap-a-fastar-vaktir": {
    "lm": "2026-12-08T14:02:03Z",
    "ak": false
@@ -623,10 +619,6 @@
    "lm": "2026-11-17T10:35:54Z",
    "ak": false
   },
-  "oskum-eftir-velvirkja-10": {
-   "lm": "2026-11-12T07:02:41Z",
-   "ak": false
-  },
   "herbergisthrif-housekeeping-12": {
    "lm": "2026-11-19T12:59:06Z",
    "ak": false
@@ -860,10 +852,6 @@
     "almenn": false,
     "fjarvinna": false
    }
-  },
-  "bjarbol-leikskolaserkennari-50-starf": {
-   "lm": "2026-12-09T09:24:16Z",
-   "ak": false
   },
   "kopahvoll-oskar-eftir-kennurum-og-serkennurum": {
    "lm": "2026-12-09T14:31:48Z",
@@ -2085,7 +2073,7 @@
    "ak": false
   }
  },
- "fjoldi": 467,
+ "fjoldi": 464,
  "sidast": {
   "alfred": [
    {
