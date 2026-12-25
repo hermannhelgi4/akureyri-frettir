@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-25T22:45:58+00:00",
+ "uppfaert": "2026-12-25T23:41:03+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -37,7 +37,7 @@
   {
    "midill": "Dal.is",
    "straumur_virkar": false,
-   "villa": "robots.txt bannar aðgang [https://dal.is/feed]",
+   "villa": "HTTP Error 415: Unsupported Media Type [https://dal.is/feed]",
    "nyjast": "2026-12-20",
    "dagar": 5,
    "vidvorun": true
@@ -269,18 +269,32 @@
    "robots": {
     "www.ruv.is": "lesið (HTTP 200)"
    },
-   "lestur": {},
+   "lestur": {
+    "www.ruv.is": {
+     "tokst": 1,
+     "mistokst": 0,
+     "bannad_robots": 0,
+     "sidasta_villa": null
+    }
+   },
    "nyjast_a_sidunni": "2026-12-25"
   },
   {
    "midill": "Vísir",
    "veitur": {
-    "https://www.visir.is/rss/allt": "ok, 76 fréttir"
+    "https://www.visir.is/rss/allt": "ok, 78 fréttir"
    },
    "robots": {
     "www.visir.is": "lesið (HTTP 200)"
    },
-   "lestur": {},
+   "lestur": {
+    "www.visir.is": {
+     "tokst": 2,
+     "mistokst": 0,
+     "bannad_robots": 0,
+     "sidasta_villa": null
+    }
+   },
    "nyjast_a_sidunni": "2026-12-25"
   }
  ]
