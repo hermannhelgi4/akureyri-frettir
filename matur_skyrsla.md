@@ -1,4 +1,4 @@
-# Matur – skýrsla 2026-12-24
+# Matur – skýrsla 2026-12-25
 
 ## Yfirlit
 
@@ -18,8 +18,6 @@
 - hátíð: Rub23: hátíðartímar á heimasíðu
 - hátíð: Bautinn: hátíðartímar á heimasíðu
 - hátíð: Pizzasmiðjan: hátíðartímar á heimasíðu
-
-Nýjar tillögur í dag: Hátíðartímar á heimasíðu Bautinn; Hátíðartímar á heimasíðu Pizzasmiðjan
 
 ## Upptök hvers staðar
 
