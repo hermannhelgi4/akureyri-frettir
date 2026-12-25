@@ -1,5 +1,17 @@
 [
   {
+    "title": "Heima",
+    "link": "https://www.vikubladid.is/is/moya/news/heima-1",
+    "summary": "Þessi jól. Dásamlegu jól. Sem umvefja þig og þú líkt og stígir inn í tímavél. Þú færist fram og aftur um ár og aldir, borðar það sama og í fyrra. Þiggur gjafir frá flestum þeim sömu. Syngur sálma sem hafa verið sungnir um hundruðir ára og jólalög svolítið yngri. Svo eru tilbrigði við stefið. Fólk kv",
+    "date": "2026-12-25T13:00:00+00:00",
+    "image": "https://www.vikubladid.is/static/news/sm/1798116993_morduvallakirkja.jpg",
+    "source": "Vikudagur",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
     "title": "Gul viðvörun í gildi til klukkan 15:00",
     "link": "https://kaffid.is/gul-vidvorun-i-gildi-til-klukkan-15-00",
     "summary": "Laugardagurinn 12. desember síðast liðinn var haldinn hátíðlegur á slökkvistöðinni en þann dag tókum við á móti nýjum krókheysisbíl og fögnuðum útskriftum…",
@@ -188,18 +200,6 @@
     "date": "2026-12-24T13:56:59+00:00",
     "image": "https://myndir.ruv.is/eyJidWNrZXQiOiAicnV2LXByb2QtcnV2aXMtcHVibGljIiwgImtleSI6ICJtZWRpYS9wdWJsaWMvb3JpZ2luYWxfaW1hZ2VzL0lNR18yMTgxLkpQRyIsICJlZGl0cyI6IHsidG9Gb3JtYXQiOiAianBlZyIsICJqcGVnIjogeyJxdWFsaXR5IjogNjB9LCAicmVzaXplIjogeyJ3aWR0aCI6ICIxNjAwIiwgImZpdCI6ICJjb3ZlciIsICJoZWlnaHQiOiAiOTAwIn19fQ==",
     "source": "RÚV",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
-    ]
-  },
-  {
-    "title": "Heima",
-    "link": "https://www.vikubladid.is/is/moya/news/heima",
-    "summary": "Þessi jól. Dásamlegu jól. Sem umvefja þig og þú líkt og stígir inn í tímavél. Þú færist fram og aftur um ár og aldir, borðar það sama og í fyrra. Þiggur gjafir frá flestum þeim sömu. Syngur sálma sem hafa verið sungnir um hundruðir ára og jólalög svolítið yngri. Svo eru tilbrigði við stefið. Fólk kv",
-    "date": "2026-12-24T12:42:00+00:00",
-    "image": "https://www.vikubladid.is/static/themes/2015/images/og.png?v=1798115739",
-    "source": "Vikudagur",
     "category": "Fréttamiðlar",
     "cats": [
       "Fréttir"
