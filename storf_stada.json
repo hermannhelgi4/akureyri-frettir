@@ -200,14 +200,6 @@
    "lm": "2026-11-23T15:29:59Z",
    "ak": false
   },
-  "staff-software-engineer-query-and-access-control": {
-   "lm": "2026-11-13T11:46:13Z",
-   "ak": false
-  },
-  "backend-software-engineer-4": {
-   "lm": "2026-11-13T11:34:31Z",
-   "ak": false
-  },
   "almenn-umsokn-41": {
    "lm": "2024-03-18T10:09:29Z",
    "ak": false
@@ -527,30 +519,6 @@
    "lm": "2026-11-30T17:27:31Z",
    "ak": false
   },
-  "icewear-godafossi-solufulltruar": {
-   "lm": "2026-11-13T11:37:55Z",
-   "ak": true,
-   "r": {
-    "slug": "icewear-godafossi-solufulltruar",
-    "t": "Icewear Goðafossi - Sölufulltrúar",
-    "f": "ICEWEAR",
-    "logo": "https://images.alfred.is/logo/a3fa274c-4c2c-4258-bf98-99d68ecd99be.png",
-    "a": "Hafnarstræti 106, 600 Akureyri",
-    "teg": [
-     "Fullt starf",
-     "Hlutastarf"
-    ],
-    "birt": "2026-11-18",
-    "frestur": "2026-12-25",
-    "utrunnid": false,
-    "almenn": false,
-    "fjarvinna": false
-   }
-  },
-  "solufulltruar-oskast-i-icewear-1": {
-   "lm": "2026-11-13T12:24:57Z",
-   "ak": false
-  },
   "matreidslumadur-i-slkeramat-1": {
    "lm": "2026-11-25T15:04:52Z",
    "ak": false
@@ -609,10 +577,6 @@
   },
   "serfrdingur-i-framkvmdaeftirliti": {
    "lm": "2026-12-07T08:42:01Z",
-   "ak": false
-  },
-  "starfsmadur-hobby-sport-i-kopavogi-2": {
-   "lm": "2026-11-13T21:32:16Z",
    "ak": false
   },
   "thjonar-barthjonar-i-hlutastarf-49": {
@@ -1103,10 +1067,6 @@
   },
   "adstodarleikskolastjori-50": {
    "lm": "2026-12-14T11:06:12Z",
-   "ak": false
-  },
-  "scientist-sample-management-1": {
-   "lm": "2026-12-14T09:52:36Z",
    "ak": false
   },
   "serfrdingur-i-mannaudsmalum-1": {
@@ -2077,23 +2037,9 @@
    "ak": false
   }
  },
- "fjoldi": 465,
+ "fjoldi": 459,
  "sidast": {
   "alfred": [
-   {
-    "t": "Icewear Goðafossi - Sölufulltrúar",
-    "f": "ICEWEAR",
-    "logo": "https://images.alfred.is/logo/a3fa274c-4c2c-4258-bf98-99d68ecd99be.png",
-    "a": "Hafnarstræti 106, 600 Akureyri",
-    "teg": [
-     "Fullt starf",
-     "Hlutastarf"
-    ],
-    "birt": "2026-11-18",
-    "frestur": "2026-12-25",
-    "url": "https://alfred.is/starf/icewear-godafossi-solufulltruar",
-    "h": "alfred"
-   },
    {
     "t": "Apótekarinn Glerártorgi Akureyri - Framtíðarstarf",
     "f": "Apótekarinn",
