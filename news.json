@@ -1,5 +1,17 @@
 [
   {
+    "title": "Hvenær fékkstu faðmlag síðast?",
+    "link": "https://www.akureyri.net/is/moya/news/hvenaer-fekkstu-fadmlag-sidast",
+    "summary": "",
+    "date": "2026-12-26T06:00:00+00:00",
+    "image": "https://www.akureyri.net/static/news/sm/predikun_hildur-bjork-horpudottir_bj5a0403-2.jpg",
+    "source": "Akureyri.net",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
     "title": "Búið að opna veginn um Ólafsfjarðarmúla",
     "link": "https://www.visir.is/g/20262982295d/buid-ad-opna-veginn-um-olafsfjardarmula",
     "summary": "Vegurinn um Ólafsfjarðarmúla hefur verið opnaður aftur en honum var lokað í morgun eftir að snjóflóð féll á hann og þurfti því að vinna að því að moka veginn áður en fært var um hann á ný.",
@@ -1970,18 +1982,6 @@
     "category": "Nærsveitir",
     "cats": [
       "Nærsveitir"
-    ]
-  },
-  {
-    "title": "Vél easyJet gat ekki lent á Akureyri í dag",
-    "link": "https://www.akureyri.net/is/moya/news/vel-easyjet-gat-ekki-lent-a-akureyri-i-dag",
-    "summary": "Þota breska flugfélagsins easyJet sem kom frá Manchester gat ekki lent á Akureyrarflugvelli í morgun vegna lélegs skyggnis. Hún hélt því rakleiðis sömu leið til baka. Mjög þétt snjókoma var í morgun og er reyndar enn þegar þetta er skrifað, og ...",
-    "date": "2026-12-21T09:45:00+00:00",
-    "image": "https://www.akureyri.net/static/news/sm/easy-21-12-26.jpg",
-    "source": "Akureyri.net",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
     ]
   },
   {
