@@ -1,5 +1,17 @@
 [
   {
+    "title": "Jólahugleiðing",
+    "link": "https://www.vikubladid.is/is/moya/news/jolahugleiding",
+    "summary": "Aðventan er dásamlegur tími og eiginlega sá tími sem mér finnst ekki síður skemmtilegur en jólahátíðardagarnir sjálfir.",
+    "date": "2026-12-26T12:33:00+00:00",
+    "image": "https://www.vikubladid.is/static/news/sm/1798288540_villa-nota.jpg",
+    "source": "Vikudagur",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
     "title": "Hús Eggerts Melstað slökkviliðsstjóra",
     "link": "https://www.akureyri.net/is/moya/news/hus-eggerts-melstad-slokkvilidsstjora",
     "summary": "Arnór Bliki Hallmundsson heldur áfram að fjalla um 100 ára hús á Akureyri í röðinni vinsælu, Hús dagsins, á hinu frábæra bloggi sínu. Hann er staddur í Oddagötunni eins og síðasta og í þessum 14. pistli um aldargömlu húsin fjallar hann um húsið númer...",
@@ -1947,19 +1959,6 @@
     "category": "Nærsveitir",
     "cats": [
       "Nærsveitir"
-    ]
-  },
-  {
-    "title": "Aldarafmæli Völsungs fagnað allt árið",
-    "link": "https://www.vikubladid.is/is/moya/news/aldarafmaeli-volsungs-fagnad-allt-arid",
-    "summary": "Íþróttafélagið Völsungur á Húsavík fagnar þeim merku tímamótum þann 12. apríl á næsta ári að hundrað ár verða liðin frá stofnun félagsins. Mikill undirbúningur stendur yfir vegna afmælisins og stefnt er að því að halda að minnsta kosti einn viðburð í hverjum mánuði ársins auk sérstakrar afmælishátíð",
-    "date": "2026-12-21T13:00:00+00:00",
-    "image": "https://www.vikubladid.is/static/news/sm/skidi-volsungur.jpg",
-    "source": "Vikudagur",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir",
-      "Íþróttir"
     ]
   },
   {
