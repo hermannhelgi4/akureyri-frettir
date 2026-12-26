@@ -3999,7 +3999,7 @@
      "verd": 137900000,
      "verd_txt": null,
      "leiga": false,
-     "listamynd": "/thumb.php?file=fasteignir/952166/952166_95168_1.jpg&size=560x420",
+     "listamynd": "/thumb.php?file=fasteignir/952166/952166_348373_1.jpg&size=560x420",
      "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/952166/952166_95168_1.jpg&size=560x420"
     },
     {
@@ -10002,7 +10002,6 @@
    "1173709": 146,
    "1173708": 146,
    "1173565": 87,
-   "694462": 87,
    "1173500": 220,
    "1173496": 341,
    "1173495": 341,
@@ -10036,7 +10035,8 @@
    "1174542": 341,
    "1174541": 341,
    "1174540": 341,
-   "1174696": 50
+   "1174696": 50,
+   "1174851": 87
   },
   "raw": [
    {
@@ -10047,6 +10047,16 @@
     "m2": 164.6,
     "verd_txt": "92.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1173484/c924c40eec43f04d8065882fce056908-640x400.jpg",
+    "ag": 87
+   },
+   {
+    "id": 1174851,
+    "titill": "Seljahlíð 9f",
+    "bær": "603 Akureyri",
+    "teg": "Raðhús/Parhús",
+    "m2": 152.1,
+    "verd_txt": "98.700.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1174851/163a3f0deed0a63e423ad6d16a22f23d-358x224.jpg",
     "ag": 87
    },
    {
@@ -10280,16 +10290,6 @@
     "ag": 341
    },
    {
-    "id": 1174145,
-    "titill": "Skarðshlíð 4 H",
-    "bær": "603 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 76.3,
-    "verd_txt": "47.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1174145/dfc6397ee0c649a03af3e6d500f753e4-358x224.jpg",
-    "ag": 341
-   },
-   {
     "id": 1161262,
     "titill": "Langimói 5 íbúð 101",
     "bær": "603 Akureyri",
@@ -10298,6 +10298,16 @@
     "verd_txt": "79.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1161262/bab93a568f5aaa81e75f22fcf9b42a47-640x400.jpg",
     "ag": 87
+   },
+   {
+    "id": 1174145,
+    "titill": "Skarðshlíð 4 H",
+    "bær": "603 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 76.3,
+    "verd_txt": "47.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1174145/dfc6397ee0c649a03af3e6d500f753e4-358x224.jpg",
+    "ag": 341
    },
    {
     "id": 1173866,
@@ -10497,16 +10507,6 @@
     "m2": 175.0,
     "verd_txt": "Tilboð",
     "mynd": "https://api-beta.fasteignir.is/pictures/1173565/b11f462968fc761aa738a93ef1a7a8f3-358x224.jpg",
-    "ag": 87
-   },
-   {
-    "id": 694462,
-    "titill": "Seljahlíð 9f",
-    "bær": "603 Akureyri",
-    "teg": "Raðhús/Parhús",
-    "m2": 152.1,
-    "verd_txt": "98.700.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/694462/315b8dacbb8e083e6a0786127d8ae81b-358x224.jpg",
     "ag": 87
    },
    {
@@ -10716,7 +10716,7 @@
     "teg": "Einbýli",
     "m2": 193.3,
     "verd_txt": "137.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1172713/93b9b3db36e1cee69c5071f0197cd86c-358x224.jpg",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1172713/d486997a06f43543d5ce502dcc1dff0d-358x224.jpg",
     "ag": 341
    },
    {
@@ -11008,6 +11008,16 @@
     "verd_txt": "66.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1171279/b3b69d8e879cb3c7c3a4b4f3207ad849-358x224.jpg",
     "ag": 146
+   },
+   {
+    "id": 1161234,
+    "titill": "Krókeyrarnöf 10",
+    "bær": "600 Akureyri",
+    "teg": "Einbýli",
+    "m2": 246.2,
+    "verd_txt": "167.000.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1161234/62af946a451268c2e5f9b801e134301d-640x400.jpg",
+    "ag": 87
    },
    {
     "id": 1171206,
@@ -11350,16 +11360,6 @@
     "ag": 372
    },
    {
-    "id": 1167879,
-    "titill": "Hulduholt 2b",
-    "bær": "603 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 131.0,
-    "verd_txt": "110.585.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1167879/5195734080eaa5ab47462757d757251f-358x224.jpg",
-    "ag": 372
-   },
-   {
     "id": 1167880,
     "titill": "Hulduholt 2a",
     "bær": "603 Akureyri",
@@ -11367,6 +11367,16 @@
     "m2": 140.8,
     "verd_txt": "119.680.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1167880/6421254a2d3ceef111f72f949dca8b22-358x224.jpg",
+    "ag": 372
+   },
+   {
+    "id": 1167879,
+    "titill": "Hulduholt 2b",
+    "bær": "603 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 131.0,
+    "verd_txt": "110.585.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1167879/5195734080eaa5ab47462757d757251f-358x224.jpg",
     "ag": 372
    },
    {
@@ -11478,16 +11488,6 @@
     "verd_txt": "63.250.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1167008/6e58be08dbe9f9ea3a4d22648165dfa9-358x224.jpg",
     "ag": 146
-   },
-   {
-    "id": 1161234,
-    "titill": "Krókeyrarnöf 10",
-    "bær": "600 Akureyri",
-    "teg": "Einbýli",
-    "m2": 246.2,
-    "verd_txt": "167.000.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1161234/62af946a451268c2e5f9b801e134301d-640x400.jpg",
-    "ag": 87
    },
    {
     "id": 1167007,
@@ -16756,7 +16756,6 @@
   "fs:952682": 1797950444,
   "fs:952681": 1797950444,
   "fs:952680": 1797950444,
-  "kaupa:694462": 1797950444,
   "eignaver:1173500": 1797950444,
   "kaupa:1173866": 1797975722,
   "fs:952995": 1798035707,
@@ -16782,6 +16781,7 @@
   "fs:953084": 1798217012,
   "fs:953083": 1798217012,
   "fs:953082": 1798217012,
-  "v50:1174696": 1798292603
+  "v50:1174696": 1798292603,
+  "kaupa:1174851": 1798303370
  }
 }
