@@ -10050,16 +10050,6 @@
     "ag": 146
    },
    {
-    "id": 1166989,
-    "titill": "Lónsvegur 9 íbúð 202",
-    "bær": "604 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 80.9,
-    "verd_txt": "63.250.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1166989/626f034d93a095698a924acf587b4299-640x400.jpg",
-    "ag": 87
-   },
-   {
     "id": 1174547,
     "titill": "Týsnes 8 102",
     "bær": "603 Akureyri",
@@ -10300,13 +10290,13 @@
     "ag": 341
    },
    {
-    "id": 1173484,
-    "titill": "Stapasíða 11e",
+    "id": 1161262,
+    "titill": "Langimói 5 íbúð 101",
     "bær": "603 Akureyri",
-    "teg": "Raðhús/Parhús",
-    "m2": 164.6,
-    "verd_txt": "92.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1173484/c924c40eec43f04d8065882fce056908-640x400.jpg",
+    "teg": "Fjölbýli",
+    "m2": 96.4,
+    "verd_txt": "79.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1161262/bab93a568f5aaa81e75f22fcf9b42a47-640x400.jpg",
     "ag": 87
    },
    {
@@ -10550,16 +10540,6 @@
     "ag": 341
    },
    {
-    "id": 1161262,
-    "titill": "Langimói 5 íbúð 101",
-    "bær": "603 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 96.4,
-    "verd_txt": "79.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1161262/bab93a568f5aaa81e75f22fcf9b42a47-640x400.jpg",
-    "ag": 87
-   },
-   {
     "id": 1173494,
     "titill": "Lækjarmói 6 501",
     "bær": "603 Akureyri",
@@ -10618,6 +10598,16 @@
     "verd_txt": "69.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1173489/e5cfd9e775e442e7b1b265cc85bf7e43-358x224.jpg",
     "ag": 341
+   },
+   {
+    "id": 1173484,
+    "titill": "Stapasíða 11e",
+    "bær": "603 Akureyri",
+    "teg": "Raðhús/Parhús",
+    "m2": 164.6,
+    "verd_txt": "92.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1173484/c924c40eec43f04d8065882fce056908-358x224.jpg",
+    "ag": 87
    },
    {
     "id": 1173365,
@@ -11490,6 +11480,16 @@
     "ag": 146
    },
    {
+    "id": 1161234,
+    "titill": "Krókeyrarnöf 10",
+    "bær": "600 Akureyri",
+    "teg": "Einbýli",
+    "m2": 246.2,
+    "verd_txt": "167.000.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1161234/62af946a451268c2e5f9b801e134301d-640x400.jpg",
+    "ag": 87
+   },
+   {
     "id": 1167007,
     "titill": "Lónsvegur 9 201",
     "bær": "604 Akureyri",
@@ -11527,6 +11527,16 @@
     "m2": 87.5,
     "verd_txt": "66.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1166990/9f04a45a38f84efc0970a96f20029fac-358x224.jpg",
+    "ag": 87
+   },
+   {
+    "id": 1166989,
+    "titill": "Lónsvegur 9 íbúð 202",
+    "bær": "604 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 80.9,
+    "verd_txt": "63.250.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1166989/626f034d93a095698a924acf587b4299-358x224.jpg",
     "ag": 87
    },
    {
@@ -12207,16 +12217,6 @@
     "m2": 96.4,
     "verd_txt": "80.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1161260/6904a9eb67ffd6032f0de03903a66ff9-358x224.jpg",
-    "ag": 87
-   },
-   {
-    "id": 1161234,
-    "titill": "Krókeyrarnöf 10",
-    "bær": "600 Akureyri",
-    "teg": "Einbýli",
-    "m2": 246.2,
-    "verd_txt": "167.000.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1161234/62af946a451268c2e5f9b801e134301d-358x224.jpg",
     "ag": 87
    },
    {
