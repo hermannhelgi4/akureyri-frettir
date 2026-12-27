@@ -1,39 +1,5 @@
 [
   {
-    "title": "KA – Vestri",
-    "source": "Íþróttir",
-    "sport": "Blak",
-    "gender": "Karlar",
-    "link": "https://bli-web.dataproject.com/CompetitionMatches.aspx?ID=142&PID=209",
-    "start": "2026-12-05",
-    "end": "2026-12-05",
-    "time": "14:00",
-    "image": null,
-    "note": "Heimaleikur · Unbrokendeild karla · KA-heimilið",
-    "teams": [
-      "KA"
-    ],
-    "res": "3–0",
-    "kind": "Íþróttir"
-  },
-  {
-    "title": "Þór Ak. – Aþena",
-    "source": "Íþróttir",
-    "sport": "Körfubolti",
-    "gender": "Konur",
-    "link": "https://www.kki.is/motamal/leikir-og-urslit/motayfirlit/Leikur?league_id=231&season_id=132570&game_id=6156225",
-    "start": "2026-12-05",
-    "end": "2026-12-05",
-    "time": "15:00",
-    "image": null,
-    "note": "Heimaleikur · Bæjarins Beztu deild kvenna · Höllin Ak",
-    "teams": [
-      "Þór Ak."
-    ],
-    "res": "98–71",
-    "kind": "Íþróttir"
-  },
-  {
     "title": "KA – Fram",
     "source": "Íþróttir",
     "sport": "Handbolti",
@@ -306,18 +272,6 @@
     "kind": "Íþróttir"
   },
   {
-    "title": "Killer Queen",
-    "source": "Græni hatturinn",
-    "link": "https://www.graenihatturinn.is/is/killer-queen-26-dec-2026/eid/297",
-    "start": "2026-12-26",
-    "end": "2026-12-26",
-    "time": "21:00",
-    "image": "https://www.graenihatturinn.is/storage/event/poster/main/368x430/rs4evmwi8KnWKi1Tdtr3mWwKhBHks3-metaS2lsbGVyIHF1ZWVuIDI2LnBuZw==-.webp",
-    "note": "Fáir miðar · Frá 7.900 kr.",
-    "venue": "",
-    "kind": "Tónlist"
-  },
-  {
     "title": "Orgel & trompet",
     "source": "Akureyrarkirkja",
     "link": "https://www.visitakureyri.is/en/whats-on/orgel-trompet",
@@ -567,7 +521,7 @@
     "end": "2027-01-09",
     "time": "16:45",
     "image": null,
-    "note": "Heimaleikur · Toppdeild karla · Egilshöll · Skautahöllin á Akureyri",
+    "note": "Heimaleikur · Toppdeild karla · Egilshöll",
     "teams": [
       "SA"
     ],
@@ -1011,7 +965,7 @@
     "venue": "Hamrar, Hof",
     "tix": "21853",
     "tixDate": "117173",
-    "kind": "Tónlist"
+    "kind": "Uppistand"
   },
   {
     "title": "SA – Fjölnir",
@@ -1830,7 +1784,7 @@
     "venue": "Hamraborg, Hof",
     "tix": "22772",
     "tixDate": "130285",
-    "kind": "Tónlist"
+    "kind": "Leiklist"
   },
   {
     "title": "PINK FLOYD – 60 ÁRA AFMÆLISTÓNLEIKAR",
@@ -1967,7 +1921,7 @@
     "venue": "Hamraborg, Hof",
     "tix": "22772",
     "tixDate": "130286",
-    "kind": "Tónlist"
+    "kind": "Leiklist"
   },
   {
     "title": "KA – Afturelding",
@@ -2030,7 +1984,7 @@
     "venue": "Hamraborg, Hof",
     "tix": "22772",
     "tixDate": "130287",
-    "kind": "Tónlist"
+    "kind": "Leiklist"
   },
   {
     "title": "Aríur örlaganna",
@@ -2043,7 +1997,7 @@
     "note": "",
     "cat0": "",
     "venue": "Hamrar, Hof",
-    "kind": "Tónlist"
+    "kind": "Leiklist"
   },
   {
     "title": "Skallagrímur – Þór Ak.",
@@ -2621,7 +2575,7 @@
     "venue": "Hamraborg, Hof",
     "tix": "22769",
     "tixDate": "130282",
-    "kind": "Tónlist"
+    "kind": "Fjölskylda"
   },
   {
     "title": "KA – Ægir",
