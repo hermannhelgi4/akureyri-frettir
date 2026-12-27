@@ -93,6 +93,7 @@ function render() {
   list.slice(1, shown).forEach(function (n, i) {
     box.appendChild(AB.newsItem(n, "first"));
     if (i === 2 && plain) { var sec = AB.helst(HELST, { n: 5, open: false }); if (sec) { var w = el("div", "helst-inline"); w.appendChild(sec); box.appendChild(w); } }
+    if (i === 8) { var ha = AB.halfAdMobile(); if (ha) box.appendChild(ha); } // auglýsing (aðeins í síma) á eftir 10. frétt
   });
   $("more").hidden = list.length <= shown;
 }

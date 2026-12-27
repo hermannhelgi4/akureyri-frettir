@@ -149,6 +149,7 @@ AB.page = function (opt) {
   visit(opt.view || "news");
   topBanner(page);
   sponsor(page);
+  halfAd(page);
 };
 
 // ================= Textar í fætinum (áður meira.html) =================
@@ -268,6 +269,65 @@ function sponsor(page) {
     if (col) col.classList.add("has-ad");
     if (!inSticky) box.classList.add("stick");
     img.onerror = function () { box.remove(); parent.insertBefore(slot, next && next.parentNode === parent ? next : null); if (col) col.classList.remove("has-ad"); };
+  }).catch(function () {});
+}
+
+// ================= 300×600 reiturinn (.ad-half) + símaútgáfa (2026-12-27) =================
+// Keypt auglýsing með svaedi „halft“ (mynd, helst 300×600) gengur fyrir. Annars birtist okkar eigin „Viltu auglýsa hér?“
+// (færslan "auglystu-her" með "eigin": true í auglysingar.json). Hún er teiknuð STRAX á forsíðu og Fréttum (engin bið eftir
+// JSON, ekkert hopp) og víkur sjálfkrafa þegar keypt auglýsing er í gildi – kemur aftur þegar sú keypta rennur út.
+// Sími: reiturinn sjálfur er falinn; símaútgáfan fer í [data-halft-m] (forsíða: milli Stöðunnar og Flugs) og í fréttalistann
+// (AB.halfAdMobile, á eftir 10. frétt). Smellur telst sem „ad:<id>“ á /stats.
+var HOUSE_ID = "auglystu-her", HOUSE_PAGES = ["index", "frettir"];
+var HOUSE_HREF = "mailto:" + AD_EMAIL + "?subject=" + encodeURIComponent("Auglýsing á Hjarta Akureyrar");
+var half = { paid: null, house: false, page: "" };
+function houseSvg() {
+  return '<svg class="hq-tl" viewBox="0 0 26 64" aria-hidden="true" focusable="false">' +
+    '<rect x="0.6" y="0.6" width="24.8" height="62.8" rx="12.4" fill="#22252C" stroke="#4A4E58" stroke-width="0.5"/>' +
+    '<path class="hq-heart" fill="#E3262F" d="M13 20.2c-.3 0-.6-.1-.8-.3-3.6-3-6.1-5.3-6.1-8.1 0-2.1 1.6-3.7 3.6-3.7 1.4 0 2.6.8 3.3 1.9.7-1.1 1.9-1.9 3.3-1.9 2 0 3.6 1.6 3.6 3.7 0 2.8-2.5 5.1-6.1 8.1-.2.2-.5.3-.8.3z"/>' +
+    '<circle cx="13" cy="32" r="6.2" fill="#5C4710"/><circle cx="13" cy="50.5" r="6.2" fill="#14442C"/></svg>';
+}
+function houseAd(mobile) {
+  var a = el("a", "hq" + (mobile ? " hq-s" : "")); a.href = HOUSE_HREF; a.setAttribute("data-ad", HOUSE_ID);
+  a.setAttribute("aria-label", "Viltu auglýsa hér? Hafðu samband á " + AD_EMAIL);
+  a.innerHTML = houseSvg() + '<span class="hq-c" aria-hidden="true"><span class="hq-h">Viltu<br>auglýsa hér?</span>' +
+    '<span class="hq-btn">Hafðu samband</span><span class="hq-mail">' + AD_EMAIL + "</span>" +
+    (mobile ? "" : '<span class="hq-n">Hjarta Akureyrar</span>') + "</span>";
+  return a;
+}
+function paidHalf(x) {
+  var a = el("a", "hq-paid"); a.href = x.tengill; a.target = "_blank"; a.rel = "sponsored noopener"; a.setAttribute("data-ad", x.id || "auglysing");
+  var img = el("img"); img.src = x.mynd; img.alt = x.alt || ("Auglýsing frá " + (x.auglysandi || "")); img.decoding = "async";
+  if (x.breidd && x.haed) { img.width = x.breidd; img.height = x.haed; }
+  a.appendChild(img); return a;
+}
+function halfFill(box, mobile) {
+  box.innerHTML = "";
+  if (!half.paid && !half.house) return false;
+  box.appendChild(el("p", "spons-l", "Auglýsing"));
+  box.appendChild(half.paid ? paidHalf(half.paid) : houseAd(mobile));
+  return true;
+}
+AB.halfAdMobile = function () {
+  var b = el("aside", "halft-m"); b.setAttribute("aria-label", "Auglýsing");
+  return halfFill(b, true) ? b : null;
+};
+function halfPaint() {
+  document.querySelectorAll(".ad.ad-half").forEach(function (s) { s.classList.toggle("halft", halfFill(s, false)); });
+  document.querySelectorAll("[data-halft-m]").forEach(function (m) { m.hidden = !halfFill(m, true); });
+  document.querySelectorAll(".halft-m").forEach(function (m) { if (!halfFill(m, true)) m.remove(); });
+}
+function halfAd(page) {
+  half.page = page;
+  half.house = HOUSE_PAGES.indexOf(page) >= 0; // teiknuð strax; JSON staðfestir (eða fjarlægir) hana
+  if (half.house) halfPaint();
+  getJSON("auglysingar.json").then(function (d) {
+    var L = (d && d.auglysingar) || [], dag = new Date(nowUTC()).toISOString().slice(0, 10);
+    var paid = L.filter(function (x) { return !x.eigin && adOk(x, page, "halft", dag); })[0] || null;
+    var h = L.filter(function (x) { return x.eigin && x.id === HOUSE_ID; })[0];
+    var house = !!h && adOk(Object.assign({ mynd: "-", tengill: "-" }, h), page, "halft", dag);
+    if (paid === half.paid && house === half.house) return;
+    half.paid = paid; half.house = house; halfPaint();
   }).catch(function () {});
 }
 

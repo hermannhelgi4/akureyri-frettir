@@ -339,3 +339,32 @@ table.fltab tr.next td:first-child{box-shadow:inset 3px 0 0 var(--green)}
   color:#4A4A46;background:rgba(255,255,255,.82);padding:3px 6px;border-radius:4px;pointer-events:none}
 /* Dökkt: myndin er ljós – mjúk horn og þunnur rammi svo hún stingi ekki í stúf */
 :root.dark .tb a{border-radius:10px;overflow:hidden;box-shadow:0 0 0 1px var(--hair)}
+
+/* „Viltu auglýsa hér?“ – okkar eigin auglýsing í 300×600 reitnum (og símaútgáfa) þegar hann er laus (site.js halfAd) */
+.ad.ad-half.halft{height:auto;background:none;border:0;margin-bottom:28px}
+.ad.ad-half.halft::before{content:none}
+.hq{display:flex;flex-direction:column;align-items:center;text-align:center;box-sizing:border-box;width:300px;height:600px;padding:36px 24px 26px;
+  background:#15171C;color:#fff;font-family:var(--sans);border-radius:10px;text-decoration:none}
+.hq-tl{width:104px;height:256px;flex:none;overflow:visible}
+.hq-heart{filter:drop-shadow(0 0 3px rgba(227,38,47,.85)) drop-shadow(0 0 8px rgba(227,38,47,.45))}
+.hq-c{display:flex;flex-direction:column;align-items:center;flex:1;width:100%}
+.hq-h{margin-top:24px;font-size:38px;font-weight:800;line-height:1.08;letter-spacing:-.01em}
+.hq-btn{display:flex;align-items:center;justify-content:center;width:252px;max-width:100%;height:50px;margin-top:22px;border-radius:999px;background:#D31F28;color:#fff;font-size:16px;font-weight:700}
+.hq:hover .hq-btn{background:#B81A22}
+.hq:focus-visible{outline:3px solid #D31F28;outline-offset:3px}
+.hq-mail{margin-top:12px;font-size:13px;color:#C6C8CE}
+.hq-n{margin-top:auto;font-size:15px;font-weight:800}
+.hq-paid{display:block;border-radius:10px;overflow:hidden;background:var(--ad)}
+.hq-paid img{display:block;width:100%;height:auto}
+.halft-m,[data-halft-m]{display:none}
+@media (max-width:767px){
+  .halft-m,[data-halft-m]{display:block;margin:20px 0 24px}
+  [data-halft-m][hidden]{display:none}
+  .hq.hq-s{flex-direction:row;align-items:center;text-align:left;width:100%;height:185px;padding:20px 20px 20px 22px;gap:20px}
+  .hq-s .hq-tl{width:58px;height:143px}
+  .hq-s .hq-c{align-items:stretch;justify-content:center;flex:1;min-width:0}
+  .hq-s .hq-h{margin-top:0;font-size:27px;line-height:1.08}
+  .hq-s .hq-btn{width:100%;height:46px;margin-top:14px}
+  .hq-s .hq-mail{margin-top:8px;font-size:12px;overflow-wrap:anywhere}
+}
+:root.dark .hq{box-shadow:0 0 0 1px #2C2F37}

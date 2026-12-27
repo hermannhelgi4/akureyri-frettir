@@ -1,5 +1,5 @@
 {
- "_lesa": "Auglýsingar á vefnum. \"svaedi\": \"efst\" = borði efst á síðunni (undir flipaslánni, eins á öllum síðum, mest 600 px á tölvu, hlutföll 2:1), \"hlid\" (eða ekkert) = hægri dálkurinn. \"virk\": false slekkur á auglýsingu. Hver auglýsing birtist aðeins frá \"fra\" til og með \"til\" (íslenskur dagur; tómt = engin mörk). \"flipar\" (eða \"stadur\"): \"allt\" = allar síður, eða listi, t.d. [\"forsida\", \"frettir\", \"vidburdir\", \"ithrottir\", \"flug\", \"matur\", \"storf\", \"fasteignir\"]. \"mynd\" = JPG (til vara), \"webp\" = þjappaðar útgáfur (\"skrá breidd w\", með kommu á milli). Myndirnar eru efst í repo-inu. \"id\" = auðkenni í smellatölunum á /stats (breyttu því ekki meðan auglýsingin er í gangi). Til að taka auglýsingu út: settu \"virk\": false eða eyddu færslunni.",
+ "_lesa": "Auglýsingar á vefnum. \"svaedi\": \"efst\" = borði efst á síðunni (undir flipaslánni, eins á öllum síðum, mest 600 px á tölvu, hlutföll 2:1), \"hlid\" (eða ekkert) = hægri dálkurinn. \"virk\": false slekkur á auglýsingu. Hver auglýsing birtist aðeins frá \"fra\" til og með \"til\" (íslenskur dagur; tómt = engin mörk). \"flipar\" (eða \"stadur\"): \"allt\" = allar síður, eða listi, t.d. [\"forsida\", \"frettir\", \"vidburdir\", \"ithrottir\", \"flug\", \"matur\", \"storf\", \"fasteignir\"]. \"mynd\" = JPG (til vara), \"webp\" = þjappaðar útgáfur (\"skrá breidd w\", með kommu á milli). Myndirnar eru efst í repo-inu. \"id\" = auðkenni í smellatölunum á /stats (breyttu því ekki meðan auglýsingin er í gangi). Til að taka auglýsingu út: settu \"virk\": false eða eyddu færslunni. \"svaedi\": \"halft\" = 300×600 reiturinn (forsíða, Fréttir, Viðburðir; mynd helst 600×1200). Keypt auglýsing þar gengur fyrir; annars birtist okkar eigin „Viltu auglýsa hér?“ (\"eigin\": true, id \"auglystu-her\", teiknuð í site.js – \"virk\": false slekkur á henni).",
  "auglysingar": [
   {
    "id": "hvammur-gunnar",
@@ -35,6 +35,20 @@
    "alt": "Auglýsing frá Verdi Travel: pakkaferðir á Enska boltann, Anfield frá Akureyri",
    "fra": "2026-12-08",
    "til": "2027-04-12"
+  },
+  {
+   "id": "auglystu-her",
+   "svaedi": "halft",
+   "eigin": true,
+   "virk": true,
+   "flipar": [
+    "forsida",
+    "frettir"
+   ],
+   "auglysandi": "Viltu auglýsa hér? (okkar eigin)",
+   "tengill": "mailto:auglysingar@hjartaakureyrar.is",
+   "fra": "2026-12-27",
+   "til": ""
   }
  ]
 }
