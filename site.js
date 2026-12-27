@@ -641,18 +641,32 @@ AB.nextDep = function (f) {
 // Ártal fylgir dagsetningu sem er meira en ~2 mánuði (60 daga) frá deginum í dag, svo „19. okt.“ líti ekki út fyrir að vera á næstunni
 AB.farYear = function (d) { var t0 = pd(ymd(nowUTC())); return Math.abs((d - t0) / 864e5) > 60 ? " " + d.getUTCFullYear() : ""; };
 AB.shortDate = function (d) { return d.getUTCDate() + ". " + MONS[d.getUTCMonth()] + AB.farYear(d); };
-// Allar skráðar ferðir sem eru ekki liðnar, raðaðar eftir næstu ferð
+// Allar ferðir sem eru ekki liðnar (og ekki uppseldar), raðaðar eftir næstu brottför (forsíðan sýnir 6 efstu).
+// - Vikulegt flug: næsti flugdagur. Sama leið með fleiri tímabil (vetur 2026/27 og 2027/28): aðeins það sem flýgur næst.
+// - Ferðaröð úr ferdir.json (t.d. Amsterdam á laugardögum, days + last): birtist eins og vikulegt flug, „Næst lau. 30. jan.“
+// - Stakar ferðir: sami áfangastaður hjá sama aðila (t.d. Porto hjá Aventura) → aðeins sú næsta.
 AB.flightRows = function (list) {
-  var t0 = ymd(nowUTC()), rows = [];
-  var seen = {}; // sama leið með fleiri tímabil (t.d. vetur 2026/27 og 2027/28): aðeins sú sem flýgur næst
-  list.slice().sort(function (a, b) { return (a.from || "").localeCompare(b.from || ""); }).forEach(function (f) {
+  var t0 = ymd(nowUTC()), rows = [], seen = {};
+  list.slice().sort(function (a, b) { return (a.from || a.start || "").localeCompare(b.from || b.start || ""); }).forEach(function (f) {
+    if (!f || f.soldout === true) return;
+    var dest = f.short || f.to, nx;
     if (f.kind === "weekly" && f.until >= t0) {
-      var key = f.operator + "|" + (f.short || f.to); if (seen[key]) return; seen[key] = 1;
-      var nx = AB.nextDep(f); rows.push({ f: f, kind: "weekly", next: nx, sort: nx ? ymd(nx) : f.from });
+      nx = AB.nextDep(f); if (!nx && f.from <= t0) return;
+      rows.push({ f: f, kind: "weekly", next: nx, sort: nx ? ymd(nx) : f.from, key: "w|" + f.operator + "|" + dest });
+    } else if (f.kind === "trip" && f.days && f.days.length && f.last && f.last >= t0) {
+      nx = AB.nextDep({ from: f.start, until: f.last, days: f.days }); if (!nx) return;
+      rows.push({ f: f, kind: "weekly", next: nx, sort: ymd(nx), key: "t|" + (f.agency || f.operator) + "|" + dest });
+    } else if (f.kind === "trip" && f.start >= t0) {
+      rows.push({ f: f, kind: "trip", next: pd(f.start), sort: f.start, key: "t|" + (f.agency || f.operator) + "|" + dest });
     }
-    else if (f.kind === "trip" && f.start >= t0) rows.push({ f: f, kind: "trip", next: pd(f.start), sort: f.start });
   });
-  return rows.sort(function (a, b) { return a.sort.localeCompare(b.sort); });
+  return rows.sort(function (a, b) { return a.sort.localeCompare(b.sort); })
+    .filter(function (r) { if (seen[r.key]) return false; seen[r.key] = 1; return true; });
 };
-AB.loadFlights = function () { return Promise.all([getJSON("flug.json").catch(function () { return null; }), getJSON("flug_nytt.json").catch(function () { return []; })]).then(function (r) { if (!r[0]) throw "flug"; return r[0].concat(r[1] || []); }); };
+// EITT fall sækir flugin fyrir forsíðuna og Flug-flipann: flug.json + flug_nytt.json + ferdir.json (trips; groups = pakkaferðir)
+AB.loadFlightData = function () {
+  return Promise.all([getJSON("flug.json").catch(function () { return null; }), getJSON("flug_nytt.json").catch(function () { return []; }), getJSON("ferdir.json").catch(function () { return {}; })])
+    .then(function (r) { if (!r[0]) throw "flug"; var fd = r[2] || {}; return { flights: r[0].concat(r[1] || [], fd.trips || []), groups: fd.groups || [] }; });
+};
+AB.loadFlights = function () { return AB.loadFlightData().then(function (d) { return d.flights; }); };
 })();

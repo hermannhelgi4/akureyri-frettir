@@ -315,15 +315,11 @@ function dayCell(w, sel, t, st, labels) {
   return b;
 }
 
-// ---- Hleðsla: flug.json + flug_nytt.json + ferdir.json (trips og groups), eins og appið ----
-Promise.all([
-  AB.getJSON("flug.json"),
-  AB.getJSON("flug_nytt.json").catch(function () { return []; }),
-  AB.getJSON("ferdir.json").catch(function () { return {}; })
-]).then(function (r) {
+// ---- Hleðsla: AB.loadFlightData (site.js) – SAMA fall og forsíðan: flug.json + flug_nytt.json + ferdir.json (trips og groups) ----
+AB.loadFlightData().then(function (r) {
   var test = new URLSearchParams(location.search).get("tomt") === "1"; // aðeins til prófunar á tómu ástandi
-  ALL = test ? [] : (r[0] || []).concat(r[1] || [], (r[2] && r[2].trips) || []).map(item).filter(Boolean);
-  PK = test ? [] : (((r[2] && r[2].groups) || []).map(function (g) {
+  ALL = test ? [] : r.flights.map(item).filter(Boolean);
+  PK = test ? [] : ((r.groups || []).map(function (g) {
     var dests = (g.dests || []).map(String);
     if (!g.operator || !g.agency || !dests.length) return null;
     return { operator: g.operator, agency: g.agency, dests: dests, link: g.link || "", soldout: g.soldout === true, last: pday(g.last) };

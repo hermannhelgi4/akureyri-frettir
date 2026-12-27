@@ -16,5 +16,24 @@
     "bookRT": "https://booking.icelandair.com/?triptype=return&adt=1&yth=0&chd=0&inf=0&ins=0&legstart1=AEY&legend1=TFS&legdate1={dd}&legstart2=TFS&legend2=AEY&legdate2={rd}&commercialFareFamilie=OWECOEU&points=0&lang=en-US&source_web=www.icelandair.com",
     "bookOW": "https://booking.icelandair.com/?triptype=oneway&adt=1&yth=0&chd=0&inf=0&ins=0&legstart1=AEY&legend1=TFS&legdate1={dd}&commercialFareFamilie=OWECOEU&points=0&lang=en-US&source_web=www.icelandair.com",
     "confirmed": true
+  },
+  {
+    "kind": "weekly",
+    "to": "Zürich",
+    "short": "Zürich",
+    "operator": "Edelweiss (Saga Travel)",
+    "days": [
+      "sun"
+    ],
+    "from": "2027-01-31",
+    "until": "2027-03-07",
+    "note": "Flogið á sunnudögum: Akureyri 12:20 → Zürich 17:00 og Zürich 08:05 → Akureyri 11:10. Flug frá 69.900 kr. á mann (skíðapakkar til Arosa líka í boði). Bókað hjá Saga Travel: info@sagatravel.is eða 558-8888.",
+    "flag": "🇨🇭",
+    "link": "https://sagatravel.is/beint-flug-til-zurich-fra-akureyri/",
+    "linkText": "Skoða hjá Saga Travel ›",
+    "bookRT": "",
+    "bookOW": "",
+    "confirmed": true,
+    "heimild": "sagatravel.is, lesið 2026-12-27: 31.1., 7.2., 14.2., 21.2., 28.2. og 7.3.2027"
   }
 ]
