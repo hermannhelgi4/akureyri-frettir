@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-27T13:40:58+00:00",
+ "uppfaert": "2026-12-27T13:51:06+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -22,8 +22,8 @@
    "midill": "Vikudagur",
    "straumur_virkar": true,
    "villa": null,
-   "nyjast": "2026-12-26",
-   "dagar": 1,
+   "nyjast": "2026-12-27",
+   "dagar": 0,
    "vidvorun": false
   },
   {
@@ -271,7 +271,7 @@
    },
    "lestur": {
     "www.ruv.is": {
-     "tokst": 2,
+     "tokst": 1,
      "mistokst": 0,
      "bannad_robots": 0,
      "sidasta_villa": null
