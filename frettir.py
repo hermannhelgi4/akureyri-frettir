@@ -62,10 +62,10 @@ FEEDS = [
 CAT_BY_SOURCE = {f["name"]: f["cat"] for f in FEEDS}
 # Miðlar sem hafa verið teknir út: eldri fréttir þeirra eru líka fjarlægðar úr news.json (annars sætu þær í allt að 90 daga).
 # Trölli.is (2026-12-27, Hermann): ekki um Akureyri og of margar fréttir.
-REMOVED_SOURCES = {"Trölli.is"}
+REMOVED_SOURCES = {"Trölli.is", "Eining-Iðja"}
 MAX_BY_SOURCE = {f["name"]: f.get("max", 30) for f in FEEDS}
 MAX_BY_SOURCE["Fótbolti.net"] = 15
-REMOVED_SOURCES = {"Eining-Iðja"}  # heimildir sem eru teknar út (líka gamlar fréttir frá þeim)
+# (Eining-Iðja var áður eina færslan hér – sameinað í REMOVED_SOURCES ofar 2026-12-27; tvær skilgreiningar skrifuðu yfir hvor aðra)
 MAX_AGE_DAYS = 90  # fréttir eldri en þetta (í dögum) eru ekki sýndar
 CAT_BY_SOURCE["Fótbolti.net"] = "Íþróttir"
 
