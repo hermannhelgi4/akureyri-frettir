@@ -54,5 +54,27 @@
     "date": "2026-12-26T19:51:00+00:00"
    }
   ]
+ },
+ {
+  "id": "d7ff03cab6",
+  "title": "Þrír fluttir með sjúkrabíl á Blönduós eftir umferðarslys",
+  "summary": "Lögreglan á Norðurlandi vestra þurfti að loka Þjóðvegi 1 í Langadal vegna umferðarslyss í morgun. Viðbragðsaðilar þurftu að ná einum manni út úr bíl sem hafnaði utan vegar.",
+  "image": "https://www.visir.is/i/D223DFD31F98D38254E1C2F2C5751C0767507C661285F007400810886CD80C33_1600x900.jpg",
+  "first": "2026-12-26T12:42:59+00:00",
+  "last": "2026-12-26T12:49:49+00:00",
+  "sources": [
+   {
+    "source": "Vísir",
+    "title": "Hringveginum lokað vegna umferðarslyss",
+    "link": "https://www.visir.is/g/20262982422d/hringveginum-lokad-vegna-umferdarslyss",
+    "date": "2026-12-26T12:42:59+00:00"
+   },
+   {
+    "source": "RÚV",
+    "title": "Þrír fluttir með sjúkrabíl á Blönduós eftir umferðarslys",
+    "link": "https://www.ruv.is/frettir/innlent/2026-12-26-thrir-fluttir-med-sjukrabil-a-blonduos-eftir-umferdarslys-496955/",
+    "date": "2026-12-26T12:49:49+00:00"
+   }
+  ]
  }
 ]
