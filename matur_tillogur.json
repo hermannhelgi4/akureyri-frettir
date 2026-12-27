@@ -142,12 +142,11 @@
    "svar": ""
   },
   {
-   "lykill": "hatid:bautinn:d81fa5da",
+   "lykill": "hatid:bautinn:132b0d8c",
    "tegund": "hátíð",
    "stadur": "bautinn",
    "lysing": "Bautinn: hátíðartímar á heimasíðu",
    "texti": [
-    "26. desember (Annar í jólum): 16:00-22:00",
     "31. desember (Gamlársdagur): lokað",
     "1. janúar (Nýársdagur): 16:00-21:00"
    ],
@@ -160,12 +159,11 @@
    "svar": ""
   },
   {
-   "lykill": "hatid:rub23:07f3ef20",
+   "lykill": "hatid:rub23:be0b0a8c",
    "tegund": "hátíð",
    "stadur": "rub23",
    "lysing": "Rub23: hátíðartímar á heimasíðu",
    "texti": [
-    "26. desember (Annar í jólum): 17:00-23:00",
     "31. desember (Gamlársdagur): 17:00-21:00",
     "1. janúar (Nýársdagur): lokað"
    ],
@@ -178,12 +176,11 @@
    "svar": ""
   },
   {
-   "lykill": "hatid:pizzasmidjan:d81fa5da",
+   "lykill": "hatid:pizzasmidjan:132b0d8c",
    "tegund": "hátíð",
    "stadur": "pizzasmidjan",
    "lysing": "Pizzasmiðjan: hátíðartímar á heimasíðu",
    "texti": [
-    "26. desember (Annar í jólum): 16:00-22:00",
     "31. desember (Gamlársdagur): lokað",
     "1. janúar (Nýársdagur): 16:00-21:00"
    ],
