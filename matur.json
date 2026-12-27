@@ -1,5 +1,5 @@
 {
- "_lesa": "Staðir á Matur-síðunni. Uppfærist sjálfkrafa daglega (matur.py). h = venjulegir opnunartímar, verified = síðasta staðfesting, sources = upptök.",
+ "_lesa": "Staðir á Matur-síðunni. Uppfærist sjálfkrafa daglega (matur.py). h = venjulegir opnunartímar, verified = síðasta staðfesting, sources = upptök. loc = staður á fleiri en einu heimilisfangi (eitt spjald, einn geiri á hjólinu); hvert heimilisfang hefur eigin h/verified/handvirkt/sources.",
  "ostadfest_dagar": 120,
  "stadir": [
   {
@@ -26,6 +26,28 @@
     "src": "google",
     "heimild": "Google-skráning, yfirfarin af eiganda síðunnar",
     "dags": "2026-12-06"
+   }
+  },
+  {
+   "id": "abba-labba-la",
+   "n": "Abba-labba-lá",
+   "t": "mat",
+   "c": "Norræn matargerð",
+   "d": "Veitingastaður Hótel Skálds með árstíðabundnu norrænu hráefni.",
+   "a": "Hótel Skáld, Hafnarstræti 80–82",
+   "p": "595 2000",
+   "h": null,
+   "tags": [],
+   "unc": "",
+   "site": "https://skaldhotel.is/restaurant/",
+   "sources": {},
+   "verified": null,
+   "src": null,
+   "srcUrl": null,
+   "lesid": null,
+   "a_heimild": {
+    "src": "Hermann / heimasíða",
+    "dags": "2026-12-27"
    }
   },
   {
@@ -230,7 +252,7 @@
    "n": "Iðunn mathöll",
    "t": "mat",
    "c": "Mathöll",
-   "d": "Mathöll á Glerártorgi með nokkrum veitingastöðum og bar, meðal annars frönsku bistrói, sushi og kjúklingastað.",
+   "d": "Mathöll á Glerártorgi með fimm stöðum: Chikin, The Codfather, Pizza Popolare, Smash Amigos og Wok To Walk.",
    "a": "Gleráreyrar 1",
    "p": "519 5868",
    "h": "Mán-Fim 11:30-20, Fös-Lau 11:30-21, Sun 12-20",
@@ -250,6 +272,43 @@
    "src": "vefur",
    "srcUrl": "https://idunnmatholl.is/",
    "lesid": "2026-12-27"
+  },
+  {
+   "id": "jadar-bistro",
+   "n": "Jaðar Bistro",
+   "t": "mat",
+   "c": "Bistró",
+   "d": "Bistró í golfskálanum að Jaðri með útsýni yfir golfvöllinn. Heitur matur, kaffi, kökur og smurt brauð.",
+   "a": "Golfskálinn að Jaðri",
+   "p": "464 4404",
+   "h": "Mán-Fös 10-20, Lau-Sun 10-19",
+   "tags": [],
+   "unc": "",
+   "site": "https://www.gagolf.is/is/thjonusta-ga/veitingathjonusta",
+   "sources": {
+    "vefur": {
+     "url": "https://www.gagolf.is/is/thjonusta-ga/veitingathjonusta",
+     "lesari": "texti",
+     "fra": "Jaðar Bistro :",
+     "til": "Jaðri"
+    },
+    "va": "jadar-bistro"
+   },
+   "verified": "2026-12-27",
+   "src": "vefur",
+   "srcUrl": "https://www.gagolf.is/is/thjonusta-ga/veitingathjonusta",
+   "lesid": "2026-12-27",
+   "handvirkt": {
+    "h": "Mán-Fös 10-20, Lau-Sun 10-19",
+    "src": "vefur",
+    "heimild": "heimasíða Golfklúbbs Akureyrar (gagolf.is)",
+    "dags": "2026-12-27",
+    "slod": "https://www.gagolf.is/is/thjonusta-ga/veitingathjonusta"
+   },
+   "a_heimild": {
+    "src": "Hermann / heimasíða",
+    "dags": "2026-12-27"
+   }
   },
   {
    "id": "krua-siam",
@@ -412,6 +471,42 @@
    }
   },
   {
+   "id": "skogur-bistro",
+   "n": "Skógur Bistro",
+   "t": "mat",
+   "c": "Bistró",
+   "d": "Bistró við Skógarböðin í Vaðlaskógi, rétt utan við bæinn. Léttir réttir, bröns, súpur og kökur.",
+   "a": "Við Skógarböðin, Vaðlaskógi",
+   "p": "585 0090",
+   "h": "Mán-Sun 10-21",
+   "tags": [],
+   "unc": "Eldhúsið er opið kl. 11–15 og 16–20. Opnunartíminn á við veitingastaðinn, ekki böðin.",
+   "site": "https://www.forestlagoon.is/is/forest-bistro",
+   "sources": {
+    "vefur": {
+     "url": "https://www.forestlagoon.is/is/forest-bistro",
+     "lesari": "texti",
+     "fra": "Forest bistro opening hours",
+     "til": "(eldhúsið"
+    }
+   },
+   "verified": "2026-12-27",
+   "src": "vefur",
+   "srcUrl": "https://www.forestlagoon.is/is/forest-bistro",
+   "lesid": "2026-12-27",
+   "handvirkt": {
+    "h": "Mán-Sun 10-21",
+    "src": "vefur",
+    "heimild": "heimasíða Skógarbaðanna (opnunartími Skógur Bistro)",
+    "dags": "2026-12-27",
+    "slod": "https://www.forestlagoon.is/is/forest-bistro"
+   },
+   "a_heimild": {
+    "src": "Hermann / heimasíða",
+    "dags": "2026-12-27"
+   }
+  },
+  {
    "id": "strikid",
    "n": "Strikið",
    "t": "mat",
@@ -460,6 +555,28 @@
    "src": "vefur",
    "srcUrl": "https://www.terian.is/opnunartimar",
    "lesid": "2026-12-27"
+  },
+  {
+   "id": "vamos",
+   "n": "Vamos",
+   "t": "mat",
+   "c": "Bar",
+   "d": "Kaffihús á daginn og bar á kvöldin við Ráðhústorg, með pítsum og súpu.",
+   "a": "Ráðhústorg 9",
+   "p": "461 3030",
+   "h": null,
+   "tags": [],
+   "unc": "",
+   "site": "https://vamos.is/",
+   "sources": {},
+   "verified": null,
+   "src": null,
+   "srcUrl": null,
+   "lesid": null,
+   "a_heimild": {
+    "src": "Hermann / heimasíða",
+    "dags": "2026-12-27"
+   }
   },
   {
    "id": "verksmidjan",
@@ -625,6 +742,30 @@
    }
   },
   {
+   "id": "kurdo-kebab",
+   "n": "Kurdo Kebab",
+   "t": "fljot",
+   "c": "Kebab",
+   "d": "Kebab að kúrdískum hætti, pítsur og hamborgarar í miðbænum.",
+   "a": "Hafnarstræti 100b",
+   "p": "783 8383",
+   "h": null,
+   "tags": [],
+   "unc": "",
+   "site": "",
+   "sources": {
+    "va": "kurdo"
+   },
+   "verified": null,
+   "src": null,
+   "srcUrl": null,
+   "lesid": null,
+   "a_heimild": {
+    "src": "Hermann / heimasíða",
+    "dags": "2026-12-27"
+   }
+  },
+  {
    "id": "leirunesti",
    "n": "Leirunesti",
    "t": "fljot",
@@ -654,6 +795,28 @@
     "src": "google",
     "heimild": "Google-skráning, yfirfarin af eiganda síðunnar",
     "dags": "2026-12-06"
+   }
+  },
+  {
+   "id": "maikai",
+   "n": "Maika'i",
+   "t": "fljot",
+   "c": "Açaí-skálar",
+   "d": "Açaí-skálar og kaffi á Norðurtorgi, í sama húsi og Saffran.",
+   "a": "Norðurtorg, Austursíða 2",
+   "p": "",
+   "h": null,
+   "tags": [],
+   "unc": "",
+   "site": "https://maikai.is/",
+   "sources": {},
+   "verified": null,
+   "src": null,
+   "srcUrl": null,
+   "lesid": null,
+   "a_heimild": {
+    "src": "Hermann / heimasíða",
+    "dags": "2026-12-27"
    }
   },
   {
@@ -842,6 +1005,65 @@
    }
   },
   {
+   "id": "taste",
+   "n": "Taste",
+   "t": "fljot",
+   "c": "Skyndibiti",
+   "d": "Vefjur, hamborgarar, kjúklingaborgarar og fiskur og franskar við Ráðhústorg.",
+   "a": "Ráðhústorg 1",
+   "p": "",
+   "h": null,
+   "tags": [],
+   "unc": "",
+   "site": "https://tasteakureyri.com/",
+   "sources": {},
+   "verified": null,
+   "src": null,
+   "srcUrl": null,
+   "lesid": null,
+   "a_heimild": {
+    "src": "Hermann / heimasíða",
+    "dags": "2026-12-27"
+   }
+  },
+  {
+   "id": "veganesti",
+   "n": "Veganesti",
+   "t": "fljot",
+   "c": "Grill og sjoppa",
+   "d": "Grill og sjoppa með akstursafgreiðslu við N1 á Hörgárbraut.",
+   "a": "Hörgárbraut (við N1)",
+   "p": "414 3399",
+   "h": "Mán-Fös 9-22, Lau-Sun 10-22",
+   "tags": [],
+   "unc": "Tíminn á við lúguna. Salurinn lokar kl. 20:30.",
+   "site": "https://www.nestin.is/",
+   "sources": {
+    "vefur": {
+     "url": "https://www.nestin.is/",
+     "lesari": "texti",
+     "fra": "VEGANESTI",
+     "til": "Veitingasalur"
+    },
+    "va": "veganesti"
+   },
+   "verified": "2026-12-27",
+   "src": "vefur",
+   "srcUrl": "https://www.nestin.is/",
+   "lesid": "2026-12-27",
+   "a_heimild": {
+    "src": "Hermann / heimasíða",
+    "dags": "2026-12-27"
+   },
+   "handvirkt": {
+    "h": "Mán-Fös 9-22, Lau-Sun 10-22",
+    "src": "vefur",
+    "heimild": "heimasíða staðarins (nestin.is)",
+    "dags": "2026-12-27",
+    "slod": "https://www.nestin.is/"
+   }
+  },
+  {
    "id": "axels",
    "n": "Axel's bakarí",
    "t": "kaffi",
@@ -955,24 +1177,68 @@
    "t": "kaffi",
    "c": "Bakarí",
    "d": "Bakarí og kaffihús með brauði, kökum og súpu.",
-   "a": "Sunnuhlíð 12",
+   "a": "Sunnuhlíð 12 og Hafnarstræti 108",
    "p": "534 0034",
-   "h": "Mán-Lau 7:30-16, Sun 7:30-14",
+   "h": null,
    "tags": [],
    "unc": "",
    "site": "",
    "sources": {
     "va": "braudgerdarhus"
    },
-   "verified": "2026-12-06",
-   "src": "google",
+   "verified": null,
+   "src": null,
    "srcUrl": null,
    "lesid": "2026-12-06",
-   "handvirkt": {
-    "h": "Mán-Lau 7:30-16, Sun 7:30-14",
-    "src": "google",
-    "heimild": "Google-skráning, yfirfarin af eiganda síðunnar",
-    "dags": "2026-12-06"
+   "loc": [
+    {
+     "k": "sunnuhlid",
+     "a": "Sunnuhlíð 12",
+     "h": "Mán-Lau 7:30-16, Sun 7:30-14",
+     "verified": "2026-12-06",
+     "src": "google",
+     "srcUrl": null,
+     "lesid": "2026-12-06",
+     "handvirkt": {
+      "h": "Mán-Lau 7:30-16, Sun 7:30-14",
+      "src": "google",
+      "heimild": "Google-skráning, yfirfarin af eiganda síðunnar",
+      "dags": "2026-12-06"
+     },
+     "sources": {}
+    },
+    {
+     "k": "hafnarstraeti",
+     "a": "Hafnarstræti 108",
+     "h": null,
+     "verified": null,
+     "src": null,
+     "srcUrl": null,
+     "lesid": null,
+     "sources": {}
+    }
+   ]
+  },
+  {
+   "id": "coffee-corner",
+   "n": "Coffee Corner",
+   "t": "kaffi",
+   "c": "Kaffihús",
+   "d": "Kaffihús á Glerártorgi með kaffidrykkjum, kökum og samlokum.",
+   "a": "Glerártorg, milli Apótekarans og Ellingsen",
+   "p": "",
+   "h": null,
+   "tags": [],
+   "unc": "",
+   "site": "",
+   "sources": {},
+   "verified": null,
+   "src": null,
+   "srcUrl": null,
+   "lesid": null,
+   "a_heimild": {
+    "src": "Hermann / heimasíða",
+    "dags": "2026-12-27"
    }
   },
   {

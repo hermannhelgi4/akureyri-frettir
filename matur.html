@@ -70,6 +70,8 @@
 .week tr.today td{font-weight:700;color:var(--ink)}
 .week tr.today td:first-child{color:var(--green)}
 .week .x{color:var(--amber);font-weight:600}
+.loch{margin:0 0 2px;font-size:14px;font-weight:700;color:var(--ink)}
+.week+.loch,.note+.loch{margin-top:14px}
 .info{font-size:14px;color:var(--ink2)}
 .info p{margin:0}
 .info p+p,.info p+div{margin-top:6px}
@@ -264,12 +266,31 @@ function stale(v) {
 }
 // Dagskrá staðar fyrir ákveðinn dag: sérstakir tímar > hátíðisdagur (óvíst) > venjulegir tímar
 function sched(v, t) {
-  var k = key(t), ex = SERSOK[k] && SERSOK[k][v.id];
+  var k = key(t), row = SERSOK[k], ex = row && (v.sid && row[v.sid] !== undefined ? row[v.sid] : row[v.id]);
   if (typeof ex === "string") return { iv: ivs(ex), kind: "exc" };
   if (holidayName(t)) return { iv: null, kind: "hol" };
   return { iv: v.days[wdOf(t)], kind: "reg" };
 }
+// Staður á fleiri en einu heimilisfangi („loc“ í matur.json, t.d. Brauðgerðarhúsið): hvert heimilisfang hefur eigin tíma.
+// Spjaldið er opið ef annað hvort er opið, og undirlínan segir hvar er opið.
+function locUnits(v) {
+  return v.loc.filter(function (L) { return L && L.k; }).map(function (L) {
+    return { id: v.id, sid: v.id + ":" + L.k, n: v.n, a: L.a || L.k, p: v.p, days: parseHours(L.h), verified: L.verified, src: L.src, srcUrl: L.srcUrl, unc: L.unc || "" };
+  });
+}
+function lowFirst(s) { return s.charAt(0).toLowerCase() + s.slice(1); }
+function multiStatus(v) {
+  var all = v.locs.map(function (u) { return { u: u, s: status(u) }; });
+  var isOpen = function (x) { return x.s.k === "open" || x.s.k === "soon"; };
+  var open = all.filter(isOpen);
+  var pick = open.length ? open.slice().sort(function (a, b) { return (b.s.until || 1440) - (a.s.until || 1440); })[0]
+    : all.slice().sort(function (a, b) { return a.s.rank - b.s.rank || (a.s.at || 0) - (b.s.at || 0); })[0];
+  if (!open.length && all.every(function (x) { return x.s.k === "unk"; })) return pick.s;
+  return { k: pick.s.k, rank: pick.s.rank, at: pick.s.at, until: pick.s.until, main: pick.s.main,
+    sub: all.map(function (x) { return x.u.a + ": " + (x.s.k === "unk" ? "opnunartími óstaðfestur" : lowFirst(x.s.main)); }).join(" · ") };
+}
 function status(v) {
+  if (v.locs) return multiStatus(v);
   if (!v.days) return { k: "unk", rank: 4, main: "Opnunartími óstaðfestur", sub: "Hringdu til að athuga" };
   if (stale(v)) return { k: "unk", rank: 4, main: "Opnunartími óstaðfestur", sub: "Hringdu til að athuga" };
   var m = NOW.m, t = NOW.t, today = sched(v, t), yest = sched(v, t - DAYMS), i, iv;
@@ -311,6 +332,7 @@ var cat = "all", onlyOpen = false, query = "";
 function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
 function norm(s) { return s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); }
 function weekHtml(v) {
+  if (v.locs) return v.locs.map(function (u) { return '<h4 class="loch">' + esc(u.a) + "</h4>" + weekHtml(u); }).join("");
   if (!v.days) return '<p class="note">Opnunartími er ekki staðfestur. Hringdu eða skoðaðu síðu staðarins.</p>';
   var rows = DAYS.map(function (_, i) {
     var t = NOW.t + ((i - NOW.wd + 7) % 7) * DAYMS, s = sched(v, t), hn = holidayName(t), txt = ivText(v.days[i]), lab = DAYNOM[i];
@@ -321,8 +343,9 @@ function weekHtml(v) {
   }).join("");
   return '<table class="week"><caption class="sr">Opnunartímar ' + esc(v.n) + "</caption>" + rows + "</table>" + (stale(v) ? '<p class="note">Þessir tímar hafa ekki verið staðfestir nýlega og gætu hafa breyst.</p>' : "");
 }
+function srcHtml(v) { return SRC_NAME[v.src] ? (v.srcUrl ? '<a href="' + esc(v.srcUrl) + '" target="_blank" rel="noopener">' + SRC_NAME[v.src] + "</a>" : SRC_NAME[v.src]) : ""; }
 function rowHtml(v, s) {
-  var src = SRC_NAME[v.src] ? (v.srcUrl ? '<a href="' + esc(v.srcUrl) + '" target="_blank" rel="noopener">' + SRC_NAME[v.src] + "</a>" : SRC_NAME[v.src]) : "";
+  var src = v.locs ? v.locs.map(function (u) { var x = srcHtml(u); return x ? esc(u.a) + ": " + x : ""; }).filter(Boolean).join(" · ") : srcHtml(v);
   return '<li><details data-id="' + esc(v.id) + '"><summary>' +
     '<div class="vn"><h3>' + esc(v.n) + '</h3><div class="m"><b>' + esc(v.c) + "</b>" + (v.a ? "<span>" + esc(v.a) + "</span>" : "") + '</div><p class="d">' + esc(v.d) + "</p></div>" +
     '<div class="mst s-' + s.k + '"><strong><span class="dot" aria-hidden="true"></span>' + esc(s.main) + "</strong><span>" + esc(s.sub) + "</span></div>" +
@@ -492,7 +515,11 @@ function startClock() {
 Promise.all([AB.getJSON("matur.json"), AB.getJSON("matur_sersok.json").catch(function () { return {}; })]).then(function (r) {
   var data = r[0] || {};
   STALE_DAYS = +data.ostadfest_dagar || 120;
-  V = (data.stadir || []).filter(function (v) { return v && v.id && v.n; }).map(function (v) { v.days = parseHours(v.h); return v; });
+  V = (data.stadir || []).filter(function (v) { return v && v.id && v.n; }).map(function (v) {
+    v.days = parseHours(v.h);
+    if (Array.isArray(v.loc) && v.loc.length) { v.locs = locUnits(v); v.days = null; }
+    return v;
+  });
   SERSOK = {};
   Object.keys(r[1] || {}).forEach(function (k) { if (/^\d{4}-\d\d-\d\d$/.test(k) && r[1][k] && typeof r[1][k] === "object") SERSOK[k] = r[1][k]; });
   chips($("cats"), cat, setCat);

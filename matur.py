@@ -41,6 +41,9 @@ AK_POSTCODES = {"600", "603"}
 OUTSIDE_WORDS = re.compile(r"hrísey|hrisey|grímsey|grimsey|árskógssand|arskogssand|kristnes|eyjafjarðarsv|eyjafjardarsv|forest lagoon|skógarböð|skogarbod", re.I)
 # Slóðir á lista Visit Akureyri sem eru ekki staðir (greinar, undirsíður) eða eru barir án matar
 VA_NOT_PLACES = {"take-away", "food-and-drinks-for-every-taste", "1-30", "olstofa-akureyrar"}
+# Staðir sem Hermann vill ALDREI fá sem tillögu eða tilkynningu (2026-12-27: Flugkaffi á flugvellinum)
+ALDREI = re.compile(r"flugkaffi", re.I)
+ALDREI_VA = {"flugkaffi"}
 
 DAYS_IS = ["Mán", "Þri", "Mið", "Fim", "Fös", "Lau", "Sun"]
 DAYS_FULL = ["mánudagur", "þriðjudagur", "miðvikudagur", "fimmtudagur", "föstudagur", "laugardagur", "sunnudagur"]
@@ -721,6 +724,28 @@ def h8(s):
     return hashlib.sha1(s.encode("utf-8")).hexdigest()[:8]
 
 
+def targets(stadir):
+    """Opnunartímaeiningar: venjulegur staður, eða hvert heimilisfang staðar sem hefur "loc" (t.d. Brauðgerðarhúsið:
+    Sunnuhlíð 12 og Hafnarstræti 108 – eitt spjald og einn geiri á hjólinu, en hvort heimilisfang hefur eigin tíma og heimild).
+    Heimilisföngin fá tímabundið "id" (staður:k) og "n" meðan keyrt er; strip_targets() fjarlægir þau fyrir vistun."""
+    out = []
+    for v in stadir:
+        if isinstance(v.get("loc"), list) and v["loc"]:
+            for L in v["loc"]:
+                L["id"], L["n"] = "%s:%s" % (v["id"], L["k"]), "%s (%s)" % (v["n"], L.get("a") or L["k"])
+                out.append(L)
+        else:
+            out.append(v)
+    return out
+
+
+def strip_targets(stadir):
+    for v in stadir:
+        for L in v.get("loc") or []:
+            L.pop("id", None)
+            L.pop("n", None)
+
+
 # =====================================================================================
 # Tillögur (samþykkt / hafnað)
 # =====================================================================================
@@ -745,6 +770,7 @@ def apply_answers(data, till, sersok, changes, t):
     """Tillögur með "svar": "já" eru framkvæmdar, "nei" fara á listann yfir hafnaðar (koma ekki aftur)."""
     keep, done = [], []
     by_id = {v["id"]: v for v in data["stadir"]}
+    by_unit = {u["id"]: u for u in targets(data["stadir"])}  # breyting getur átt við eitt heimilisfang staðar með "loc"
     for p in till.get("bida", []):
         ans = str(p.get("svar", "")).strip().lower()
         if ans in ("nei", "no", "n"):
@@ -769,8 +795,8 @@ def apply_answers(data, till, sersok, changes, t):
             data["stadir"] = [x for x in data["stadir"] if x["id"] != v["id"]]
             done.append("Tekinn út: " + v["n"])
             changes.append({"dags": t.isoformat(), "stadur": v["id"], "gamalt": v.get("h"), "nytt": None, "upptok": "samþykkt tillaga (lokaður)"})
-        elif kind == "breyting" and p.get("stadur") in by_id:
-            v = by_id[p["stadur"]]
+        elif kind == "breyting" and p.get("stadur") in by_unit:
+            v = by_unit[p["stadur"]]
             changes.append({"dags": t.isoformat(), "stadur": v["id"], "gamalt": v.get("h"), "nytt": p["nytt"], "upptok": p.get("upptok", "") + " (samþykkt)"})
             v["h"], v["verified"], v["src"] = p["nytt"], p.get("dags", t.isoformat()), p.get("src", v.get("src"))
             done.append("Breytt: " + v["n"])
@@ -875,7 +901,7 @@ def run(net):
     # ---- Hver staður: heimasíða (sjálfvirkt) → handvirk skráning (Google o.fl.) → annars óstaðfestur ----
     news = load("news.json", []) or []
     feast_season = (t.month == 12 and t.day >= 1) or (t.month == 1 and t.day <= 6) or any(n == "páska" for n, _, _ in big_feasts(t + timedelta(14)))
-    for v in data["stadir"]:
+    for v in targets(data["stadir"]):
         src = v.get("sources") or {}
         old = parse_compact(v.get("h"))
         res = None  # (dagar, "vefur", slóð, staðfest-dags)
@@ -962,6 +988,11 @@ def run(net):
     if not stada.get("va_listi") or (t - date.fromisoformat(stada["va_listi"])).days >= LIST_EVERY_DAYS:
         compare_va_list(net, data, till, stada, rep, t)
 
+    # ---- Vikuleg athugun: nýir eða lokaðir staðir (AÐEINS tilkynning, breytir engu) ----
+    if not stada.get("vikuleg") or (t - date.fromisoformat(stada["vikuleg"])).days >= LIST_EVERY_DAYS:
+        weekly_check(net, data, stada, news, rep, t)
+    strip_targets(data["stadir"])
+
     # ---- Vista ----
     breyt.extend(changes)
     data["stadir"].sort(key=lambda v: (["mat", "fljot", "kaffi", "is"].index(v.get("t", "mat")) if v.get("t") in ("mat", "fljot", "kaffi", "is") else 9, v["n"].lower()))
@@ -994,7 +1025,7 @@ def compare_va_list(net, data, till, stada, rep, t):
     ours = {(v.get("sources") or {}).get("va"): v for v in data["stadir"] if (v.get("sources") or {}).get("va")}
     seen = stada.setdefault("va_skodad", {})
     for s in slugs:
-        if s in ours or s in VA_NOT_PLACES or "va:" + s in seen:
+        if s in ours or s in VA_NOT_PLACES or s in ALDREI_VA or ALDREI.search(s) or "va:" + s in seen:
             continue
         code, raw = net.get(VA_PAGE + s)
         if code != 200 or not raw:
@@ -1004,6 +1035,9 @@ def compare_va_list(net, data, till, stada, rep, t):
         body = page_text(m.group(0)) if m else txt
         pc = re.search(r"IS-(\d{3})", body)
         name = html.unescape(re.sub(r"<[^>]+>", "", (re.search(r"<h1[^>]*>(.*?)</h1>", raw, re.S) or [None, s])[1])).strip()
+        if ALDREI.search(name):
+            seen["va:" + s] = "aldrei (Hermann)"
+            continue
         if (pc and pc.group(1) not in AK_POSTCODES) or OUTSIDE_WORDS.search(name + " " + body[:400]):
             seen["va:" + s] = "utan Akureyrarbæjar"
             continue
@@ -1033,8 +1067,79 @@ def compare_va_list(net, data, till, stada, rep, t):
                 rep["ny_till"].append("Gæti verið lokaður: %s (horfinn af lista Visit Akureyri)" % v["n"])
 
 
+# =====================================================================================
+# Vikuleg athugun: nýir eða lokaðir staðir – AÐEINS tilkynning (skýrsla + matur_tilkynning.md → GitHub-mál
+# sem sendir Hermanni póst). Breytir aldrei matur.json. Sama atriðið er aðeins tilkynnt einu sinni (stada["tilkynnt"]).
+# Heimildir: listi Visit Akureyri (compare_va_list, sama vika), fréttir síðustu 8 daga (news.json) og heimasíður staðanna.
+# =====================================================================================
+F_TILK = "matur_tilkynning.md"   # EKKI vistuð í repo (workflow býr til GitHub-mál úr henni)
+_PW = r"(?:veitingasta[ðd]|veitingah[úu]s|kaffih[úu]s|bakar[íi]|ísbúð|mathöll|mathall|matsölusta[ðd]|skyndibita|pítsusta[ðd]|pizzasta[ðd]|kebab|bistr[óo]|matarvagn|veitingasöl)"
+_GAP = r"\W+(?:[\w'’.-]+\W+){0,6}?"
+NEW_NEWS = re.compile(r"(?<!\w)(?:nýr|ný|nýtt|nýir|nýjan|opna[rðs]?|opnaði|opnuðu|opnun|bæst|bætist)" + _GAP + _PW + r"|" + _PW + r"\w*" + _GAP + r"(?:opna[rðs]?|opnaði|opnuðu|opnað)(?!\w)"
+                      r"|(?<!\w)(?:hefur|hafa) opnað (?:á|í|við)\s+(?:Glerártorg|Norðurtorg|Ráðhústorg|miðbæ|Akureyri|Hafnarstræti|Kaupang)", re.I)
+CLOSED_NEWS = re.compile(r"(?<!\w)(?:lokar|lokað|lokaði|lokuðu|hætt|hættir|hættu|skellt í lás|gjaldþrot\w*)" + _GAP + _PW + r"|" + _PW + r"\w*" + _GAP + r"(?:lokar|lokað|lokaði|lokuðu|hætt\w*|skellt í lás|gjaldþrot\w*)(?!\w)", re.I)
+CLOSED_SITE = re.compile(r"lokað varanlega|varanlega lokað|hætt(?:um|ir|ur)? (?:starfsemi|rekstri)|höfum lokað|höfum skellt í lás|permanently closed|closed permanently|we have closed|has closed its doors", re.I)
+NOT_FOOD_NEWS = re.compile(r"sundlaug|skíð|hlíðarfjall|vínbúð|apótek|verslun\b|skóla|leikskól|banka|pósthús|veg(?:inn|urinn|i)?\b|snjófl|svell|sýning", re.I)
+DEAD_WEEKS = 3   # heimasíða sem svarar ekki 3 vikur í röð er tilkynnt
+
+
+def weekly_check(net, data, stada, news, rep, t):
+    told = stada.setdefault("tilkynnt", {})
+    dead = stada.setdefault("vefur_svarar_ekki", {})
+    out = []
+
+    def tell(key, text):
+        if key in told or ALDREI.search(text):
+            return
+        told[key] = t.isoformat()
+        out.append(text)
+
+    # a) Listi Visit Akureyri (compare_va_list keyrir sömu viku): nýir staðir og staðir sem hurfu af listanum
+    for x in rep.get("ny_till", []):
+        if x.startswith("Nýr staður") or x.startswith("Gæti verið lokaður"):
+            tell("va:" + h8(x), x + " – tillaga bíður í matur_tillogur.json")
+    # b) Fréttir síðustu 8 daga sem segja frá opnun eða lokun veitingastaðar
+    since = (t - timedelta(days=8)).isoformat()
+    for a in news:
+        if (a.get("date") or "")[:10] < since:
+            continue
+        txt = "%s. %s" % (a.get("title", ""), a.get("summary", ""))
+        if NOT_FOOD_NEWS.search(a.get("title", "")):
+            continue
+        kind = "Lokun?" if CLOSED_NEWS.search(txt) else "Nýr staður?" if NEW_NEWS.search(txt) else None
+        if kind:
+            tell("frett:" + h8(a.get("link", "") or a.get("title", "")), "%s Frétt (%s): „%s“ %s" % (kind, a.get("source", "?"), a.get("title", "").strip(), a.get("link", "")))
+    # c) Heimasíður staðanna: 404/410, „lokað varanlega“ á síðunni, eða svara ekki DEAD_WEEKS vikur í röð
+    seen_url = {}
+    for v in data["stadir"]:
+        url = (v.get("site") or "").strip()
+        if not url.startswith("http"):
+            continue
+        if url not in seen_url:
+            seen_url[url] = net.get(url)
+        code, raw = seen_url[url]
+        if code in (404, 410):
+            tell("vefur404:%s:%s" % (v["id"], t.isoformat()[:7]), "Gæti verið lokaður: heimasíða %s (%s) svarar %s" % (v["n"], url, code))
+        elif code == 0:
+            dead[v["id"]] = dead.get(v["id"], 0) + 1
+            if dead[v["id"]] >= DEAD_WEEKS:
+                tell("vefurdautt:%s:%s" % (v["id"], t.isoformat()[:7]), "Gæti verið lokaður: heimasíða %s (%s) hefur ekki svarað %d vikur í röð" % (v["n"], url, dead[v["id"]]))
+        elif code == 200 and raw:
+            dead.pop(v["id"], None)
+            m = CLOSED_SITE.search(page_text(raw))
+            if m:
+                tell("vefurlokad:%s:%s" % (v["id"], h8(m.group(0))), "Gæti verið lokaður: heimasíða %s segir „%s“ (%s)" % (v["n"], m.group(0), url))
+    stada["vikuleg"] = t.isoformat()
+    rep["vikuleg"] = out
+    if out:
+        with open(F_TILK, "w", encoding="utf-8") as f:
+            f.write("Vikuleg athugun á Matur-síðunni (%s) fann þetta. **Engu var breytt.** Þú ákveður hvort eitthvað á að fara inn eða út.\n\n" % t.isoformat())
+            f.write("\n".join("- " + x for x in out) + "\n\n")
+            f.write("Nýir staðir af lista Visit Akureyri bíða sem tillögur í matur_tillogur.json (\"svar\": \"já\"/\"nei\"). Flugkaffi er aldrei stungið upp á.\n")
+
+
 def report(data, stale_days, stada, till, rep, sersok, t, net):
-    places = data["stadir"]
+    places = targets(data["stadir"])
     names = {v["id"]: v["n"] for v in places}
     ver = [v for v in places if v.get("verified") and (t - date.fromisoformat(v["verified"])).days <= stale_days and v.get("h")]
     unver = [v for v in places if v not in ver]
@@ -1072,10 +1177,13 @@ def report(data, stale_days, stada, till, rep, sersok, t, net):
           "- **Handvirk skráning:** " + (", ".join("%s (%s)" % (v["n"], SRC_LABEL.get(v["handvirkt"].get("src"), "?")) for v in places if rep["upptok"].get(v["id"]) == "handvirkt") or "–"),
           "- **Engin heimild í dag:** " + (", ".join(by[None]) or "–"),
           "- **Óstaðfestir núna (vefurinn sýnir „Opnunartími óstaðfestur“):** " + (", ".join(v["n"] for v in unver) or "–"), ""]
+    if rep.get("vikuleg") is not None:
+        L += ["## Vikuleg athugun: nýir eða lokaðir staðir (aðeins tilkynning, engu breytt)", ""] + (["- " + x for x in rep["vikuleg"]] or ["- Ekkert nýtt þessa vikuna."]) + [""]
     if rep.get("va_listi_villa"):
         L += ["", "- " + rep["va_listi_villa"]]
     if net.log:
         L += ["", "<details><summary>Netvillur (%d)</summary>" % len(net.log), ""] + ["- " + x for x in net.log[:60]] + ["", "</details>"]
+    strip_targets(data["stadir"])
     txt = "\n".join(L) + "\n"
     with open(F_SKYRSLA, "w", encoding="utf-8") as f:
         f.write(txt)
@@ -1174,7 +1282,22 @@ def selftest():
         if got != want:
             bad += 1
             print("VILLA decide #%d: fékk %s, vildi %s" % (i, got, want))
-    print("Sjálfprófanir: %d villur af %d" % (bad, len(cases) + 9 + len(checks)))
+    # staður á tveimur heimilisföngum (loc), vikuleg athugun og Flugkaffi
+    st = [{"id": "a", "n": "A"}, {"id": "b", "n": "Bak", "loc": [{"k": "x", "a": "X 1"}, {"k": "y", "a": "Y 2"}]}]
+    uids = [x["id"] for x in targets(st)]
+    strip_targets(st)
+    news_cases = [("Nýtt á Glerártorgi. The Codfather og Coffee Corner hafa opnað á Glerártorgi", NEW_NEWS, True),
+                  ("Nýr veitingastaður opnar í miðbænum", NEW_NEWS, True),
+                  ("Kaffihúsinu lokað eftir tíu ár", CLOSED_NEWS, True),
+                  ("Búið að opna veginn um Ólafsfjarðarmúla", NEW_NEWS, False),
+                  ("Höllin kynnir opnunartíma veitingastaðarins yfir hátíðirnar", NEW_NEWS, False)]
+    extra = [(uids == ["a", "b:x", "b:y"]), ("id" not in st[1]["loc"][0] and "n" not in st[1]["loc"][1]),
+             bool(ALDREI.search("Flugkaffi Backpackers"))] + [bool(rx.search(txt)) == want for txt, rx, want in news_cases]
+    for i, ok in enumerate(extra):
+        if not ok:
+            bad += 1
+            print("VILLA loc/vikuleg #%d" % i)
+    print("Sjálfprófanir: %d villur af %d" % (bad, len(cases) + 9 + len(checks) + len(extra)))
     return 1 if bad else 0
 
 

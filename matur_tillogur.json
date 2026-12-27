@@ -2,90 +2,6 @@
  "_lesa": "Tillögur sem bíða samþykkis. Breyttu \"svar\" í \"já\" til að samþykkja eða \"nei\" til að hafna, og vistaðu (Commit changes). Næsta keyrsla (daglega) framkvæmir það. Hafnaðar og samþykktar tillögur fara á listann \"hafnad\" og koma ekki aftur.",
  "bida": [
   {
-   "lykill": "nyr:flugkaffi",
-   "tegund": "nýr",
-   "lysing": "Flugkaffi Backpackers (nýr á lista Visit Akureyri)",
-   "slod": "https://www.visitakureyri.is/en/see-and-do/eat-drink/flugkaffi",
-   "drog": {
-    "id": "flugkaffi-backpackers",
-    "n": "Flugkaffi Backpackers",
-    "t": "kaffi",
-    "c": "Kaffihús",
-    "d": "The Akureyri Airport café is offering sandwiches, sweets, coffee, beer and more.",
-    "a": "",
-    "p": "462 5017",
-    "h": null,
-    "tags": [],
-    "unc": "",
-    "site": "",
-    "sources": {
-     "va": "flugkaffi"
-    },
-    "verified": null,
-    "src": null,
-    "srcUrl": null
-   },
-   "athugasemd": "Lýsingin er drög úr enska textanum hjá Visit Akureyri – þýddu og lagaðu hana í \"drog\" áður en þú svarar já.",
-   "hvad_gerist": "já = staðurinn birtist á vefnum með drögunum. nei = hann kemur ekki aftur.",
-   "svar": ""
-  },
-  {
-   "lykill": "nyr:jadar-bistro",
-   "tegund": "nýr",
-   "lysing": "Jaðar Bistro (nýr á lista Visit Akureyri)",
-   "slod": "https://www.visitakureyri.is/en/see-and-do/eat-drink/jadar-bistro",
-   "drog": {
-    "id": "jadar-bistro",
-    "n": "Jaðar Bistro",
-    "t": "mat",
-    "c": "Veitingastaður",
-    "d": "The restaurant is located in the clubhouse at Jaðar, offering beautiful views over the golf course and a terrace for those who wish to sit outside.",
-    "a": "",
-    "p": "846 2485",
-    "h": null,
-    "tags": [],
-    "unc": "",
-    "site": "",
-    "sources": {
-     "va": "jadar-bistro"
-    },
-    "verified": null,
-    "src": null,
-    "srcUrl": null
-   },
-   "athugasemd": "Lýsingin er drög úr enska textanum hjá Visit Akureyri – þýddu og lagaðu hana í \"drog\" áður en þú svarar já.",
-   "hvad_gerist": "já = staðurinn birtist á vefnum með drögunum. nei = hann kemur ekki aftur.",
-   "svar": ""
-  },
-  {
-   "lykill": "nyr:kurdo",
-   "tegund": "nýr",
-   "lysing": "Kurdo Kebab (nýr á lista Visit Akureyri)",
-   "slod": "https://www.visitakureyri.is/en/see-and-do/eat-drink/kurdo",
-   "drog": {
-    "id": "kurdo-kebab",
-    "n": "Kurdo Kebab",
-    "t": "fljot",
-    "c": "Kebab",
-    "d": "Kurdo kebab is a restaurant which specializes in delicious kebab dishes for the whole family, located in center of town.",
-    "a": "Skipagata 2",
-    "p": "783 8383",
-    "h": null,
-    "tags": [],
-    "unc": "",
-    "site": "",
-    "sources": {
-     "va": "kurdo"
-    },
-    "verified": null,
-    "src": null,
-    "srcUrl": null
-   },
-   "athugasemd": "Lýsingin er drög úr enska textanum hjá Visit Akureyri – þýddu og lagaðu hana í \"drog\" áður en þú svarar já.",
-   "hvad_gerist": "já = staðurinn birtist á vefnum með drögunum. nei = hann kemur ekki aftur.",
-   "svar": ""
-  },
-  {
    "lykill": "nyr:leyni",
    "tegund": "nýr",
    "lysing": "Leyni (nýr á lista Visit Akureyri)",
@@ -104,34 +20,6 @@
     "site": "",
     "sources": {
      "va": "leyni"
-    },
-    "verified": null,
-    "src": null,
-    "srcUrl": null
-   },
-   "athugasemd": "Lýsingin er drög úr enska textanum hjá Visit Akureyri – þýddu og lagaðu hana í \"drog\" áður en þú svarar já.",
-   "hvad_gerist": "já = staðurinn birtist á vefnum með drögunum. nei = hann kemur ekki aftur.",
-   "svar": ""
-  },
-  {
-   "lykill": "nyr:veganesti",
-   "tegund": "nýr",
-   "lysing": "Veganesti (nýr á lista Visit Akureyri)",
-   "slod": "https://www.visitakureyri.is/en/see-and-do/eat-drink/veganesti",
-   "drog": {
-    "id": "veganesti",
-    "n": "Veganesti",
-    "t": "fljot",
-    "c": "Skyndibiti",
-    "d": "Refreshments, grill, drive-through kiosk.",
-    "a": "",
-    "p": "461 3012",
-    "h": null,
-    "tags": [],
-    "unc": "",
-    "site": "",
-    "sources": {
-     "va": "veganesti"
     },
     "verified": null,
     "src": null,
@@ -194,6 +82,10 @@
   }
  ],
  "hafnad": [
-  "breyting:eyja:39ea6755"
+  "breyting:eyja:39ea6755",
+  "nyr:flugkaffi",
+  "nyr:jadar-bistro",
+  "nyr:kurdo",
+  "nyr:veganesti"
  ]
 }
