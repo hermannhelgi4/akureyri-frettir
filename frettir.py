@@ -4596,9 +4596,13 @@ def fetch_article_signature(url):
 
 
 def _article_id(link):
-    """Fast númer fréttar aftast í slóð (RÚV: …-hlidarfjalli-496994/). Sama númer hjá sama miðli = sama frétt, þótt fyrirsögn
+    """Fast númer fréttar í slóð (RÚV: …-hlidarfjalli-496994/, Vísir: /g/20262982598d/…). Sama númer hjá sama miðli = sama frétt, þótt fyrirsögn
     (og þar með slóðin) hafi breyst. None ef ekkert slíkt númer."""
-    m = re.search(r"-(\d{5,})/?(?:[?#].*)?$", (link or "").strip())
+    link = (link or "").strip()
+    m = re.search(r"visir\.is/g/(\w{8,})/", link)  # Vísir: /g/20262982598d/<slóð> – númerið helst þótt fyrirsögn breytist
+    if m:
+        return "visir:" + m.group(1)
+    m = re.search(r"-(\d{5,})/?(?:[?#].*)?$", link)
     return m.group(1) if m else None
 
 
