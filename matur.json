@@ -35,19 +35,33 @@
    "c": "Norræn matargerð",
    "d": "Veitingastaður Hótel Skálds með árstíðabundnu norrænu hráefni.",
    "a": "Hótel Skáld, Hafnarstræti 80–82",
-   "p": "595 2000",
-   "h": null,
+   "p": "595 2002",
+   "h": "Mán-Sun 12-21",
    "tags": [],
-   "unc": "",
-   "site": "https://skaldhotel.is/restaurant/",
-   "sources": {},
-   "verified": null,
-   "src": null,
-   "srcUrl": null,
-   "lesid": null,
+   "unc": "Tíminn á við eldhúsið. Á sunnudögum og mánudögum er aðeins barmatseðill. Barinn er opinn kl. 12–23.",
+   "site": "https://abbalabbala.is/",
+   "sources": {
+    "vefur": {
+     "url": "https://abbalabbala.is/um-okkur/",
+     "lesari": "texti",
+     "fra": "Eldhúsið er opið",
+     "til": "Á sunnudögum"
+    }
+   },
+   "verified": "2026-12-27",
+   "src": "vefur",
+   "srcUrl": "https://abbalabbala.is/um-okkur/",
+   "lesid": "2026-12-27",
    "a_heimild": {
     "src": "Hermann / heimasíða",
     "dags": "2026-12-27"
+   },
+   "handvirkt": {
+    "h": "Mán-Sun 12-21",
+    "src": "vefur",
+    "heimild": "heimasíða staðarins (abbalabbala.is)",
+    "dags": "2026-12-27",
+    "slod": "https://abbalabbala.is/um-okkur/"
    }
   },
   {
@@ -1269,7 +1283,7 @@
   },
   {
    "id": "kaffipressan",
-   "n": "Kaffipressan",
+   "n": "Kaffistofan",
    "t": "kaffi",
    "c": "Sérkaffi",
    "d": "Kaffihús með áherslu á sérkaffi.",
@@ -1295,6 +1309,11 @@
    "a_heimild": {
     "src": "heimasíða (kaffistofan.is)",
     "dags": "2026-12-12"
+   },
+   "n_heimild": {
+    "src": "heimasíða (kaffistofan.is) – Hermann staðfesti",
+    "dags": "2026-12-27",
+    "adur": "Kaffipressan"
    }
   },
   {
