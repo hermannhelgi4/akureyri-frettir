@@ -9444,13 +9444,11 @@
    "1166986": 87,
    "1166985": 87,
    "1166984": 87,
-   "1165782": 87,
    "1165157": 87,
    "1163927": 87,
    "1163926": 87,
    "1163816": 87,
    "1163814": 87,
-   "1162975": 87,
    "1162085": 87,
    "1162083": 87,
    "1162012": 87,
@@ -9503,9 +9501,7 @@
    "1142333": 87,
    "1141516": 87,
    "1141515": 87,
-   "1141513": 87,
    "1141512": 87,
-   "1141511": 87,
    "1141484": 87,
    "1141481": 87,
    "1141248": 87,
@@ -9542,7 +9538,6 @@
    "1114713": 87,
    "1110233": 87,
    "891210": 87,
-   "1109180": 87,
    "1108135": 87,
    "1107247": 87,
    "1102584": 87,
@@ -9945,7 +9940,6 @@
    "1171279": 146,
    "1171278": 146,
    "1171206": 220,
-   "1171288": 87,
    "1171545": 87,
    "1171432": 127,
    "1171878": 274,
@@ -9960,7 +9954,6 @@
    "1171943": 87,
    "1171942": 87,
    "1171941": 87,
-   "1171940": 87,
    "1171939": 87,
    "1171938": 87,
    "1172484": 345,
@@ -10018,7 +10011,6 @@
    "1174147": 341,
    "1174146": 341,
    "1174145": 341,
-   "1174377": 87,
    "1174373": 341,
    "1174371": 341,
    "1174370": 341,
@@ -10036,7 +10028,15 @@
    "1174541": 341,
    "1174540": 341,
    "1174696": 50,
-   "1174851": 87
+   "1174851": 87,
+   "1175080": 87,
+   "1175079": 87,
+   "1175078": 87,
+   "1175077": 87,
+   "1175076": 87,
+   "1175075": 87,
+   "1175074": 87,
+   "1175067": 87
   },
   "raw": [
    {
@@ -10047,6 +10047,86 @@
     "m2": 164.6,
     "verd_txt": "92.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1173484/c924c40eec43f04d8065882fce056908-640x400.jpg",
+    "ag": 87
+   },
+   {
+    "id": 1175080,
+    "titill": "Týsnes 14b eign 101",
+    "bær": "603 Akureyri",
+    "teg": "Atvinnuhúsnæði",
+    "m2": 76.7,
+    "verd_txt": "31.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1175080/ca4719ce902e5b149dc143748d6236ad-358x224.jpg",
+    "ag": 87
+   },
+   {
+    "id": 1175079,
+    "titill": "Goðanes 3F - 106",
+    "bær": "603 Akureyri",
+    "teg": "Atvinnuhúsnæði",
+    "m2": 68.2,
+    "verd_txt": "31.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1175079/bcedbdb5ddaea380dbd108fd75e47dc0-358x224.jpg",
+    "ag": 87
+   },
+   {
+    "id": 1175078,
+    "titill": "Goðanes 3D - 104",
+    "bær": "603 Akureyri",
+    "teg": "Atvinnuhúsnæði",
+    "m2": 68.2,
+    "verd_txt": "31.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1175078/1e7d3549155207dec5a693d009c92c4f-358x224.jpg",
+    "ag": 87
+   },
+   {
+    "id": 1175077,
+    "titill": "Goðanes 3C - 103",
+    "bær": "603 Akureyri",
+    "teg": "Atvinnuhúsnæði",
+    "m2": 136.4,
+    "verd_txt": "58.250.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1175077/300747545e88ef19c85fc789c4ca198b-358x224.jpg",
+    "ag": 87
+   },
+   {
+    "id": 1175076,
+    "titill": "Ásatún 6 íbúð 302",
+    "bær": "600 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 66.8,
+    "verd_txt": "49.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1175076/ce9cd15f1d07ed38712860e1ae759a63-358x224.jpg",
+    "ag": 87
+   },
+   {
+    "id": 1175075,
+    "titill": "Lindasíða 51 efri hæð",
+    "bær": "603 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 88.9,
+    "verd_txt": "59.990.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1175075/9d2aecf9a2ad60afe3a858fedaa22a88-358x224.jpg",
+    "ag": 87
+   },
+   {
+    "id": 1175074,
+    "titill": "Fornagil 5",
+    "bær": "603 Akureyri",
+    "teg": "Parhús",
+    "m2": 188.9,
+    "verd_txt": "136.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1175074/8e7c1ea2ce64a138bef9a9bc90df4776-358x224.jpg",
+    "ag": 87
+   },
+   {
+    "id": 1175067,
+    "titill": "Vestursíða 30 íbúð 101",
+    "bær": "603 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 79.5,
+    "verd_txt": "51.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1175067/1a690ec9549efc029f7dae55f42f5b55-358x224.jpg",
     "ag": 87
    },
    {
@@ -10160,16 +10240,6 @@
     "ag": 50
    },
    {
-    "id": 1174377,
-    "titill": "Fornagil 5",
-    "bær": "603 Akureyri",
-    "teg": "Parhús",
-    "m2": 188.9,
-    "verd_txt": "136.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1174377/bbf52433530775920c92eb42a6d2684b-358x224.jpg",
-    "ag": 87
-   },
-   {
     "id": 1174373,
     "titill": "Týsnes 8 108",
     "bær": "603 Akureyri",
@@ -10218,6 +10288,16 @@
     "verd_txt": "69.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1174368/bbeef81ae0e69b1d05cc98fe88d27638-358x224.jpg",
     "ag": 341
+   },
+   {
+    "id": 1161262,
+    "titill": "Langimói 5 íbúð 101",
+    "bær": "603 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 96.4,
+    "verd_txt": "79.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1161262/bab93a568f5aaa81e75f22fcf9b42a47-640x400.jpg",
+    "ag": 87
    },
    {
     "id": 1174367,
@@ -10288,16 +10368,6 @@
     "verd_txt": "90.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1174146/1646767d5fd36ad048bd320761b61744-358x224.jpg",
     "ag": 341
-   },
-   {
-    "id": 1171278,
-    "titill": "Lónsvegur",
-    "bær": "604 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 87.5,
-    "verd_txt": "66.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1171278/bf72ec10af7f59f941cb4318c22df543-640x400.jpg",
-    "ag": 146
    },
    {
     "id": 1174145,
@@ -10470,6 +10540,16 @@
     "ag": 146
    },
    {
+    "id": 1161234,
+    "titill": "Krókeyrarnöf 10",
+    "bær": "600 Akureyri",
+    "teg": "Einbýli",
+    "m2": 246.2,
+    "verd_txt": "167.000.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1161234/62af946a451268c2e5f9b801e134301d-640x400.jpg",
+    "ag": 87
+   },
+   {
     "id": 1173710,
     "titill": "Fornagil 5",
     "bær": "603 Akureyri",
@@ -10538,16 +10618,6 @@
     "verd_txt": "97.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1173495/49850f716588f74b513615774013a7fe-358x224.jpg",
     "ag": 341
-   },
-   {
-    "id": 1161234,
-    "titill": "Krókeyrarnöf 10",
-    "bær": "600 Akureyri",
-    "teg": "Einbýli",
-    "m2": 246.2,
-    "verd_txt": "167.000.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1161234/62af946a451268c2e5f9b801e134301d-640x400.jpg",
-    "ag": 87
    },
    {
     "id": 1173494,
@@ -10770,16 +10840,6 @@
     "ag": 341
    },
    {
-    "id": 1161262,
-    "titill": "Langimói 5 íbúð 101",
-    "bær": "603 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 96.4,
-    "verd_txt": "79.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1161262/bab93a568f5aaa81e75f22fcf9b42a47-640x400.jpg",
-    "ag": 87
-   },
-   {
     "id": 1172707,
     "titill": "Álfabyggð 20 101",
     "bær": "600 Akureyri",
@@ -10847,16 +10907,6 @@
     "m2": 47.5,
     "verd_txt": "21.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1171941/87213a4dbca7233300ee720c4bc16e78-358x224.jpg",
-    "ag": 87
-   },
-   {
-    "id": 1171940,
-    "titill": "Ásatún 6 íbúð 302",
-    "bær": "600 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 66.8,
-    "verd_txt": "49.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1171940/9dbc8a20271883a5804bfb02fb6b35f1-358x224.jpg",
     "ag": 87
    },
    {
@@ -10980,16 +11030,6 @@
     "ag": 127
    },
    {
-    "id": 1171288,
-    "titill": "Vestursíða 30 íbúð 101",
-    "bær": "603 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 79.5,
-    "verd_txt": "51.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1171288/4af54722eb9e6ee7904420d5c926e2ba-358x224.jpg",
-    "ag": 87
-   },
-   {
     "id": 1171281,
     "titill": "Lónsvegur 11 102",
     "bær": "604 Akureyri",
@@ -11017,6 +11057,16 @@
     "m2": 87.5,
     "verd_txt": "66.900.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1171279/b3b69d8e879cb3c7c3a4b4f3207ad849-358x224.jpg",
+    "ag": 146
+   },
+   {
+    "id": 1171278,
+    "titill": "Lónsvegur 9 203",
+    "bær": "604 Akureyri",
+    "teg": "Fjölbýli",
+    "m2": 87.5,
+    "verd_txt": "66.900.000 kr.",
+    "mynd": "https://api-beta.fasteignir.is/pictures/1171278/bf72ec10af7f59f941cb4318c22df543-358x224.jpg",
     "ag": 146
    },
    {
@@ -11660,16 +11710,6 @@
     "ag": 146
    },
    {
-    "id": 1165782,
-    "titill": "Lindasíða 51 efri hæð",
-    "bær": "603 Akureyri",
-    "teg": "Fjölbýli",
-    "m2": 88.9,
-    "verd_txt": "59.990.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1165782/4d3f6c096f6038bbf0e69cb7a63d25ba-358x224.jpg",
-    "ag": 87
-   },
-   {
     "id": 1165318,
     "titill": "Margrétarhagi 3",
     "bær": "600 Akureyri",
@@ -12008,16 +12048,6 @@
     "verd_txt": "110.585.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1163200/b0610339683e3ec70f8e94f458b2c7bb-358x224.jpg",
     "ag": 146
-   },
-   {
-    "id": 1162975,
-    "titill": "Týsnes 14b eign 101",
-    "bær": "603 Akureyri",
-    "teg": "Atvinnuhúsnæði",
-    "m2": 76.7,
-    "verd_txt": "31.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1162975/33b7f1313d3245f8d8786add17e0aded-358x224.jpg",
-    "ag": 87
    },
    {
     "id": 1162919,
@@ -13580,16 +13610,6 @@
     "ag": 87
    },
    {
-    "id": 1141513,
-    "titill": "Goðanes 3C - 103",
-    "bær": "603 Akureyri",
-    "teg": "Atvinnuhúsnæði",
-    "m2": 136.4,
-    "verd_txt": "58.250.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1141513/6d2fcd26240157e33c462a353c1fd9a5-358x224.jpg",
-    "ag": 87
-   },
-   {
     "id": 1141512,
     "titill": "Goðanes 3K - 202",
     "bær": "603 Akureyri",
@@ -13597,16 +13617,6 @@
     "m2": 418.0,
     "verd_txt": "147.200.000 kr.",
     "mynd": "https://api-beta.fasteignir.is/pictures/1141512/b021292e4fd42076295352caeebc5d66-358x224.jpg",
-    "ag": 87
-   },
-   {
-    "id": 1141511,
-    "titill": "Goðanes 3D - 104",
-    "bær": "603 Akureyri",
-    "teg": "Atvinnuhúsnæði",
-    "m2": 68.2,
-    "verd_txt": "31.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1141511/c3be5e1fd0339719ff5d7c5049438922-358x224.jpg",
     "ag": 87
    },
    {
@@ -14537,16 +14547,6 @@
     "m2": 371.4,
     "verd_txt": "Tilboð",
     "mynd": "https://api-beta.fasteignir.is/pictures/891210/5d18c27e5bf21d4520d2b7036c14c5bf-358x224.jpg",
-    "ag": 87
-   },
-   {
-    "id": 1109180,
-    "titill": "Goðanes 3F - 106",
-    "bær": "603 Akureyri",
-    "teg": "Atvinnuhúsnæði",
-    "m2": 68.2,
-    "verd_txt": "31.900.000 kr.",
-    "mynd": "https://api-beta.fasteignir.is/pictures/1109180/f13274d60453d94887ffbc035ea3b0f0-358x224.jpg",
     "ag": 87
    },
    {
@@ -16703,7 +16703,6 @@
   "kasa:1171280": 1797525830,
   "kasa:1171279": 1797525830,
   "kasa:1171278": 1797525830,
-  "kaupa:1171288": 1797540467,
   "byggd:951813": 1797600189,
   "kaupa:1171545": 1797600189,
   "byggd:951887": 1797612199,
@@ -16771,7 +16770,6 @@
   "fs:953051": 1798130612,
   "fs:953050": 1798130612,
   "fs:953049": 1798130612,
-  "kaupa:1174377": 1798130612,
   "v50:1174485": 1798208288,
   "fs:953089": 1798217012,
   "fs:953088": 1798217012,
@@ -16782,6 +16780,8 @@
   "fs:953083": 1798217012,
   "fs:953082": 1798217012,
   "v50:1174696": 1798292603,
-  "kaupa:1174851": 1798303370
+  "kaupa:1174851": 1798303370,
+  "kaupa:1175074": 1798379936,
+  "kaupa:1175067": 1798379936
  }
 }
