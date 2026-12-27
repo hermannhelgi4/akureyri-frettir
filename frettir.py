@@ -1146,6 +1146,61 @@ def _og(page):
     return ""
 
 
+EV_IMG_CAP = 15          # mest svona margar viðburðasíður sóttar í hverri keyrslu til að finna mynd
+EV_IMG_RETRY = 86400     # síða sem gaf enga mynd er reynd aftur eftir sólarhring
+_BG_RE = re.compile(r"""background(?:-image)?\s*:[^;"'>]*?url\(\s*(?:&quot;|["'])?([^"')&]+?)(?:&quot;|["'])?\s*\)""", re.I)
+
+
+def page_image(page, url):
+    """Mynd viðburðar af síðu hans: og:image, annars fyrsta CSS background-image. Afstæð slóð → full https-slóð.
+    Skilar "" ef engin mynd (eða aðeins merki/deilimynd vefsins finnst)."""
+    cands = [_og(page)] + [html.unescape(m.group(1)) for m in _BG_RE.finditer(page or "")]
+    for c in cands:
+        c = (c or "").strip()
+        if not c or c.startswith("data:"):
+            continue
+        full = urljoin(url, c)
+        if full.startswith("http://"):
+            full = "https://" + full[7:]
+        if not full.startswith("https://") or re.search(r"(?i)logo|favicon|icon|placeholder|default[-_]?share", full):
+            continue
+        return full
+    return ""
+
+
+def fill_event_images(events, imgs):
+    """Varaleið (ekki íþróttaleikir): viðburður án myndar fær og:image (eða background-image) af síðu sinni.
+    Niðurstaðan geymist í events_img.json (slóð → mynd; misheppnað: "miss:<slóð>" → tími). Ef síða svarar ekki
+    stöðvast ekkert – viðburðurinn birtist áfram án myndar."""
+    now, fetched, got = time.time(), 0, 0
+    for e in events:
+        if e.get("image") or e.get("sport") or not str(e.get("link", "")).startswith("http"):
+            continue
+        link = e["link"]
+        if imgs.get(link):
+            e["image"] = imgs[link]
+            continue
+        if now - float(imgs.get("miss:" + link) or 0) < EV_IMG_RETRY or fetched >= EV_IMG_CAP:
+            continue
+        fetched += 1
+        try:
+            im = page_image(fd_fetch(link), link)
+        except Exception as ex:
+            print("   Mynd viðburðar: tókst ekki að sækja %s (%s)" % (link, str(ex)[:80]))
+            im = ""
+        if im:
+            imgs[link] = im
+            imgs.pop("miss:" + link, None)
+            got += 1
+            for x in events:  # aðrar sýningar sama viðburðar
+                if x.get("link") == link and not x.get("image") and not x.get("sport"):
+                    x["image"] = im
+        else:
+            imgs["miss:" + link] = now
+    if fetched:
+        print("Myndir viðburða af síðu viðburðar (og:image/background): %d síður sóttar, %d myndir fundust" % (fetched, got))
+
+
 FREE_RE = re.compile(r"enginn\s+aðgangseyrir|ókeypis|frítt|frír\s+aðgangur|aðgangur\s+frír", re.I)
 NUM = r"(\d{1,3}(?:\.\d{3})*)"
 PRICE_RE = re.compile(NUM + r"(?:\s*[-–]\s*" + NUM + r")?\s*(?:kr|isk)\b", re.I)
@@ -3807,6 +3862,10 @@ def collect_events():
         seen.add(key)
         uniq.append(e)
     result = uniq
+    try:
+        fill_event_images(result, imgs)
+    except Exception as ex:
+        print("X  Myndir viðburða: óvænt villa (%s)" % ex)
     try:
         result += collect_sports(old, today)
     except Exception as e:
