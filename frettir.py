@@ -27,7 +27,6 @@ FEEDS = [
     {"name": "RÚV", "url": "https://www.ruv.is/rss/ithrottir", "local": False, "cat": "Fréttamiðlar"},  # (óstaðfest)
     {"name": "RÚV", "url": "https://www.ruv.is/rss/menning-og-daegurmal", "local": False, "cat": "Fréttamiðlar"},  # (óstaðfest)
     # Nýir fréttavefir og SBA (veituslóðir giskaðar, ef þær bila er þeim sleppt)
-    {"name": "Trölli.is", "url": "https://trolli.is/feed", "local": True, "cat": "Fréttamiðlar"},
     {"name": "Dal.is", "url": "https://dal.is/feed", "local": True, "cat": "Fréttamiðlar"},
     {"name": "SBA-Norðurleið", "url": "https://www.sba.is/feed", "local": True, "cat": "Fyrirtæki & félög"},
     # Nærsveitarfélög (max 10 svo fundargerðir kaffæri ekki öðru). Dalvíkurbyggð er ekki með veitu; Dal.is fjallar um Dalvík.
@@ -61,6 +60,9 @@ FEEDS = [
     {"name": "Glerártorg", "url": "https://www.glerartorg.is/feed/rss2", "local": True, "cat": "Fyrirtæki & félög"},  # /is/feed vísar á forsíðu
 ]
 CAT_BY_SOURCE = {f["name"]: f["cat"] for f in FEEDS}
+# Miðlar sem hafa verið teknir út: eldri fréttir þeirra eru líka fjarlægðar úr news.json (annars sætu þær í allt að 90 daga).
+# Trölli.is (2026-12-27, Hermann): ekki um Akureyri og of margar fréttir.
+REMOVED_SOURCES = {"Trölli.is"}
 MAX_BY_SOURCE = {f["name"]: f.get("max", 30) for f in FEEDS}
 MAX_BY_SOURCE["Fótbolti.net"] = 15
 REMOVED_SOURCES = {"Eining-Iðja"}  # heimildir sem eru teknar út (líka gamlar fréttir frá þeim)
@@ -4305,7 +4307,7 @@ SPORT_NEWS = re.compile(
     r"íþróttamaður|íþróttakona|deildarmeist|úrslitakeppni|marki\b|mörk\b|markmann", re.I)
 
 
-NEWS_EXTRA = {"Trölli.is": ["Nærsveitir"], "Dal.is": ["Nærsveitir"]}  # svæðismiðlar utan Akureyrar: bæði Fréttir og Nærsveitir
+NEWS_EXTRA = {"Dal.is": ["Nærsveitir"]}  # svæðismiðlar utan Akureyrar: bæði Fréttir og Nærsveitir
 
 
 def news_cats(item):
@@ -5108,6 +5110,10 @@ def main():
             old = json.load(f)
     except Exception:
         old = []
+    n_old = len(old)
+    old = [o for o in old if o.get("source") not in REMOVED_SOURCES]
+    if len(old) < n_old:
+        print("Fréttir miðla sem voru teknir út fjarlægðar: %d (%s)" % (n_old - len(old), ", ".join(sorted(REMOVED_SOURCES))))
     for o in old:
         o.setdefault("category", CAT_BY_SOURCE.get(o.get("source"), "Fréttamiðlar"))
     known = {o["link"]: o.get("image") for o in old}

@@ -167,7 +167,7 @@ var INFO = {
 // Miðlarnir sem gagnavélin les (úr FEEDS í frettir.py, desember 2026) – uppfæra ef FEEDS breytist
 var MEDIA = [
   ["Akureyri.net", "https://www.akureyri.net/", "Fréttamiðill"], ["Kaffið", "https://www.kaffid.is/", "Fréttamiðill"], ["Vikudagur", "https://www.vikudagur.is/", "Fréttamiðill"],
-  ["Trölli.is", "https://trolli.is/", "Fréttamiðill"], ["Dal.is", "https://dal.is/", "Fréttamiðill"],
+  ["Dal.is", "https://dal.is/", "Fréttamiðill"],
   ["RÚV", "https://www.ruv.is/", "Landsmiðill (fréttir um Akureyri)"], ["mbl.is", "https://www.mbl.is/", "Landsmiðill (fréttir um Akureyri)"], ["Vísir", "https://www.visir.is/", "Landsmiðill (fréttir um Akureyri)"],
   ["Fótbolti.net", "https://fotbolti.net/", "Íþróttir"], ["KA", "https://www.ka.is/", "Íþróttir"], ["Þór", "https://www.thorsport.is/", "Íþróttir"], ["Skautafélag Akureyrar", "https://www.sasport.is/", "Íþróttir"], ["Hlíðarfjall", "https://www.hlidarfjall.is/", "Íþróttir"],
   ["Akureyrarbær", "https://www.akureyri.is/", "Bærinn"], ["Norðurorka", "https://www.no.is/", "Bærinn"], ["Vistorka", "https://www.vistorka.is/", "Bærinn"],
