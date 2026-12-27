@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: write
+  issues: write   # vikuleg athugun: nýir/lokaðir staðir → GitHub-mál (sendir eiganda póst). Breytir engu á vefnum.
 
 # Ein keyrsla í einu (sér hópur, svo hún hindri ekki fréttakeyrslurnar)
 concurrency:
@@ -27,6 +28,15 @@ jobs:
         run: pip install "pypdf==6.21.4"
       - name: Uppfæra opnunartíma
         run: python matur.py
+      - name: Láta vita af nýjum eða lokuðum stöðum (aðeins tilkynning)
+        if: ${{ hashFiles('matur_tilkynning.md') != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --repo "$GITHUB_REPOSITORY" \
+            --title "Matur: nýir eða lokaðir staðir ($(date -u +%Y-%m-%d))" \
+            --body-file matur_tilkynning.md || echo "Tókst ekki að búa til mál – sjá skýrsluna"
+          rm -f matur_tilkynning.md
       - name: Vista niðurstöðu
         run: |
           git config user.name "frettir-bot"
