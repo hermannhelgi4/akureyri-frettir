@@ -478,8 +478,8 @@ var GAMES = [], NEWS = [];
 var HELST = [];
 function renderNews() {
   var box = $("lead"), list = $("news"); box.innerHTML = ""; list.innerHTML = "";
-  // Fréttir sem eru í „Helst í fréttum“ (5 efstu klasarnir) birtast ekki líka hér; næstu fréttir fylla upp í
-  var inHelst = AB.helstLinks(HELST, 5), show = NEWS.filter(function (n) { return !inHelst[n.link]; });
+  // Fréttir í „Helst í fréttum“ birtast ÁFRAM hér, í sömu röð (Hermann 2026-12-27) – ekkert falið eða fært
+  var show = NEWS;
   if (!show.length) { box.appendChild(el("p", "empty", "Engar fréttir fundust.")); return; }
   box.appendChild(AB.newsLead(show[0]));
   show.slice(1, 5).forEach(function (n) { list.appendChild(AB.newsItem(n)); });

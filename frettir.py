@@ -4435,6 +4435,50 @@ def _h_tokens(n):
             if len(w) > 2 and w not in _H_STOP and not w.isdigit()]
 
 
+# ---- Regla (d): vegin orðalíkindi fyrirsagnar + útdráttar með íslenskum orðstofnum (2026-12-27, Fjarkinn í Hlíðarfjalli) ----
+# Stofn = fyrstu 4 stafir (lyfta/lyftu/lyftunni → „lyft“, Fjarkinn/Fjarkanum → „fjar“). Algeng staða-/svæðisorð fá lítið vægi
+# og tvær fréttir parast ALDREI bara af því að þær nefna sama stað: a.m.k. 2 sameiginlegir stofnar sem eru ekki staðir.
+_H_PLACE_STEMS = {"akur", "hlíð", "eyja", "norð", "ísla", "skíð", "svæð", "bæja", "bænu", "reyk", "dalv", "sigl", "ólaf",
+                  "húsa", "grím", "hrís", "glerá", "miðb", "fjal", "lyst", "hofi"}
+# Kveðju- og hátíðarorðalag (jólakveðjur ólíkra félaga eru EKKI sama frétt) – sama lága vægi og staðaorð, telja ekki sem „sterk“
+_H_PHRASE_STEMS = {"gleð", "fars", "óska", "ykku", "nýju", "kveð", "hátí", "jóla", "þakk", "liði", "árið", "opnu", "afgr"}
+HELST_D_TIERS = ((3, 0.30), (12, 0.38), (24, 0.46))   # (mest klst. á milli frétta, lágmarks-cosine)
+HELST_D_MIN = 60          # regla (d) aðeins ef ≥ 60 fréttir eru í 14 daga safninu (annars er orðavægið óáreiðanlegt)
+HELST_D_RARE = 3.0        # „sterkur“ stofn: IDF ≥ 3 (sjaldgæft orð, t.d. fjar(kinn), bilu(n)) – ekki staðaorð
+
+
+def _h_stems(n):
+    words = _h_norm((n.get("title") or "") + " " + (n.get("summary") or "")).split()
+    return [w[:4] for w in words if len(w) >= 4 and w not in _H_STOP and not w.isdigit()]
+
+
+def _h_num_feats(n):
+    """Tölur sem einkenna frétt (líka tveggja stafa, t.d. „30 skíðamönnum“ / „um 30 manns“), ekki ártöl eða klukka."""
+    t = (n.get("title") or "") + " " + (n.get("summary") or "")
+    return {x for x in re.findall(r"(?<![\d.,:])(\d{2,4})(?![\d.,:])", t) if not re.fullmatch(r"20\d\d", x)}
+
+
+def helst_rule_d(a, b, svec, sidf):
+    """Skilar ástæðu ef fyrirsögn+útdráttur eru nógu lík miðað við tímann á milli frétta, annars None."""
+    if a["source"] == b["source"] or not sidf:
+        return None
+    gap = abs((a["_d"] - b["_d"]).total_seconds()) / 3600
+    need = next((c for h, c in HELST_D_TIERS if gap <= h), None)
+    if need is None:
+        return None
+    va, vb = svec[id(a)], svec[id(b)]
+    shared = [t for t in va if t in vb]
+    strong = [t for t in shared if t not in _H_PLACE_STEMS and t not in _H_PHRASE_STEMS and sidf.get(t, 0) >= HELST_D_RARE]
+    nums = a["_num"] & b["_num"]
+    if len(strong) + (1 if nums else 0) < 2:
+        return None
+    cos = sum(va[t] * vb[t] for t in shared)
+    if cos >= need:
+        return "orðstofnar cosine %.2f (≤%d klst., %s%s)" % (cos, next(h for h, c in HELST_D_TIERS if gap <= h), ",".join(sorted(strong)[:6]),
+                                                          (" +" + ",".join(sorted(nums))) if nums else "")
+    return None
+
+
 def _h_ngrams(s, k=8):
     w = s.split()
     return {" ".join(w[i:i + k]) for i in range(len(w) - k + 1)}
@@ -4551,6 +4595,13 @@ def fetch_article_signature(url):
     return text_signature(text)
 
 
+def _article_id(link):
+    """Fast númer fréttar aftast í slóð (RÚV: …-hlidarfjalli-496994/). Sama númer hjá sama miðli = sama frétt, þótt fyrirsögn
+    (og þar með slóðin) hafi breyst. None ef ekkert slíkt númer."""
+    m = re.search(r"-(\d{5,})/?(?:[?#].*)?$", (link or "").strip())
+    return m.group(1) if m else None
+
+
 def same_source_dupes(items, hours=24):
     """Sama frétt tvisvar frá SAMA miðli innan 24 klst. (inngangur ≥ 0,85 líkur eða önnur fyrirsögnin byrjar á hinni):
     aðeins nýjasta útgáfan er geymd (jafn tími → lengri fyrirsögn, þ.e. leiðrétta útgáfan). Skilar (geymdar, [(hent, geymd)])."""
@@ -4568,6 +4619,10 @@ def same_source_dupes(items, hours=24):
         dx, tx, lx = dt(x), _h_norm(x.get("title")), _h_lead(x)
         hit = None
         for y in by_src.get(x.get("source"), []):
+            ida = _article_id(x.get("link"))
+            if ida and ida == _article_id(y.get("link")):
+                hit = y  # sama fréttanúmer í slóð (RÚV) → sama frétt
+                break
             dy = dt(y)
             if dx is None or dy is None or abs((dy - dx).total_seconds()) > hours * 3600:
                 continue
@@ -4676,6 +4731,7 @@ def helst_clusters(news, now=None, hours=HELST_HOURS, pool_days=HELST_POOL_DAYS,
         x = dict(n)
         x["_d"], x["_lead"], x["_feat"] = d, _h_lead(n), _h_features(n)
         x["_ng"] = _h_ngrams(x["_lead"])
+        x["_num"] = _h_num_feats(n)
         pool.append(x)
     # TF-IDF yfir fréttir tímabilsins (algeng orð fá lágt vægi)
     df = {}
@@ -4693,6 +4749,33 @@ def helst_clusters(news, now=None, hours=HELST_HOURS, pool_days=HELST_POOL_DAYS,
         v = {t: c * math.log((N + 1) / (df[t] + 0.5)) for t, c in tf.items()}
         norm = math.sqrt(sum(w * w for w in v.values())) or 1
         vec[id(x)] = {t: w / norm for t, w in v.items()}
+    # Regla (d): stofna-vigrar. Vægi orða (IDF) er reiknað úr ÖLLUM fréttum síðustu 14 daga (stöðugra en bara 36 klst.);
+    # staðaorð fá 1/5 vægi. Í litlu safni (< HELST_D_MIN fréttir) er IDF óáreiðanlegt og reglan ekki notuð.
+    bg = []
+    for n in news:
+        try:
+            d = datetime.fromisoformat((n.get("date") or "").replace("Z", "+00:00"))
+            d = d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+        except ValueError:
+            continue
+        if timedelta(0) <= now - d <= timedelta(days=14) or (now - d) < timedelta(0):
+            bg.append(n)
+    sdf, stoks = {}, {}
+    for n in bg:
+        for t in set(_h_stems(n)):
+            sdf[t] = sdf.get(t, 0) + 1
+    NB = max(len(bg), 1)
+    sidf = {t: math.log((NB + 1) / (c + 0.5)) for t, c in sdf.items()} if NB >= HELST_D_MIN else {}
+    for x in pool:
+        stoks[id(x)] = _h_stems(x)
+    svec = {}
+    for x in pool:
+        tf = {}
+        for t in stoks[id(x)]:
+            tf[t] = tf.get(t, 0) + 1
+        v = {t: (1 + math.log(c)) * sidf.get(t, 0.0) * (0.2 if t in _H_PLACE_STEMS or t in _H_PHRASE_STEMS else 1.0) for t, c in tf.items()}
+        norm = math.sqrt(sum(w * w for w in v.values())) or 1
+        svec[id(x)] = {t: w / norm for t, w in v.items()}
     parent = list(range(len(pool)))
 
     def find(i):
@@ -4703,7 +4786,7 @@ def helst_clusters(news, now=None, hours=HELST_HOURS, pool_days=HELST_POOL_DAYS,
     edges, cands = [], []
     for i in range(len(pool)):
         for j in range(i + 1, len(pool)):
-            r = helst_same(pool[i], pool[j], vec)
+            r = helst_same(pool[i], pool[j], vec) or helst_rule_d(pool[i], pool[j], svec, sidf)
             if r:
                 parent[find(i)] = find(j)
                 edges.append((i, j, r))
@@ -4969,7 +5052,45 @@ def helst_prof():
     if [x["title"] for x in kept] != [V3["title"], V2["title"]] or len(gone) != 1:
         bad += 1
         print("VILLA: Vísisfréttirnar tvær áttu að verða ein (sú nýjasta/leiðrétta), fékk %s" % [x["title"] for x in kept])
-    print("Sjálfprófanir Helst: %d villur af 21" % bad)
+    # ---- Fjarkinn í Hlíðarfjalli 27.12.2026 (raunverulegar fréttir): EINN klasi RÚV + Akureyri.net + Vísir; eldri Hlíðarfjallsfréttir utan,
+    #      Hlíðar-klasinn (Akureyri.net + Vikudagur) óbreyttur; RÚV sama númer (496994) tvisvar → ein frétt ----
+    try:
+        with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "helst_prof_frettir.json"), encoding="utf-8") as f:
+            LY = json.load(f)  # allar fréttir 13.–27.12.2026 (fyrirsögn, útdráttur, slóð) – orðavægi reglu (d) þarf raunverulegt safn
+    except Exception as e:
+        print("VILLA: helst_prof_frettir.json vantar (%s)" % e)
+        return 1
+    for x in LY:
+        x.setdefault("image", "")
+    ly_kept, ly_gone = same_source_dupes([dict(x) for x in LY])
+    if "Bjarga skíðamönnum úr bilaðri lyftu í Hlíðarfjalli" not in [g[0]["title"] for g in ly_gone] or \
+            "Bjarga 30 skíðamönnum úr bilaðri lyftu í Hlíðarfjalli" not in [x["title"] for x in ly_kept]:
+        bad += 1
+        print("VILLA: RÚV 496994 tvisvar átti að verða ein frétt, hent: %s" % [g[0]["title"] for g in ly_gone])
+    if any(g[0]["source"] != g[1]["source"] for g in ly_gone) or len(ly_kept) + len(ly_gone) != len(LY):
+        bad += 1
+        print("VILLA: aðeins tvítekning hjá SAMA miðli mátti detta út: %s" % [(g[0]["source"], g[0]["title"], g[1]["source"]) for g in ly_gone])
+    now3 = datetime(2026, 12, 27, 12, 49, tzinfo=timezone.utc)
+    cl3 = helst_clusters(ly_kept, now=now3)
+    c = grp("Neyðartæming stendur yfir í Hlíðarfjalli", cl3)
+    if not c or sorted({s["source"] for s in c["sources"]}) != ["Akureyri.net", "RÚV", "Vísir"] or len(c["sources"]) != 3:
+        bad += 1
+        print("VILLA: lyftufréttin átti að verða EINN klasi RÚV + Akureyri.net + Vísir, fékk %s" % ([(s["source"], s["title"]) for s in c["sources"]] if c else None))
+    elif cl3[0] is not c:
+        bad += 1
+        print("VILLA: lyftuklasinn átti að vera efst í Helst, efst var „%s“" % cl3[0]["title"])
+    for t in ("Skíðabrekkurnar eru opnar fjóra tíma í dag", "Lokað í Hlíðarfjalli og snjóflóð féll á veg um Ólafsfjarðarmúla", "Hlíðarfjall ræsir lyfturnar"):
+        for hh in (None, HELST_HOURS):
+            cx = grp(t, helst_clusters(ly_kept, now=now3, hours=hh, pool_days=None if hh is None else HELST_POOL_DAYS))
+            if cx and any("Fjark" in s["title"] or "Neyðar" in s["title"] or "Bjarga" in s["title"] for s in cx["sources"]):
+                bad += 1
+                print("VILLA: „%s“ mátti ekki lenda í lyftuklasanum" % t)
+                break
+    c = grp("Níu herbergi tekin í notkun á ný á Hlíð", cl3)
+    if not c or sorted(s["source"] for s in c["sources"]) != ["Akureyri.net", "Vikudagur"]:
+        bad += 1
+        print("VILLA: Hlíðar-klasinn (Akureyri.net + Vikudagur) átti að haldast óbreyttur, fékk %s" % ([s["source"] for s in c["sources"]] if c else None))
+    print("Sjálfprófanir Helst: %d villur af 27" % bad)
     return 1 if bad else 0
 
 
