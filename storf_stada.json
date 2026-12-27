@@ -527,10 +527,6 @@
    "lm": "2026-11-23T11:55:47Z",
    "ak": false
   },
-  "areidanleikaserfrdingur-reliability-engineer": {
-   "lm": "2026-12-04T16:24:14Z",
-   "ak": false
-  },
   "almenn-umsokn-99": {
    "lm": "2026-11-03T13:55:03Z",
    "ak": false
@@ -2038,6 +2034,10 @@
   },
   "yfirvelstjori-med-750-kw-rettindi-otakmada-strd-skipa": {
    "lm": "2026-12-26T17:52:19Z",
+   "ak": false
+  },
+  "taxi-driver-keflavik-airport-transfers-flexible-shifts-taxi-provided": {
+   "lm": "2026-12-27T10:26:15Z",
    "ak": false
   }
  },
