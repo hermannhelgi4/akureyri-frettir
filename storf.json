@@ -23,6 +23,43 @@
  },
  "storf": [
   {
+   "t": "Lögfræðingur - Háskólinn á Akureyri",
+   "f": "Háskólinn á Akureyri",
+   "logo": "https://images.ctfassets.net/8k0h54kbe6bj/5VQXDtb3LOctZyWjPf2Sfq/e9d8de59736749d63393a524d86a875d/HA-lo_go_-23.png",
+   "a": "Norðurslóð 2, 600 Akureyri",
+   "teg": [],
+   "birt": "2026-12-28",
+   "frestur": "2027-01-14",
+   "url": "https://island.is/starfatorg/x-6d7ddcc3-ee94-4c53-9545-56331cb08e18",
+   "aug": [
+    {
+     "h": "starfatorg",
+     "url": "https://island.is/starfatorg/x-6d7ddcc3-ee94-4c53-9545-56331cb08e18"
+    }
+   ]
+  },
+  {
+   "t": "Þrif og umsjón",
+   "f": "Ak umsjón",
+   "logo": "https://images.alfred.is/logo/39dabe6d-3dcf-4083-8257-f96ae0a6bc1d.png",
+   "a": "Strandgata 29, 600 Akureyri",
+   "teg": [
+    "Fullt starf",
+    "Hlutastarf",
+    "Sumarstarf",
+    "Tímabundið"
+   ],
+   "birt": "2026-12-28",
+   "frestur": null,
+   "url": "https://alfred.is/starf/thrif-og-umsjon-4",
+   "aug": [
+    {
+     "h": "alfred",
+     "url": "https://alfred.is/starf/thrif-og-umsjon-4"
+    }
+   ]
+  },
+  {
    "t": "Síðuskóli: Húsvörður",
    "f": "Akureyrarbær",
    "logo": "https://images.alfred.is/logo/4c7cd6c3-5038-4744-b963-39bac8f37b6c.png",
