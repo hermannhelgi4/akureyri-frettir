@@ -1,5 +1,29 @@
 [
   {
+    "title": "Jólaþáttur DriftKastsins kominn í loftið",
+    "link": "https://kaffid.is/jolathattur-driftkastsins-kominn-i-loftid",
+    "summary": "þessum síðasta þætti ársins setjast stjórnarmenn Driftar, þau Kristján Þór Júlíusson, Edda Lára Lúðvígsdóttir og Arnar Árnason, niður með Sesselju Barðdal…",
+    "date": "2026-12-28T12:49:26+00:00",
+    "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/Screenshot%202026-12-28%20at%2012.49.09-800x450.webp",
+    "source": "Kaffið",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
+    "title": "Viltu vera gestur í Davíðshúsi 2027?",
+    "link": "https://www.akureyri.is/viltu-vera-gestur-i-davidshusi-2027",
+    "summary": "Á neðri hæð heimilis Davíðs Stefánssonar frá Fagraskógi við Bjarkarstíg 6 á Akureyri er gestaíbúð ætluð skáldum á sviði bókmennta, leikritunar, tónsmíða og fræðifólki til tímabundinna afnota við störf sín og rannsóknir.",
+    "date": "2026-12-28T12:46:28+00:00",
+    "image": "https://akureyri.payload.is/api/media/file/davidshus-vid-bjarkarstig-6-987x555.jpg",
+    "source": "Akureyrarbær",
+    "category": "Bærinn",
+    "cats": [
+      "Bærinn"
+    ]
+  },
+  {
     "title": "Hólmkell Hreinsson, fyrrum amtsbókavörður, látinn",
     "link": "https://kaffid.is/holmkell-hreinsson-fyrrum-amtsbokavordur-latinn",
     "summary": "Elsku Hólmkell okkar, amtsbókavörður 1996-2026, yfirmaður og kær vinur, lést á heimili sínu á Þorláksmessu, 23. desember sl., eftir erfiða baráttu við…",
@@ -2379,19 +2403,6 @@
     "category": "Nærsveitir",
     "cats": [
       "Nærsveitir"
-    ]
-  },
-  {
-    "title": "Þórsarar tryggðu sér sæti bikarúrslitahelginni í fyrsta sinn",
-    "link": "https://kaffid.is/thorsarar-tryggdu-ser-saeti-bikarurslitahelginni-i-fyrsta-sinn",
-    "summary": "Þórsarar verða meðal þátttakenda í bikarúrslitahelgi Handknattleikssambands Íslands 2027 - Final4. Þór vann afar öruggan sigur á ÍBV í Íþróttahöllinni á…",
-    "date": "2026-12-18T10:32:28+00:00",
-    "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/Screenshot%202026-12-18%20at%2011.32.07-800x450.webp",
-    "source": "Kaffið",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir",
-      "Íþróttir"
     ]
   },
   {
@@ -4942,18 +4953,6 @@
     "image": "https://www.vma.is/static/news/sm/1795531526_for.jpg",
     "source": "VMA",
     "category": "Menntun",
-    "cats": [
-      "Bærinn"
-    ]
-  },
-  {
-    "title": "Ljósaganga gegn ofbeldi",
-    "link": "https://www.akureyri.is/ljosaganga-gegn-ofbeldi-1",
-    "summary": "Miðvikudaginn 25. nóvember verður farin ljósaganga á Akureyri í tilefni 16 daga átaks gegn ofbeldi.",
-    "date": "2026-11-24T10:55:16+00:00",
-    "image": "https://akureyri.payload.is/api/media/file/fra-ljosagongunni-i-fyrra-917x1024.jpg",
-    "source": "Akureyrarbær",
-    "category": "Bærinn",
     "cats": [
       "Bærinn"
     ]
