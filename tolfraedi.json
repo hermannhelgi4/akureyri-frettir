@@ -96,6 +96,53 @@
      "Hlutastarf": 4
     }
    }
+  },
+  {
+   "vika": "2026-12-27",
+   "maelt": "2026-12-28T02:28Z",
+   "fasteignir": {
+    "til_solu": 496,
+    "nyjar": 38,
+    "horfnar": 39,
+    "midgildi_verd": 71050000,
+    "midgildi_verd_m2_ibudir": 743320,
+    "eftir_postnumeri": {
+     "600": 209,
+     "603": 203,
+     "604": 45,
+     "605": 15,
+     "606": 13,
+     "607": 8,
+     "601": 3
+    },
+    "eftir_tegund": {
+     "Fjölbýli": 299,
+     "Atvinnuhúsnæði": 66,
+     "Einbýli": 45,
+     "Raðhús": 30,
+     "Lóð": 29,
+     "Sumarhús": 11,
+     "Parhús": 10,
+     "Hæð": 6
+    }
+   },
+   "storf": {
+    "fjoldi": 44,
+    "ny": 9,
+    "eftir_heimild": {
+     "Starfatorg": 26,
+     "Alfreð": 12,
+     "Akureyrarbær": 9
+    },
+    "eftir_tegund": {
+     "Ótilgreint": 26,
+     "Fullt starf": 15,
+     "Hlutastarf": 5,
+     "Sumarstarf": 1,
+     "Tímabundið": 1,
+     "Vaktavinna": 1
+    }
+   }
   }
  ]
 }
