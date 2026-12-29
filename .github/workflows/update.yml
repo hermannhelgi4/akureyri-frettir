@@ -52,6 +52,15 @@ jobs:
             echo "Engar nýjar fréttir – ekkert vistað"
             exit 0
           fi
+          # Forbirting (forbirting.py) skrifar efni inn í síðurnar. Ef Hermann hlóð upp nýrri útgáfu síðu á meðan keyrslan
+          # var í gangi gildir HANS útgáfa (vélin fyllir hana aftur í næstu keyrslu) – annars ynni eldri útgáfa vélarinnar.
+          git fetch -q origin "$GITHUB_REF_NAME" || true
+          for f in index frettir vidburdir ithrottir flug matur fasteignir storf; do
+            if git rev-parse -q --verify "origin/$GITHUB_REF_NAME" >/dev/null && ! git diff --quiet HEAD "origin/$GITHUB_REF_NAME" -- "$f.html"; then
+              echo "$f.html breyttist á GitHub meðan keyrslan var í gangi – nota þá útgáfu"
+              git checkout "origin/$GITHUB_REF_NAME" -- "$f.html"
+            fi
+          done
           git add -A
           git diff --cached --quiet && exit 0
           git commit -m "Uppfæra fréttir ($MODE)"
