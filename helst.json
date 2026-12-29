@@ -44,40 +44,6 @@
   ]
  },
  {
-  "id": "f0d9c18d55",
-  "title": "Bjarga 30 skíðamönnum úr bilaðri lyftu í Hlíðarfjalli",
-  "summary": "Skíðasvæðið í Hlíðarfjalli ofan Akureyrar er lokað vegna bilunar í einni lyftunni þar, Fjarkanum svokallaða.",
-  "image": "https://www.visir.is/i/CF3F5BA86F7E1F7C33DAF9E2C4638E77E8A20EE28E829AF59FDC15ACFEEFBDEC_1600x900.jpg",
-  "first": "2026-12-27T11:35:09+00:00",
-  "last": "2026-12-27T13:18:00+00:00",
-  "sources": [
-   {
-    "source": "Vísir",
-    "title": "Neyðartæming stendur yfir í Hlíðarfjalli",
-    "link": "https://www.visir.is/g/20262982598d/neydartaeming-stendur-yfir-i-hlidarfjalli",
-    "date": "2026-12-27T11:35:09+00:00"
-   },
-   {
-    "source": "Akureyri.net",
-    "title": "Fjarkinn stopp – Um 30 manns í lyftunni",
-    "link": "https://www.akureyri.net/is/moya/news/fjarkinn-stopp-um-30-manns-i-lyftunni",
-    "date": "2026-12-27T11:58:00+00:00"
-   },
-   {
-    "source": "RÚV",
-    "title": "Bjarga 30 skíðamönnum úr bilaðri lyftu í Hlíðarfjalli",
-    "link": "https://www.ruv.is/frettir/innlent/2026-12-27-bjarga-30-skidamonnum-ur-biladri-lyftu-i-hlidarfjalli-496994/",
-    "date": "2026-12-27T11:58:22+00:00"
-   },
-   {
-    "source": "Vikudagur",
-    "title": "Fjarkinn ,,fraus\" í Hlíðarfjalli",
-    "link": "https://www.vikubladid.is/is/moya/news/fjarkinn-fraus-i-hlidarfjalli-1",
-    "date": "2026-12-27T13:18:00+00:00"
-   }
-  ]
- },
- {
   "id": "57b5faeaa9",
   "title": "Viltu vera gestur í Davíðshúsi 2027?",
   "summary": "Á neðri hæð heimilis Davíðs Stefánssonar frá Fagraskógi við Bjarkarstíg 6 á Akureyri er gestaíbúð ætluð skáldum á sviði bókmennta, leikritunar, tónsmíða og fræðifólki til tímabundinna afnota við störf sín og rannsóknir.",
@@ -118,6 +84,28 @@
     "title": "Hólmkell Hreinsson, fyrrum amtsbókavörður, látinn",
     "link": "https://kaffid.is/holmkell-hreinsson-fyrrum-amtsbokavordur-latinn",
     "date": "2026-12-28T12:25:03+00:00"
+   }
+  ]
+ },
+ {
+  "id": "8ba48b0fda",
+  "title": "Fjarkinn ,,fraus\" í Hlíðarfjalli",
+  "summary": "Líklegt er að bilun i öryggisnema í Fjarkanum aðal skíðalyftu skíðasvæðisins í Hlíðarfjalli hafi verið þess valdandi að lyftan stöðvaðist laust fyrir klukkan ellefu í morgun. Þrjátíu manns voru í lyftunni þegar hún stöðvaðist.",
+  "image": "https://www.akureyri.net/static/news/sm/fjarkinn-adal-8m1a6461.jpg",
+  "first": "2026-12-27T12:40:00+00:00",
+  "last": "2026-12-27T13:18:00+00:00",
+  "sources": [
+   {
+    "source": "Akureyri.net",
+    "title": "Allir komnir niður úr Fjarkanum",
+    "link": "https://www.akureyri.net/is/moya/news/allir-komnir-nidur-ur-fjarkanum",
+    "date": "2026-12-27T12:40:00+00:00"
+   },
+   {
+    "source": "Vikudagur",
+    "title": "Fjarkinn ,,fraus\" í Hlíðarfjalli",
+    "link": "https://www.vikubladid.is/is/moya/news/fjarkinn-fraus-i-hlidarfjalli-1",
+    "date": "2026-12-27T13:18:00+00:00"
    }
   ]
  }
