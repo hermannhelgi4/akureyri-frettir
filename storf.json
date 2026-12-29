@@ -60,6 +60,25 @@
    ]
   },
   {
+   "t": "Almenn afgreiðslustörf og framleiðsla á flatbökum",
+   "f": "Astro Pizza Akureyri",
+   "logo": "https://images.alfred.is/logo/is-fb048904-a120-49dd-ab8d-5ca656faf793.jpeg",
+   "a": "Glerárgata 34, 600 Akureyri",
+   "teg": [
+    "Hlutastarf",
+    "Vaktavinna"
+   ],
+   "birt": "2026-12-28",
+   "frestur": "2027-01-20",
+   "url": "https://alfred.is/starf/almenn-afgreidslustorf-og-framleidsla-a-flatbokum",
+   "aug": [
+    {
+     "h": "alfred",
+     "url": "https://alfred.is/starf/almenn-afgreidslustorf-og-framleidsla-a-flatbokum"
+    }
+   ]
+  },
+  {
    "t": "Síðuskóli: Húsvörður",
    "f": "Akureyrarbær",
    "logo": "https://images.alfred.is/logo/4c7cd6c3-5038-4744-b963-39bac8f37b6c.png",
@@ -370,22 +389,6 @@
    ]
   },
   {
-   "t": "Velferðarsvið: Starfsfólk í skóla- og skammtímaþjónustuna Þórunnarstræti 99",
-   "f": "Akureyrarbær",
-   "logo": "https://images.alfred.is/logo/4c7cd6c3-5038-4744-b963-39bac8f37b6c.png",
-   "a": "Akureyri",
-   "teg": [],
-   "birt": "2026-12-15",
-   "frestur": "2026-12-28",
-   "url": "https://jobs.50skills.com/akureyri/46172",
-   "aug": [
-    {
-     "h": "akureyri",
-     "url": "https://jobs.50skills.com/akureyri/46172"
-    }
-   ]
-  },
-  {
    "t": "Sumarstörf 2027 á skurðstofu - Starfsfólk í ræstingu",
    "f": "Sjúkrahúsið á Akureyri",
    "logo": "https://images.ctfassets.net/8k0h54kbe6bj/71K3eubkLHBLeGsmKHtoQY/c6d526618c95acb8328ab19eb27ac455/SAk_lit.svg",
@@ -562,22 +565,6 @@
    ]
   },
   {
-   "t": "Hjúkrunarfræðingur/Hjúkrunarnemi í heimahjúkrun - HSN Akureyri",
-   "f": "Heilbrigðisstofnun Norðurlands",
-   "logo": "https://images.ctfassets.net/8k0h54kbe6bj/6GDzLOjPmYDFHOOFAuyxGX/169f5e27b1e6e2267124e202600c1f6d/hsnlogo.png",
-   "a": "Skarðshlíð 18, 603 Akureyri",
-   "teg": [],
-   "birt": "2026-12-15",
-   "frestur": "2026-12-28",
-   "url": "https://island.is/starfatorg/x-24ab5552-1e6f-48fd-8f0a-861e3b17f6de",
-   "aug": [
-    {
-     "h": "starfatorg",
-     "url": "https://island.is/starfatorg/x-24ab5552-1e6f-48fd-8f0a-861e3b17f6de"
-    }
-   ]
-  },
-  {
    "t": "Sumarstörf 2027 á lyflækningadeild - Sjúkraliðar/sjúkraliðanemar",
    "f": "Sjúkrahúsið á Akureyri",
    "logo": "https://images.ctfassets.net/8k0h54kbe6bj/71K3eubkLHBLeGsmKHtoQY/c6d526618c95acb8328ab19eb27ac455/SAk_lit.svg",
@@ -646,42 +633,6 @@
     {
      "h": "starfatorg",
      "url": "https://island.is/starfatorg/x-2fe20dc3-a173-43ee-9385-6cdfd53ab020"
-    }
-   ]
-  },
-  {
-   "t": "Verkefnastjóri framkvæmda",
-   "f": "atNorth",
-   "logo": "https://images.alfred.is/logo/is-8e894d56-533e-4cde-bea3-dc4547bdff05.png",
-   "a": "Rangárvellir, 603 Akureyri",
-   "teg": [
-    "Fullt starf"
-   ],
-   "birt": "2026-12-09",
-   "frestur": "2026-12-28",
-   "url": "https://alfred.is/starf/verkefnastjori-framkvmda",
-   "aug": [
-    {
-     "h": "alfred",
-     "url": "https://alfred.is/starf/verkefnastjori-framkvmda"
-    }
-   ]
-  },
-  {
-   "t": "Sérfræðingur í stjórn- og eftirlitskerfum / Control SME",
-   "f": "atNorth",
-   "logo": "https://images.alfred.is/logo/is-8e894d56-533e-4cde-bea3-dc4547bdff05.png",
-   "a": "Rangárvellir, 603 Akureyri",
-   "teg": [
-    "Fullt starf"
-   ],
-   "birt": "2026-12-09",
-   "frestur": "2026-12-28",
-   "url": "https://alfred.is/starf/serfrdingur-i-stjorn-og-eftirlitskerfum-control-sme",
-   "aug": [
-    {
-     "h": "alfred",
-     "url": "https://alfred.is/starf/serfrdingur-i-stjorn-og-eftirlitskerfum-control-sme"
     }
    ]
   },
