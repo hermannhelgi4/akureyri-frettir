@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-29T10:01:16+00:00",
+ "uppfaert": "2026-12-29T10:31:04+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -28,8 +28,8 @@
   },
   {
    "midill": "Dal.is",
-   "straumur_virkar": false,
-   "villa": "HTTP Error 415: Unsupported Media Type [https://dal.is/feed]",
+   "straumur_virkar": true,
+   "villa": null,
    "nyjast": "2026-12-20",
    "dagar": 9,
    "vidvorun": true
@@ -46,8 +46,8 @@
    "midill": "Fjallabyggð",
    "straumur_virkar": true,
    "villa": null,
-   "nyjast": "2026-12-28",
-   "dagar": 1,
+   "nyjast": "2026-12-29",
+   "dagar": 0,
    "vidvorun": false
   },
   {
@@ -133,7 +133,7 @@
   {
    "midill": "Menningarfélag Akureyrar",
    "straumur_virkar": false,
-   "villa": "HTTP Error 415: Unsupported Media Type [https://www.mak.is/is/feed]",
+   "villa": "not well-formed (invalid token): line 5, column 169 [https://www.mak.is/is/feed]",
    "nyjast": "2026-10-13",
    "dagar": 77,
    "vidvorun": true
@@ -263,7 +263,7 @@
    },
    "lestur": {
     "www.ruv.is": {
-     "tokst": 3,
+     "tokst": 1,
      "mistokst": 0,
      "bannad_robots": 0,
      "sidasta_villa": null
@@ -274,12 +274,19 @@
   {
    "midill": "Vísir",
    "veitur": {
-    "https://www.visir.is/rss/allt": "ok, 128 fréttir"
+    "https://www.visir.is/rss/allt": "ok, 131 fréttir"
    },
    "robots": {
     "www.visir.is": "lesið (HTTP 200)"
    },
-   "lestur": {},
+   "lestur": {
+    "www.visir.is": {
+     "tokst": 3,
+     "mistokst": 0,
+     "bannad_robots": 0,
+     "sidasta_villa": null
+    }
+   },
    "nyjast_a_sidunni": "2026-12-29"
   }
  ]
