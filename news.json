@@ -1,5 +1,18 @@
 [
   {
+    "title": "Tryggvi Snær sjötti í kjörinu á Íþróttamanni ársins",
+    "link": "https://kaffid.is/tryggvi-snaer-sjotti-i-kjorinu-a-ithrottamanni-arsins",
+    "summary": "Körfubolta",
+    "date": "2026-12-29T21:54:20+00:00",
+    "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/tryggvihlinason-800x450.webp",
+    "source": "Kaffið",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir",
+      "Íþróttir"
+    ]
+  },
+  {
     "title": "Áramótabrenna Akureyringa á sama stað og í fyrra",
     "link": "https://kaffid.is/aramotabrenna-akureyringa-a-sama-stad-og-i-fyrra",
     "summary": "Áramótabrenna Akureyringa verður á sama stað og í fyrra, á auðu svæði nokkru sunnan við golfskálann á Jaðri. Þar verður kveikt í myndarlegri brennu kl. 20.30 á…",
@@ -21,6 +34,19 @@
     "category": "Nærsveitir",
     "cats": [
       "Nærsveitir"
+    ]
+  },
+  {
+    "title": "Ari Gunnar valinn íþróttaeldhugi ársins",
+    "link": "https://www.akureyri.net/is/moya/news/ari-gunnar-valinn-ithrottaeldhugi-arsins",
+    "summary": "Ari Gunnar Óskarsson úr Skautafélagi Akureyrar var valinn íþróttaeldhugi ársins 2026. Það eru Íþrótta- og ólympíusamband Íslands (ÍSÍ) og Lottó sem standa að viðurkenningunni og valið var tilkynnt í kvöldi í hófi Samtaka íþróttafréttamanna og ÍSÍ í H...",
+    "date": "2026-12-29T21:30:00+00:00",
+    "image": "https://www.akureyri.net/static/news/sm/ari-gunnar.jpg",
+    "source": "Akureyri.net",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir",
+      "Íþróttir"
     ]
   },
   {
@@ -1327,18 +1353,6 @@
     ]
   },
   {
-    "title": "Eftirvænting og þrá – Jólasaga úr Akureyrarkirkju",
-    "link": "https://www.akureyri.net/is/moya/news/eftirvaenting-og-thra-jolasaga-ur-akureyrarkirkju",
-    "summary": "Ólafur Þór Ævarsson",
-    "date": "2026-12-24T10:00:00+00:00",
-    "image": "https://www.akureyri.net/static/news/sm/1797324272_1-olafur-thor-pistlar.jpg",
-    "source": "Akureyri.net",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
-    ]
-  },
-  {
     "title": "Andri Snær stýrir KA út tímabilið 2028-2029",
     "link": "https://www.ka.is/handbolti/frettir/andri-snaer-styrir-ka-ut-timabilid-2028-2029",
     "summary": "Það er alvöru jólapakki sem við KA menn fáum í dag, aðfangadag, en Andri Snær Stefánsson hefur skrifað undir nýjan samning við handknattleiksdeild KA sem aðalþjálfari meistaraflokks karla sem gildir út tímabilið 2028-2029",
@@ -2340,18 +2354,6 @@
     "category": "Íþróttir",
     "cats": [
       "Íþróttir"
-    ]
-  },
-  {
-    "title": "„Þú gætir stofnað hljómsveit í desember og verið kominn á svið í júlí“",
-    "link": "https://kaffid.is/thu-gaetir-stofnad-hljomsveit-i-desember-og-verid-kominn-a-svid-i-juli",
-    "summary": "Er skammdegið að leggjast á þig? Saknarðu sumarsins, fjörsins og miðnætursólarinnar? Engar áhyggjur. Nýtt áhugamál bíður þess að færa ljósið aftur inn í líf…",
-    "date": "2026-12-20T16:02:29+00:00",
-    "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/PXL11_20260717_223555115.MP-1600x900.webp",
-    "source": "Kaffið",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
     ]
   },
   {
