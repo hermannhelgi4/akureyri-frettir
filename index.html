@@ -361,14 +361,27 @@ function startLive() {
   f.allow = "autoplay; encrypted-media; picture-in-picture"; f.setAttribute("fetchpriority", "high"); f.loading = "eager";
   f.src = "https://www.youtube-nocookie.com/embed/" + YT_ID + "?autoplay=" + (reduceMotion ? 0 : 1) + "&mute=1&controls=0&playsinline=1&modestbranding=1&rel=0&iv_load_policy=3&disablekb=1&enablejsapi=1&origin=" + encodeURIComponent(location.origin);
   var loaded = false;
-  f.onload = function () { loaded = true; try { f.contentWindow.postMessage(JSON.stringify({ event: "listening", id: 1 }), "*"); } catch (e) {} };
+  f.onload = function () { loaded = true; try { f.contentWindow.postMessage(JSON.stringify({ event: "listening", id: 1 }), "*"); } catch (e) {} setTimeout(liveKick, 1000); };
   box.appendChild(f);
   setTimeout(function () { if (!loaded) liveDown(); }, 20000); // spilarinn hleðst ekki (t.d. lokað net) → veðrið eitt
+}
+// iPhone hunsar oft autoplay=1 í slóðinni. Þegar spilarinn segist tilbúinn er honum því sagt beint að slökkva á hljóði og spila
+// (sama og YouTube IFrame API gerir), og reynt aftur einu sinni ef hann er ekki farinn af stað. Í orkusparnaði stöðvar iPhone samt
+// alla sjálfvirka spilun – þá sést spilunarhnappur YouTube sjálfs.
+var livePlaying = false, liveKicks = 0;
+function liveCmd(func) { var f = $("live").querySelector("iframe"); if (f) try { f.contentWindow.postMessage(JSON.stringify({ event: "command", func: func, args: [] }), "*"); } catch (e) {} }
+function liveKick() {
+  if (reduceMotion || livePlaying || liveKicks >= 2) return;
+  liveKicks++; liveCmd("mute"); liveCmd("playVideo");
+  setTimeout(liveKick, 1500); // önnur tilraun ef hann spilar ekki enn
 }
 window.addEventListener("message", function (ev) {
   if (!/youtube(-nocookie)?\.com$/.test((ev.origin || "").replace(/^https?:\/\/(www\.)?/, ""))) return;
   var d; try { d = typeof ev.data === "string" ? JSON.parse(ev.data) : ev.data; } catch (e) { return; }
-  if (d && d.event === "onError") liveDown(); // útsendingin er ekki í loftinu / ekki til
+  if (!d) return;
+  if (d.event === "onError") { liveDown(); return; } // útsendingin er ekki í loftinu / ekki til
+  if (d.event === "onReady" || (d.event === "initialDelivery" && !liveKicks)) liveKick();
+  var st = d.info && d.info.playerState; if (st === 1) livePlaying = true;
 });
 if (LQ === "0") liveDown();
 else if ("IntersectionObserver" in window) {
