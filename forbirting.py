@@ -28,7 +28,7 @@ PAGES = {
     "ithrottir":  {"inner": ["state", "next", "res", "stSel", "stBox"], "hidden": ["nextSec", "resSec", "moreNext", "moreRes"]},
     "flug":       {"inner": ["flights"], "hidden": ["disclaimer"]},
     "matur":      {"inner": ["list", "sub"]},
-    "fasteignir": {"inner": ["list", "sub", "count", "src"], "hidden": ["more"]},
+    "fasteignir": {"inner": ["list", "count", "src"], "hidden": ["more"]},
     "storf":      {"inner": ["list", "sub", "count", "src"], "hidden": ["more"]},
 }
 EXTRA_SITEMAP = ["personuvernd"]   # í sitemap en ekki forbirt

@@ -368,3 +368,44 @@ table.fltab tr.next td:first-child{box-shadow:inset 3px 0 0 var(--green)}
   .hq-s .hq-mail{margin-top:8px;font-size:12px;overflow-wrap:anywhere}
 }
 :root.dark .hq{box-shadow:0 0 0 1px #2C2F37}
+
+/* ===== Síulína (2026-12-29): Fréttir, Viðburðir, Fasteignir – flipar til vinstri, tákn/fellilisti til hægri, þunn lína undir ===== */
+.ftb{display:flex;align-items:center;justify-content:space-between;gap:6px;border-bottom:1px solid var(--hair);margin-top:8px}
+.ftb-tabs{display:flex;align-items:stretch;min-width:0}
+.ftb-tab{min-height:44px;min-width:44px;padding:0 7px;border:0;background:none;font:700 14px var(--sans);color:var(--ink);cursor:pointer;white-space:nowrap;letter-spacing:-.005em}
+.ftb-tab:first-child{margin-left:-8px} /* textinn byrjar við brún síðunnar, smellisvæðið samt 44px */
+.ftb-tab:hover{color:var(--brand-red)}
+.ftb-tab[aria-pressed="true"]{color:var(--brand-red);box-shadow:inset 0 -3px 0 var(--brand-red)}
+.ftb-act{display:flex;align-items:center;flex:none;margin-right:-10px}
+.ftb-ic{width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;border:0;background:none;color:var(--ink);cursor:pointer;border-radius:10px;padding:0}
+.ftb-ic svg{width:21px;height:21px}
+.ftb-ic:hover{background:var(--chip-bg)}
+.ftb-ic[aria-expanded="true"]{background:var(--chip-bg)}
+.ftb-ic.on{color:var(--brand-red)}
+.ftb-sel{min-height:44px;max-width:150px;padding:0 22px 0 8px;border:0;border-radius:0;background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='7'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23141414' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 8px center;
+  font:700 14px var(--sans);color:var(--ink);appearance:none;-webkit-appearance:none;cursor:pointer;text-overflow:ellipsis;margin-right:-8px}
+:root.dark .ftb-sel{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='7'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23ECEBE6' stroke-width='1.6'/%3E%3C/svg%3E")}
+.ftb-sel.on{color:var(--brand-red)}
+/* Fellilisti sem er jafn breiður og textinn sem sést (ósýnilegur <select> yfir textanum – venjulegur listi símans opnast) */
+.ftb-dd{position:relative;display:inline-flex;align-items:center;gap:6px;min-height:44px;min-width:44px;padding:0 0 0 8px;font:700 14px var(--sans);color:var(--ink);white-space:nowrap;cursor:pointer;flex:none}
+.ftb-dd svg{width:10px;height:7px;flex:none}
+.ftb-dd.on{color:var(--brand-red)}
+.ftb-dd select{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:16px;appearance:none;-webkit-appearance:none;border:0}
+.ftb-dd:focus-within{outline:2px solid var(--ink);outline-offset:2px;border-radius:4px}
+.ftb-sel option{color:var(--ink);background:var(--paper)}
+.ftb-q{display:flex;align-items:center;gap:4px;padding:10px 0;border-bottom:1px solid var(--hair)}
+.ftb-q[hidden]{display:none}
+.ftb-q input{flex:1;min-width:0;min-height:44px;padding:0 12px;font:500 16px var(--sans);color:var(--ink);background:var(--paper);border:1px solid var(--ink);border-radius:0}
+.ftb-q .ftb-ic{margin-right:-10px}
+.ftb-on{display:flex;align-items:center;flex-wrap:wrap;gap:0 10px;padding:2px 0;font-size:14px;color:var(--ink2);border-bottom:1px solid var(--hair)}
+.ftb-on[hidden]{display:none}
+.ftb-on b{color:var(--ink);font-weight:700}
+.ftb-clear{min-height:44px;padding:0 2px;border:0;background:none;font:700 14px var(--sans);color:var(--brand-red);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.ftb-panel{padding:14px 0 16px;border-bottom:1px solid var(--hair)}
+.ftb-panel[hidden]{display:none}
+.ftb-panel .chips{gap:6px}
+.ftb-lab{display:block;margin:0 0 8px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.ftb-grp+.ftb-grp{margin-top:16px}
+.ftb-foot{display:flex;align-items:center;gap:16px;margin-top:18px}
+.ftb-go{min-height:44px;padding:0 22px;border:0;border-radius:999px;background:var(--ink);color:var(--paper);font:700 15px var(--sans);cursor:pointer}
+.empty-x{margin-top:12px}
