@@ -34,46 +34,59 @@
 <link rel="stylesheet" href="site.css">
 <style>
 /* Aðeins á forsíðunni: veðurgluggi, dálkar og neðri röð */
-/* Veðurgluggi */
-.wx{--wx-h:250px;--live-x:60%;--live-y:75%;--live-zoom:1;position:relative;height:var(--wx-h);margin-top:20px;overflow:hidden;background:#3c5568;color:#fff;isolation:isolate}
-/* Bakgrunnur á meðan útsendingin hleðst (og ef hún spilast ekki): himinlitur + hógvært veðurtákn, engin myndskrá */
-.wx .ph{position:absolute;inset:0;z-index:0;background:linear-gradient(180deg,#16324d 0%,#2d5a80 52%,#7aa7c9 100%);transition:opacity .5s ease}
-.wx .ph.night{background:linear-gradient(180deg,#0a1626 0%,#183453 55%,#3d6489 100%)}
-.wx .ph-i{position:absolute;right:7%;top:50%;width:clamp(72px,9vw,112px);aspect-ratio:1;transform:translateY(-62%);color:#fff;opacity:.92}
-.wx .ph-i svg{width:100%;height:100%;display:block;overflow:visible}
-.wx.live-on .ph{opacity:0}
-/* opacity .01 (ekki 0): Safari á iPhone stöðvar stundum myndband sem er alveg ósýnilegt */
-.wx .live{position:absolute;inset:0;z-index:1;opacity:.01;transition:opacity .5s ease;pointer-events:none}
-.wx .live.on{opacity:1}
-/* Ef sími leyfir ekki sjálfvirka spilun: hógvær hnappur, og eftir smell má ýta beint á spilarann */
-.wx .live.tap{opacity:1;pointer-events:auto;z-index:5}
-.wx .live.tap .media{pointer-events:auto}
-.wx .play{position:absolute;top:12px;right:12px;z-index:4;display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 13px;border-radius:999px;border:1px solid rgba(255,255,255,.75);background:rgba(10,16,22,.45);color:#fff;font:600 13px var(--sans);cursor:pointer}
-.wx .play[hidden]{display:none}
-.wx .play svg{width:12px;height:12px}
-/* Útsneið útsendingarinnar (eins og object-position): --live-x / --live-y 0–100 %, --live-zoom ≥ 1.
-   Myndin er alltaf a.m.k. jafnbreið glugganum og jafnhá honum (16:9), svo engin svört svæði sjást. */
-.wx .live .media{position:absolute;left:var(--live-x);top:var(--live-y);width:calc(max(100%, var(--wx-h) * 16 / 9) * var(--live-zoom));aspect-ratio:16/9;height:auto;transform:translate(calc(var(--live-x) * -1),calc(var(--live-y) * -1));border:0;pointer-events:none;object-fit:cover}
-.wx .scrim{position:absolute;inset:0;z-index:2;background:linear-gradient(90deg,rgba(8,14,20,.62) 0%,rgba(8,14,20,.30) 45%,rgba(8,14,20,.10) 70%,rgba(8,14,20,.38) 100%)}
-.wx .txt{position:absolute;inset:0;z-index:3;display:flex;justify-content:space-between;align-items:flex-end;padding:20px 24px 34px;gap:20px;text-shadow:0 1px 3px rgba(0,0,0,.55)}
-.wx .sun{display:flex;align-items:center;gap:6px;font-size:14px;margin-top:4px;opacity:.95}
-.wx .sun svg{width:18px;height:18px;flex:none}
-@media (min-width:1025px){
-  /* Örlítið hærri en 250 px; veðurtextinn í einni röð vinstra megin svo kirkjan (hægra megin í útsendingunni) sést */
-  .wx{--wx-h:clamp(270px,20vw,310px)}
-  .wx .txt{justify-content:flex-start;align-items:flex-end;gap:44px;padding:20px 28px 34px}
-  .wx .now .t{font-size:58px}
-  .wx .scrim{background:linear-gradient(90deg,rgba(8,14,20,.70) 0%,rgba(8,14,20,.50) 35%,rgba(8,14,20,.12) 58%,rgba(8,14,20,0) 70%),linear-gradient(0deg,rgba(8,14,20,.35) 0%,rgba(8,14,20,0) 35%)}
+/* Veðurgluggi (2026-12-29, prufa): EKKERT ofan á YouTube-spilaranum. Spilarinn alltaf 16:9 (aldrei klipptur), minnst 200px.
+   Sími: útsending í fullri breidd upp að valmynd, dökkblá veðurlína (52px) undir, „Spá“ opnar 3 daga spá + sól + tengla.
+   Tölva (≥900px): veðrið í dökkbláum reit vinstra megin (40%), útsending hægra megin (60%) með mjórri BEINT-rönd. Jafn háir. */
+.wx{--wx-bg:#16324d;--wx-bg2:#1d3d5c;display:grid;grid-template-columns:minmax(0,1fr);margin:0 -16px;background:var(--wx-bg);color:#fff}
+.wx-live{min-width:0}
+.wx-strip{display:none}
+.wx-player{position:relative;aspect-ratio:16/9;min-height:200px;background:#0f2438;overflow:hidden}
+.wx-player iframe,.wx-player img{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;object-fit:contain}
+.wx-beint{display:inline-flex;align-items:center;gap:5px;height:20px;padding:0 7px;border-radius:4px;background:#E3262F;color:#fff;font:800 11px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;flex:none}
+.wx-beint::before{content:"";width:6px;height:6px;border-radius:50%;background:#fff}
+.wx-info{min-width:0;display:flex;flex-direction:column}
+.wx-bar{display:flex;align-items:center;gap:10px;height:52px;padding:0 6px 0 16px;min-width:0}
+.wx-t{font:700 28px/1 var(--serif);flex:none}
+.wx-dw{min-width:0;flex:1;line-height:1.25}
+.wx-d,.wx-w{font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wx-d{font-weight:600}
+.wx-w{opacity:.85}
+.wx-spa{display:inline-flex;align-items:center;justify-content:center;gap:4px;min-width:44px;min-height:44px;padding:0 8px;border:0;background:none;color:#fff;font:700 14px var(--sans);cursor:pointer;flex:none;border-radius:8px}
+.wx-spa:hover,.wx-spa[aria-expanded="true"]{background:rgba(255,255,255,.12)}
+.wx-spa svg{width:12px;height:12px;transition:transform .2s}
+.wx-spa[aria-expanded="true"] svg{transform:rotate(180deg)}
+.wx-more{display:none;padding:4px 16px 14px;background:var(--wx-bg)}
+.wx.open .wx-more{display:block}
+.wx-sun{display:flex;align-items:center;gap:6px;font-size:13px;opacity:.95;margin:6px 0 10px}
+.wx-sun svg{width:18px;height:18px;flex:none}
+.wx-fc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.wx-fc div{padding:6px 0 0;border-top:2px solid rgba(255,255,255,.8);font-size:12.5px;line-height:1.35;min-width:0}
+.wx-fc b{display:block;font:700 20px var(--serif)}
+.wx-fc .fd{display:block;overflow-wrap:anywhere}
+.wx-links{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:12px;font-size:12.5px;opacity:.92}
+.wx-links a{color:#fff;text-decoration:underline;text-underline-offset:2px}
+.wx.down .wx-live,.wx.down .wx-beint,.wx.down #liveCredit{display:none}
+@media (max-width:899px){ .wx ~ .grid{margin-top:16px} } /* 16px niður í „Nýjustu fréttir“ */
+@media (min-width:900px){
+  .wx{grid-template-columns:minmax(0,4fr) minmax(0,6fr);margin:20px 0 0;align-items:stretch}
+  .wx.down{grid-template-columns:minmax(0,1fr)}
+  .wx-live{order:2;display:flex;flex-direction:column}
+  .wx-strip{display:flex;align-items:center;gap:10px;height:28px;padding:0 10px;background:#0f2438;font-size:12px;font-weight:600}
+  .wx-info{order:1;padding:22px 24px 18px}
+  .wx-bar{height:auto;padding:0;gap:14px;align-items:flex-start;flex-wrap:wrap}
+  .wx-bar::before{content:"Akureyri núna";flex-basis:100%;font-size:13px;opacity:.9}
+  .wx-t{font-size:56px}
+  .wx-dw{padding-top:6px}
+  .wx-d{font-size:16px;white-space:normal}
+  .wx-w{font-size:14px;white-space:normal}
+  .wx-bar .wx-beint,.wx-spa{display:none}
+  .wx-more{display:flex;flex-direction:column;flex:1;padding:0;background:none}
+  .wx-sun{margin:10px 0 16px;font-size:14px}
+  .wx-fc{margin-top:auto}
+  .wx-fc div{font-size:13px}
+  .wx-fc b{font-size:22px}
+  .wx-links{margin-top:14px}
 }
-.wx .now .lab{font-size:13px;opacity:.92}
-.wx .now .t{font:700 64px/1 var(--serif);margin:2px 0 4px}
-.wx .now .d{font-size:16px;font-weight:600}
-.wx .now .w{font-size:14px;opacity:.92}
-.wx .fc{display:flex;gap:10px}
-.wx .fc div{min-width:86px;padding:8px 10px;border-top:2px solid rgba(255,255,255,.85);font-size:13px;line-height:1.35}
-.wx .fc b{display:block;font:700 22px var(--serif)}
-.wx .meta{position:absolute;left:24px;right:24px;bottom:8px;z-index:3;display:flex;justify-content:flex-start;gap:18px;flex-wrap:wrap;font-size:12px;opacity:.9;text-shadow:0 1px 2px rgba(0,0,0,.6)}
-.wx .meta a{text-decoration:underline;text-underline-offset:2px}
 
 /* Dálkar */
 .grid{display:grid;grid-template-columns:270px minmax(0,1fr) 300px;grid-template-rows:auto auto 1fr auto;grid-template-areas:"games main events" "quiz main adside" "stand main jobs" "fast fast rest";column-gap:32px;margin-top:28px;align-items:start}
@@ -153,16 +166,6 @@
   .c-games{padding-right:32px}
 }
 @media (max-width:767px){
-  .wx{height:250px;margin-inline:-16px}
-  .wx .txt{padding:16px 16px 34px;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:10px}
-  .wx .now .lab{display:none}
-  .wx .now .t{font-size:46px}
-  .wx .now .d{font-size:15px}
-  .wx .fc{width:100%}
-  .wx .fc div{min-width:0;flex:1;padding:4px 6px 0;font-size:12px}
-  .wx .fc b{font-size:18px}
-  .wx .fc .fw{display:none}
-  .wx .meta{left:16px;right:16px}
   .grid{grid-template-columns:minmax(0,1fr);grid-template-rows:none;grid-template-areas:"main" "games" "events" "quiz" "fast" "jobs" "rest" "adside" "stand"}
   .jo-list{grid-template-columns:minmax(0,1fr)}
   .c-main{border-right:0;padding-right:0}
@@ -173,22 +176,29 @@
   .bottom .ad{display:none}
 }
 </style>
-<!--forbirt-->
 </head>
 <body>
-<div id="site-header"><header class="mast" data-shell="1"><div class="wrap mast-row"><a class="logo" href="index.html" aria-label="Hjarta Akureyrar – forsíða"><svg class="tl" viewBox="0 0 26 64" aria-hidden="true" focusable="false"><rect class="tl-box" x="0.75" y="0.75" width="24.5" height="62.5" rx="12.25"></rect><path class="tl-heart" d="M13 20.2c-.3 0-.6-.1-.8-.3-3.6-3-6.1-5.3-6.1-8.1 0-2.1 1.6-3.7 3.6-3.7 1.4 0 2.6.8 3.3 1.9.7-1.1 1.9-1.9 3.3-1.9 2 0 3.6 1.6 3.6 3.7 0 2.8-2.5 5.1-6.1 8.1-.2.2-.5.3-.8.3z"></path><circle class="tl-y" cx="13" cy="32" r="6.2"></circle><circle class="tl-g" cx="13" cy="50.5" r="6.2"></circle></svg><h1 class="lt"><b>Hjarta</b> <small>AKUREYRAR</small></h1></a><div class="mast-r"><span class="today">þriðjudagur 29. desember 2026</span><a class="btn solid" href="#" hidden="">Sækja appið</a><button class="theme-btn" type="button" aria-label="Skipta í dökkt útlit" aria-pressed="false"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"></path></svg></button></div></div></header><div class="navbar" data-shell="1"><div class="wrap nav-wrap"><nav class="nav" aria-label="Efnisflokkar"><a href="index.html" aria-current="page">Forsíða</a><a href="frettir.html">Fréttir</a><a href="vidburdir.html">Viðburðir</a><a href="ithrottir.html">Íþróttir</a><a href="flug.html">Flug</a><a href="matur.html">Matur</a><a href="fasteignir.html">Fasteignir</a><a href="storf.html">Störf</a></nav></div></div></div>
+<div id="site-header"></div>
 
 <main class="wrap">
   <section class="wx" id="vedur" aria-label="Veðrið á Akureyri">
-    <div class="ph" id="wxPh" aria-hidden="true"><span class="ph-i" id="wxIcon"></span></div>
-    <div class="live" id="live"></div>
-    <div class="scrim"></div>
-    <div class="txt">
-      <div class="now" id="wxNow"><div class="lab">Akureyri núna</div><div class="t">&nbsp;</div></div>
-      <div class="fc" id="wxFc"></div>
+    <div class="wx-live" id="wxLive">
+      <div class="wx-strip" aria-hidden="true"><span class="wx-beint">Beint</span><span>Akureyri</span></div>
+      <div class="wx-player" id="live"></div>
     </div>
-    <button class="play" id="wxPlay" type="button" hidden><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z" fill="currentColor"/></svg>Beint frá Akureyri</button>
-    <div class="meta"><span id="wxSrc">Veðurstofa Íslands</span><span id="liveCredit" hidden>Bein útsending: <a href="https://www.youtube.com/@Akureyri_official" target="_blank" rel="noopener">Akureyrarbær</a></span></div>
+    <div class="wx-info">
+      <div class="wx-bar">
+        <div class="wx-t" id="wxT">&nbsp;</div>
+        <div class="wx-dw"><div class="wx-d" id="wxD"></div><div class="wx-w" id="wxW"></div></div>
+        <span class="wx-beint" id="wxBeint">Beint</span>
+        <button class="wx-spa" id="wxSpa" type="button" aria-expanded="false" aria-controls="wxMore">Spá<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
+      </div>
+      <div class="wx-more" id="wxMore">
+        <div class="wx-sun" id="wxSun"></div>
+        <div class="wx-fc" id="wxFc"></div>
+        <div class="wx-links"><span id="wxSrc">Spá: <a href="https://www.gottvedur.is/vedur/spar/3471/" target="_blank" rel="noopener">Veðurstofa Íslands</a></span><span id="liveCredit">Bein útsending: <a href="https://www.youtube.com/@Akureyri_official" target="_blank" rel="noopener">Akureyrarbær</a></span></div>
+      </div>
+    </div>
   </section>
 
   <!-- Auði borðinn efst er falinn á forsíðunni (Hermann 2026-12-08). Til að sýna hann aftur: fjarlægðu „hidden“. -->
@@ -197,14 +207,14 @@
   <div class="grid">
     <section class="c-main sec" id="frettir" aria-labelledby="h-frettir">
       <div class="sec-h"><h2 id="h-frettir">Nýjustu fréttir</h2><a class="more" href="frettir.html">Sjá allt</a></div>
-      <div id="lead" class="lead"><a href="https://kaffid.is/tryggvi-snaer-sjotti-i-kjorinu-a-ithrottamanni-arsins" target="_blank" rel="noopener" data-track="1"><div class="img"><img src="https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/tryggvihlinason-800x450.webp" alt="Tryggvi Snær sjötti í kjörinu á Íþróttamanni ársins"></div><h3 class="hl">Tryggvi Snær sjötti í kjörinu á Íþróttamanni ársins</h3><p>Körfubolta</p><div class="by"><b>Kaffið</b> · fyrir 8 mín.</div></a></div>
-      <div id="news" class="list"><a class="item" href="https://kaffid.is/aramotabrenna-akureyringa-a-sama-stad-og-i-fyrra" target="_blank" rel="noopener" data-track="1"><div><h4 class="hl">Áramótabrenna Akureyringa á sama stað og í fyrra</h4><div class="by"><b>Kaffið</b> · fyrir 16 mín.</div></div><div class="th"><img src="https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/aramotabrenna-2026-1557x1097-800x450.webp" alt="Áramótabrenna Akureyringa á sama stað og í fyrra" loading="lazy"></div></a><a class="item" href="https://www.fjallabyggd.is/is/frettir/er-ithrottamadur-arsins-2026-i-fjallabyggd" target="_blank" rel="noopener" data-track="1"><div><h4 class="hl">Sigurbjörn Þorgeirsson er Íþróttamaður ársins 2026 í Fjallabyggð</h4><div class="by"><b>Fjallabyggð</b> · fyrir 22 mín.</div></div><div class="th"><img src="https://www.fjallabyggd.is/static/news/sm/1798580520_sigurbjorn-thorgeirsson.jpg" alt="Sigurbjörn Þorgeirsson er Íþróttamaður ársins 2026 í Fjallabyggð" loading="lazy"></div></a><a class="item" href="https://www.akureyri.net/is/moya/news/ari-gunnar-valinn-ithrottaeldhugi-arsins" target="_blank" rel="noopener" data-track="1"><div><h4 class="hl">Ari Gunnar valinn íþróttaeldhugi ársins</h4><div class="by"><b>Akureyri.net</b> · fyrir 33 mín.</div></div><div class="th"><img src="https://www.akureyri.net/static/news/sm/ari-gunnar.jpg" alt="Ari Gunnar valinn íþróttaeldhugi ársins" loading="lazy"></div></a><a class="item" href="https://kaffid.is/ari-gunnar-er-ithrottaeldhugi-arsins" target="_blank" rel="noopener" data-track="1"><div><h4 class="hl">Ari Gunnar er íþróttaeldhugi ársins</h4><div class="by"><b>Kaffið</b> · fyrir 36 mín.</div></div><div class="th"><img src="https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/Screenshot%202026-12-29%20at%2021.24.18-800x450.webp" alt="Ari Gunnar er íþróttaeldhugi ársins" loading="lazy"></div></a></div>
-      <div id="helst"><section class="sec helst" aria-labelledby="helst1-h"><div class="sec-h"><h2 id="helst1-h">Helst í fréttum</h2><span class="helst-sub">Fleiri en einn miðill</span></div><ol class="helst-list"><li><button class="helst-q" type="button" aria-controls="helst1-0" aria-expanded="false"><span class="helst-n">1</span><span class="helst-t"><span class="helst-h">Áramótabrenna Akureyringa á sama stað og í fyrra</span><span class="helst-m">4 miðlar · Akureyrarbær, Akureyri.net, Vikudagur, Kaffið</span></span><span class="helst-ar" aria-hidden="true"><svg viewBox="0 0 12 8" width="12" height="8"><path d="M1 1l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8"></path></svg></span></button><div class="helst-drop" id="helst1-0" hidden=""><p class="helst-lab">Lesa hjá</p><ul><li><a href="https://www.akureyri.is/aramotabrenna-og-flugeldasyning-a-gamlarskvold-1" target="_blank" rel="noopener" data-track="1"><span class="helst-st"><b>Akureyrarbær</b><small>Áramótabrenna og flugeldasýning á gamlárskvöld</small></span><time>29. des.</time><span class="helst-go" aria-hidden="true">↗</span></a></li><li><a href="https://www.akureyri.net/is/moya/news/aramotabrennan-a-sama-stad-og-i-fyrra-2" target="_blank" rel="noopener" data-track="1"><span class="helst-st"><b>Akureyri.net</b><small>Áramótabrennan á sama stað og í fyrra</small></span><time>29. des.</time><span class="helst-go" aria-hidden="true">↗</span></a></li><li><a href="https://www.vikubladid.is/is/moya/news/akureyri-aramotabrenna-og-flugeldasyning" target="_blank" rel="noopener" data-track="1"><span class="helst-st"><b>Vikudagur</b><small>Akureyri - Áramótabrenna og flugeldasýning</small></span><time>29. des.</time><span class="helst-go" aria-hidden="true">↗</span></a></li><li><a href="https://kaffid.is/aramotabrenna-akureyringa-a-sama-stad-og-i-fyrra" target="_blank" rel="noopener" data-track="1"><span class="helst-st"><b>Kaffið</b><small>Áramótabrenna Akureyringa á sama stað og í fyrra</small></span><time>29. des.</time><span class="helst-go" aria-hidden="true">↗</span></a></li></ul></div></li><li><button class="helst-q" type="button" aria-controls="helst1-1" aria-expanded="false"><span class="helst-n">2</span><span class="helst-t"><span class="helst-h">45 tilnefningar til íþróttamann ársins í Fjallabyggð</span><span class="helst-m">4 miðlar · Fjallabyggð, KA, Kaffið, Akureyri.net</span></span><span class="helst-ar" aria-hidden="true"><svg viewBox="0 0 12 8" width="12" height="8"><path d="M1 1l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8"></path></svg></span></button><div class="helst-drop" id="helst1-1" hidden=""><p class="helst-lab">Lesa hjá</p><ul><li><a href="https://www.fjallabyggd.is/is/frettir/ithrottamadur-arsins-2026-i-fjallabyggd" target="_blank" rel="noopener" data-track="1"><span class="helst-st"><b>Fjallabyggð</b><small>Íþróttamaður ársins 2026 í Fjallabyggð</small></span><time>28. des.</time><span class="helst-go" aria-hidden="true">↗</span></a></li><li><a href="https://www.ka.is/is/um-ka/frettir/tilnefningar-til-ithrottakonu-ka-2026" target="_blank" rel="noopener" data-track="1"><span class="helst-st"><b>KA</b><small>Tilnefningar til íþróttakonu KA 2026</small></span><time>29. des.</time><span class="helst-go" aria-hidden="true">↗</span></a></li><li><a href="https://kaffid.is/45-tilnefningar-til-ithrottamann-arsins-i-fjallabyggd" target="_blank" rel="noopener" data-track="1"><span class="helst-st"><b>Kaffið</b><small>45 tilnefningar til íþróttamann ársins í Fjallabyggð</small></span><time>28. des.</time><span class="helst-go" aria-hidden="true">↗</span></a></li><li><a href="https://www.akureyri.net/is/moya/news/ari-gunnar-valinn-ithrottaeldhugi-arsins" target="_blank" rel="noopener" data-track="1"><span class="helst-st"><b>Akureyri.net</b><small>Ari Gunnar valinn íþróttaeldhugi ársins</small></span><time>29. des.</time><span class="helst-go" aria-hidden="true">↗</span></a></li></ul></div></li><li><button class="helst-q" type="button" aria-controls="helst1-2" aria-expanded="false"><span class="helst-n">3</span><span class="helst-t"><span class="helst-h">Hollvinir færa lyflækningadeild SAk fjölbreyttar gjafir</span><span class="helst-m">2 miðlar · Vikudagur, Kaffið</span></span><span class="helst-ar" aria-hidden="true"><svg viewBox="0 0 12 8" width="12" height="8"><path d="M1 1l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8"></path></svg></span></button><div class="helst-drop" id="helst1-2" hidden=""><p class="helst-lab">Lesa hjá</p><ul><li><a href="https://www.vikubladid.is/is/moya/news/enn-koma-hollvinir-sak-faerandi-hendi-1" target="_blank" rel="noopener" data-track="1"><span class="helst-st"><b>Vikudagur</b><small>Enn koma hollvinir SAk færandi hendi</small></span><time>29. des.</time><span class="helst-go" aria-hidden="true">↗</span></a></li><li><a href="https://kaffid.is/hollvinir-faera-lyflaekningadeild-sak-fjolbreyttar-gjafir" target="_blank" rel="noopener" data-track="1"><span class="helst-st"><b>Kaffið</b><small>Hollvinir færa lyflækningadeild SAk fjölbreyttar gjafir</small></span><time>29. des.</time><span class="helst-go" aria-hidden="true">↗</span></a></li></ul></div></li><li><button class="helst-q" type="button" aria-controls="helst1-3" aria-expanded="false"><span class="helst-n">4</span><span class="helst-t"><span class="helst-h">Siglufjarðarvegur lokaður vegna snjóflóðs</span><span class="helst-m">2 miðlar · RÚV, Vísir</span></span><span class="helst-ar" aria-hidden="true"><svg viewBox="0 0 12 8" width="12" height="8"><path d="M1 1l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8"></path></svg></span></button><div class="helst-drop" id="helst1-3" hidden=""><p class="helst-lab">Lesa hjá</p><ul><li><a href="https://www.ruv.is/frettir/innlent/2026-12-28-siglufjardarvegur-lokadur-vegna-snjoflods-497139/" target="_blank" rel="noopener" data-track="1"><span class="helst-st"><b>RÚV</b><small>Siglufjarðarvegur lokaður vegna snjóflóðs</small></span><time>28. des.</time><span class="helst-go" aria-hidden="true">↗</span></a></li><li><a href="https://www.visir.is/g/20262983173d/siglufjardarvegi-lokad-vegna-snjoflods" target="_blank" rel="noopener" data-track="1"><span class="helst-st"><b>Vísir</b><small>Siglufjarðarvegi lokað vegna snjóflóðs</small></span><time>28. des.</time><span class="helst-go" aria-hidden="true">↗</span></a></li></ul></div></li><li><button class="helst-q" type="button" aria-controls="helst1-4" aria-expanded="false"><span class="helst-n">5</span><span class="helst-t"><span class="helst-h">Viltu vera gestur í Davíðshúsi 2027?</span><span class="helst-m">2 miðlar · Minjasafnið á Akureyri, Akureyrarbær</span></span><span class="helst-ar" aria-hidden="true"><svg viewBox="0 0 12 8" width="12" height="8"><path d="M1 1l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8"></path></svg></span></button><div class="helst-drop" id="helst1-4" hidden=""><p class="helst-lab">Lesa hjá</p><ul><li><a href="https://www.minjasafnid.is/is/frettir/gestaibud-i-davidshusi" target="_blank" rel="noopener" data-track="1"><span class="helst-st"><b>Minjasafnið á Akureyri</b><small>Gestaíbúð í Davíðshúsi</small></span><time>28. des.</time><span class="helst-go" aria-hidden="true">↗</span></a></li><li><a href="https://www.akureyri.is/viltu-vera-gestur-i-davidshusi-2027" target="_blank" rel="noopener" data-track="1"><span class="helst-st"><b>Akureyrarbær</b><small>Viltu vera gestur í Davíðshúsi 2027?</small></span><time>28. des.</time><span class="helst-go" aria-hidden="true">↗</span></a></li></ul></div></li></ol></section></div>
+      <div id="lead" class="lead"></div>
+      <div id="news" class="list"></div>
+      <div id="helst"></div>
     </section>
 
     <section class="c-games sec" id="ithrottir" aria-labelledby="h-games">
       <div class="sec-h"><h2 id="h-games">Leikir í dag</h2><a class="more" href="ithrottir.html">Sjá allt</a></div>
-      <div id="games"><a class="game" href="https://ishokki.is/toppdeild-karla/leikjadagskra/" target="_blank" rel="noopener"><div class="tags"><span class="tag">🏒 Íshokkí</span><span class="tag g">Karlar</span></div><div class="teams"><div class="tm"><span class="crest ph" aria-hidden="true">U</span><span>U20</span></div><div class="sc">16:45</div><div class="tm"><span class="crest ph" aria-hidden="true">SA</span><span>SA</span></div><div class="sc"></div></div><div class="gst">Toppdeild karla · Skautahöllin á Akureyri</div></a></div>
+      <div id="games"><p class="empty">Sæki leiki…</p></div>
     </section>
 
     <section class="c-quiz sec" id="spurning" aria-labelledby="h-q" hidden>
@@ -214,29 +224,29 @@
 
     <section class="c-events sec" id="vidburdir" aria-labelledby="h-ev">
       <div class="sec-h"><h2 id="h-ev">Næstu viðburðir</h2><a class="more" href="vidburdir.html">Sjá allt</a></div>
-      <div id="events"><a class="ev" href="https://www.graenihatturinn.is/is/herra-hnetusmjor-30-dec-2026/eid/306" target="_blank" rel="noopener"><div class="dt"><b>30</b><span>des.</span></div><div class="pic"><img src="https://www.graenihatturinn.is/storage/event/poster/main/368x430/y2zzrCFaP7CT2VVoprobjXDjGze0iA-metaSGVycmEgYcyBIGdyw6ZuYSAtIElJSS5wbmc=-.webp" alt="Herra Hnetusmjör" loading="lazy"></div><div><h4 class="hl">Herra Hnetusmjör</h4><div class="where">mið. · 21:00 · Græni hatturinn</div><span class="price sold">Uppselt</span></div></a><a class="ev" href="https://tix.is/event/22690/aramotin-med-herra-hnetusmjor-i-sjallanum" target="_blank" rel="noopener"><div class="dt"><b>31</b><span>des.</span></div><div class="pic"><img src="https://cdn.tixly.com/is/tix/EventImages/Event_22690.jpg" alt="ÁRAMÓTIN MEÐ HERRA HNETUSMJÖR Í SJALLANUM" loading="lazy"></div><div><h4 class="hl">ÁRAMÓTIN MEÐ HERRA HNETUSMJÖR Í SJALLANUM</h4><div class="where">fim. · 23:59 · Sjallinn</div><span class="price">6.990 – 7.690 kr.</span></div></a><a class="ev" href="https://www.graenihatturinn.is/is/helgi-og-hljodfaeraleikararnir-02-jan-2027/eid/300" target="_blank" rel="noopener"><div class="dt"><b>2</b><span>jan.</span></div><div class="pic"><img src="https://www.graenihatturinn.is/storage/event/poster/main/368x430/CPjoZXDPvoc6XOSgQUjFaQBdcihQ1s-metaaGVsZ2kgb2cgaGxqb8OwIDI3LmpwZw==-.webp" alt="Helgi og Hljóðfæraleikararnir" loading="lazy"></div><div><h4 class="hl">Helgi og Hljóðfæraleikararnir</h4><div class="where">lau. · 21:00 · Græni hatturinn</div><span class="price">Frá 5.900 kr.</span></div></a></div>
+      <div id="events"><p class="empty">Sæki viðburði…</p></div>
     </section>
 
     <section class="c-stand sec" aria-labelledby="h-st">
       <div class="sec-h"><h2 id="h-st">Staðan</h2></div>
-      <div class="st-pick"><label for="stSel">Veldu deild</label><select id="stSel"><optgroup label="Handbolti"><option value="Handbolti|Karlar|Olís deild karla">Olís deild karla</option><option value="Handbolti|Konur|Olís deild kvenna">Olís deild kvenna</option></optgroup><optgroup label="Fótbolti"><option value="Fótbolti|Karlar|Besta deild karla - Neðri hluti">Besta deild karla - Neðri hluti</option></optgroup><optgroup label="Körfubolti"><option value="Körfubolti|Karlar|Bæjarins Beztu deild karla">Bæjarins Beztu deild karla</option><option value="Körfubolti|Konur|Bæjarins Beztu deild kvenna">Bæjarins Beztu deild kvenna</option></optgroup><optgroup label="Blak"><option value="Blak|Karlar|Unbrokendeild karla">Unbrokendeild karla</option><option value="Blak|Konur|Unbrokendeild kvenna">Unbrokendeild kvenna</option></optgroup><optgroup label="Íshokkí"><option value="Íshokkí|Karlar|Toppdeild karla">Toppdeild karla</option><option value="Íshokkí|Konur|Toppdeild kvenna">Toppdeild kvenna</option></optgroup></select></div>
-      <div class="st-box" id="stBox" tabindex="0" aria-label="Stöðutafla"><table class="st"><caption class="sr">Olís deild karla</caption><thead><tr><th class="c-n" scope="col">#</th><th class="c-t" scope="col">Lið</th><th class="c-p" scope="col">L</th><th class="c-w" scope="col">U</th><th class="c-d" scope="col">J</th><th class="c-l" scope="col">T</th><th class="c-g" scope="col">+/−</th><th class="c-pts" scope="col">Stig</th></tr></thead><tbody><tr><td class="c-n">1</td><td class="c-t" title="Haukar">Haukar</td><td class="c-p">14</td><td class="c-w">13</td><td class="c-d">0</td><td class="c-l">1</td><td class="c-g">+110</td><td class="c-pts">26</td></tr><tr class="me"><td class="c-n">2</td><td class="c-t" title="KA">KA</td><td class="c-p">15</td><td class="c-w">12</td><td class="c-d">0</td><td class="c-l">3</td><td class="c-g">+61</td><td class="c-pts">24</td></tr><tr><td class="c-n">3</td><td class="c-t" title="FH">FH</td><td class="c-p">15</td><td class="c-w">11</td><td class="c-d">1</td><td class="c-l">3</td><td class="c-g">+60</td><td class="c-pts">23</td></tr><tr><td class="c-n">4</td><td class="c-t" title="Valur">Valur</td><td class="c-p">14</td><td class="c-w">10</td><td class="c-d">0</td><td class="c-l">4</td><td class="c-g">+32</td><td class="c-pts">20</td></tr><tr><td class="c-n">5</td><td class="c-t" title="Afturelding">Afturelding</td><td class="c-p">15</td><td class="c-w">8</td><td class="c-d">1</td><td class="c-l">6</td><td class="c-g">+30</td><td class="c-pts">17</td></tr><tr><td class="c-n">6</td><td class="c-t" title="Fram">Fram</td><td class="c-p">15</td><td class="c-w">7</td><td class="c-d">0</td><td class="c-l">8</td><td class="c-g">-28</td><td class="c-pts">14</td></tr><tr><td class="c-n">7</td><td class="c-t" title="ÍBV">ÍBV</td><td class="c-p">14</td><td class="c-w">7</td><td class="c-d">0</td><td class="c-l">7</td><td class="c-g">-30</td><td class="c-pts">14</td></tr><tr><td class="c-n">8</td><td class="c-t" title="Víkingur">Víkingur</td><td class="c-p">15</td><td class="c-w">6</td><td class="c-d">1</td><td class="c-l">8</td><td class="c-g">-22</td><td class="c-pts">13</td></tr><tr class="me"><td class="c-n">9</td><td class="c-t" title="Þór">Þór</td><td class="c-p">15</td><td class="c-w">4</td><td class="c-d">1</td><td class="c-l">10</td><td class="c-g">-36</td><td class="c-pts">9</td></tr><tr><td class="c-n">10</td><td class="c-t" title="Stjarnan">Stjarnan</td><td class="c-p">15</td><td class="c-w">3</td><td class="c-d">2</td><td class="c-l">10</td><td class="c-g">-50</td><td class="c-pts">8</td></tr><tr><td class="c-n">11</td><td class="c-t" title="HK">HK</td><td class="c-p">14</td><td class="c-w">3</td><td class="c-d">0</td><td class="c-l">11</td><td class="c-g">-52</td><td class="c-pts">6</td></tr><tr><td class="c-n">12</td><td class="c-t" title="Selfoss">Selfoss</td><td class="c-p">15</td><td class="c-w">0</td><td class="c-d">2</td><td class="c-l">13</td><td class="c-g">-75</td><td class="c-pts">2</td></tr></tbody></table></div>
+      <div class="st-pick"><label for="stSel">Veldu deild</label><select id="stSel"></select></div>
+      <div class="st-box" id="stBox" tabindex="0" aria-label="Stöðutafla"></div>
     </section>
 
-    <section class="c-jobs sec" id="ny-storf" aria-labelledby="h-jo">
+    <section class="c-jobs sec" id="ny-storf" aria-labelledby="h-jo" hidden>
       <div class="sec-h"><h2 id="h-jo">Ný laus störf</h2><a class="more" href="storf.html">Sjá öll</a></div>
-      <ul class="jo-list" id="joList"><li class="jo"><a href="https://island.is/starfatorg/x-6d7ddcc3-ee94-4c53-9545-56331cb08e18" target="_blank" rel="noopener"><span class="lg ph" data-c="H" aria-hidden="true">H</span><span class="bd"><span class="tt">Lögfræðingur - Háskólinn á Akureyri</span><span class="co"><span class="fy">Háskólinn á Akureyri</span><span class="mi">Starfatorg</span></span><span class="ex"><span class="nyt">NÝTT</span><span class="fr">Frestur til 14. jan.</span></span></span></a></li><li class="jo"><a href="https://alfred.is/starf/thrif-og-umsjon-4" target="_blank" rel="noopener"><span class="lg ph" data-c="A" aria-hidden="true">A</span><span class="bd"><span class="tt">Þrif og umsjón</span><span class="co"><span class="fy">Ak umsjón</span><span class="mi">Alfreð</span></span><span class="ex"><span class="nyt">NÝTT</span><span>Fullt starf</span></span></span></a></li><li class="jo"><a href="https://alfred.is/starf/almenn-afgreidslustorf-og-framleidsla-a-flatbokum" target="_blank" rel="noopener"><span class="lg ph" data-c="A" aria-hidden="true">A</span><span class="bd"><span class="tt">Almenn afgreiðslustörf og framleiðsla á flatbökum</span><span class="co"><span class="fy">Astro Pizza Akureyri</span><span class="mi">Alfreð</span></span><span class="ex"><span class="nyt">NÝTT</span><span>Hlutastarf</span><span class="fr">Frestur til 20. jan.</span></span></span></a></li></ul>
-      <p class="jo-sum" id="joSum">43 laus störf á Akureyri núna</p>
+      <ul class="jo-list" id="joList"></ul>
+      <p class="jo-sum" id="joSum"></p>
     </section>
 
-    <section class="c-fast sec" id="nyjar-eignir" aria-labelledby="h-fa">
+    <section class="c-fast sec" id="nyjar-eignir" aria-labelledby="h-fa" hidden>
       <div class="sec-h"><h2 id="h-fa">Nýjustu fasteignir</h2><a class="more" href="fasteignir.html">Sjá allar</a></div>
-      <ul class="fa-grid" id="faList"><li class="fa"><a href="https://www.kasafasteignir.is/soluskra/eign/954254" target="_blank" rel="noopener"><div class="im"></div><div class="pr">87,9 m.kr.</div><div class="ad1">Skólastígur 9</div><div class="mt">120 m² · Fjölbýli · 600</div><div class="sl">Kasa</div></a></li><li class="fa"><a href="https://www.kasafasteignir.is/soluskra/eign/954252" target="_blank" rel="noopener"><div class="im"></div><div class="pr">69,9 m.kr.</div><div class="ad1">Mýrartún 22</div><div class="mt">97 m² · Fjölbýli · 600</div><div class="sl">Kasa</div></a></li><li class="fa"><a href="https://www.kasafasteignir.is/soluskra/eign/954251" target="_blank" rel="noopener"><div class="im"></div><div class="pr">89,9 m.kr.</div><div class="ad1">Norðurgata 3, íb. 102</div><div class="mt">105 m² · Fjölbýli · 600</div><div class="sl">Kasa</div></a></li><li class="fa"><a href="https://www.kasafasteignir.is/soluskra/eign/954250" target="_blank" rel="noopener"><div class="im"></div><div class="pr">124,9 m.kr.</div><div class="ad1">Margrétarhagi 3</div><div class="mt">156 m² · Parhús · 600</div><div class="sl">Kasa</div></a></li></ul>
+      <ul class="fa-grid" id="faList"></ul>
     </section>
 
-    <section class="c-rest sec" id="veitingastadur" aria-labelledby="h-vv">
+    <section class="c-rest sec" id="veitingastadur" aria-labelledby="h-vv" hidden>
       <div class="sec-h"><h2 id="h-vv">Veitingastaður vikunnar</h2></div>
-      <div id="vv"><div class="vv"><h3><a href="https://www.spretturinn.is/" target="_blank" rel="noopener" data-track="1">Sprettur-Inn</a></h3><div class="vc">Pítsur og borgarar</div><p class="vd">Pítsur og hamborgarar. Heimsending í boði.</p><dl><dt>Opið</dt><dd>Í dag 11:30–21:00</dd><dt>Staður</dt><dd>Mýrarvegur, Kaupangi</dd><dt>Sími</dt><dd><a href="tel:4646464">464 6464</a></dd></dl><a class="more" href="matur.html">Sjá alla veitingastaði ›</a></div></div>
+      <div id="vv"></div>
     </section>
 
     <div class="c-adside" id="adside"><div class="ad ad-mrec" role="complementary" aria-label="Auglýsing"></div></div>
@@ -246,7 +256,7 @@
     <aside data-halft-m aria-label="Auglýsing"></aside>
     <section class="sec" id="flug" aria-labelledby="h-fl">
       <div class="sec-h"><h2 id="h-fl">Flug</h2><a class="more" href="flug.html">Sjá allt</a></div>
-      <div id="flights"><a class="fl" href="https://www.easyjet.com/en/cheap-flights/akureyri-airport/london-gatwick" target="_blank" rel="noopener"><span class="flag">🇬🇧</span><div><h4 class="hl">London Gatwick</h4><div class="sub">easyJet · þri og lau</div></div><span class="nx">Næst þri. 29. des.</span></a><a class="fl" href="https://www.easyjet.com/en/cheap-flights/akureyri-airport/manchester" target="_blank" rel="noopener"><span class="flag">🇬🇧</span><div><h4 class="hl">Manchester</h4><div class="sub">easyJet · mán og fös</div></div><span class="nx">Næst fös. 1. jan.</span></a><a class="fl" href="https://kompaniferdir.is/einstaklingsferdir/madonna-skidaferd-akureyri-januar2026" target="_blank" rel="noopener"><span class="flag">🇮🇹</span><div><h4 class="hl">Veróna</h4><div class="sub">Smartwings (Kompaníferðir)</div></div><span class="nx">6. jan.</span></a><a class="fl" href="https://www.uu.is/packages/results.aspx?clp=BEA&amp;destinationID=176137&amp;ages=0505&amp;packageType=packages&amp;originID=181103&amp;endDate=2027-02-04&amp;paxs=22&amp;accion=searchpackages&amp;duration=11&amp;startDate=2027-01-25" target="_blank" rel="noopener"><span class="flag">🇪🇸</span><div><h4 class="hl">Tenerife</h4><div class="sub">Úrval Útsýn · Verð á mann frá 180.900 kr.</div></div><span class="nx">25. jan.</span></a><a class="fl" href="https://www.verditravel.is/is/ferdir/amsterdam-vetur-1" target="_blank" rel="noopener"><span class="flag">🇳🇱</span><div><h4 class="hl">Amsterdam</h4><div class="sub">Transavia (Verdi Travel) · lau</div></div><span class="nx">Næst lau. 30. jan.</span></a><a class="fl" href="https://sagatravel.is/beint-flug-til-zurich-fra-akureyri/" target="_blank" rel="noopener"><span class="flag">🇨🇭</span><div><h4 class="hl">Zürich</h4><div class="sub">Edelweiss (Saga Travel) · sun</div></div><span class="nx">Næst sun. 31. jan.</span></a></div>
+      <div id="flights"><p class="empty">Sæki flug…</p></div>
     </section>
     <section class="sec" id="mest" aria-labelledby="h-top">
       <div class="sec-h"><h2 id="h-top">Mest lesið</h2></div>
@@ -257,7 +267,7 @@
   </div>
 </main>
 
-<div id="site-footer"><footer class="wrap" data-shell="1"><div class="fcols"><div class="fabout"><h2>Hjarta Akureyrar</h2><p>Hjarta Akureyrar safnar fréttum, viðburðum, íþróttaleikjum og flugi á Akureyri á einn stað. Efnið kemur frá miðlunum og félögunum sjálfum og við vísum á það, en afritum það ekki.</p></div><nav class="flinks" aria-label="Um vefinn"><a href="#um" aria-expanded="false">Um Hjarta Akureyrar</a><a href="#auglysa" aria-expanded="false">Auglýsa á vefnum</a><a href="personuvernd.html">Persónuvernd</a><a href="#samband" aria-expanded="false">Hafa samband</a><a href="#fyrirvari" aria-expanded="false">Fyrirvari</a><a href="#midlar" aria-expanded="false">Miðlarnir</a><a href="#" hidden="">Sækja appið</a></nav><div class="fcontact"><h2>Hafa samband</h2><p><a href="mailto:hjarta@hjartaakureyrar.is">hjarta@hjartaakureyrar.is</a></p></div></div><div class="fpanel" hidden="" role="region"></div></footer></div>
+<div id="site-footer"></div>
 
 <script src="site.js"></script>
 <script>
@@ -310,113 +320,61 @@ function sunLine(now) {
   if (today.polar === "day" && up) return { up: true, txt: "Miðnætursól" };
   return { up: up, txt: (up ? "Sólsetur kl. " : "Sólarupprás kl. ") + hhmm(nx.t) };
 }
-function wxKind(desc, t) {
-  var d = (desc || "").toLowerCase();
-  if (/slydd/.test(d)) return (t != null && t <= 0.5) ? "snow" : "rain";
-  if (/snjó|él|skafrenn|hríð/.test(d)) return "snow";
-  if (/rign|skúr|súld|úrkom|þrum/.test(d)) return "rain";
-  if (/þok|mistur|móða/.test(d)) return "fog";
-  if (/heiðskír|léttskýj|bjart|sól/.test(d)) return "clear";
-  return "cloud";
-}
-// Veðurtákn (inline SVG, sama línustíll og sólartáknið): sól/tungl, sól bak við ský, ský, rigning, snjór, þoka
-function wxIcon(kind, desc, night) {
-  var sunOrMoon = night
-    ? '<path d="M41 12a17 17 0 1 0 15 25A14 14 0 0 1 41 12z"/>'
-    : '<circle cx="34" cy="30" r="11"/><path d="M34 9v5M34 46v5M13 30h5M50 30h5M19 15l3.5 3.5M45.5 41.5 49 45M19 45l3.5-3.5M45.5 18.5 49 15"/>';
-  var cloud = '<path d="M20 52h28a10 10 0 0 0 0-20 14 14 0 0 0-27-3A11 11 0 0 0 20 52z" fill="rgba(255,255,255,.14)"/>';
-  var small = night
-    ? '<path d="M36 10a12 12 0 1 0 11 17A10 10 0 0 1 36 10z"/>'
-    : '<circle cx="24" cy="22" r="8"/><path d="M24 7v4M9 22h4M13.5 11.5l2.8 2.8M34.5 11.5l-2.8 2.8"/>';
-  var body;
-  if (kind === "clear" && /léttskýj/.test((desc || "").toLowerCase())) body = small + cloud;
-  else if (kind === "clear") body = sunOrMoon;
-  else if (kind === "rain") body = cloud + '<path d="M24 57l-3 6M34 57l-3 6M44 57l-3 6"/>';
-  else if (kind === "snow") body = cloud + '<path stroke-width="1.8" d="M22 57v8M18.5 59l7 4M18.5 63l7-4 M34 57v8M30.5 59l7 4M30.5 63l7-4 M46 57v8M42.5 59l7 4M42.5 63l7-4"/>';
-  else if (kind === "fog") body = '<path d="M12 26h40M8 36h48M14 46h36"/>';
-  else body = cloud;
-  return '<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + body + "</svg>";
-}
-
 function renderWeather(w) {
   WX = w;
-  var n = (w && w.now) || {}, d = nowUTC(), elev = SUN.altitude(d);
-  var kind = wxKind(n.W, n.T);
-  var q = new URLSearchParams(location.search); // aðeins til prófunar: ?wx=snow&t=night
-  if (q.get("wx")) kind = q.get("wx");
-  var tq = { day: 20, dusk: 0, night: -20 }; if (q.get("t") in tq) elev = tq[q.get("t")];
-  var night = elev < -6; // sól meira en 6° undir sjóndeildarhring = myrkur
-  $("wxPh").classList.toggle("night", night);
-  $("wxIcon").innerHTML = wxIcon(kind, n.W, night);
-  var now = $("wxNow"); now.innerHTML = "";
-  now.appendChild(el("div", "lab", "Akureyri núna"));
-  now.appendChild(el("div", "t", n.T != null ? Math.round(n.T) + "°" : "–"));
-  if (n.W) now.appendChild(el("div", "d", n.W));
-  if (n.F != null) now.appendChild(el("div", "w", "Vindur " + Math.round(n.F) + " m/s" + (n.D ? " " + n.D : "")));
-  var sl = sunLine(d), sun = el("div", "sun");
+  var n = (w && w.now) || {}, d = nowUTC();
+  $("wxT").textContent = n.T != null ? Math.round(n.T) + "°" : "–";
+  $("wxD").textContent = n.W || "";
+  $("wxW").textContent = n.F != null ? "Vindur " + Math.round(n.F) + " m/s" + (n.D ? " " + n.D : "") : "";
+  var sl = sunLine(d), sun = $("wxSun"); sun.innerHTML = "";
   // lítið tákn: sól á sjóndeildarhring, ör upp (upprás) eða niður (sólsetur)
   sun.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 18h18M7 18a5 5 0 0 1 10 0"/><path d="' + (sl.up ? "M12 5v5M9.5 7.5 12 10l2.5-2.5" : "M12 10V5M9.5 7.5 12 5l2.5 2.5") + '"/></svg>';
   sun.appendChild(el("span", "", sl.txt));
-  now.appendChild(sun);
   var fc = $("wxFc"); fc.innerHTML = "";
   ((w && w.days) || []).slice(0, 3).forEach(function (x) {
     var dd = pd(x.date), b = el("div");
     b.appendChild(document.createTextNode(WDS[dd.getUTCDay()].replace(".", "")));
     b.appendChild(el("b", "", x.T != null ? Math.round(x.T) + "°" : "–"));
     b.appendChild(el("span", "fd", x.W || ""));
-    if (x.F != null) b.appendChild(el("span", "fw", " · " + Math.round(x.F) + " m/s"));
+    if (x.F != null) b.appendChild(el("span", "fw", Math.round(x.F) + " m/s"));
     fc.appendChild(b);
   });
-  var src = $("wxSrc"); src.innerHTML = "";
-  var a = el("a", "", "Veðurstofa Íslands"); a.href = "https://www.gottvedur.is/vedur/spar/3471/"; a.target = "_blank"; a.rel = "noopener";
-  src.appendChild(document.createTextNode("Spá: ")); src.appendChild(a);
 }
+// „Spá“ (aðeins í síma): opnar 3 daga spá, sól og tengla undir veðurlínunni. Lokað þegar síðan opnast.
+$("wxSpa").addEventListener("click", function () {
+  var open = !$("vedur").classList.contains("open");
+  $("vedur").classList.toggle("open", open); this.setAttribute("aria-expanded", open ? "true" : "false");
+});
 
-// ---- Bein útsending: ræst strax þegar síðan opnast (sími og tölva), hljóðlaus. Himinliturinn og veðurtáknið eru undir og
-// dofna út (0,5 sek.) þegar spilarinn segist spila. Ef hún spilast ekki (orkusparnaður, ekki í loftinu) stendur bakgrunnurinn eftir;
-// engin villuboð. Ekki ef „dregið úr hreyfingu“ er valið í stýrikerfinu.
-var liveAllowed = !window.matchMedia("(prefers-reduced-motion:reduce)").matches
-  || /^(force|img)$/.test(new URLSearchParams(location.search).get("live") || ""); // aðeins til prófunar
-var liveOK = false, liveT0 = performance.now();
-function liveOn() {
-  if (liveOK) return; liveOK = true;
-  $("wxPlay").hidden = true; $("live").classList.remove("tap");
-  $("live").classList.add("on"); $("vedur").classList.add("live-on"); $("liveCredit").hidden = false;
-  try { console.log("Bein útsending spilar eftir " + Math.round(performance.now() - liveT0) + " ms"); } catch (e) {}
-}
+// ---- Bein útsending (2026-12-29): spilarinn er alltaf sýnilegur í 16:9 og EKKERT liggur ofan á honum. Plássið er frátekið strax.
+// Byrjar sjálf og hljóðlaus þegar meira en helmingur spilarans sést. Ef vafrinn stöðvar sjálfvirka spilun sést spilunarhnappur
+// YouTube sjálfs. Ef útsendingin liggur niðri (villa frá spilaranum eða hann hleðst ekki): spilari og BEINT falin, veðrið eitt eftir.
+// Prófun: ?live=0 = eins og útsendingin liggi niðri, ?live=img = kyrrmynd úr útsendingunni í stað spilarans.
+var LQ = new URLSearchParams(location.search).get("live") || "";
+var reduceMotion = window.matchMedia("(prefers-reduced-motion:reduce)").matches;
+function liveDown() { $("vedur").classList.add("down"); $("live").innerHTML = ""; }
 function startLive() {
-  if (!liveAllowed || new URLSearchParams(location.search).get("live") === "0") return;
-  var box = $("live"); box.innerHTML = "";
-  if (new URLSearchParams(location.search).get("live") === "img") { // aðeins til prófunar á útsneiðinni
-    var im = el("img", "media"); im.alt = ""; im.src = "https://i.ytimg.com/vi/" + YT_ID + "/maxresdefault_live.jpg";
-    im.onload = liveOn; box.appendChild(im); return;
-  }
-  var f = document.createElement("iframe"); f.className = "media";
-  f.title = "Bein útsending frá Akureyri (Akureyrarbær)"; f.tabIndex = -1; f.setAttribute("aria-hidden", "true");
+  var box = $("live"); if (box.firstChild) return;
+  if (LQ === "img") { var im = el("img"); im.alt = "Bein útsending frá Akureyri"; im.src = "https://i.ytimg.com/vi/" + YT_ID + "/maxresdefault_live.jpg"; im.onerror = liveDown; box.appendChild(im); return; }
+  var f = document.createElement("iframe");
+  f.title = "Bein útsending frá Akureyri (Akureyrarbær)";
   f.allow = "autoplay; encrypted-media; picture-in-picture"; f.setAttribute("fetchpriority", "high"); f.loading = "eager";
-  f.src = "https://www.youtube-nocookie.com/embed/" + YT_ID + "?autoplay=1&mute=1&controls=0&playsinline=1&modestbranding=1&rel=0&iv_load_policy=3&disablekb=1&enablejsapi=1&origin=" + encodeURIComponent(location.origin);
-  // Spilarinn segir frá stöðu sinni með postMessage; fyrst þegar hann spilar er myndin sýnd
-  f.onload = function () { try { f.contentWindow.postMessage(JSON.stringify({ event: "listening", id: 1 }), "*"); } catch (e) {} };
+  f.src = "https://www.youtube-nocookie.com/embed/" + YT_ID + "?autoplay=" + (reduceMotion ? 0 : 1) + "&mute=1&controls=0&playsinline=1&modestbranding=1&rel=0&iv_load_policy=3&disablekb=1&enablejsapi=1&origin=" + encodeURIComponent(location.origin);
+  var loaded = false;
+  f.onload = function () { loaded = true; try { f.contentWindow.postMessage(JSON.stringify({ event: "listening", id: 1 }), "*"); } catch (e) {} };
   box.appendChild(f);
+  setTimeout(function () { if (!loaded) liveDown(); }, 20000); // spilarinn hleðst ekki (t.d. lokað net) → veðrið eitt
 }
 window.addEventListener("message", function (ev) {
   if (!/youtube(-nocookie)?\.com$/.test((ev.origin || "").replace(/^https?:\/\/(www\.)?/, ""))) return;
   var d; try { d = typeof ev.data === "string" ? JSON.parse(ev.data) : ev.data; } catch (e) { return; }
-  var st = d && d.info && (d.info.playerState != null ? d.info.playerState : null);
-  if (st === 1) liveOn();
+  if (d && d.event === "onError") liveDown(); // útsendingin er ekki í loftinu / ekki til
 });
-(function () { var q = new URLSearchParams(location.search); if (q.get("ly")) $("vedur").style.setProperty("--live-y", q.get("ly") + "%"); })(); // aðeins til prófunar
-startLive(); // strax, áður en fréttir, leikir o.fl. eru sótt
-// iPhone o.fl. leyfa oft ekki að YouTube byrji sjálft (t.d. í orkusparnaði). Ef ekkert spilar eftir 5 sek. birtist hnappur;
-// smellur biður spilarann að spila, og ef það dugar ekki sést spilarinn sjálfur svo hægt sé að ýta á hann. Engin villuboð.
-setTimeout(function () { if (!liveOK && $("live").querySelector("iframe")) $("wxPlay").hidden = false; }, 5000);
-$("wxPlay").addEventListener("click", function () {
-  var f = $("live").querySelector("iframe");
-  if (!f) { startLive(); return; }
-  try { f.contentWindow.postMessage(JSON.stringify({ event: "command", func: "playVideo", args: [] }), "*"); } catch (e) {}
-  $("wxPlay").hidden = true;
-  setTimeout(function () { if (!liveOK) $("live").classList.add("tap"); }, 1200); // spilarinn sjálfur sýndur – ýtt á hann til að spila
-});
+if (LQ === "0") liveDown();
+else if ("IntersectionObserver" in window) {
+  var io = new IntersectionObserver(function (es) { if (es.some(function (x) { return x.intersectionRatio > 0.5; })) { io.disconnect(); startLive(); } }, { threshold: [0, 0.5, 0.51, 1] });
+  io.observe($("live"));
+} else startLive();
 
 // ================= Spurning vikunnar =================
 // Ný spurning á hverjum sunnudegi (íslenskur tími = UTC). Vika 1 byrjar sunnudaginn 6.12.2026; eftir síðustu spurninguna byrjar
