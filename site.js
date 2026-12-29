@@ -82,7 +82,7 @@ AB.page = function (opt) {
       '<path class="tl-heart" d="M13 20.2c-.3 0-.6-.1-.8-.3-3.6-3-6.1-5.3-6.1-8.1 0-2.1 1.6-3.7 3.6-3.7 1.4 0 2.6.8 3.3 1.9.7-1.1 1.9-1.9 3.3-1.9 2 0 3.6 1.6 3.6 3.7 0 2.8-2.5 5.1-6.1 8.1-.2.2-.5.3-.8.3z"/>' +
       '<circle class="tl-y" cx="13" cy="32" r="6.2"/><circle class="tl-g" cx="13" cy="50.5" r="6.2"/></svg>';
     var lt = el(page === "index" ? "h1" : "span", "lt");
-    lt.appendChild(el("b", "", "Hjarta")); lt.appendChild(el("small", "", "AKUREYRAR"));
+    lt.appendChild(el("b", "", "Hjarta")); lt.appendChild(document.createTextNode(" ")); lt.appendChild(el("small", "", "AKUREYRAR")); // bil: „Hjarta AKUREYRAR“ í texta (H1 forsíðu)
     logo.appendChild(lt); row.appendChild(logo);
     var right = el("div", "mast-r");
     right.appendChild(el("span", "today", AB.longDate(nowUTC())));
@@ -93,6 +93,7 @@ AB.page = function (opt) {
     var nav = el("nav", "nav"); nav.setAttribute("aria-label", "Efnisflokkar");
     AB.NAV.forEach(function (n) { var a = el("a", "", n[1]); a.href = n[0] + ".html"; if (n[0] === page) a.setAttribute("aria-current", "page"); nav.appendChild(a); });
     nw.appendChild(nav); bar.appendChild(nw);
+    hd.setAttribute("data-shell", "1"); bar.setAttribute("data-shell", "1"); // forbirting.py vistar hausinn í HTML (tenglar sjást án JavaScript)
     h.replaceWith(hd, bar); // fliparöðin er utan hausins svo hún geti fest sig efst á allri síðunni
     // Skuggi undir fliparöðinni þegar hún er föst (hausinn horfinn upp af skjánum)
     var stuckTick = false;
@@ -141,7 +142,7 @@ AB.page = function (opt) {
     con.appendChild(el("h2", "", "Hafa samband"));
     var cp = el("p"), ml = el("a", "", EMAIL); ml.href = "mailto:" + EMAIL; cp.appendChild(ml); con.appendChild(cp);
     cols.appendChild(con);
-    ft.appendChild(cols); ft.appendChild(panel); f.replaceWith(ft);
+    ft.appendChild(cols); ft.appendChild(panel); ft.setAttribute("data-shell", "1"); f.replaceWith(ft);
     var fromHash = function (scroll) { var k = (location.hash || "").slice(1); if (k === "appid") k = "um"; if (INFO[k] && openKey !== k) showInfo(k, scroll); };
     fromHash("now"); window.addEventListener("hashchange", function () { fromHash(true); });
   }

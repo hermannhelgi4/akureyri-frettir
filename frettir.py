@@ -205,7 +205,7 @@ def about_akureyri(item):
     return any(k in text for k in KEYWORDS)
 
 
-HTML = """<!DOCTYPE html><html lang="is"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hjarta Akureyrar</title><style>
+HTML = """<!DOCTYPE html><html lang="is"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><link rel="canonical" href="https://hjartaakureyrar.is/"><title>Hjarta Akureyrar</title><style>
 :root{--bg:#f5f7fa;--card:#fff;--tx:#14202b;--mu:#64748b;--ac:#0b6e99;--bd:#e2e8f0}
 @media(prefers-color-scheme:dark){:root{--bg:#0e1620;--card:#16212d;--tx:#e8eef4;--mu:#94a3b8;--ac:#5cc0e8;--bd:#25323f}}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font-family:system-ui,sans-serif}
@@ -608,7 +608,7 @@ def load_weather():
 
 
 CONTACT_EMAIL = "hjarta@hjartaakureyrar.is"  # netfang sem sýnt er í persónuverndartexta og í appinu (breyttu hér ef þú vilt annað)
-PRIVACY_HTML = """<!doctype html><html lang="is"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Persónuverndarstefna – Hjarta Akureyrar</title>
+PRIVACY_HTML = """<!doctype html><html lang="is"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="canonical" href="https://hjartaakureyrar.is/personuvernd.html"><title>Persónuverndarstefna – Hjarta Akureyrar</title>
 <meta name="description" content="Persónuverndarstefna Hjarta Akureyrar: hvaða upplýsingar verða til þegar þú notar vefinn, í hvaða tilgangi og hver réttindi þín eru.">
 <meta property="og:title" content="Persónuverndarstefna – Hjarta Akureyrar"><meta property="og:site_name" content="Hjarta Akureyrar">
 <script>(function(){var t=null;try{t=localStorage.getItem("theme")}catch(e){}var d=t?t==="dark":!!(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches);var r=document.documentElement;if(d)r.classList.add("dark");r.style.colorScheme=d?"dark":"light"})()</script>
@@ -5100,6 +5100,22 @@ def helst_prof():
     return 1 if bad else 0
 
 
+def run_forbirting(fast):
+    """SEO (2026-12-29): raunverulegt efni í HTML síðnanna átta + sitemap.xml (forbirting.py, Chrome headless).
+    Full keyrsla: allar síður. Hröð keyrsla: aðeins síður sem eru ekki forbirtar enn (t.d. nýupphlaðnar af Hermanni)."""
+    try:
+        import os
+        import forbirting
+        only = None
+        if fast:
+            only = [p for p in forbirting.PAGES if os.path.exists(p + ".html") and "<!--forbirt-->" not in open(p + ".html", encoding="utf-8").read()]
+            if not only:
+                return
+        forbirting.run(".", None, only)
+    except Exception as e:
+        print("X  Forbirting: óvænt villa (%s) – síðum ekki breytt" % e)
+
+
 def main():
     # --frettir: hröð keyrsla (á ~10 mín. fresti) – aðeins fréttir; viðburðir, töflur, ferðir o.fl. eru sótt í fullri keyrslu (á klst. fresti)
     fast = "--frettir" in sys.argv
@@ -5351,6 +5367,7 @@ def main():
             flights = []
         write_html(merged, _load("events.json", []), offers, _load("standings.json", []), flights, _load("weather.json", None))
         print("Tími alls: %.0f sek." % (time.time() - t_start))
+        run_forbirting(fast=True)
         print("Búið (hröð keyrsla). %d fréttir í news.json (%d nýjar)." % (len(merged), new_count))
         return
 
@@ -5402,6 +5419,7 @@ def main():
     except Exception as e:
         print("X  Ferðir: óvænt villa (%s)" % e)
     write_html(merged, events, offers, stand, flights, load_weather())
+    run_forbirting(fast=False)
     print("Tími alls: %.0f sek." % (time.time() - t_start))
     print("Búið. %d fréttir í news.json (%d nýjar). Opnaðu index.html til að sjá þær." % (len(merged), new_count))
 

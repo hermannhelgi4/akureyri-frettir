@@ -1,0 +1,5 @@
+# Hjarta Akureyrar – allar síður mega fara í leitarvélar
+User-agent: *
+Allow: /
+
+Sitemap: https://hjartaakureyrar.is/sitemap.xml
