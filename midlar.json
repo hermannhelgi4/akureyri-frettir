@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-29T09:33:31+00:00",
+ "uppfaert": "2026-12-29T10:01:16+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -28,8 +28,8 @@
   },
   {
    "midill": "Dal.is",
-   "straumur_virkar": true,
-   "villa": null,
+   "straumur_virkar": false,
+   "villa": "HTTP Error 415: Unsupported Media Type [https://dal.is/feed]",
    "nyjast": "2026-12-20",
    "dagar": 9,
    "vidvorun": true
@@ -133,7 +133,7 @@
   {
    "midill": "Menningarfélag Akureyrar",
    "straumur_virkar": false,
-   "villa": "not well-formed (invalid token): line 5, column 169 [https://www.mak.is/is/feed]",
+   "villa": "HTTP Error 415: Unsupported Media Type [https://www.mak.is/is/feed]",
    "nyjast": "2026-10-13",
    "dagar": 77,
    "vidvorun": true
@@ -254,7 +254,7 @@
    "midill": "RÚV",
    "veitur": {
     "https://www.ruv.is/rss/frettir": "ok, 38 fréttir",
-    "https://www.ruv.is/rss/innlent": "ok, 36 fréttir",
+    "https://www.ruv.is/rss/innlent": "ok, 37 fréttir",
     "https://www.ruv.is/rss/ithrottir": "ok, 40 fréttir",
     "https://www.ruv.is/rss/menning-og-daegurmal": "ok, 40 fréttir"
    },
@@ -263,7 +263,7 @@
    },
    "lestur": {
     "www.ruv.is": {
-     "tokst": 1,
+     "tokst": 3,
      "mistokst": 0,
      "bannad_robots": 0,
      "sidasta_villa": null
@@ -279,14 +279,7 @@
    "robots": {
     "www.visir.is": "lesið (HTTP 200)"
    },
-   "lestur": {
-    "www.visir.is": {
-     "tokst": 6,
-     "mistokst": 0,
-     "bannad_robots": 0,
-     "sidasta_villa": null
-    }
-   },
+   "lestur": {},
    "nyjast_a_sidunni": "2026-12-29"
   }
  ]

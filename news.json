@@ -24,6 +24,18 @@
     ]
   },
   {
+    "title": "Áramótabrenna og flugeldasýning á gamlárskvöld",
+    "link": "https://www.akureyri.is/aramotabrenna-og-flugeldasyning-a-gamlarskvold-1",
+    "summary": "Áramótabrenna Akureyringa verður á sama stað og í fyrra, á auðu svæði nokkru sunnan við golfskálann á Jaðri. Þar verður kveikt í myndarlegri brennu kl. 20.30 á gamlárskvöld.",
+    "date": "2026-12-29T09:00:00+00:00",
+    "image": "https://akureyri.payload.is/api/media/file/aramotabrenna-2026-1557x1097.png",
+    "source": "Akureyrarbær",
+    "category": "Bærinn",
+    "cats": [
+      "Bærinn"
+    ]
+  },
+  {
     "title": "Gjaldskrár 2027",
     "link": "https://www.horgarsveit.is/is/moya/news/gjaldskrar-2027",
     "summary": "Breytingar hafa orðið á gjaldskrám og aflsáttakjörum Hörgársveitar",
@@ -57,18 +69,6 @@
     "category": "Fréttamiðlar",
     "cats": [
       "Fréttir"
-    ]
-  },
-  {
-    "title": "Áramótabrenna og flugeldasýning á gamlárskvöld",
-    "link": "https://www.akureyri.is/aramotabrenna-og-flugeldasyning-a-gamlarskvold-1",
-    "summary": "Áramótabrenna Akureyringa verður á sama stað og í fyrra, á auðu svæði nokkru sunnan við golfskálann á Jaðri. Þar verður kveikt í myndarlegri brennu kl. 20.30 á gamlárskvöld.",
-    "date": "2026-12-29T08:00:00+00:00",
-    "image": "https://akureyri.payload.is/api/media/file/aramotabrenna-2026-1557x1097.png",
-    "source": "Akureyrarbær",
-    "category": "Bærinn",
-    "cats": [
-      "Bærinn"
     ]
   },
   {
