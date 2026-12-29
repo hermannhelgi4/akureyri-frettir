@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-29T18:01:03+00:00",
+ "uppfaert": "2026-12-29T18:21:01+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -166,9 +166,9 @@
    "midill": "KA",
    "straumur_virkar": true,
    "villa": null,
-   "nyjast": "2026-12-24",
-   "dagar": 5,
-   "vidvorun": true
+   "nyjast": "2026-12-29",
+   "dagar": 0,
+   "vidvorun": false
   },
   {
    "midill": "Þór",
@@ -263,7 +263,7 @@
    },
    "lestur": {
     "www.ruv.is": {
-     "tokst": 4,
+     "tokst": 1,
      "mistokst": 0,
      "bannad_robots": 0,
      "sidasta_villa": null
@@ -281,7 +281,7 @@
    },
    "lestur": {
     "www.visir.is": {
-     "tokst": 4,
+     "tokst": 1,
      "mistokst": 0,
      "bannad_robots": 0,
      "sidasta_villa": null
