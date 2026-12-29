@@ -1550,10 +1550,6 @@
    "lm": "2026-12-21T14:36:31Z",
    "ak": false
   },
-  "gardyrkja-halkuvarnir-2": {
-   "lm": "2026-12-21T16:00:59Z",
-   "ak": false
-  },
   "verkefnastjori-nyskopunar": {
    "lm": "2026-12-21T14:49:07Z",
    "ak": false
@@ -2041,7 +2037,7 @@
    "ak": false
   },
   "bokari-336": {
-   "lm": "2026-12-29T11:37:55Z",
+   "lm": "2026-12-29T15:42:55Z",
    "ak": false
   },
   "starfsmadur-a-thjonustustod-a-patreksfirdi": {
@@ -2071,9 +2067,29 @@
   "framkvmdastjori-tknithrounar-hja-simanum": {
    "lm": "2026-12-29T14:21:35Z",
    "ak": false
+  },
+  "verkefnastjori-lsis-hja-hafnarfjardarb": {
+   "lm": "2026-12-29T15:01:34Z",
+   "ak": false
+  },
+  "vaktstjori-joklaleidsogumanna-2": {
+   "lm": "2026-12-29T15:45:55Z",
+   "ak": false
+  },
+  "komdu-til-lids-vid-okkur-a-andrastadi-vantar-folk-i-aukavinnu-2": {
+   "lm": "2026-12-29T16:18:27Z",
+   "ak": false
+  },
+  "idnadarmenn-og-handlagnir-einstaklingar-oskast-i-fjolbreytt-storf": {
+   "lm": "2026-12-29T16:27:25Z",
+   "ak": false
+  },
+  "kokkur-chef-65": {
+   "lm": "2026-12-29T18:51:57Z",
+   "ak": false
   }
  },
- "fjoldi": 467,
+ "fjoldi": 471,
  "sidast": {
   "alfred": [
    {
