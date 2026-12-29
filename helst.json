@@ -1,11 +1,11 @@
 [
  {
-  "id": "69d63ee394",
-  "title": "Akureyri - Áramótabrenna og flugeldasýning",
-  "summary": "Áramótabrenna Akureyringa verður á sama stað og í fyrra, á svæði nokkru sunnan við golfvöllinn á Jaðri. Þar verður kveikt í myndarlegri brennu kl. 20.30 á gamlárskvöld.",
+  "id": "a64dd89e85",
+  "title": "Áramótabrenna Akureyringa á sama stað og í fyrra",
+  "summary": "Áramótabrenna Akureyringa verður á sama stað og í fyrra, á auðu svæði nokkru sunnan við golfskálann á Jaðri. Þar verður kveikt í myndarlegri brennu kl. 20.30 á…",
   "image": "https://akureyri.payload.is/api/media/file/aramotabrenna-2026-1557x1097.png",
   "first": "2026-12-29T09:00:00+00:00",
-  "last": "2026-12-29T13:10:00+00:00",
+  "last": "2026-12-29T21:46:16+00:00",
   "sources": [
    {
     "source": "Akureyrarbær",
@@ -24,6 +24,40 @@
     "title": "Akureyri - Áramótabrenna og flugeldasýning",
     "link": "https://www.vikubladid.is/is/moya/news/akureyri-aramotabrenna-og-flugeldasyning",
     "date": "2026-12-29T13:10:00+00:00"
+   },
+   {
+    "source": "Kaffið",
+    "title": "Áramótabrenna Akureyringa á sama stað og í fyrra",
+    "link": "https://kaffid.is/aramotabrenna-akureyringa-a-sama-stad-og-i-fyrra",
+    "date": "2026-12-29T21:46:16+00:00"
+   }
+  ]
+ },
+ {
+  "id": "5a42f33640",
+  "title": "45 tilnefningar til íþróttamann ársins í Fjallabyggð",
+  "summary": "Athöfn þar sem besta og efnilegasta íþróttafólk Fjallabyggðar verður verðlaunað fer fram í Tjarnarborg kl. 20:00 þriðjudaginn 29. desember 2026. Það eru…",
+  "image": "https://www.fjallabyggd.is/static/news/sm/1798386538_ithrottamadur-arsins.jpg",
+  "first": "2026-12-28T09:00:00+00:00",
+  "last": "2026-12-29T21:41:00+00:00",
+  "sources": [
+   {
+    "source": "Fjallabyggð",
+    "title": "Íþróttamaður ársins 2026 í Fjallabyggð",
+    "link": "https://www.fjallabyggd.is/is/frettir/ithrottamadur-arsins-2026-i-fjallabyggd",
+    "date": "2026-12-28T09:00:00+00:00"
+   },
+   {
+    "source": "KA",
+    "title": "Tilnefningar til íþróttakonu KA 2026",
+    "link": "https://www.ka.is/is/um-ka/frettir/tilnefningar-til-ithrottakonu-ka-2026",
+    "date": "2026-12-29T19:00:00+00:00"
+   },
+   {
+    "source": "Kaffið",
+    "title": "45 tilnefningar til íþróttamann ársins í Fjallabyggð",
+    "link": "https://kaffid.is/45-tilnefningar-til-ithrottamann-arsins-i-fjallabyggd",
+    "date": "2026-12-28T19:56:24+00:00"
    }
   ]
  },
