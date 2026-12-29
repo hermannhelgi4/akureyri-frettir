@@ -23,7 +23,7 @@ F_STADA = "seo_stada.json"
 PAGES = {
     "index":      {"inner": ["lead", "news", "helst", "games", "events", "flights", "joList", "joSum", "faList", "vv", "stSel", "stBox"],
                    "hidden": ["ny-storf", "nyjar-eignir", "veitingastadur"]},
-    "frettir":    {"inner": ["lead", "list", "helstSide", "events"], "hidden": ["more"]},
+    "frettir":    {"inner": ["lead", "list", "helstSide", "events"], "hidden": ["more", "lead"]},
     "vidburdir":  {"inner": ["list"]},
     "ithrottir":  {"inner": ["state", "next", "res", "stSel", "stBox"], "hidden": ["nextSec", "resSec", "moreNext", "moreRes"]},
     "flug":       {"inner": ["flights"], "hidden": ["disclaimer"]},
