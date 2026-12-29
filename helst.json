@@ -1,11 +1,11 @@
 [
  {
-  "id": "0142d69bab",
-  "title": "Áramótabrennan á sama stað og í fyrra",
-  "summary": "Áramótabrennan á Akureyri verður á sama stað og í fyrra, á auðu svæði við suðvesturhorn golfvallarins, nokkru sunnan við skálann á Jaðri. Þá verður árleg flugeldasýning Súlna, björgunarsveitarinnar á Akureyri, á klöppunum norðan leikskólans Pálmholts...",
+  "id": "69d63ee394",
+  "title": "Akureyri - Áramótabrenna og flugeldasýning",
+  "summary": "Áramótabrenna Akureyringa verður á sama stað og í fyrra, á svæði nokkru sunnan við golfvöllinn á Jaðri. Þar verður kveikt í myndarlegri brennu kl. 20.30 á gamlárskvöld.",
   "image": "https://akureyri.payload.is/api/media/file/aramotabrenna-2026-1557x1097.png",
   "first": "2026-12-29T09:00:00+00:00",
-  "last": "2026-12-29T12:30:00+00:00",
+  "last": "2026-12-29T13:10:00+00:00",
   "sources": [
    {
     "source": "Akureyrarbær",
@@ -18,6 +18,12 @@
     "title": "Áramótabrennan á sama stað og í fyrra",
     "link": "https://www.akureyri.net/is/moya/news/aramotabrennan-a-sama-stad-og-i-fyrra-2",
     "date": "2026-12-29T12:30:00+00:00"
+   },
+   {
+    "source": "Vikudagur",
+    "title": "Akureyri - Áramótabrenna og flugeldasýning",
+    "link": "https://www.vikubladid.is/is/moya/news/akureyri-aramotabrenna-og-flugeldasyning",
+    "date": "2026-12-29T13:10:00+00:00"
    }
   ]
  },
