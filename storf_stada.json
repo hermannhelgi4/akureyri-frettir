@@ -1332,7 +1332,7 @@
    "ak": false
   },
   "idjuthjalfi-eir-skjol-og-hamrar": {
-   "lm": "2026-12-30T11:05:12Z",
+   "lm": "2026-12-30T13:23:08Z",
    "ak": false
   },
   "hreinltisradgjafi-b2b-fyrirtki-og-stofnanir-1": {
@@ -1464,10 +1464,6 @@
   },
   "serkennsla-studningur-21": {
    "lm": "2026-12-21T08:58:13Z",
-   "ak": false
-  },
-  "alftanesskoli-motuneyti-1": {
-   "lm": "2026-12-21T09:06:34Z",
    "ak": false
   },
   "adstodarfolk-i-framtidarstarf-soltun-heilsusetur": {
@@ -1973,7 +1969,7 @@
    "ak": false
   },
   "hjukrunarfrdingur-a-gongudeild-hud-og-kynsjukdoma-3": {
-   "lm": "2026-12-29T10:10:18Z",
+   "lm": "2026-12-30T14:44:10Z",
    "ak": false
   },
   "deildarstjori-leikmuna-og-leikmyndadeildar-hja-thjodleikhusinu": {
@@ -2053,7 +2049,7 @@
    "ak": false
   },
   "malastjori-med-heilbrigdismenntun-laugarasinn-medferdargeddeild-1": {
-   "lm": "2026-12-30T08:10:07Z",
+   "lm": "2026-12-30T14:42:08Z",
    "ak": false
   },
   "solustjori-1": {
@@ -2083,9 +2079,41 @@
   "deildarstjori-farthegaaksturs": {
    "lm": "2026-12-30T10:41:06Z",
    "ak": false
+  },
+  "serfrdilknir-i-lungnalkningum-1": {
+   "lm": "2026-12-30T14:20:29Z",
+   "ak": false
+  },
+  "framkvmdastjori-lkninga-1": {
+   "lm": "2026-12-30T13:16:51Z",
+   "ak": false
+  },
+  "vidskiptastjori-143": {
+   "lm": "2026-12-30T12:05:45Z",
+   "ak": false
+  },
+  "starfsmadur-i-eldhus-og-thjonustustarf-a-hjukrunarheimilinu-eirhomrum": {
+   "lm": "2026-12-30T13:21:37Z",
+   "ak": false
+  },
+  "thrif-a-bilaleigubilum-5": {
+   "lm": "2026-12-30T14:06:22Z",
+   "ak": false
+  },
+  "lindex-kringlunni-er-ad-leita-ad-hressu-starfsfolki": {
+   "lm": "2026-12-30T13:55:23Z",
+   "ak": false
+  },
+  "donskukennari-oskast-til-starfa-vid-arbjarskola-afleysing-i-eitt-ar-2": {
+   "lm": "2026-12-30T14:03:11Z",
+   "ak": false
+  },
+  "fullt-starf-vid-rstingar-i-reykjanesb-full-time-cleaning-position-in-reykjanesbr": {
+   "lm": "2026-12-30T14:29:48Z",
+   "ak": false
   }
  },
- "fjoldi": 470,
+ "fjoldi": 477,
  "sidast": {
   "alfred": [
    {
