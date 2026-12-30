@@ -112,24 +112,24 @@
   ]
  },
  {
-  "id": "7914d7d4c2",
-  "title": "Siglufjarðarvegur lokaður vegna snjóflóðs",
-  "summary": "Siglufjarðarvegur er lokaður vegna snjóflóðs sem féll á veginn rétt rúmlega níu í kvöld.",
-  "image": "https://myndir.ruv.is/eyJidWNrZXQiOiAicnV2LXByb2QtcnV2aXMtcHVibGljIiwgImtleSI6ICJtZWRpYS9wdWJsaWMvb3JpZ2luYWxfaW1hZ2VzL2ZyMjAwNjEzX1N0YWRhbl9hX1NpZ2x1ZmphcmRhcnZlZ2lfMy5wbmciLCAiZWRpdHMiOiB7InRvRm9ybWF0IjogImpwZWciLCAianBlZyI6IHsicXVhbGl0eSI6IDYwfSwgInJlc2l6ZSI6IHsid2lkdGgiOiAiMTYwMCIsICJmaXQiOiAiY292ZXIiLCAiaGVpZ2h0IjogIjkwMCJ9fX0=",
-  "first": "2026-12-28T21:30:02+00:00",
+  "id": "582db2b990",
+  "title": "Siglufjarðarvegur enn lokaður vegna snjóflóða",
+  "summary": "Siglufjarðarvegur er enn lokaður eftir að snjóflóð féll á veginn í gærkvöld. Tvö minni flóð féllu á veginn í nótt.",
+  "image": "https://www.visir.is/i/26D96730C7D0B1156C89CDD4885BCBFB58F6932B09115AE644F2D683C848000A_1600x900.jpg",
+  "first": "2026-12-29T07:03:27+00:00",
   "last": "2026-12-29T08:02:04+00:00",
   "sources": [
    {
-    "source": "RÚV",
-    "title": "Siglufjarðarvegur lokaður vegna snjóflóðs",
-    "link": "https://www.ruv.is/frettir/innlent/2026-12-28-siglufjardarvegur-lokadur-vegna-snjoflods-497139/",
-    "date": "2026-12-28T21:30:02+00:00"
+    "source": "Vísir",
+    "title": "Siglufjarðarvegur enn lokaður",
+    "link": "https://www.visir.is/g/20262983244d/siglufjardarvegur-enn-lokadur",
+    "date": "2026-12-29T07:03:27+00:00"
    },
    {
-    "source": "Vísir",
-    "title": "Siglufjarðarvegi lokað vegna snjóflóðs",
-    "link": "https://www.visir.is/g/20262983173d/siglufjardarvegi-lokad-vegna-snjoflods",
-    "date": "2026-12-28T21:44:52+00:00"
+    "source": "RÚV",
+    "title": "Siglufjarðarvegur enn lokaður vegna snjóflóða",
+    "link": "https://www.ruv.is/frettir/innlent/2026-12-29-siglufjardarvegur-enn-lokadur-vegna-snjofloda-497152/",
+    "date": "2026-12-29T08:02:04+00:00"
    }
   ]
  }
