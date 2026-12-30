@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-30T19:10:59+00:00",
+ "uppfaert": "2026-12-30T20:01:01+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -253,8 +253,8 @@
   {
    "midill": "RÚV",
    "veitur": {
-    "https://www.ruv.is/rss/frettir": "ok, 39 fréttir",
-    "https://www.ruv.is/rss/innlent": "ok, 38 fréttir",
+    "https://www.ruv.is/rss/frettir": "ok, 40 fréttir",
+    "https://www.ruv.is/rss/innlent": "ok, 39 fréttir",
     "https://www.ruv.is/rss/ithrottir": "ok, 40 fréttir",
     "https://www.ruv.is/rss/menning-og-daegurmal": "ok, 40 fréttir"
    },
@@ -263,7 +263,7 @@
    },
    "lestur": {
     "www.ruv.is": {
-     "tokst": 1,
+     "tokst": 5,
      "mistokst": 0,
      "bannad_robots": 0,
      "sidasta_villa": null
@@ -274,14 +274,14 @@
   {
    "midill": "Vísir",
    "veitur": {
-    "https://www.visir.is/rss/allt": "ok, 185 fréttir"
+    "https://www.visir.is/rss/allt": "ok, 187 fréttir"
    },
    "robots": {
     "www.visir.is": "lesið (HTTP 200)"
    },
    "lestur": {
     "www.visir.is": {
-     "tokst": 3,
+     "tokst": 2,
      "mistokst": 0,
      "bannad_robots": 0,
      "sidasta_villa": null

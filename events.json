@@ -1120,22 +1120,6 @@
     "kind": "Leiklist"
   },
   {
-    "title": "Þór – ÍBV",
-    "source": "Íþróttir",
-    "sport": "Handbolti",
-    "gender": "Karlar",
-    "link": "https://www.hsi.is/match/111531",
-    "start": "2027-02-13",
-    "end": "2027-02-13",
-    "time": "15:00",
-    "image": null,
-    "note": "Heimaleikur · Olís deild karla · Höllin Akureyri",
-    "teams": [
-      "Þór"
-    ],
-    "kind": "Íþróttir"
-  },
-  {
     "title": "HK – KA",
     "source": "Íþróttir",
     "sport": "Blak",
@@ -1148,6 +1132,22 @@
     "note": "Útileikur · Unbrokendeild karla · Digranes",
     "teams": [
       "KA"
+    ],
+    "kind": "Íþróttir"
+  },
+  {
+    "title": "Þór – ÍBV",
+    "source": "Íþróttir",
+    "sport": "Handbolti",
+    "gender": "Karlar",
+    "link": "https://www.hsi.is/match/111531",
+    "start": "2027-02-13",
+    "end": "2027-02-13",
+    "time": "15:00",
+    "image": null,
+    "note": "Heimaleikur · Olís deild karla · Höllin Akureyri",
+    "teams": [
+      "Þór"
     ],
     "kind": "Íþróttir"
   },
