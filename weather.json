@@ -1,28 +1,28 @@
 {
- "upd": "30.12 01:22",
+ "upd": "30.12 03:23",
  "now": {
-  "T": -0.4,
-  "F": 3.0,
-  "D": "VNV",
+  "T": 0.1,
+  "F": 7.0,
+  "D": "NNV",
   "W": "Lítils háttar slydda",
-  "R": 2.8,
+  "R": 0.2,
   "night": true
  },
  "days": [
   {
    "date": "2026-12-31",
    "T": -2.0,
-   "F": 0.0,
-   "D": "Logn",
-   "W": "Alskýjað",
+   "F": 2.0,
+   "D": "NV",
+   "W": "Lítils háttar snjókoma",
    "R": null
   },
   {
    "date": "2027-01-01",
-   "T": -4.0,
-   "F": 3.0,
-   "D": "V",
-   "W": "Snjókoma",
+   "T": -2.0,
+   "F": 6.0,
+   "D": "NNV",
+   "W": "Lítils háttar snjókoma",
    "R": null
   },
   {
