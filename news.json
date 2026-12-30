@@ -1,5 +1,17 @@
 [
   {
+    "title": "Dagskráin skilar sér ekkii dag",
+    "link": "https://www.vikubladid.is/is/moya/news/dagskrain-skilar-ser-ekkii-dag",
+    "summary": "Vegna ófærðar milli Reykjavikur og Akureyrar hefur Dagskráin því miður ekki skilað sér í bæinn og ljóst m.v. veðurspár og færð að úr því ástandi rætist ekki amk í dag.",
+    "date": "2026-12-30T11:31:00+00:00",
+    "image": "https://www.vikubladid.is/static/news/dnota.jpg?v=1798627024",
+    "source": "Vikudagur",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
     "title": "Sigurbjörn Þorgeirsson er Íþróttamaður ársins í Fjallabyggð",
     "link": "https://kaffid.is/sigurbjorn-thorgeirsson-er-ithrottamadur-arsins-i-fjallabyggd",
     "summary": "Í kvöld var besta og efnilegasta íþróttafólk Fjallabyggðar verðlaunað við hátíðlega athöfn í Tjarnarborg og jafnframt valið íþróttamaður ársins 2026.…",
@@ -1667,18 +1679,6 @@
     "cats": [
       "Fréttir",
       "Íþróttir"
-    ]
-  },
-  {
-    "title": "SAk og HSN hvetja til sérstakrar aðgátar yfir hátíðarnar",
-    "link": "https://www.vikubladid.is/is/moya/news/sak-og-hsn-hvetja-til-serstakrar-adgatar-yfir-hatidarnar",
-    "summary": "Sjúkrahúsið á Akureyri (SAk) og Heilbrigðisstofnun Norðurlands (HSN) hvetja almenning til að sýna sérstaka aðgát yfir hátíðarnar í ljósi þess að mislingar hafa greinst hér á landi og innanlandssmit verið staðfest.",
-    "date": "2026-12-23T11:56:00+00:00",
-    "image": "https://www.vikubladid.is/static/news/sm/mird.jpg",
-    "source": "Vikudagur",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
     ]
   },
   {
