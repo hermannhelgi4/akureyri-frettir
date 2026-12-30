@@ -1,10 +1,22 @@
 [
   {
-    "title": "Dagskráin skilar sér ekkii dag",
-    "link": "https://www.vikubladid.is/is/moya/news/dagskrain-skilar-ser-ekkii-dag",
+    "title": "Lokað á gámasvæðum í Fjallabyggð í dag vegna veðurs",
+    "link": "https://www.fjallabyggd.is/is/frettir/lokad-a-gamasvaedum-i-fjallabyggd-i-dag-vegna-vedurs",
+    "summary": "Tilkynning frá Íslenska gámafélaginu: Vegna veðurs og aðstæðna verða gámasvæði í Fjallabyggð lokuð í dag, 30. desember, vegna veðurs og aðstæðna.",
+    "date": "2026-12-30T11:49:00+00:00",
+    "image": "https://www.fjallabyggd.is/static/news/sm/images-1.png",
+    "source": "Fjallabyggð",
+    "category": "Nærsveitir",
+    "cats": [
+      "Nærsveitir"
+    ]
+  },
+  {
+    "title": "Dagskráin skilar sér ekki í dag",
+    "link": "https://www.vikubladid.is/is/moya/news/dagskrain-skilar-ser-ekki-i-dag",
     "summary": "Vegna ófærðar milli Reykjavikur og Akureyrar hefur Dagskráin því miður ekki skilað sér í bæinn og ljóst m.v. veðurspár og færð að úr því ástandi rætist ekki amk í dag.",
     "date": "2026-12-30T11:31:00+00:00",
-    "image": "https://www.vikubladid.is/static/news/dnota.jpg?v=1798627024",
+    "image": "https://www.vikubladid.is/static/news/sm/dnota.jpg",
     "source": "Vikudagur",
     "category": "Fréttamiðlar",
     "cats": [
@@ -1650,18 +1662,6 @@
     "summary": "Laugardagurinn 12. desember síðast liðinn var haldinn hátíðlegur á slökkvistöðinni en þann dag tókum við á móti nýjum krókheysisbíl og fögnuðum útskriftum starfsmanna.",
     "date": "2026-12-23T12:47:00+00:00",
     "image": "https://www.vikubladid.is/static/news/sm/1798030293_eldur.jpg",
-    "source": "Vikudagur",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
-    ]
-  },
-  {
-    "title": "Nýtnin og sparsemin héldust þétt í hendur - Sigmundur Ernir skrifar um Akureyri æsku sinnar",
-    "link": "https://www.vikubladid.is/is/moya/news/nytnin-og-sparsemin-heldust-thett-i-hendur-sigmundur-ernir-skrifar-um-akureyri-aesku-sinnar",
-    "summary": "Sigmundur Ernir Rúnarsson hefur safnað saman 101 sögu af Akureyri æsku sinnar, en heita má að gamla Akureyri frá því um og upp úr miðri síðustu öld, lifni við á síðum bókarinnar og taki fjörkippinn.",
-    "date": "2026-12-23T12:17:00+00:00",
-    "image": "https://www.vikubladid.is/static/news/sm/sernota.jpg",
     "source": "Vikudagur",
     "category": "Fréttamiðlar",
     "cats": [
@@ -3523,18 +3523,6 @@
     "category": "Bærinn",
     "cats": [
       "Bærinn"
-    ]
-  },
-  {
-    "title": "Ókeypis ráðgjöf og stuðningur fyrir ungt fólk í Fjallabyggð",
-    "link": "https://www.fjallabyggd.is/is/frettir/okeypis-radgjof-og-studningur-fyrir-ungt-folk-i-fjallabyggd",
-    "summary": "Bergið headspace býður ungmennum á aldrinum 12–25 ára í Fjallabyggð upp á ókeypis ráðgjöf og stuðning. Ráðgjafi frá Berginu kemur einu sinni í mánuði til Ólafsfjarðar og fara viðtölin fram í Menntaskólanum á Tröllaskaga. Bergið er lágþröskuldaþjónust...",
-    "date": "2026-12-11T12:48:00+00:00",
-    "image": "https://www.fjallabyggd.is/static/news/sm/bergid-logo.jpg",
-    "source": "Fjallabyggð",
-    "category": "Nærsveitir",
-    "cats": [
-      "Nærsveitir"
     ]
   },
   {
