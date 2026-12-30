@@ -547,14 +547,6 @@
    "lm": "2026-12-07T08:42:01Z",
    "ak": false
   },
-  "thjonar-barthjonar-i-hlutastarf-49": {
-   "lm": "2026-11-17T10:35:54Z",
-   "ak": false
-  },
-  "herbergisthrif-housekeeping-12": {
-   "lm": "2026-11-19T12:59:06Z",
-   "ak": false
-  },
   "viltu-taka-idnnamid-thitt-hja-orku-natturunnar": {
    "lm": "2026-11-18T15:59:58Z",
    "ak": false
@@ -923,24 +915,12 @@
    "lm": "2026-12-14T14:10:09Z",
    "ak": false
   },
-  "samfelagsfrdikennsla-a-unglingastigi-arbjarskola": {
-   "lm": "2026-12-14T14:21:17Z",
-   "ak": false
-  },
   "serfrdingur-i-mannaudsmalum-1": {
    "lm": "2026-12-14T10:29:17Z",
    "ak": false
   },
   "skolastjori-breidholtsskola": {
    "lm": "2026-12-17T13:03:10Z",
-   "ak": false
-  },
-  "sjukrathjalfari-taugateymi-2": {
-   "lm": "2026-12-14T11:38:01Z",
-   "ak": false
-  },
-  "sjukrathjalfari-39": {
-   "lm": "2026-12-14T11:38:51Z",
    "ak": false
   },
   "triage-specialist-1": {
@@ -1042,10 +1022,6 @@
    "lm": "2026-12-15T10:41:24Z",
    "ak": false
   },
-  "radgjafi-i-fullordinsteymi-velferdarthjonustu-arborgar": {
-   "lm": "2026-12-15T10:49:47Z",
-   "ak": false
-  },
   "leikskolakennari-i-grnatun-1": {
    "lm": "2026-12-16T11:00:22Z",
    "ak": false
@@ -1103,10 +1079,6 @@
   },
   "rafvirki-i-framleidsluna-okkar": {
    "lm": "2026-12-15T16:20:36Z",
-   "ak": false
-  },
-  "tknimadur-maintenance-technician-3": {
-   "lm": "2026-12-16T14:08:17Z",
    "ak": false
   },
   "svidsstjori-umhverfis-og-eignasvids-isafjardarbjar-2": {
@@ -1202,10 +1174,6 @@
   },
   "vidskiptastjori-customer-success-manager": {
    "lm": "2026-12-16T17:22:02Z",
-   "ak": false
-  },
-  "verkefnastjori-a-fjolskyldusvidi-1": {
-   "lm": "2026-12-17T09:10:16Z",
    "ak": false
   },
   "hjukrunarnemar-a-1-4-ari-spennandi-hlutastorf-med-nami-a-lungnadeild-1": {
@@ -1304,7 +1272,7 @@
    "ak": false
   },
   "adstodarleikskolastjori-51": {
-   "lm": "2026-12-22T11:04:29Z",
+   "lm": "2026-12-30T10:18:56Z",
    "ak": false
   },
   "hofudborgarsvdid-61-8-starf": {
@@ -1364,7 +1332,7 @@
    "ak": false
   },
   "idjuthjalfi-eir-skjol-og-hamrar": {
-   "lm": "2026-12-18T13:53:29Z",
+   "lm": "2026-12-30T11:05:12Z",
    "ak": false
   },
   "hreinltisradgjafi-b2b-fyrirtki-og-stofnanir-1": {
@@ -1980,10 +1948,6 @@
     "fjarvinna": false
    }
   },
-  "solumadur-3": {
-   "lm": "2026-12-29T10:25:30Z",
-   "ak": false
-  },
   "leikskolakennari-eda-leidbeinandi-i-leikskola-4": {
    "lm": "2026-12-29T00:04:12Z",
    "ak": false
@@ -2087,9 +2051,41 @@
   "kokkur-chef-65": {
    "lm": "2026-12-29T18:51:57Z",
    "ak": false
+  },
+  "malastjori-med-heilbrigdismenntun-laugarasinn-medferdargeddeild-1": {
+   "lm": "2026-12-30T08:10:07Z",
+   "ak": false
+  },
+  "solustjori-1": {
+   "lm": "2026-12-30T09:13:06Z",
+   "ak": false
+  },
+  "verkstdi-2": {
+   "lm": "2026-12-30T10:04:02Z",
+   "ak": false
+  },
+  "starfsfolk-i-ithrotta-og-samfelagsmidstodina-heidarborg-1": {
+   "lm": "2026-12-30T10:25:31Z",
+   "ak": false
+  },
+  "thjorsarsvdi-rekstur-og-vidhald-aflstodva": {
+   "lm": "2026-12-30T11:11:06Z",
+   "ak": false
+  },
+  "serfrdingur-i-stjornstod-voktun-mannvirkja": {
+   "lm": "2026-12-30T11:10:34Z",
+   "ak": false
+  },
+  "tresmid-vestur": {
+   "lm": "2026-12-30T11:02:04Z",
+   "ak": false
+  },
+  "deildarstjori-farthegaaksturs": {
+   "lm": "2026-12-30T10:41:06Z",
+   "ak": false
   }
  },
- "fjoldi": 471,
+ "fjoldi": 470,
  "sidast": {
   "alfred": [
    {
