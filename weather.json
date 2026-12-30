@@ -1,12 +1,12 @@
 {
- "upd": "30.12 14:07",
+ "upd": "30.12 15:06",
  "now": {
   "T": 0.2,
   "F": 9.0,
   "D": "NNV",
   "W": "Lítils háttar slydda",
   "R": 1.0,
-  "night": false
+  "night": true
  },
  "days": [
   {
