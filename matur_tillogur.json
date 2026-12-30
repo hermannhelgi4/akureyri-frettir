@@ -79,6 +79,17 @@
    },
    "hvad_gerist": "já = dagarnir í \"tillaga\" fara í matur_sersok.json og birtast á vefnum. Lagaðu \"tillaga\" fyrst ef lesturinn er rangur. nei = ekkert gerist.",
    "svar": ""
+  },
+  {
+   "lykill": "frett:lyst:68f66f91",
+   "tegund": "hátíð",
+   "stadur": "lyst",
+   "lysing": "LYST nefndur í frétt um hátíð/opnunartíma",
+   "texti": "Símon einn efstur á jólahraðskákmótinu",
+   "slod": "https://www.akureyri.net/is/moya/news/simon-einn-efstur-a-jolahradskakmotinu",
+   "tillaga": {},
+   "hvad_gerist": "Ekkert sjálfvirkt. Lestu fréttina og settu tímana í matur_sersok.json ef þeir eiga við.",
+   "svar": ""
   }
  ],
  "hafnad": [
