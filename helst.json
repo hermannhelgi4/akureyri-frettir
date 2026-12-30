@@ -34,24 +34,18 @@
   ]
  },
  {
-  "id": "3d6c0cd8a1",
+  "id": "03ef58f801",
   "title": "Ari Gunnar valinn íþróttaeldhugi ársins",
   "summary": "Ari Gunnar Óskarsson úr Skautafélagi Akureyrar var valinn íþróttaeldhugi ársins 2026. Það eru Íþrótta- og ólympíusamband Íslands (ÍSÍ) og Lottó sem standa að viðurkenningunni og valið var tilkynnt í kvöldi í hófi Samtaka íþróttafréttamanna og ÍSÍ í H...",
   "image": "https://www.sasport.is/static/news/sm/ari_mbl.is.jpg",
   "first": "2026-12-29T21:26:41+00:00",
-  "last": "2026-12-29T21:41:00+00:00",
+  "last": "2026-12-29T21:30:00+00:00",
   "sources": [
    {
     "source": "Skautafélag Akureyrar",
     "title": "Ari Gunnar er íþróttaeldhugi ársins",
     "link": "https://www.sasport.is/is/moya/news/ari-gunnar-er-ithrottaeldhugi-arsins",
     "date": "2026-12-29T21:27:00+00:00"
-   },
-   {
-    "source": "Fjallabyggð",
-    "title": "Sigurbjörn Þorgeirsson er Íþróttamaður ársins 2026 í Fjallabyggð",
-    "link": "https://www.fjallabyggd.is/is/frettir/er-ithrottamadur-arsins-2026-i-fjallabyggd",
-    "date": "2026-12-29T21:41:00+00:00"
    },
    {
     "source": "Kaffið",
@@ -64,6 +58,28 @@
     "title": "Ari Gunnar valinn íþróttaeldhugi ársins",
     "link": "https://www.akureyri.net/is/moya/news/ari-gunnar-valinn-ithrottaeldhugi-arsins",
     "date": "2026-12-29T21:30:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "3ef1e90591",
+  "title": "Sigurbjörn Þorgeirsson er Íþróttamaður ársins í Fjallabyggð",
+  "summary": "Í kvöld var besta og efnilegasta íþróttafólk Fjallabyggðar verðlaunað við hátíðlega athöfn í Tjarnarborg og jafnframt valið íþróttamaður ársins 2026.…",
+  "image": "https://www.fjallabyggd.is/static/news/sm/1798386538_ithrottamadur-arsins.jpg",
+  "first": "2026-12-28T09:00:00+00:00",
+  "last": "2026-12-30T11:30:49+00:00",
+  "sources": [
+   {
+    "source": "Fjallabyggð",
+    "title": "Íþróttamaður ársins 2026 í Fjallabyggð",
+    "link": "https://www.fjallabyggd.is/is/frettir/ithrottamadur-arsins-2026-i-fjallabyggd",
+    "date": "2026-12-28T09:00:00+00:00"
+   },
+   {
+    "source": "Kaffið",
+    "title": "Sigurbjörn Þorgeirsson er Íþróttamaður ársins í Fjallabyggð",
+    "link": "https://kaffid.is/sigurbjorn-thorgeirsson-er-ithrottamadur-arsins-i-fjallabyggd",
+    "date": "2026-12-30T11:30:49+00:00"
    }
   ]
  },
