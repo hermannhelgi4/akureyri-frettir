@@ -1,45 +1,5 @@
 [
  {
-  "id": "7460d3427a",
-  "title": "Ari Gunnar Óskarsson Skautafélagi Akureyrar er íþróttaeldhugi ársins 2026",
-  "summary": "Ari Gunnar Óskarsson úr Skautafélagi Akureyrar var í kvöld útnefndur íþróttaeldhugi ársins 2026 af Íþrótta- og Ólympíusambandi Íslands og Samtökum íþróttafréttamanna við hátíðlega athöfn í Hörpu. Íþróttaeldhugi ársins er valinn úr hópi sjálfboðaliða sem hafa með óeigingjörnu starfi lagt sitt af mörk",
-  "image": "https://www.fjallabyggd.is/static/news/sm/1798386538_ithrottamadur-arsins.jpg",
-  "first": "2026-12-28T09:00:00+00:00",
-  "last": "2026-12-30T12:31:00+00:00",
-  "sources": [
-   {
-    "source": "Fjallabyggð",
-    "title": "Íþróttamaður ársins 2026 í Fjallabyggð",
-    "link": "https://www.fjallabyggd.is/is/frettir/ithrottamadur-arsins-2026-i-fjallabyggd",
-    "date": "2026-12-28T09:00:00+00:00"
-   },
-   {
-    "source": "Skautafélag Akureyrar",
-    "title": "Ari Gunnar er íþróttaeldhugi ársins",
-    "link": "https://www.sasport.is/is/moya/news/ari-gunnar-er-ithrottaeldhugi-arsins",
-    "date": "2026-12-29T21:27:00+00:00"
-   },
-   {
-    "source": "Kaffið",
-    "title": "Ari Gunnar er íþróttaeldhugi ársins",
-    "link": "https://kaffid.is/ari-gunnar-er-ithrottaeldhugi-arsins",
-    "date": "2026-12-29T21:26:41+00:00"
-   },
-   {
-    "source": "Akureyri.net",
-    "title": "Ari Gunnar valinn íþróttaeldhugi ársins",
-    "link": "https://www.akureyri.net/is/moya/news/ari-gunnar-valinn-ithrottaeldhugi-arsins",
-    "date": "2026-12-29T21:30:00+00:00"
-   },
-   {
-    "source": "Vikudagur",
-    "title": "Ari Gunnar Óskarsson Skautafélagi Akureyrar er íþróttaeldhugi ársins 2026",
-    "link": "https://www.vikubladid.is/is/moya/news/ari-gunnar-oskarsson-skautafelagi-akureyrar-er-ithrottaeldhugi-arsins-2026",
-    "date": "2026-12-30T12:31:00+00:00"
-   }
-  ]
- },
- {
   "id": "651b156811",
   "title": "3.000 tonn af laxi framleidd í Silfurstjörnunni",
   "summary": "Í tilkynningu frá Samherja segir að 3.000 tonn af laxi hafi verið unnin á árinu 2026 í Silfurstjörnunni, landeldisstöð Samherja fiskeldis að Núpsmýri í Öxarfirði. Framleiðslan hefur aldrei verið meiri á einu ári.",
@@ -64,6 +24,40 @@
     "title": "Silfurstjarnan: Mesta framleiðsla á einu ári",
     "link": "https://www.akureyri.net/is/moya/news/silfurstjarnan-mesta-framleidsla-a-einu-ari",
     "date": "2026-12-31T06:00:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "41bb1d12b6",
+  "title": "Ari Gunnar Óskarsson Skautafélagi Akureyrar er íþróttaeldhugi ársins 2026",
+  "summary": "Ari Gunnar Óskarsson úr Skautafélagi Akureyrar var í kvöld útnefndur íþróttaeldhugi ársins 2026 af Íþrótta- og Ólympíusambandi Íslands og Samtökum íþróttafréttamanna við hátíðlega athöfn í Hörpu. Íþróttaeldhugi ársins er valinn úr hópi sjálfboðaliða sem hafa með óeigingjörnu starfi lagt sitt af mörk",
+  "image": "https://www.fjallabyggd.is/static/news/sm/1798386538_ithrottamadur-arsins.jpg",
+  "first": "2026-12-28T09:00:00+00:00",
+  "last": "2026-12-30T12:31:00+00:00",
+  "sources": [
+   {
+    "source": "Fjallabyggð",
+    "title": "Íþróttamaður ársins 2026 í Fjallabyggð",
+    "link": "https://www.fjallabyggd.is/is/frettir/ithrottamadur-arsins-2026-i-fjallabyggd",
+    "date": "2026-12-28T09:00:00+00:00"
+   },
+   {
+    "source": "Skautafélag Akureyrar",
+    "title": "Ari Gunnar er íþróttaeldhugi ársins",
+    "link": "https://www.sasport.is/is/moya/news/ari-gunnar-er-ithrottaeldhugi-arsins",
+    "date": "2026-12-29T21:27:00+00:00"
+   },
+   {
+    "source": "Kaffið",
+    "title": "Sigurbjörn Þorgeirsson er Íþróttamaður ársins í Fjallabyggð",
+    "link": "https://kaffid.is/sigurbjorn-thorgeirsson-er-ithrottamadur-arsins-i-fjallabyggd",
+    "date": "2026-12-30T11:30:49+00:00"
+   },
+   {
+    "source": "Vikudagur",
+    "title": "Ari Gunnar Óskarsson Skautafélagi Akureyrar er íþróttaeldhugi ársins 2026",
+    "link": "https://www.vikubladid.is/is/moya/news/ari-gunnar-oskarsson-skautafelagi-akureyrar-er-ithrottaeldhugi-arsins-2026",
+    "date": "2026-12-30T12:31:00+00:00"
    }
   ]
  },
