@@ -1,5 +1,17 @@
 [
   {
+    "title": "Við áramót",
+    "link": "https://www.vikubladid.is/is/moya/news/vid-aramot-1",
+    "summary": "Framtíðin verður ekki byggð upp með því einu að bíða eftir betri tímum. Hún verður byggð upp með frumkvæði, vinnu, samstöðu og trú á eigin getu.",
+    "date": "2026-12-31T17:39:00+00:00",
+    "image": "https://www.vikubladid.is/static/news/sm/your-paragraph-text-16.png",
+    "source": "Vikudagur",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
     "title": "Ný tækifæri og blómlegra sveitarfélag",
     "link": "https://www.vikubladid.is/is/moya/news/ny-taekifaeri-og-blomlegra-sveitarfelag",
     "summary": "Berglind Ósk Guðmundsdóttir, bæjarstjóri Akureyrarbæjar, sendi íbúum kveðju með ávarpi sem birtist á vef sveitarfélagsins í dag. Það fer hér á eftir í heild.",
@@ -1775,18 +1787,6 @@
     "date": "2026-12-24T15:28:26+00:00",
     "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/_SSO5260-1600x900.webp",
     "source": "Kaffið",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
-    ]
-  },
-  {
-    "title": "Hvenær verða jól annarra að mínum jólum?",
-    "link": "https://www.vikubladid.is/is/moya/news/hvenaer-verda-jol-annarra-ad-minum-jolum",
-    "summary": "Hugleiðingar Þjóðverja á Húsavík um jól, hefðir og það að eiga heima á fleiri en einum stað.",
-    "date": "2026-12-24T14:00:00+00:00",
-    "image": "https://www.vikubladid.is/static/news/sm/kertiog-graenar.jpg",
-    "source": "Vikudagur",
     "category": "Fréttamiðlar",
     "cats": [
       "Fréttir"
