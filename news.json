@@ -1,5 +1,29 @@
 [
   {
+    "title": "Stefán Pétur Hauksson lætur af störfum eftir 40 ár hjá Samherja",
+    "link": "https://kaffid.is/stefan-petur-hauksson-laetur-af-storfum-eftir-40-ar-hja-samherja",
+    "summary": "Stefán Pétur Hauksson, yfirvélstjóri á Vilhelm Þorsteinssyni EA-11, lætur af störfum um áramótin eftir 40 ára starfsferil hjá Samherja. Stefán ólst upp í…",
+    "date": "2026-12-31T13:00:54+00:00",
+    "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/sph-i-vaktklefa-800x450.webp",
+    "source": "Kaffið",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
+    "title": "Samstaðan er okkar styrkur",
+    "link": "https://www.vikubladid.is/is/moya/news/samstadan-er-okkar-styrkur",
+    "summary": "Tryggvi Jóhannsson formaður Einingar Iðju skrifar eftirfarandi pistil á vefsíðu verkalýðsfélagsins nú við áramót.",
+    "date": "2026-12-31T12:47:00+00:00",
+    "image": "https://www.vikubladid.is/static/news/sm/1798721549_tryggvi.jpg",
+    "source": "Vikudagur",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
     "title": "Samstaðan er okkar styrkur",
     "link": "https://www.akureyri.net/is/moya/news/samstadan-er-okkar-styrkur",
     "summary": "Tryggvi Jóhannsson",
@@ -1756,18 +1780,6 @@
     ]
   },
   {
-    "title": "Lögreglan biður fólk að skoða vel færð og veður séu ferðalög fyrirhuguð",
-    "link": "https://www.vikubladid.is/is/moya/news/logreglan-bidur-folk-ad-skoda-vel-faerd-og-vedur-seu-ferdalog-fyrirhugud",
-    "summary": "Lögreglan á Norðurlandi eystra hefur sent út tilkynningu til vegfarenda um að sýna aðgát og fylgjast vel með færð á vegum og taka vel eftir veðurspám.",
-    "date": "2026-12-24T11:47:00+00:00",
-    "image": "https://www.vikubladid.is/static/news/sm/faerdin.jpg",
-    "source": "Vikudagur",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
-    ]
-  },
-  {
     "title": "Jólakveðja frá bæjarstjórn Akureyrarbæjar",
     "link": "https://www.akureyri.is/jolakvedja-fra-baejarstjorn-akureyrarbaejar",
     "summary": "Bjartsýni um framtíð sveitarfélagsins ríkir í jólakveðju frá bæjarstjórn Akureyrarbæjar:",
@@ -2091,19 +2103,6 @@
     "source": "Fótbolti.net",
     "category": "Íþróttir",
     "cats": [
-      "Íþróttir"
-    ]
-  },
-  {
-    "title": "Móeiður og Embla skrifa undir hjá KA",
-    "link": "https://kaffid.is/moeidur-og-embla-skrifa-undir-hja-ka",
-    "summary": "Penninn er áfram sjóðheitur hjá nýstofnuðu kvennaliði KA í knattspyrnu en í dag skrifuðu þær Embla Mist Steingrímsdóttir og Móeiður Alma Gísladóttir undir…",
-    "date": "2026-12-22T19:47:50+00:00",
-    "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/fotbolti-kvk2026-emblamoa-800x450.webp",
-    "source": "Kaffið",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir",
       "Íþróttir"
     ]
   },
