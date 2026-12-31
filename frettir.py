@@ -1446,6 +1446,11 @@ def tix_match_status(e):
     return ""
 
 
+# Handvirk verðleiðrétting (Hermann bað um, 2026-12-31): Tix gefur upp tvo verðflokka en rétt verð er eitt. Lykill = Tix-viðburðarnúmer.
+# Hefur engin áhrif eftir að viðburðurinn er liðinn – má þá taka út.
+TIX_VERD = {"22690": "6.990 kr."}  # Áramótin með Herra Hnetusmjör í Sjallanum, 31.12.2026
+
+
 def tix_events(eid, slug, data):
     ev = []
     for g in data if isinstance(data, list) else [data]:
@@ -1465,7 +1470,9 @@ def tix_events(eid, slug, data):
             if tix_date_status(x):
                 notes.append(tix_date_status(x))
             lo, hi = x.get("MinPrice"), x.get("MaxPrice")
-            if lo:
+            if str(eid) in TIX_VERD:
+                notes.append(TIX_VERD[str(eid)])
+            elif lo:
                 fmt = lambda n: "{:,}".format(int(n)).replace(",", ".")
                 notes.append((fmt(lo) + (" – " + fmt(hi) if hi and hi != lo else "")) + " kr.")
             img = g.get("EventImagePath") if g.get("HasEventImage") else (g.get("PosterImagePath") if g.get("HasPosterImage") else None)
@@ -1544,6 +1551,10 @@ def read_tix(today):
     TIX_STATUS.clear()
     for eid, c in cache.items():
         for e in c.get("ev", []):
+            if str(eid) in TIX_VERD:  # handvirk verðleiðrétting gildir líka um viðburði úr skyndiminni (sótt á 3 klst. fresti)
+                e = dict(e)
+                parts = [p for p in (e.get("note") or "").split(" · ") if p and not re.search(r"\d\s*kr\.$", p)]
+                e["note"] = " · ".join(parts + [TIX_VERD[str(eid)]])
             out.append(e)
         for t, d, tm, st in c.get("st", []):
             TIX_STATUS.setdefault((d, tm), []).append((t, st))
