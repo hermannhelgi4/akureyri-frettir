@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-31T08:40:57+00:00",
+ "uppfaert": "2026-12-31T09:00:58+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -46,8 +46,8 @@
    "midill": "Fjallabyggð",
    "straumur_virkar": true,
    "villa": null,
-   "nyjast": "2026-12-30",
-   "dagar": 1,
+   "nyjast": "2026-12-31",
+   "dagar": 0,
    "vidvorun": false
   },
   {
@@ -272,14 +272,7 @@
    "robots": {
     "www.visir.is": "lesið (HTTP 200)"
    },
-   "lestur": {
-    "www.visir.is": {
-     "tokst": 1,
-     "mistokst": 0,
-     "bannad_robots": 0,
-     "sidasta_villa": null
-    }
-   },
+   "lestur": {},
    "nyjast_a_sidunni": "2026-12-30"
   }
  ]
