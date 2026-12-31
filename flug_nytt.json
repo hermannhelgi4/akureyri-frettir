@@ -35,5 +35,24 @@
     "bookOW": "",
     "confirmed": true,
     "heimild": "sagatravel.is, lesið 2026-12-27: 31.1., 7.2., 14.2., 21.2., 28.2. og 7.3.2027"
+  },
+  {
+    "kind": "weekly",
+    "to": "Zürich",
+    "short": "Zürich",
+    "operator": "Edelweiss",
+    "days": [
+      "fös"
+    ],
+    "from": "2027-06-18",
+    "until": "2027-08-20",
+    "note": "Beint flug út. Á heimleiðinni er millilent í Keflavík. Einnig selt hjá SWISS.",
+    "flag": "🇨🇭",
+    "link": "https://www.swiss.com/lhg/is/en/o-d/cy-cy/akureyri-zurich",
+    "linkText": "Skoða hjá SWISS ›",
+    "bookRT": "https://www.swiss.com/aircore/deeplink/redirect/en/is/AEY/ZRH/{ddp}/{rdp}/RT",
+    "bookOW": "",
+    "confirmed": true,
+    "heimild": "swiss.com, lesið 2026-12-31"
   }
 ]
