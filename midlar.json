@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-31T03:31:13+00:00",
+ "uppfaert": "2026-12-31T04:31:02+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -28,8 +28,8 @@
   },
   {
    "midill": "Dal.is",
-   "straumur_virkar": false,
-   "villa": "HTTP Error 415: Unsupported Media Type [https://dal.is/feed]",
+   "straumur_virkar": true,
+   "villa": null,
    "nyjast": "2026-12-20",
    "dagar": 11,
    "vidvorun": true
@@ -133,7 +133,7 @@
   {
    "midill": "Menningarfélag Akureyrar",
    "straumur_virkar": false,
-   "villa": "HTTP Error 415: Unsupported Media Type [https://www.mak.is/is/feed]",
+   "villa": "not well-formed (invalid token): line 5, column 169 [https://www.mak.is/is/feed]",
    "nyjast": "2026-10-13",
    "dagar": 79,
    "vidvorun": true
