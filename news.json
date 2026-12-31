@@ -1,5 +1,17 @@
 [
   {
+    "title": "Ný tækifæri og blómlegra sveitarfélag",
+    "link": "https://www.akureyri.net/is/moya/news/ny-taekifaeri-og-blomlegra-sveitarfelag",
+    "summary": "Berglind Ósk Guðmundsdóttir",
+    "date": "2026-12-31T14:00:00+00:00",
+    "image": "https://www.akureyri.net/static/news/sm/berglind-osk-aramotakvedja.jpg",
+    "source": "Akureyri.net",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
     "title": "Þór kynnir tilnefningar til íþróttafólks ársins",
     "link": "https://kaffid.is/thor-kynnir-tilnefningar-til-ithrottafolks-arsins",
     "summary": "Kjöri á Íþróttafólki Þórs verður lýst við hátíðlega athöfn í Hamri þann 6.janúar næstkomandi.",
@@ -1401,18 +1413,6 @@
     "date": "2026-12-27T13:18:00+00:00",
     "image": "https://www.vikubladid.is/static/news/sm/1798378981_hlidarfjall.jpg",
     "source": "Vikudagur",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
-    ]
-  },
-  {
-    "title": "Allir komnir niður úr Fjarkanum",
-    "link": "https://www.akureyri.net/is/moya/news/allir-komnir-nidur-ur-fjarkanum",
-    "summary": "Búið er að ná öllum 30 úr stólalyftunni Fjarkanum í Hlíðarfjalli. Lyftan stöðvaðist kl. 10.50 í morgun, félagar í Súlum, björgunarsveitinni á Akureyri, voru ræstir út til aðstoðar og skíðasvæðinu var lokað vegna þessa. Unnið er að því að koma Fjarkan...",
-    "date": "2026-12-27T12:40:00+00:00",
-    "image": "https://www.akureyri.net/static/news/sm/fjarkinn-adal-8m1a6461.jpg",
-    "source": "Akureyri.net",
     "category": "Fréttamiðlar",
     "cats": [
       "Fréttir"
