@@ -1,12 +1,12 @@
 {
- "upd": "31.12 11:12",
+ "upd": "31.12 12:13",
  "now": {
-  "T": -3.2,
+  "T": -4.1,
   "F": 1.0,
   "D": "V",
   "W": "Lítils háttar snjókoma",
   "R": 0.0,
-  "night": true
+  "night": false
  },
  "days": [
   {

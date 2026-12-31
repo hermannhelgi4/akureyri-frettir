@@ -1,5 +1,17 @@
 [
   {
+    "title": "Samstaðan er okkar styrkur",
+    "link": "https://www.akureyri.net/is/moya/news/samstadan-er-okkar-styrkur",
+    "summary": "Tryggvi Jóhannsson",
+    "date": "2026-12-31T12:05:00+00:00",
+    "image": "https://www.akureyri.net/static/news/sm/tryggvi_johannsson_eining-idja-grein.jpg",
+    "source": "Akureyri.net",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
     "title": "Undirbúa 800 kúlna flugeldasýningu",
     "link": "https://www.ruv.is/frettir/innlent/2026-12-31-undirbua-800-kulna-flugeldasyningu-497392/",
     "summary": "Björgunarsveitir víða um land eru í óða önn að undirbúa flugeldasýningu kvöldsins. Fréttastofa tók hús á skotstjóra Súlna á Akureyri sem hefur verið lengi í faginu þrátt fyrir ungan aldur.",
@@ -1364,18 +1376,6 @@
     "date": "2026-12-27T11:58:22+00:00",
     "image": "https://myndir.ruv.is/eyJidWNrZXQiOiAicnV2LXByb2QtcnV2aXMtcHVibGljIiwgImtleSI6ICJtZWRpYS9wdWJsaWMvb3JpZ2luYWxfaW1hZ2VzLzk1NzE1Nzg4MV8xMTgzMTYwMDkxMTIyNjEzXzQyNjczMTg5NTE4NDg3NTM0MTdfbi5qcGciLCAiZWRpdHMiOiB7InRvRm9ybWF0IjogImpwZWciLCAianBlZyI6IHsicXVhbGl0eSI6IDYwfSwgInJlc2l6ZSI6IHsid2lkdGgiOiAiMTYwMCIsICJmaXQiOiAiY292ZXIiLCAiaGVpZ2h0IjogIjkwMCJ9fX0=",
     "source": "RÚV",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
-    ]
-  },
-  {
-    "title": "Fjarkinn stopp – Um 30 manns í lyftunni",
-    "link": "https://www.akureyri.net/is/moya/news/fjarkinn-stopp-um-30-manns-i-lyftunni",
-    "summary": "Um 30 manns eru fastir í stólalyftunni Fjarkanum í Hlíðarfjalli sem er biluð. Félagar í Súlum, björgunarsveitinni á Akureyri, hafa verið ræstir út til að ná fólkinu niður úr lyftunni. Skíðasvæðinu hefur verið lokað vegna þessa. Tilkynnt var um þetta...",
-    "date": "2026-12-27T11:58:00+00:00",
-    "image": "https://www.akureyri.net/static/news/sm/1798373503_hlidarfjall-veturinnaheimafyrirnordan-2027-05.jpg",
-    "source": "Akureyri.net",
     "category": "Fréttamiðlar",
     "cats": [
       "Fréttir"
