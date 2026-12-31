@@ -1,5 +1,5 @@
 {
- "uppfaert": "2026-12-31T13:10:26+00:00",
+ "uppfaert": "2026-12-31T13:30:55+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -86,8 +86,8 @@
    "midill": "Akureyrarbær",
    "straumur_virkar": true,
    "villa": null,
-   "nyjast": "2026-12-29",
-   "dagar": 2,
+   "nyjast": "2026-12-31",
+   "dagar": 0,
    "vidvorun": false
   },
   {
@@ -263,7 +263,7 @@
    },
    "lestur": {
     "www.ruv.is": {
-     "tokst": 1,
+     "tokst": 3,
      "mistokst": 0,
      "bannad_robots": 0,
      "sidasta_villa": null
@@ -274,12 +274,19 @@
   {
    "midill": "Vísir",
    "veitur": {
-    "https://www.visir.is/rss/allt": "ok, 119 fréttir"
+    "https://www.visir.is/rss/allt": "ok, 120 fréttir"
    },
    "robots": {
     "www.visir.is": "lesið (HTTP 200)"
    },
-   "lestur": {},
+   "lestur": {
+    "www.visir.is": {
+     "tokst": 1,
+     "mistokst": 0,
+     "bannad_robots": 0,
+     "sidasta_villa": null
+    }
+   },
    "nyjast_a_sidunni": "2026-12-30"
   }
  ]
