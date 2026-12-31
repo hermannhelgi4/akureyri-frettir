@@ -216,7 +216,8 @@ function adOk(x, page, svaedi, dag) {
 
 // ================= Auglýsingaborði efst (2026-12-19) =================
 // Fyrsta auglýsing með svaedi „efst“ birtist sem borði efst í efnissvæðinu (undir flipaslánni), eins á öllum síðum.
-// Síðasta auglýsing er geymd í vafranum svo borðinn birtist strax (ekkert stökk); fersk auglysingar.json staðfestir/fjarlægir.
+// Síðasti borði HVERRAR SÍÐU er geymdur í vafranum („tb:<síða>“) svo réttur borði birtist strax (ekkert stökk), t.d. Verdi á
+// Flugi og Hvammur á hinum (2026-12-31); fersk auglysingar.json staðfestir/fjarlægir.
 // Smellur telst í Worker /click sem „ad:<id>“ (sér í /stats, ekki í „Mest lesið“).
 function topBanner(page) {
   var main = document.querySelector("main.wrap"); if (!main) return;
@@ -239,11 +240,11 @@ function topBanner(page) {
   // auði grái borðinn (.ad-top) víkur meðan raunverulegur borði er sýndur
   function placeholders(on) { document.querySelectorAll(".ad.ad-top").forEach(function (p) { if (p.dataset.tbHid === undefined) p.dataset.tbHid = p.hidden ? "1" : ""; p.hidden = on || p.dataset.tbHid === "1"; }); }
   var dag = new Date(nowUTC()).toISOString().slice(0, 10), cached = null;
-  try { cached = JSON.parse(localStorage.getItem("tb") || "null"); } catch (e) {}
+  try { cached = JSON.parse(localStorage.getItem("tb:" + page) || "null"); localStorage.removeItem("tb"); } catch (e) {}
   if (cached && adOk(cached, page, "efst", dag)) show(cached);
   getJSON("auglysingar.json").then(function (d) {
     var a = ((d && d.auglysingar) || []).filter(function (x) { return adOk(x, page, "efst", dag); })[0];
-    try { var all = ((d && d.auglysingar) || []).filter(function (x) { return adOk(Object.assign({}, x, { flipar: "allt", stadur: "allt" }), page, "efst", dag); })[0]; if (all) localStorage.setItem("tb", JSON.stringify(all)); else localStorage.removeItem("tb"); } catch (e) {}
+    try { if (a) localStorage.setItem("tb:" + page, JSON.stringify(a)); else localStorage.removeItem("tb:" + page); } catch (e) {}
     if (!a) { if (box) { box.remove(); box = null; placeholders(false); } return; }
     if (!cached || JSON.stringify(cached) !== JSON.stringify(a)) show(a);
   }).catch(function () {});

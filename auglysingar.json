@@ -9,7 +9,6 @@
     "frettir",
     "vidburdir",
     "ithrottir",
-    "flug",
     "matur",
     "fasteignir",
     "storf"
@@ -25,8 +24,32 @@
    "til": ""
   },
   {
+   "id": "verdi-flug-efst",
+   "svaedi": "efst",
+   "virk": true,
+   "flipar": [
+    "flug"
+   ],
+   "auglysandi": "Verdi Travel",
+   "mynd": "verdi-flug.jpg",
+   "breidd": 1200,
+   "haed": 600,
+   "tengill": "https://www.verditravel.is/is/ferdir#fra-akureyri|enski-boltinn-fra-akureyri",
+   "alt": "Auglýsing frá Verdi Travel: pakkaferðir á Enska boltann, Anfield frá Akureyri",
+   "fra": "2026-12-31",
+   "til": "2027-04-12"
+  },
+  {
    "id": "verdi-anfield",
-   "stadur": "allt",
+   "flipar": [
+    "forsida",
+    "frettir",
+    "vidburdir",
+    "ithrottir",
+    "matur",
+    "fasteignir",
+    "storf"
+   ],
    "auglysandi": "Verdi Travel",
    "mynd": "verdi-anfield-840.jpg",
    "breidd": 840,
