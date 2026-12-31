@@ -1,5 +1,33 @@
 [
  {
+  "id": "e62d62e4e2",
+  "title": "Ný tækifæri og blómlegra sveitarfélag",
+  "summary": "Berglind Ósk Guðmundsdóttir",
+  "image": "https://akureyri.payload.is/api/media/file/berglind-osk-gudmundsdottir-5-2000x1333.jpg",
+  "first": "2026-12-31T13:30:05+00:00",
+  "last": "2026-12-31T17:07:00+00:00",
+  "sources": [
+   {
+    "source": "Akureyrarbær",
+    "title": "Ný tækifæri og blómlegra sveitarfélag",
+    "link": "https://www.akureyri.is/ny-taekifaeri-og-blomlegra-sveitarfelag",
+    "date": "2026-12-31T13:30:05+00:00"
+   },
+   {
+    "source": "Akureyri.net",
+    "title": "Ný tækifæri og blómlegra sveitarfélag",
+    "link": "https://www.akureyri.net/is/moya/news/ny-taekifaeri-og-blomlegra-sveitarfelag",
+    "date": "2026-12-31T14:00:00+00:00"
+   },
+   {
+    "source": "Vikudagur",
+    "title": "Ný tækifæri og blómlegra sveitarfélag",
+    "link": "https://www.vikubladid.is/is/moya/news/ny-taekifaeri-og-blomlegra-sveitarfelag",
+    "date": "2026-12-31T17:07:00+00:00"
+   }
+  ]
+ },
+ {
   "id": "7e73505666",
   "title": "Stefán Pétur Hauksson lætur af störfum eftir 40 ár hjá Samherja",
   "summary": "Stefán Pétur Hauksson, yfirvélstjóri á Vilhelm Þorsteinssyni EA-11, lætur af störfum um áramótin eftir 40 ára starfsferil hjá Samherja. Stefán ólst upp í…",
@@ -52,28 +80,6 @@
     "title": "Silfurstjarnan: Mesta framleiðsla á einu ári",
     "link": "https://www.akureyri.net/is/moya/news/silfurstjarnan-mesta-framleidsla-a-einu-ari",
     "date": "2026-12-31T06:00:00+00:00"
-   }
-  ]
- },
- {
-  "id": "0d8a68446d",
-  "title": "Ný tækifæri og blómlegra sveitarfélag",
-  "summary": "Berglind Ósk Guðmundsdóttir",
-  "image": "https://akureyri.payload.is/api/media/file/berglind-osk-gudmundsdottir-5-2000x1333.jpg",
-  "first": "2026-12-31T13:30:05+00:00",
-  "last": "2026-12-31T14:00:00+00:00",
-  "sources": [
-   {
-    "source": "Akureyrarbær",
-    "title": "Ný tækifæri og blómlegra sveitarfélag",
-    "link": "https://www.akureyri.is/ny-taekifaeri-og-blomlegra-sveitarfelag",
-    "date": "2026-12-31T13:30:05+00:00"
-   },
-   {
-    "source": "Akureyri.net",
-    "title": "Ný tækifæri og blómlegra sveitarfélag",
-    "link": "https://www.akureyri.net/is/moya/news/ny-taekifaeri-og-blomlegra-sveitarfelag",
-    "date": "2026-12-31T14:00:00+00:00"
    }
   ]
  },
