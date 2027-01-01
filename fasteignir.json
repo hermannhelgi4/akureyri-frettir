@@ -20,6 +20,11 @@
    "nafn": "Hvammur",
    "url": "https://www.kaupa.is/soluskra"
   },
+  "v50": {
+   "nafn": "TORG",
+   "url": "https://fstorg.is",
+   "visir": true
+  },
   "v216": {
    "nafn": "Fastak",
    "url": "https://fastak.is",
@@ -33,11 +38,6 @@
   "v213": {
    "nafn": "Borg",
    "url": "https://fastborg.is",
-   "visir": true
-  },
-  "v50": {
-   "nafn": "TORG",
-   "url": "https://fstorg.is",
    "visir": true
   },
   "v246": {
@@ -118,6 +118,66 @@
  },
  "eignir": [
   {
+   "a": "Vestursíða 30, íb. 101",
+   "gata": "Vestursíða",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 79.5,
+   "herb": null,
+   "verd": 51900000,
+   "nr": 1177543,
+   "mynd": "https://api-beta.fasteignir.is/pictures/1177543/3647b77fd426ddcb5e04abfa38dccd50-640x400.jpg",
+   "solur": [
+    {
+     "s": "kaupa",
+     "id": 1177543,
+     "url": "https://fasteignir.visir.is/property/1177543",
+     "verd": 51900000
+    }
+   ],
+   "o": 0
+  },
+  {
+   "a": "Víðihlíð 3, íb. 201",
+   "gata": "Víðihlíð",
+   "pn": 604,
+   "teg": "Fjölbýli",
+   "m2": 102.5,
+   "herb": null,
+   "verd": 78900000,
+   "nr": 1177542,
+   "mynd": "https://api-beta.fasteignir.is/pictures/1177542/38b593699b79baaae382c959825d8478-358x224.jpg",
+   "solur": [
+    {
+     "s": "kaupa",
+     "id": 1177542,
+     "url": "https://fasteignir.visir.is/property/1177542",
+     "verd": 78900000
+    }
+   ],
+   "o": 1
+  },
+  {
+   "a": "Víðihlíð 3, íb. 101",
+   "gata": "Víðihlíð",
+   "pn": 604,
+   "teg": "Fjölbýli",
+   "m2": 102.5,
+   "herb": null,
+   "verd": 74900000,
+   "nr": 1177541,
+   "mynd": "https://api-beta.fasteignir.is/pictures/1177541/bd1c2118bebdb4535ab5f01050a3312f-358x224.jpg",
+   "solur": [
+    {
+     "s": "kaupa",
+     "id": 1177541,
+     "url": "https://fasteignir.visir.is/property/1177541",
+     "verd": 74900000
+    }
+   ],
+   "o": 2
+  },
+  {
    "a": "Týsnes 8, íb. 108",
    "gata": "Týsnes",
    "pn": 603,
@@ -135,7 +195,7 @@
      "verd": 64400000
     }
    ],
-   "o": 0
+   "o": 3
   },
   {
    "a": "Mýrartún 16, íb. 202",
@@ -155,7 +215,7 @@
      "verd": 69900000
     }
    ],
-   "o": 1
+   "o": 4
   },
   {
    "a": "Skarðshlíð 4h",
@@ -175,7 +235,7 @@
      "verd": 47900000
     }
    ],
-   "o": 2
+   "o": 5
   },
   {
    "a": "Múlasíða 5, íb. 103",
@@ -195,7 +255,7 @@
      "verd": 62900000
     }
    ],
-   "o": 3
+   "o": 6
   },
   {
    "a": "Lækjarmói 8, íb. 101",
@@ -215,7 +275,7 @@
      "verd": 90900000
     }
    ],
-   "o": 4
+   "o": 7
   },
   {
    "a": "Kjarnagata 43, íb. 102",
@@ -235,7 +295,7 @@
      "verd": 48900000
     }
    ],
-   "o": 5
+   "o": 8
   },
   {
    "a": "Álfabyggð 24, íb. 201",
@@ -255,7 +315,7 @@
      "verd": 76900000
     }
    ],
-   "o": 6
+   "o": 9
   },
   {
    "a": "Freyjunes 10, íb. 108 og 110",
@@ -275,7 +335,7 @@
      "verd": 65000000
     }
    ],
-   "o": 7
+   "o": 10
   },
   {
    "a": "Melasíða 5, 202 (d)",
@@ -295,27 +355,7 @@
      "verd": 43900000
     }
    ],
-   "o": 8
-  },
-  {
-   "a": "Vestursíða 30, íb. 101",
-   "gata": "Vestursíða",
-   "pn": 603,
-   "teg": "Fjölbýli",
-   "m2": 79.5,
-   "herb": null,
-   "verd": 51900000,
-   "nr": 1177207,
-   "mynd": "https://api-beta.fasteignir.is/pictures/1177207/b262046b57757feba704ae6083d4febb-358x224.jpg",
-   "solur": [
-    {
-     "s": "kaupa",
-     "id": 1177207,
-     "url": "https://fasteignir.visir.is/property/1177207",
-     "verd": 51900000
-    }
-   ],
-   "o": 9
+   "o": 11
   },
   {
    "a": "Melasíða 5, 202 D",
@@ -335,7 +375,7 @@
      "verd": 43900000
     }
    ],
-   "o": 10
+   "o": 12
   },
   {
    "a": "Hamarstígur 12, íb. 201",
@@ -355,7 +395,7 @@
      "verd": 58900000
     }
    ],
-   "o": 11
+   "o": 13
   },
   {
    "a": "Víðilundur 20",
@@ -375,7 +415,7 @@
      "verd": 49900000
     }
    ],
-   "o": 12
+   "o": 14
   },
   {
    "a": "Skólastígur 9",
@@ -395,7 +435,7 @@
      "verd": 87900000
     }
    ],
-   "o": 13
+   "o": 15
   },
   {
    "a": "Mýrartún 22",
@@ -415,7 +455,7 @@
      "verd": 69900000
     }
    ],
-   "o": 14
+   "o": 16
   },
   {
    "a": "Norðurgata 3, íb. 102",
@@ -435,7 +475,7 @@
      "verd": 89900000
     }
    ],
-   "o": 15
+   "o": 17
   },
   {
    "a": "Margrétarhagi 3",
@@ -455,7 +495,7 @@
      "verd": 124900000
     }
    ],
-   "o": 16
+   "o": 18
   },
   {
    "a": "Lerkilundur 38",
@@ -475,7 +515,7 @@
      "verd": 136900000
     }
    ],
-   "o": 17
+   "o": 19
   },
   {
    "a": "Margrétarhagi 18",
@@ -495,7 +535,7 @@
      "verd": 121900000
     }
    ],
-   "o": 18
+   "o": 20
   },
   {
    "a": "Borgarsíða 37",
@@ -515,7 +555,7 @@
      "verd": 119900000
     }
    ],
-   "o": 19
+   "o": 21
   },
   {
    "a": "Undirhlíð 3, íb. 201",
@@ -535,7 +575,7 @@
      "verd": 89800000
     }
    ],
-   "o": 20
+   "o": 22
   },
   {
    "a": "Furulundur 10n",
@@ -555,7 +595,7 @@
      "verd": 43500000
     }
    ],
-   "o": 21
+   "o": 23
   },
   {
    "a": "Davíðshagi 2, íb. 303",
@@ -575,7 +615,7 @@
      "verd": 37900000
     }
    ],
-   "o": 22
+   "o": 24
   },
   {
    "a": "Álfabyggð 24, íb. 101",
@@ -595,7 +635,7 @@
      "verd": 69900000
     }
    ],
-   "o": 23
+   "o": 25
   },
   {
    "a": "Lyngmói 5, íb. 408",
@@ -615,7 +655,7 @@
      "verd": 69000000
     }
    ],
-   "o": 24
+   "o": 26
   },
   {
    "a": "Lyngmói 1, íb. 402",
@@ -635,7 +675,7 @@
      "verd": 84900000
     }
    ],
-   "o": 25
+   "o": 27
   },
   {
    "a": "Lyngmói 1, íb. 201",
@@ -655,7 +695,7 @@
      "verd": 95500000
     }
    ],
-   "o": 26
+   "o": 28
   },
   {
    "a": "Skógarhlíð 12, íb. 101",
@@ -675,7 +715,7 @@
      "verd": 73900000
     }
    ],
-   "o": 27
+   "o": 29
   },
   {
    "a": "Lækjarvellir 7",
@@ -695,7 +735,7 @@
      "verd": 25500000
     }
    ],
-   "o": 28
+   "o": 30
   },
   {
    "a": "Hólmatröð 3a",
@@ -715,7 +755,7 @@
      "verd": 104900000
     }
    ],
-   "o": 29
+   "o": 31
   },
   {
    "a": "Hamrafell",
@@ -735,7 +775,7 @@
      "verd": 179000000
     }
    ],
-   "o": 30
+   "o": 32
   },
   {
    "a": "Vanabyggð 19",
@@ -755,7 +795,7 @@
      "verd": 81900000
     }
    ],
-   "o": 31
+   "o": 33
   },
   {
    "a": "Þórunnarstræti 106c",
@@ -775,7 +815,7 @@
      "verd": 53900000
     }
    ],
-   "o": 32
+   "o": 34
   },
   {
    "a": "Þórunnarstræti 106c",
@@ -795,7 +835,7 @@
      "verd": 84500000
     }
    ],
-   "o": 33
+   "o": 35
   },
   {
    "a": "Þórunnarstræti 106a",
@@ -815,7 +855,7 @@
      "verd": 51500000
     }
    ],
-   "o": 34
+   "o": 36
   },
   {
    "a": "Gudmannshagi 1, íb. 403",
@@ -841,7 +881,7 @@
      "verd": 69900000
     }
    ],
-   "o": 35
+   "o": 37
   },
   {
    "a": "Stekkjartún 32, íb. 401",
@@ -861,7 +901,7 @@
      "verd": 83500000
     }
    ],
-   "o": 36
+   "o": 38
   },
   {
    "a": "Núpasíða 2d",
@@ -881,7 +921,7 @@
      "verd": 89600000
     }
    ],
-   "o": 37
+   "o": 39
   },
   {
    "a": "Klettagerði 2",
@@ -901,7 +941,7 @@
      "verd": 137900000
     }
    ],
-   "o": 38
+   "o": 40
   },
   {
    "a": "Hofsbót 4, íb. 202",
@@ -921,7 +961,7 @@
      "verd": 65900000
     }
    ],
-   "o": 39
+   "o": 41
   },
   {
    "a": "Álfabyggð 20, íb. 101",
@@ -941,7 +981,7 @@
      "verd": 59900000
     }
    ],
-   "o": 40
+   "o": 42
   },
   {
    "a": "Tryggvabraut 24, íb. 308",
@@ -961,7 +1001,7 @@
      "verd": 38200000
     }
    ],
-   "o": 41
+   "o": 43
   },
   {
    "a": "Tryggvabraut 24, íb. 306",
@@ -981,7 +1021,7 @@
      "verd": 38200000
     }
    ],
-   "o": 42
+   "o": 44
   },
   {
    "a": "Þórunnarstræti 108a",
@@ -1001,7 +1041,7 @@
      "verd": 69900000
     }
    ],
-   "o": 43
+   "o": 45
   },
   {
    "a": "Þórunnarstræti 108b",
@@ -1021,7 +1061,7 @@
      "verd": 114500000
     }
    ],
-   "o": 44
+   "o": 46
   },
   {
    "a": "Tröllagil 14, íb. 202",
@@ -1041,7 +1081,7 @@
      "verd": 59900000
     }
    ],
-   "o": 45
+   "o": 47
   },
   {
    "a": "Mýrarvegur 111, íb. 403",
@@ -1061,27 +1101,7 @@
      "verd": 78900000
     }
    ],
-   "o": 46
-  },
-  {
-   "a": "Víðihlíð 3, íb. 201",
-   "gata": "Víðihlíð",
-   "pn": 604,
-   "teg": "Fjölbýli",
-   "m2": 102.5,
-   "herb": null,
-   "verd": 78900000,
-   "nr": 1176140,
-   "mynd": "https://api-beta.fasteignir.is/pictures/1176140/353689711c77fd07e1bf6e225af6fb16-358x224.jpg",
-   "solur": [
-    {
-     "s": "kaupa",
-     "id": 1176140,
-     "url": "https://fasteignir.visir.is/property/1176140",
-     "verd": 78900000
-    }
-   ],
-   "o": 47
+   "o": 48
   },
   {
    "a": "Víðihlíð 3, íb. 104",
@@ -1098,26 +1118,6 @@
      "s": "kaupa",
      "id": 1176139,
      "url": "https://fasteignir.visir.is/property/1176139",
-     "verd": 74900000
-    }
-   ],
-   "o": 48
-  },
-  {
-   "a": "Víðihlíð 3, íb. 101",
-   "gata": "Víðihlíð",
-   "pn": 604,
-   "teg": "Fjölbýli",
-   "m2": 102.5,
-   "herb": null,
-   "verd": 74900000,
-   "nr": 1176138,
-   "mynd": "https://api-beta.fasteignir.is/pictures/1176138/6d0ac60a80e3815b2cff422431970ee0-358x224.jpg",
-   "solur": [
-    {
-     "s": "kaupa",
-     "id": 1176138,
-     "url": "https://fasteignir.visir.is/property/1176138",
      "verd": 74900000
     }
    ],
@@ -1630,7 +1630,7 @@
    "o": 74
   },
   {
-   "a": "Lónsvegur 9, íb. 203",
+   "a": "Lónsvegur",
    "gata": "Lónsvegur",
    "pn": 604,
    "teg": "Fjölbýli",
@@ -1638,7 +1638,7 @@
    "herb": null,
    "verd": 66900000,
    "nr": 1171278,
-   "mynd": "https://api-beta.fasteignir.is/pictures/1171278/bf72ec10af7f59f941cb4318c22df543-358x224.jpg",
+   "mynd": "https://api-beta.fasteignir.is/pictures/1171278/bf72ec10af7f59f941cb4318c22df543-640x400.jpg",
    "solur": [
     {
      "s": "kasa",
@@ -2038,8 +2038,8 @@
     },
     {
      "s": "v50",
-     "id": 1175385,
-     "url": "https://fasteignir.visir.is/property/1175385",
+     "id": 1177487,
+     "url": "https://fasteignir.visir.is/property/1177487",
      "verd": 59900000
     },
     {
