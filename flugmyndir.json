@@ -1,0 +1,116 @@
+{
+ "_lesa": "Myndir á spjöldum flugflipans (flug.html). Pörun óháð rithætti: nafn + rithaettir (lágstafir, án broddstafa). Skíðaferð til Madonna di Campiglio fær skíðamyndina (greint á athugasemd/slóð). Staður án myndar fær „vara“ og uppfærslan skrifar „VANTAR FLUGMYND: <staður>“. Myndirnar eru af Wikimedia Commons undir frjálsum leyfum (ljósmyndara getið). Stærð 900×450 webp.",
+ "vara": {
+  "mynd": "flugmyndir/flug.webp",
+  "alt": "Vængur flugvélar yfir skýjunum við sólsetur",
+  "ljosmyndari": "Matt01273",
+  "leyfi": "CC BY-SA 4.0",
+  "uppruni": "https://commons.wikimedia.org/wiki/File%3AAircraft_wing_over_clouds_at_sunset%2C_October_2011.jpg"
+ },
+ "stadir": {
+  "london": {
+   "nafn": "London",
+   "rithaettir": [
+    "london gatwick",
+    "gatwick",
+    "lundúnir"
+   ],
+   "mynd": "flugmyndir/london.webp",
+   "alt": "Tower Bridge og Thames í London að kvöldi",
+   "ljosmyndari": "Ilya Grigorik",
+   "leyfi": "CC BY-SA 3.0",
+   "uppruni": "https://commons.wikimedia.org/wiki/File%3ALondon_Skyline_%28125508655%29.jpeg"
+  },
+  "manchester": {
+   "nafn": "Manchester",
+   "rithaettir": [],
+   "mynd": "flugmyndir/manchester.webp",
+   "alt": "Háhýsi í miðborg Manchester",
+   "ljosmyndari": "ChrisClarke88",
+   "leyfi": "CC BY-SA 4.0",
+   "uppruni": "https://commons.wikimedia.org/wiki/File%3AManchester_%26_Salford_Skyline_2020.jpg"
+  },
+  "amsterdam": {
+   "nafn": "Amsterdam",
+   "rithaettir": [],
+   "mynd": "flugmyndir/amsterdam.webp",
+   "alt": "Síki í Amsterdam",
+   "ljosmyndari": "Diliff",
+   "leyfi": "CC BY 2.5",
+   "uppruni": "https://commons.wikimedia.org/wiki/File%3AAmsterdam_Canals_-_July_2006.jpg"
+  },
+  "zurich": {
+   "nafn": "Zürich",
+   "rithaettir": [
+    "zurich",
+    "zuerich",
+    "zürich"
+   ],
+   "mynd": "flugmyndir/zurich.webp",
+   "alt": "Grossmünster og Limmat-áin í Zürich",
+   "ljosmyndari": "JoachimKohler-HB",
+   "leyfi": "CC BY-SA 4.0",
+   "uppruni": "https://commons.wikimedia.org/wiki/File%3A%22Turicum%22_ZSG-Schiff_auf_der_Limmat_vor_dem_Grossm%C3%BCnster_%282013%29.jpg"
+  },
+  "porto": {
+   "nafn": "Porto",
+   "rithaettir": [
+    "oporto"
+   ],
+   "mynd": "flugmyndir/porto.webp",
+   "alt": "Dom Luís I-brúin yfir Douro í Porto",
+   "ljosmyndari": "Diego Delso",
+   "leyfi": "CC BY-SA 3.0",
+   "uppruni": "https://commons.wikimedia.org/wiki/File%3APuente_Don_Luis_I%2C_Oporto%2C_Portugal%2C_2012-05-09%2C_DD_13.JPG"
+  },
+  "tenerife": {
+   "nafn": "Tenerife",
+   "rithaettir": [],
+   "mynd": "flugmyndir/tenerife.webp",
+   "alt": "Sólhlífar á strönd og blár sjór á Costa Adeje á Tenerife",
+   "ljosmyndari": "dronepicr",
+   "leyfi": "CC BY 2.0",
+   "uppruni": "https://commons.wikimedia.org/wiki/File%3AAerial_view_of_Playa_de_Torviscas_beach_in_Costa_Adeje_on_Tenerife%2C_Spain_%2848225530037%29.jpg"
+  },
+  "krakow": {
+   "nafn": "Kraká",
+   "rithaettir": [
+    "krakow",
+    "kraków",
+    "cracow",
+    "krakau"
+   ],
+   "mynd": "flugmyndir/krakow.webp",
+   "alt": "Wawel-kastali við Vistula-ána í Kraká",
+   "ljosmyndari": "Ingo Mehling",
+   "leyfi": "CC BY-SA 4.0",
+   "uppruni": "https://commons.wikimedia.org/wiki/File%3AKrakow_-_Wawel_from_Vistula_-_4.jpg"
+  },
+  "verona": {
+   "nafn": "Veróna",
+   "rithaettir": [
+    "verona"
+   ],
+   "mynd": "flugmyndir/verona.webp",
+   "alt": "Castelvecchio-brúin yfir Adige í Veróna",
+   "ljosmyndari": "NorbertNagel",
+   "leyfi": "CC BY-SA 4.0",
+   "uppruni": "https://commons.wikimedia.org/wiki/File%3ACastelvecchio_and_Ponte_Scaligero_across_the_Adige%2C_Verona_-_2026.jpg"
+  },
+  "madonna": {
+   "nafn": "Madonna di Campiglio",
+   "rithaettir": [
+    "madonna di campiglio",
+    "madonna",
+    "campiglio",
+    "dolomites",
+    "dólómítafjöll"
+   ],
+   "mynd": "flugmyndir/madonna.webp",
+   "alt": "Madonna di Campiglio í Dólómítafjöllum að vetri",
+   "ljosmyndari": "Konrad Zieliński",
+   "leyfi": "CC BY-SA 3.0",
+   "uppruni": "https://commons.wikimedia.org/wiki/File%3AMadonna_di_Campiglio_%283%29.jpg"
+  }
+ }
+}

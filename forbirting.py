@@ -26,7 +26,7 @@ PAGES = {
     "frettir":    {"inner": ["lead", "list", "helstSide", "events"], "hidden": ["more", "lead"]},
     "vidburdir":  {"inner": ["list"]},
     "ithrottir":  {"inner": ["state", "next", "res", "stSel", "stBox"], "hidden": ["nextSec", "resSec", "moreNext", "moreRes"]},
-    "flug":       {"inner": ["flights"], "hidden": ["disclaimer"]},
+    "flug":       {"inner": ["flights", "flmCred"], "hidden": ["disclaimer", "flmCred"]},
     "matur":      {"inner": ["list", "sub"]},
     "fasteignir": {"inner": ["list", "count", "src"], "hidden": ["more"]},
     "storf":      {"inner": ["list", "sub", "count", "src"], "hidden": ["more"]},

@@ -5117,6 +5117,48 @@ def helst_prof():
     return 1 if bad else 0
 
 
+def fm_norm(x):
+    """Sama stöðlun og á vefnum (flug.html fmNorm): lágstafir, án kommna/broddstafa, aðeins a-z0-9."""
+    import unicodedata
+    x = str(x or "").lower().replace("ð", "d").replace("þ", "th").replace("æ", "ae").replace("ø", "o").replace("ł", "l")
+    x = "".join(c for c in unicodedata.normalize("NFD", x) if not unicodedata.combining(c))
+    return re.sub(r"[^a-z0-9]", "", x)
+
+
+def check_flugmyndir(today):
+    """Flugmyndir (2027-01-01): hver áfangastaður í flugflipanum á að eiga mynd í flugmyndir.json. Ef ekki: „VANTAR FLUGMYND: <staður>“
+    í loggið og í samantekt keyrslunnar á GitHub (vefurinn sýnir varamyndina á meðan). Sama pörun og á vefnum (rithættir, fyrsta orð, skíðaferð)."""
+    import os
+    fm = _load("flugmyndir.json", None)
+    if not fm or not fm.get("stadir"):
+        print("VIÐVÖRUN Flugmyndir: flugmyndir.json vantar eða er tóm")
+        return []
+    S = {k: v for k, v in fm["stadir"].items() if not k.startswith("_")}
+    names = {k: {fm_norm(n) for n in [v.get("nafn")] + list(v.get("rithaettir") or [])} for k, v in S.items()}
+    t0 = today.isoformat()
+    items = (_load("flug.json", []) or []) + (_load("flug_nytt.json", []) or []) + ((_load("ferdir.json", {}) or {}).get("trips") or [])
+    missing = []
+    for f in items:
+        if not isinstance(f, dict):
+            continue
+        end = f.get("until") if f.get("kind") == "weekly" else (f.get("last") or f.get("start"))
+        if not end or str(end) < t0:
+            continue
+        label = f.get("short") or f.get("to") or ""
+        extra = fm_norm((f.get("note") or "") + " " + (f.get("link") or ""))
+        if "madonna" in S and re.search(r"madonna|campiglio", extra):
+            continue
+        full, first = fm_norm(label), fm_norm(re.split(r"[\s,(\-–]+", label)[0] if label else "")
+        if not any(full in n or first in n for n in names.values()) and label not in missing:
+            missing.append(label)
+    for m in missing:
+        print("VANTAR FLUGMYND: %s" % m)
+    if missing and os.environ.get("GITHUB_STEP_SUMMARY"):
+        with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
+            f.write("### VANTAR FLUGMYND\n\n" + "\n".join("- %s (varamyndin sést á meðan)" % m for m in missing) + "\n\n")
+    return missing
+
+
 def run_forbirting(fast):
     """SEO (2026-12-29): raunverulegt efni í HTML síðnanna átta + sitemap.xml (forbirting.py, Chrome headless).
     Full keyrsla: allar síður. Hröð keyrsla: aðeins síður sem eru ekki forbirtar enn (t.d. nýupphlaðnar af Hermanni)."""
@@ -5435,6 +5477,10 @@ def main():
         collect_ferdir(datetime.now().date())
     except Exception as e:
         print("X  Ferðir: óvænt villa (%s)" % e)
+    try:
+        check_flugmyndir(datetime.now().date())
+    except Exception as e:
+        print("X  Flugmyndir: óvænt villa (%s)" % e)
     write_html(merged, events, offers, stand, flights, load_weather())
     run_forbirting(fast=False)
     print("Tími alls: %.0f sek." % (time.time() - t_start))
