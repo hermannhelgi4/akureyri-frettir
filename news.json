@@ -1,5 +1,17 @@
 [
   {
+    "title": "Gleðilegt nýtt ár 2027",
+    "link": "https://www.vikubladid.is/is/moya/news/gledilegt-nytt-ar-2027",
+    "summary": "Starfsfólk Vikublaðsins óskar lesendum sínum gleðilegs árs með þökkum fyrir samfylgdina á árinu sem var að líða.",
+    "date": "2026-12-31T23:59:00+00:00",
+    "image": "https://www.vikubladid.is/static/news/sm/notum.jpg",
+    "source": "Vikudagur",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
     "title": "Neytandi að lífinu eða þátttakandi í lífinu",
     "link": "https://www.akureyri.net/is/moya/news/neytandi-ad-lifinu-eda-thatttakandi-i-lifinu",
     "summary": "Hildur Eir Bolladóttir",
@@ -1717,18 +1729,6 @@
     "cats": [
       "Fréttir",
       "Íþróttir"
-    ]
-  },
-  {
-    "title": "Gleðileg jól!",
-    "link": "https://www.vikubladid.is/is/moya/news/gledileg-jol-27",
-    "summary": "Vikublaðið óskar lesendum sínum gleðilegrar hátíðar, lifið heil!",
-    "date": "2026-12-24T18:00:00+00:00",
-    "image": "https://www.vikubladid.is/static/news/sm/1798117404_jol.jpg",
-    "source": "Vikudagur",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
     ]
   },
   {
@@ -6498,42 +6498,6 @@
     "image": "https://www.ma.is/static/news/sm/joi-og-snaedis.jpg",
     "source": "Menntaskólinn á Akureyri",
     "category": "Menntun",
-    "cats": [
-      "Bærinn"
-    ]
-  },
-  {
-    "title": "Listasmiðja 3. okt frá kl. 14 - 16",
-    "link": "https://www.glerartorg.is/is/frettir/listasmidja-3-okt",
-    "summary": "Fyrir alla fjölskylduna, staðsett við hliðina á Flying Tiger Glerártorgi",
-    "date": "2026-10-02T15:11:00+00:00",
-    "image": "https://www.glerartorg.is/static/news/sm/visit_akureyri.png",
-    "source": "Glerártorg",
-    "category": "Fyrirtæki & félög",
-    "cats": [
-      "Bærinn"
-    ]
-  },
-  {
-    "title": "Listasmiðja á Glerártorgi",
-    "link": "http://www.glerartorg.is/listasmidja-3-okt",
-    "summary": "Listasmiðjan verður laugardaginn 3. október frá kl. 14 - 16 á Glerártorgi",
-    "date": "2026-10-02T14:57:41+00:00",
-    "image": "https://de.cdn-website.com/ac7bdc34795a42df90bcc3febe67d387/dms3rep/multi/visit_akureyri.png",
-    "source": "Glerártorg",
-    "category": "Fyrirtæki & félög",
-    "cats": [
-      "Bærinn"
-    ]
-  },
-  {
-    "title": "A! Gjörningahátíð 8.-10. október",
-    "link": "https://www.listak.is/is/moya/news/a-gjorningahatid-8-10-oktober",
-    "summary": "A! er fjögurra daga alþjóðleg gjörningahátíð sem haldin er árlega, nú í tólfta sinn, og er ókeypis inn á alla viðburði.",
-    "date": "2026-10-02T13:37:00+00:00",
-    "image": "https://www.listak.is/static/news/thumb_mynd-a-heimasidu.jpg",
-    "source": "Listasafnið á Akureyri",
-    "category": "Menning",
     "cats": [
       "Bærinn"
     ]
