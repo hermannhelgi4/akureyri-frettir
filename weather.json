@@ -1,9 +1,9 @@
 {
- "upd": "01.01 10:32",
+ "upd": "01.01 11:32",
  "now": {
-  "T": -4.7,
+  "T": -5.8,
   "F": 2.0,
-  "D": "NV",
+  "D": "VNV",
   "W": "Lítils háttar snjókoma",
   "R": 0.0,
   "night": true
@@ -14,14 +14,14 @@
    "T": -2.0,
    "F": 5.0,
    "D": "NNV",
-   "W": "Lítils háttar snjókoma",
+   "W": "Snjókoma",
    "R": null
   },
   {
    "date": "2027-01-03",
-   "T": -10.0,
+   "T": -9.0,
    "F": 3.0,
-   "D": "SSA",
+   "D": "S",
    "W": "Alskýjað",
    "R": null
   },
