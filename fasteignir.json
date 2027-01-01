@@ -118,6 +118,86 @@
  },
  "eignir": [
   {
+   "a": "Týsnes 8, íb. 102",
+   "gata": "Týsnes",
+   "pn": 603,
+   "teg": "Atvinnuhúsnæði",
+   "m2": 201.0,
+   "herb": null,
+   "verd": 65500000,
+   "nr": 954535,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/954535/954535_74936_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 954535,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/954535",
+     "verd": 65500000
+    }
+   ],
+   "o": 0
+  },
+  {
+   "a": "Tjarnarlundur 5c",
+   "gata": "Tjarnarlundur",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 88.0,
+   "herb": null,
+   "verd": 52900000,
+   "nr": 954534,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/954534/954534_791562_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 954534,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/954534",
+     "verd": 52900000
+    }
+   ],
+   "o": 1
+  },
+  {
+   "a": "Keilusíða 4, íb. 201",
+   "gata": "Keilusíða",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 94.0,
+   "herb": null,
+   "verd": 49500000,
+   "nr": 954532,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/954532/954532_417035_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 954532,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/954532",
+     "verd": 49500000
+    }
+   ],
+   "o": 2
+  },
+  {
+   "a": "Grænagata 10, íb. 101",
+   "gata": "Grænagata",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 155.0,
+   "herb": null,
+   "verd": 59900000,
+   "nr": 954529,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/954529/954529_46835_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 954529,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/954529",
+     "verd": 59900000
+    }
+   ],
+   "o": 3
+  },
+  {
    "a": "Vestursíða 30, íb. 101",
    "gata": "Vestursíða",
    "pn": 603,
@@ -135,7 +215,7 @@
      "verd": 51900000
     }
    ],
-   "o": 0
+   "o": 4
   },
   {
    "a": "Víðihlíð 3, íb. 201",
@@ -155,7 +235,7 @@
      "verd": 78900000
     }
    ],
-   "o": 1
+   "o": 5
   },
   {
    "a": "Víðihlíð 3, íb. 101",
@@ -175,7 +255,7 @@
      "verd": 74900000
     }
    ],
-   "o": 2
+   "o": 6
   },
   {
    "a": "Týsnes 8, íb. 108",
@@ -195,7 +275,7 @@
      "verd": 64400000
     }
    ],
-   "o": 3
+   "o": 7
   },
   {
    "a": "Mýrartún 16, íb. 202",
@@ -215,7 +295,7 @@
      "verd": 69900000
     }
    ],
-   "o": 4
+   "o": 8
   },
   {
    "a": "Skarðshlíð 4h",
@@ -235,7 +315,7 @@
      "verd": 47900000
     }
    ],
-   "o": 5
+   "o": 9
   },
   {
    "a": "Múlasíða 5, íb. 103",
@@ -255,7 +335,7 @@
      "verd": 62900000
     }
    ],
-   "o": 6
+   "o": 10
   },
   {
    "a": "Lækjarmói 8, íb. 101",
@@ -275,7 +355,7 @@
      "verd": 90900000
     }
    ],
-   "o": 7
+   "o": 11
   },
   {
    "a": "Kjarnagata 43, íb. 102",
@@ -295,7 +375,7 @@
      "verd": 48900000
     }
    ],
-   "o": 8
+   "o": 12
   },
   {
    "a": "Álfabyggð 24, íb. 201",
@@ -315,7 +395,7 @@
      "verd": 76900000
     }
    ],
-   "o": 9
+   "o": 13
   },
   {
    "a": "Freyjunes 10, íb. 108 og 110",
@@ -335,7 +415,7 @@
      "verd": 65000000
     }
    ],
-   "o": 10
+   "o": 14
   },
   {
    "a": "Melasíða 5, 202 (d)",
@@ -355,7 +435,7 @@
      "verd": 43900000
     }
    ],
-   "o": 11
+   "o": 15
   },
   {
    "a": "Melasíða 5, 202 D",
@@ -375,7 +455,7 @@
      "verd": 43900000
     }
    ],
-   "o": 12
+   "o": 16
   },
   {
    "a": "Hamarstígur 12, íb. 201",
@@ -395,7 +475,7 @@
      "verd": 58900000
     }
    ],
-   "o": 13
+   "o": 17
   },
   {
    "a": "Víðilundur 20",
@@ -415,7 +495,7 @@
      "verd": 49900000
     }
    ],
-   "o": 14
+   "o": 18
   },
   {
    "a": "Skólastígur 9",
@@ -435,7 +515,7 @@
      "verd": 87900000
     }
    ],
-   "o": 15
+   "o": 19
   },
   {
    "a": "Mýrartún 22",
@@ -455,7 +535,7 @@
      "verd": 69900000
     }
    ],
-   "o": 16
+   "o": 20
   },
   {
    "a": "Norðurgata 3, íb. 102",
@@ -475,7 +555,7 @@
      "verd": 89900000
     }
    ],
-   "o": 17
+   "o": 21
   },
   {
    "a": "Margrétarhagi 3",
@@ -495,7 +575,7 @@
      "verd": 124900000
     }
    ],
-   "o": 18
+   "o": 22
   },
   {
    "a": "Lerkilundur 38",
@@ -515,7 +595,7 @@
      "verd": 136900000
     }
    ],
-   "o": 19
+   "o": 23
   },
   {
    "a": "Margrétarhagi 18",
@@ -535,7 +615,7 @@
      "verd": 121900000
     }
    ],
-   "o": 20
+   "o": 24
   },
   {
    "a": "Borgarsíða 37",
@@ -555,7 +635,7 @@
      "verd": 119900000
     }
    ],
-   "o": 21
+   "o": 25
   },
   {
    "a": "Undirhlíð 3, íb. 201",
@@ -575,7 +655,7 @@
      "verd": 89800000
     }
    ],
-   "o": 22
+   "o": 26
   },
   {
    "a": "Furulundur 10n",
@@ -595,7 +675,7 @@
      "verd": 43500000
     }
    ],
-   "o": 23
+   "o": 27
   },
   {
    "a": "Davíðshagi 2, íb. 303",
@@ -615,7 +695,7 @@
      "verd": 37900000
     }
    ],
-   "o": 24
+   "o": 28
   },
   {
    "a": "Álfabyggð 24, íb. 101",
@@ -635,7 +715,7 @@
      "verd": 69900000
     }
    ],
-   "o": 25
+   "o": 29
   },
   {
    "a": "Lyngmói 5, íb. 408",
@@ -655,7 +735,7 @@
      "verd": 69000000
     }
    ],
-   "o": 26
+   "o": 30
   },
   {
    "a": "Lyngmói 1, íb. 402",
@@ -675,7 +755,7 @@
      "verd": 84900000
     }
    ],
-   "o": 27
+   "o": 31
   },
   {
    "a": "Lyngmói 1, íb. 201",
@@ -695,7 +775,7 @@
      "verd": 95500000
     }
    ],
-   "o": 28
+   "o": 32
   },
   {
    "a": "Skógarhlíð 12, íb. 101",
@@ -715,7 +795,7 @@
      "verd": 73900000
     }
    ],
-   "o": 29
+   "o": 33
   },
   {
    "a": "Lækjarvellir 7",
@@ -735,7 +815,7 @@
      "verd": 25500000
     }
    ],
-   "o": 30
+   "o": 34
   },
   {
    "a": "Hólmatröð 3a",
@@ -755,7 +835,7 @@
      "verd": 104900000
     }
    ],
-   "o": 31
+   "o": 35
   },
   {
    "a": "Hamrafell",
@@ -775,7 +855,7 @@
      "verd": 179000000
     }
    ],
-   "o": 32
+   "o": 36
   },
   {
    "a": "Vanabyggð 19",
@@ -795,7 +875,7 @@
      "verd": 81900000
     }
    ],
-   "o": 33
+   "o": 37
   },
   {
    "a": "Þórunnarstræti 106c",
@@ -815,7 +895,7 @@
      "verd": 53900000
     }
    ],
-   "o": 34
+   "o": 38
   },
   {
    "a": "Þórunnarstræti 106c",
@@ -835,7 +915,7 @@
      "verd": 84500000
     }
    ],
-   "o": 35
+   "o": 39
   },
   {
    "a": "Þórunnarstræti 106a",
@@ -855,7 +935,7 @@
      "verd": 51500000
     }
    ],
-   "o": 36
+   "o": 40
   },
   {
    "a": "Gudmannshagi 1, íb. 403",
@@ -881,7 +961,7 @@
      "verd": 69900000
     }
    ],
-   "o": 37
+   "o": 41
   },
   {
    "a": "Stekkjartún 32, íb. 401",
@@ -901,7 +981,7 @@
      "verd": 83500000
     }
    ],
-   "o": 38
+   "o": 42
   },
   {
    "a": "Núpasíða 2d",
@@ -921,7 +1001,7 @@
      "verd": 89600000
     }
    ],
-   "o": 39
+   "o": 43
   },
   {
    "a": "Klettagerði 2",
@@ -941,7 +1021,7 @@
      "verd": 137900000
     }
    ],
-   "o": 40
+   "o": 44
   },
   {
    "a": "Hofsbót 4, íb. 202",
@@ -961,7 +1041,7 @@
      "verd": 65900000
     }
    ],
-   "o": 41
+   "o": 45
   },
   {
    "a": "Álfabyggð 20, íb. 101",
@@ -981,7 +1061,7 @@
      "verd": 59900000
     }
    ],
-   "o": 42
+   "o": 46
   },
   {
    "a": "Tryggvabraut 24, íb. 308",
@@ -1001,7 +1081,7 @@
      "verd": 38200000
     }
    ],
-   "o": 43
+   "o": 47
   },
   {
    "a": "Tryggvabraut 24, íb. 306",
@@ -1021,7 +1101,7 @@
      "verd": 38200000
     }
    ],
-   "o": 44
+   "o": 48
   },
   {
    "a": "Þórunnarstræti 108a",
@@ -1041,7 +1121,7 @@
      "verd": 69900000
     }
    ],
-   "o": 45
+   "o": 49
   },
   {
    "a": "Þórunnarstræti 108b",
@@ -1061,7 +1141,7 @@
      "verd": 114500000
     }
    ],
-   "o": 46
+   "o": 50
   },
   {
    "a": "Tröllagil 14, íb. 202",
@@ -1081,7 +1161,7 @@
      "verd": 59900000
     }
    ],
-   "o": 47
+   "o": 51
   },
   {
    "a": "Mýrarvegur 111, íb. 403",
@@ -1101,7 +1181,7 @@
      "verd": 78900000
     }
    ],
-   "o": 48
+   "o": 52
   },
   {
    "a": "Víðihlíð 3, íb. 104",
@@ -1121,7 +1201,7 @@
      "verd": 74900000
     }
    ],
-   "o": 49
+   "o": 53
   },
   {
    "a": "Heiðarbyggð 31",
@@ -1141,7 +1221,7 @@
      "verd": 41900000
     }
    ],
-   "o": 50
+   "o": 54
   },
   {
    "a": "Grundargerði 6j",
@@ -1161,7 +1241,7 @@
      "verd": 82900000
     }
    ],
-   "o": 51
+   "o": 55
   },
   {
    "a": "Reynihlíð 20b, íb. 202",
@@ -1181,7 +1261,7 @@
      "verd": 113900000
     }
    ],
-   "o": 52
+   "o": 56
   },
   {
    "a": "Hagaskógur 1",
@@ -1201,7 +1281,7 @@
      "verd": 194900000
     }
    ],
-   "o": 53
+   "o": 57
   },
   {
    "a": "Brekkuhús 7",
@@ -1221,7 +1301,7 @@
      "verd": 27900000
     }
    ],
-   "o": 54
+   "o": 58
   },
   {
    "a": "Melasíða 8",
@@ -1241,7 +1321,7 @@
      "verd": 57900000
     }
    ],
-   "o": 55
+   "o": 59
   },
   {
    "a": "Vaðlabyggð 8",
@@ -1261,7 +1341,7 @@
      "verd": 19900000
     }
    ],
-   "o": 56
+   "o": 60
   },
   {
    "a": "Hafnarstræti 30",
@@ -1281,7 +1361,7 @@
      "verd": 45900000
     }
    ],
-   "o": 57
+   "o": 61
   },
   {
    "a": "Fornagil 5",
@@ -1307,7 +1387,7 @@
      "verd": 136900000
     }
    ],
-   "o": 58
+   "o": 62
   },
   {
    "a": "Seljahlíð 9f",
@@ -1325,86 +1405,6 @@
      "id": 1174851,
      "url": "https://fasteignir.visir.is/property/1174851",
      "verd": 98700000
-    }
-   ],
-   "o": 59
-  },
-  {
-   "a": "Týsnes 8, íb. 102",
-   "gata": "Týsnes",
-   "pn": 603,
-   "teg": "Atvinnuhúsnæði",
-   "m2": 201.0,
-   "herb": null,
-   "verd": 65500000,
-   "nr": 953089,
-   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/953089/953089_80496_1.jpg&size=560x420",
-   "solur": [
-    {
-     "s": "fs",
-     "id": 953089,
-     "url": "https://www.fsfasteignir.is/soluskra/eign/953089",
-     "verd": 65500000
-    }
-   ],
-   "o": 60
-  },
-  {
-   "a": "Tjarnarlundur 5c",
-   "gata": "Tjarnarlundur",
-   "pn": 600,
-   "teg": "Fjölbýli",
-   "m2": 88.0,
-   "herb": null,
-   "verd": 52900000,
-   "nr": 953088,
-   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/953088/953088_711780_1.jpg&size=560x420",
-   "solur": [
-    {
-     "s": "fs",
-     "id": 953088,
-     "url": "https://www.fsfasteignir.is/soluskra/eign/953088",
-     "verd": 52900000
-    }
-   ],
-   "o": 61
-  },
-  {
-   "a": "Keilusíða 4, íb. 201",
-   "gata": "Keilusíða",
-   "pn": 603,
-   "teg": "Fjölbýli",
-   "m2": 94.0,
-   "herb": null,
-   "verd": 49500000,
-   "nr": 953085,
-   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/953085/953085_650247_1.jpg&size=560x420",
-   "solur": [
-    {
-     "s": "fs",
-     "id": 953085,
-     "url": "https://www.fsfasteignir.is/soluskra/eign/953085",
-     "verd": 49500000
-    }
-   ],
-   "o": 62
-  },
-  {
-   "a": "Grænagata 10, íb. 101",
-   "gata": "Grænagata",
-   "pn": 600,
-   "teg": "Fjölbýli",
-   "m2": 155.0,
-   "herb": null,
-   "verd": 59900000,
-   "nr": 953083,
-   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/953083/953083_616265_1.jpg&size=560x420",
-   "solur": [
-    {
-     "s": "fs",
-     "id": 953083,
-     "url": "https://www.fsfasteignir.is/soluskra/eign/953083",
-     "verd": 59900000
     }
    ],
    "o": 63
@@ -1630,7 +1630,7 @@
    "o": 74
   },
   {
-   "a": "Lónsvegur",
+   "a": "Lónsvegur 9, íb. 203",
    "gata": "Lónsvegur",
    "pn": 604,
    "teg": "Fjölbýli",
@@ -1638,7 +1638,7 @@
    "herb": null,
    "verd": 66900000,
    "nr": 1171278,
-   "mynd": "https://api-beta.fasteignir.is/pictures/1171278/bf72ec10af7f59f941cb4318c22df543-640x400.jpg",
+   "mynd": "https://api-beta.fasteignir.is/pictures/1171278/bf72ec10af7f59f941cb4318c22df543-358x224.jpg",
    "solur": [
     {
      "s": "kasa",
@@ -2174,6 +2174,110 @@
    "o": 99
   },
   {
+   "a": "Lækjarmói 8, íb. 201",
+   "gata": "Lækjarmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 106.0,
+   "herb": 4,
+   "verd": 92900000,
+   "nr": 954533,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/954533/954533_812000_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 954533,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/954533",
+     "verd": 92900000
+    },
+    {
+     "s": "eignaver",
+     "id": 941656,
+     "url": "https://www.eignaver.is/soluskra/eign/941656",
+     "verd": 92900000
+    }
+   ],
+   "o": 100
+  },
+  {
+   "a": "Lækjarmói 6, íb. 503",
+   "gata": "Lækjarmói",
+   "pn": 603,
+   "teg": "Fjölbýli",
+   "m2": 94.0,
+   "herb": 2,
+   "verd": 92900000,
+   "nr": 954531,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/954531/954531_553004_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 954531,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/954531",
+     "verd": 92900000
+    },
+    {
+     "s": "eignaver",
+     "id": 938687,
+     "url": "https://www.eignaver.is/soluskra/eign/938687",
+     "verd": 92900000
+    }
+   ],
+   "o": 101
+  },
+  {
+   "a": "Hulduholt 11",
+   "gata": "Hulduholt",
+   "pn": 603,
+   "teg": "Raðhús",
+   "m2": 150.0,
+   "herb": 5,
+   "verd": 113900000,
+   "nr": 954530,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/954530/954530_375587_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 954530,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/954530",
+     "verd": 113900000
+    },
+    {
+     "s": "eignaver",
+     "id": 925459,
+     "url": "https://www.eignaver.is/soluskra/eign/925459",
+     "verd": null
+    }
+   ],
+   "o": 102
+  },
+  {
+   "a": "Brekkugata 36, íb. 701",
+   "gata": "Brekkugata",
+   "pn": 600,
+   "teg": "Fjölbýli",
+   "m2": 210.0,
+   "herb": 5,
+   "verd": 176000000,
+   "nr": 954528,
+   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/954528/954528_839560_1.jpg&size=560x420",
+   "solur": [
+    {
+     "s": "fs",
+     "id": 954528,
+     "url": "https://www.fsfasteignir.is/soluskra/eign/954528",
+     "verd": 176000000
+    },
+    {
+     "s": "eignaver",
+     "id": 848347,
+     "url": "https://www.eignaver.is/soluskra/eign/848347",
+     "verd": 176000000
+    }
+   ],
+   "o": 103
+  },
+  {
    "a": "Lækjarmói 8, íb. 404",
    "gata": "Lækjarmói",
    "pn": 603,
@@ -2197,7 +2301,7 @@
      "verd": 144900000
     }
    ],
-   "o": 100
+   "o": 104
   },
   {
    "a": "Lækjarmói 6, íb. 407",
@@ -2223,7 +2327,7 @@
      "verd": 73900000
     }
    ],
-   "o": 101
+   "o": 105
   },
   {
    "a": "Hulduholt 9",
@@ -2249,7 +2353,7 @@
      "verd": null
     }
    ],
-   "o": 102
+   "o": 106
   },
   {
    "a": "Lækjarmói 6, íb. 208",
@@ -2275,7 +2379,7 @@
      "verd": 69900000
     }
    ],
-   "o": 103
+   "o": 107
   },
   {
    "a": "Austurbyggð 16, efri hæð",
@@ -2301,7 +2405,7 @@
      "verd": 89900000
     }
    ],
-   "o": 104
+   "o": 108
   },
   {
    "a": "Lækjarmói 6, íb. 502",
@@ -2327,7 +2431,7 @@
      "verd": 94900000
     }
    ],
-   "o": 105
+   "o": 109
   },
   {
    "a": "Lautarmói 3, íb. 305",
@@ -2353,7 +2457,7 @@
      "verd": 94900000
     }
    ],
-   "o": 106
+   "o": 110
   },
   {
    "a": "Lautarmói 3, íb. 105",
@@ -2379,7 +2483,7 @@
      "verd": 92900000
     }
    ],
-   "o": 107
+   "o": 111
   },
   {
    "a": "Kjarnagata 61, íb. 209",
@@ -2405,7 +2509,7 @@
      "verd": 71900000
     }
    ],
-   "o": 108
+   "o": 112
   },
   {
    "a": "Lautarmói 1, íb. 301",
@@ -2431,7 +2535,7 @@
      "verd": 102900000
     }
    ],
-   "o": 109
+   "o": 113
   },
   {
    "a": "Jóninnuhagi 2, íb. 203",
@@ -2457,7 +2561,7 @@
      "verd": 69900000
     }
    ],
-   "o": 110
+   "o": 114
   },
   {
    "a": "Goðanes 3k, íb. 202",
@@ -2483,7 +2587,7 @@
      "verd": 147200000
     }
    ],
-   "o": 111
+   "o": 115
   },
   {
    "a": "Goðanes 3",
@@ -2511,7 +2615,7 @@
    ],
    "hopur": 4,
    "hopur_ord": "bil",
-   "o": 112
+   "o": 116
   },
   {
    "a": "Lækjarmói 8, íb. 402",
@@ -2537,7 +2641,7 @@
      "verd": 97900000
     }
    ],
-   "o": 113
+   "o": 117
   },
   {
    "a": "Hulduholt 7",
@@ -2563,7 +2667,7 @@
      "verd": null
     }
    ],
-   "o": 114
+   "o": 118
   },
   {
    "a": "Lækjarmói 6, íb. 501",
@@ -2589,7 +2693,7 @@
      "verd": 143900000
     }
    ],
-   "o": 115
+   "o": 119
   },
   {
    "a": "Hulduholt 2, íb. 103",
@@ -2628,7 +2732,7 @@
     }
    ],
    "likleg": true,
-   "o": 116
+   "o": 120
   },
   {
    "a": "Lækjarmói 8, íb. 303",
@@ -2654,7 +2758,7 @@
      "verd": 57900000
     }
    ],
-   "o": 117
+   "o": 121
   },
   {
    "a": "Hulduholt 5",
@@ -2678,110 +2782,6 @@
      "id": 938689,
      "url": "https://www.eignaver.is/soluskra/eign/938689",
      "verd": 113900000
-    }
-   ],
-   "o": 118
-  },
-  {
-   "a": "Lækjarmói 8, íb. 201",
-   "gata": "Lækjarmói",
-   "pn": 603,
-   "teg": "Fjölbýli",
-   "m2": 106.0,
-   "herb": 4,
-   "verd": 92900000,
-   "nr": 953087,
-   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/953087/953087_85155_1.jpg&size=560x420",
-   "solur": [
-    {
-     "s": "fs",
-     "id": 953087,
-     "url": "https://www.fsfasteignir.is/soluskra/eign/953087",
-     "verd": 92900000
-    },
-    {
-     "s": "eignaver",
-     "id": 941656,
-     "url": "https://www.eignaver.is/soluskra/eign/941656",
-     "verd": 92900000
-    }
-   ],
-   "o": 119
-  },
-  {
-   "a": "Lækjarmói 6, íb. 503",
-   "gata": "Lækjarmói",
-   "pn": 603,
-   "teg": "Fjölbýli",
-   "m2": 94.0,
-   "herb": 2,
-   "verd": 92900000,
-   "nr": 953086,
-   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/953086/953086_681463_1.jpg&size=560x420",
-   "solur": [
-    {
-     "s": "fs",
-     "id": 953086,
-     "url": "https://www.fsfasteignir.is/soluskra/eign/953086",
-     "verd": 92900000
-    },
-    {
-     "s": "eignaver",
-     "id": 938687,
-     "url": "https://www.eignaver.is/soluskra/eign/938687",
-     "verd": 92900000
-    }
-   ],
-   "o": 120
-  },
-  {
-   "a": "Hulduholt 11",
-   "gata": "Hulduholt",
-   "pn": 603,
-   "teg": "Raðhús",
-   "m2": 150.0,
-   "herb": 5,
-   "verd": 113900000,
-   "nr": 953084,
-   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/953084/953084_46001_1.jpg&size=560x420",
-   "solur": [
-    {
-     "s": "fs",
-     "id": 953084,
-     "url": "https://www.fsfasteignir.is/soluskra/eign/953084",
-     "verd": 113900000
-    },
-    {
-     "s": "eignaver",
-     "id": 925459,
-     "url": "https://www.eignaver.is/soluskra/eign/925459",
-     "verd": null
-    }
-   ],
-   "o": 121
-  },
-  {
-   "a": "Brekkugata 36, íb. 701",
-   "gata": "Brekkugata",
-   "pn": 600,
-   "teg": "Fjölbýli",
-   "m2": 210.0,
-   "herb": 5,
-   "verd": 176000000,
-   "nr": 953082,
-   "mynd": "https://www.fsfasteignir.is/thumb.php?file=fasteignir/953082/953082_250793_1.jpg&size=560x420",
-   "solur": [
-    {
-     "s": "fs",
-     "id": 953082,
-     "url": "https://www.fsfasteignir.is/soluskra/eign/953082",
-     "verd": 176000000
-    },
-    {
-     "s": "eignaver",
-     "id": 848347,
-     "url": "https://www.eignaver.is/soluskra/eign/848347",
-     "verd": 176000000
     }
    ],
    "o": 122
