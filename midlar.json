@@ -1,5 +1,5 @@
 {
- "uppfaert": "2027-01-01T20:50:59+00:00",
+ "uppfaert": "2027-01-01T21:01:01+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -272,14 +272,7 @@
    "robots": {
     "www.visir.is": "lesið (HTTP 200)"
    },
-   "lestur": {
-    "www.visir.is": {
-     "tokst": 2,
-     "mistokst": 0,
-     "bannad_robots": 0,
-     "sidasta_villa": null
-    }
-   },
+   "lestur": {},
    "nyjast_a_sidunni": "2027-01-01"
   }
  ]

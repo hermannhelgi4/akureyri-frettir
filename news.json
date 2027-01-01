@@ -1,5 +1,17 @@
 [
   {
+    "title": "Gul viðvörun og lokanir á vegum",
+    "link": "https://www.vikubladid.is/is/moya/news/gul-vidvorun-og-lokanir-a-vegum",
+    "summary": "Veðrið ætlar eitthvað að minna á sig með leiðindum næsta hálfa sólarhringinn eða svo og hefur lögreglan á Norðurlandi eystra sent frá sér yfirlýsingu vegna þess.",
+    "date": "2027-01-01T20:44:00+00:00",
+    "image": "https://www.vikubladid.is/static/news/sm/islensk-fonn.jpg",
+    "source": "Vikudagur",
+    "category": "Fréttamiðlar",
+    "cats": [
+      "Fréttir"
+    ]
+  },
+  {
     "title": "Gular viðvaranir og vegum lokað vegna snjóflóðahættu",
     "link": "https://www.visir.is/g/20272984469d/gular-vidvaranir-og-vegum-lokad-vegna-snjoflodahaettu",
     "summary": "Gular viðvaranir verða í gildi í kvöld og nótt á Ströndum og Norðurlandi, bæði vestra og eystra. Spáð er norðan hríð með talsverðri snjókomu, skafrenningi og versnandi færð. Bæði Öxnadalsheiði og Siglufjarðarvegi verður lokað klukkan 22:00 vegna snjóflóðahættu.",
@@ -1641,18 +1653,6 @@
     "date": "2026-12-26T11:30:11+00:00",
     "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/984461111_122151444165157116_5902053158884957146_n-1600x900.webp",
     "source": "Kaffið",
-    "category": "Fréttamiðlar",
-    "cats": [
-      "Fréttir"
-    ]
-  },
-  {
-    "title": "Aukin tækifæri til námsferða fyrir nemendur FSH",
-    "link": "https://www.vikubladid.is/is/moya/news/aukin-taekifaeri-til-namsferda-fyrir-nemendur-fsh",
-    "summary": "Framhaldsskólinn á Húsavík hefur fengið aðild að Erasmus+, menntaáætlun Evrópusambandsins. Aðildin auðveldar skólanum að sækja um styrki til alþjóðlegs samstarfs og skapar aukin tækifæri fyrir bæði nemendur og kennara til að sækja sér menntun og reynslu erlendis.",
-    "date": "2026-12-26T11:27:00+00:00",
-    "image": "https://www.vikubladid.is/static/news/sm/fsh.jpeg",
-    "source": "Vikudagur",
     "category": "Fréttamiðlar",
     "cats": [
       "Fréttir"
