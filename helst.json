@@ -126,49 +126,5 @@
     "date": "2026-12-31T10:48:01+00:00"
    }
   ]
- },
- {
-  "id": "6f2fd58b92",
-  "title": "Rúnar Smári Ásgeirsson er íþróttamaður Dalvíkurbyggðar 2026",
-  "summary": "Sundmaðurinn Rúnar Smári Ásgeirsson var útnefndur íþróttamaður Dalvíkurbyggðar 2026 við hátíðlega athöfn í Bergi þriðjudaginn 29. desember. Við sama tilefni",
-  "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/runarsmari-800x450.webp",
-  "first": "2026-12-30T13:37:46+00:00",
-  "last": "2026-12-31T08:14:54+00:00",
-  "sources": [
-   {
-    "source": "Kaffið",
-    "title": "Rúnar Smári Ásgeirsson er íþróttamaður Dalvíkurbyggðar",
-    "link": "https://kaffid.is/runar-smari-asgeirsson-er-ithrottamadur-dalvikurbyggdar",
-    "date": "2026-12-30T13:37:46+00:00"
-   },
-   {
-    "source": "Dal.is",
-    "title": "Rúnar Smári Ásgeirsson er íþróttamaður Dalvíkurbyggðar 2026",
-    "link": "https://dal.is/runar-smari-asgeirsson-er-ithrottamadur-dalvikurbyggdar-2026/",
-    "date": "2026-12-31T08:14:54+00:00"
-   }
-  ]
- },
- {
-  "id": "bce56ccd80",
-  "title": "Samherjar færðu öllum leik- og grunnskólabörnum í Eyjafjarðarsveit afmælisboli",
-  "summary": "Samherjar færðu öllum leik- og grunnskólabörnum í Eyjafjarðarsveit afmælisboli",
-  "image": "https://gkpvmvlqqxgaxbjntgwi.storage.supabase.co/storage/v1/object/public/media/958084114_1478290070630779_369296201692160899_n-1600x900.webp",
-  "first": "2026-12-30T14:08:25+00:00",
-  "last": "2026-12-30T14:36:00+00:00",
-  "sources": [
-   {
-    "source": "Kaffið",
-    "title": "Samherjar færðu öllum leik- og grunnskólabörnum í Eyjafjarðarsveit afmælisboli",
-    "link": "https://kaffid.is/samherjar-faerdu-ollum-leik-og-grunnskolabornum-i-eyjafjardarsveit-afmaelisboli",
-    "date": "2026-12-30T14:08:25+00:00"
-   },
-   {
-    "source": "Vikudagur",
-    "title": "Afmælisgjöf sem gleður yngstu kynslóðina í Eyjafjarðarsveit",
-    "link": "https://www.vikubladid.is/is/moya/news/afmaelisgjof-sem-gledur-yngstu-kynslodina-i-eyjafjardarsveit",
-    "date": "2026-12-30T14:36:00+00:00"
-   }
-  ]
  }
 ]
