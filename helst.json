@@ -1,5 +1,39 @@
 [
  {
+  "id": "88b868ff4d",
+  "title": "Stefán Pétur Hauksson lætur af störfum eftir 40 ár hjá Samherja",
+  "summary": "Stefán Pétur Hauksson, yfirvélstjóri á Vilhelm Þorsteinssyni EA-11, lætur af störfum um áramótin eftir 40 ára starfsferil hjá Samherja. Stefán ólst upp í…",
+  "image": "https://www.samherji.is/static/news/sm/sph-i-vaktklefa.jpg",
+  "first": "2026-12-31T09:40:00+00:00",
+  "last": "2027-01-01T06:00:00+00:00",
+  "sources": [
+   {
+    "source": "Samherji",
+    "title": "„Aldrei hvarflað að mér að fara í land“",
+    "link": "https://www.samherji.is/is/frettir/aldrei-hvarflad-ad-mer-ad-fara-i-land",
+    "date": "2026-12-31T09:40:00+00:00"
+   },
+   {
+    "source": "Vikudagur",
+    "title": "„Aldrei hvarflað að mér að fara í land“",
+    "link": "https://www.vikubladid.is/is/moya/news/aldrei-hvarflad-ad-mer-ad-fara-i-land",
+    "date": "2026-12-31T11:00:00+00:00"
+   },
+   {
+    "source": "Kaffið",
+    "title": "Stefán Pétur Hauksson lætur af störfum eftir 40 ár hjá Samherja",
+    "link": "https://kaffid.is/stefan-petur-hauksson-laetur-af-storfum-eftir-40-ar-hja-samherja",
+    "date": "2026-12-31T13:00:54+00:00"
+   },
+   {
+    "source": "Akureyri.net",
+    "title": "„Aldrei hvarflað að mér að fara í land“",
+    "link": "https://www.akureyri.net/is/moya/news/aldrei-hvarflad-ad-mer-ad-fara-i-land",
+    "date": "2027-01-01T06:00:00+00:00"
+   }
+  ]
+ },
+ {
   "id": "e62d62e4e2",
   "title": "Ný tækifæri og blómlegra sveitarfélag",
   "summary": "Berglind Ósk Guðmundsdóttir",
@@ -24,34 +58,6 @@
     "title": "Ný tækifæri og blómlegra sveitarfélag",
     "link": "https://www.vikubladid.is/is/moya/news/ny-taekifaeri-og-blomlegra-sveitarfelag",
     "date": "2026-12-31T17:07:00+00:00"
-   }
-  ]
- },
- {
-  "id": "7e73505666",
-  "title": "Stefán Pétur Hauksson lætur af störfum eftir 40 ár hjá Samherja",
-  "summary": "Stefán Pétur Hauksson, yfirvélstjóri á Vilhelm Þorsteinssyni EA-11, lætur af störfum um áramótin eftir 40 ára starfsferil hjá Samherja. Stefán ólst upp í…",
-  "image": "https://www.samherji.is/static/news/sm/sph-i-vaktklefa.jpg",
-  "first": "2026-12-31T09:40:00+00:00",
-  "last": "2026-12-31T13:00:54+00:00",
-  "sources": [
-   {
-    "source": "Samherji",
-    "title": "„Aldrei hvarflað að mér að fara í land“",
-    "link": "https://www.samherji.is/is/frettir/aldrei-hvarflad-ad-mer-ad-fara-i-land",
-    "date": "2026-12-31T09:40:00+00:00"
-   },
-   {
-    "source": "Vikudagur",
-    "title": "„Aldrei hvarflað að mér að fara í land“",
-    "link": "https://www.vikubladid.is/is/moya/news/aldrei-hvarflad-ad-mer-ad-fara-i-land",
-    "date": "2026-12-31T11:00:00+00:00"
-   },
-   {
-    "source": "Kaffið",
-    "title": "Stefán Pétur Hauksson lætur af störfum eftir 40 ár hjá Samherja",
-    "link": "https://kaffid.is/stefan-petur-hauksson-laetur-af-storfum-eftir-40-ar-hja-samherja",
-    "date": "2026-12-31T13:00:54+00:00"
    }
   ]
  },
