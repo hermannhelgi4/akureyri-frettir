@@ -4066,6 +4066,9 @@ def _fotbolti_links(page):
     return out
 
 
+FOTBOLTI_SKIP = re.compile(r"/bjarni-joh-\d", re.I)
+
+
 def collect_fotbolti(checked, known, by_link, budget=120):
     """Finnur greinar á fotbolti.net (forsíða og leit að Akureyri, Þór, KA og Þór/KA), les hverja nýja
     grein og heldur aðeins þeim sem fjalla um liðin. Ákvörðun er geymd svo grein sé lesin einu sinni."""
@@ -4090,6 +4093,9 @@ def collect_fotbolti(checked, known, by_link, budget=120):
             if u not in links:
                 links.append(u)
     key = lambda u: "fotbolti3:" + u
+    # Viðtalsröðin „Bjarni Jóh N“ (2027-01-01, Hermann): ekki Akureyrarfrétt – KA aðeins nefnt sem fyrra starf. Slóðir með „/bjarni-joh-<tala>“
+    # eru aldrei teknar með (líka næstu hlutar). Aðrar fréttir um Bjarna fara í gegnum síuna eins og venjulega.
+    links = [u for u in links if not FOTBOLTI_SKIP.search(u)]
     todo = [u for u in links if key(u) not in checked and allowed(u)][:budget]
     print("OK Fótbolti.net: %d greinar fundnar (forsíða og leit), %d nýjar til yfirlestrar" % (len(links), len(todo)))
 
