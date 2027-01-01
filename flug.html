@@ -183,7 +183,7 @@ function fmFind(label, extra) {
   return null;
 }
 function fmFig(label, extra) {
-  var m = fmFind(label, extra), v = (FM && FM.vara) || { mynd: "flugmyndir/flug.webp", alt: "Farþegaþota á lofti" }, u = m || v;
+  var m = fmFind(label, extra), v = (FM && FM.vara) || { mynd: "flug.webp", alt: "Vængur flugvélar yfir skýjunum við sólsetur" }, u = m || v;
   var fig = el("figure", "flm"), box = el("div", "flm-i"), i = el("img");
   i.width = 900; i.height = 450; i.decoding = "async"; i.loading = "lazy"; i.alt = u.alt || ""; i.src = u.mynd;
   i.onerror = function () { if (i.src.indexOf(v.mynd) < 0) { i.src = v.mynd; i.alt = v.alt || ""; USED[v.mynd] = v; credits(); } };

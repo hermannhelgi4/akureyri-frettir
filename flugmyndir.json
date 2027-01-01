@@ -1,7 +1,7 @@
 {
- "_lesa": "Myndir á spjöldum flugflipans (flug.html). Pörun óháð rithætti: nafn + rithaettir (lágstafir, án broddstafa). Skíðaferð til Madonna di Campiglio fær skíðamyndina (greint á athugasemd/slóð). Staður án myndar fær „vara“ og uppfærslan skrifar „VANTAR FLUGMYND: <staður>“. Myndirnar eru af Wikimedia Commons undir frjálsum leyfum (ljósmyndara getið). Stærð 900×450 webp.",
+ "_lesa": "Myndir á spjöldum flugflipans (flug.html). Pörun óháð rithætti: nafn + rithaettir (lágstafir, án broddstafa). Skíðaferð til Madonna di Campiglio fær skíðamyndina (greint á athugasemd/slóð). Staður án myndar fær „vara“ og uppfærslan skrifar „VANTAR FLUGMYND: <staður>“. Myndirnar eru af Wikimedia Commons undir frjálsum leyfum (ljósmyndara getið). Stærð 900×450 webp. Myndaskrárnar eru í rót repo-sins (t.d. london.webp).",
  "vara": {
-  "mynd": "flugmyndir/flug.webp",
+  "mynd": "flug.webp",
   "alt": "Vængur flugvélar yfir skýjunum við sólsetur",
   "ljosmyndari": "Matt01273",
   "leyfi": "CC BY-SA 4.0",
@@ -15,7 +15,7 @@
     "gatwick",
     "lundúnir"
    ],
-   "mynd": "flugmyndir/london.webp",
+   "mynd": "london.webp",
    "alt": "Tower Bridge og Thames í London að kvöldi",
    "ljosmyndari": "Ilya Grigorik",
    "leyfi": "CC BY-SA 3.0",
@@ -24,7 +24,7 @@
   "manchester": {
    "nafn": "Manchester",
    "rithaettir": [],
-   "mynd": "flugmyndir/manchester.webp",
+   "mynd": "manchester.webp",
    "alt": "Háhýsi í miðborg Manchester",
    "ljosmyndari": "ChrisClarke88",
    "leyfi": "CC BY-SA 4.0",
@@ -33,7 +33,7 @@
   "amsterdam": {
    "nafn": "Amsterdam",
    "rithaettir": [],
-   "mynd": "flugmyndir/amsterdam.webp",
+   "mynd": "amsterdam.webp",
    "alt": "Síki í Amsterdam",
    "ljosmyndari": "Diliff",
    "leyfi": "CC BY 2.5",
@@ -46,7 +46,7 @@
     "zuerich",
     "zürich"
    ],
-   "mynd": "flugmyndir/zurich.webp",
+   "mynd": "zurich.webp",
    "alt": "Grossmünster og Limmat-áin í Zürich",
    "ljosmyndari": "JoachimKohler-HB",
    "leyfi": "CC BY-SA 4.0",
@@ -57,7 +57,7 @@
    "rithaettir": [
     "oporto"
    ],
-   "mynd": "flugmyndir/porto.webp",
+   "mynd": "porto.webp",
    "alt": "Dom Luís I-brúin yfir Douro í Porto",
    "ljosmyndari": "Diego Delso",
    "leyfi": "CC BY-SA 3.0",
@@ -66,7 +66,7 @@
   "tenerife": {
    "nafn": "Tenerife",
    "rithaettir": [],
-   "mynd": "flugmyndir/tenerife.webp",
+   "mynd": "tenerife.webp",
    "alt": "Sólhlífar á strönd og blár sjór á Costa Adeje á Tenerife",
    "ljosmyndari": "dronepicr",
    "leyfi": "CC BY 2.0",
@@ -80,7 +80,7 @@
     "cracow",
     "krakau"
    ],
-   "mynd": "flugmyndir/krakow.webp",
+   "mynd": "krakow.webp",
    "alt": "Wawel-kastali við Vistula-ána í Kraká",
    "ljosmyndari": "Ingo Mehling",
    "leyfi": "CC BY-SA 4.0",
@@ -91,7 +91,7 @@
    "rithaettir": [
     "verona"
    ],
-   "mynd": "flugmyndir/verona.webp",
+   "mynd": "verona.webp",
    "alt": "Castelvecchio-brúin yfir Adige í Veróna",
    "ljosmyndari": "NorbertNagel",
    "leyfi": "CC BY-SA 4.0",
@@ -106,7 +106,7 @@
     "dolomites",
     "dólómítafjöll"
    ],
-   "mynd": "flugmyndir/madonna.webp",
+   "mynd": "madonna.webp",
    "alt": "Madonna di Campiglio í Dólómítafjöllum að vetri",
    "ljosmyndari": "Konrad Zieliński",
    "leyfi": "CC BY-SA 3.0",
