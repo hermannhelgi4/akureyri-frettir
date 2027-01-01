@@ -1,5 +1,5 @@
 {
- "uppfaert": "2027-01-01T13:10:58+00:00",
+ "uppfaert": "2027-01-01T13:41:00+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -263,7 +263,7 @@
    },
    "lestur": {
     "www.ruv.is": {
-     "tokst": 4,
+     "tokst": 1,
      "mistokst": 0,
      "bannad_robots": 0,
      "sidasta_villa": null
@@ -274,7 +274,7 @@
   {
    "midill": "Vísir",
    "veitur": {
-    "https://www.visir.is/rss/allt": "ok, 73 fréttir"
+    "https://www.visir.is/rss/allt": "ok, 77 fréttir"
    },
    "robots": {
     "www.visir.is": "lesið (HTTP 200)"
