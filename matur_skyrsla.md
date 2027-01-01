@@ -9,10 +9,12 @@
 ## Tillögur sem bíða samþykkis (matur_tillogur.json)
 
 - nýr: Leyni (nýr á lista Visit Akureyri)
+- hátíð: LYST nefndur í frétt um hátíð/opnunartíma
 - hátíð: Bautinn: hátíðartímar á heimasíðu
 - hátíð: Rub23: hátíðartímar á heimasíðu
 - hátíð: Pizzasmiðjan: hátíðartímar á heimasíðu
-- hátíð: LYST nefndur í frétt um hátíð/opnunartíma
+
+Nýjar tillögur í dag: Hátíðartímar á heimasíðu Bautinn; Hátíðartímar á heimasíðu Rub23; Hátíðartímar á heimasíðu Pizzasmiðjan
 
 ## Upptök hvers staðar
 
