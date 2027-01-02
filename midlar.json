@@ -1,13 +1,13 @@
 {
- "uppfaert": "2027-01-02T09:10:55+00:00",
+ "uppfaert": "2027-01-02T10:00:57+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
    "midill": "Akureyri.net",
    "straumur_virkar": true,
    "villa": null,
-   "nyjast": "2027-01-01",
-   "dagar": 1,
+   "nyjast": "2027-01-02",
+   "dagar": 0,
    "vidvorun": false
   },
   {
@@ -253,7 +253,7 @@
   {
    "midill": "RÚV",
    "veitur": {
-    "https://www.ruv.is/rss/frettir": "ok, 39 fréttir",
+    "https://www.ruv.is/rss/frettir": "ok, 40 fréttir",
     "https://www.ruv.is/rss/innlent": "ok, 39 fréttir",
     "https://www.ruv.is/rss/ithrottir": "ok, 40 fréttir",
     "https://www.ruv.is/rss/menning-og-daegurmal": "ok, 40 fréttir"
@@ -274,14 +274,14 @@
   {
    "midill": "Vísir",
    "veitur": {
-    "https://www.visir.is/rss/allt": "ok, 73 fréttir"
+    "https://www.visir.is/rss/allt": "ok, 74 fréttir"
    },
    "robots": {
     "www.visir.is": "lesið (HTTP 200)"
    },
    "lestur": {
     "www.visir.is": {
-     "tokst": 4,
+     "tokst": 1,
      "mistokst": 0,
      "bannad_robots": 0,
      "sidasta_villa": null
