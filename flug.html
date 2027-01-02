@@ -46,6 +46,11 @@
 .fbook .fb{display:flex;flex-direction:column;justify-content:space-between}
 .fbook .fb-p{font-size:13px;font-weight:600;color:var(--ink2)}
 .fcard .fbook .fbtn{width:100%;margin-top:6px;white-space:nowrap}
+.ftrips{list-style:none;margin:8px 0 0;padding:0}
+.ftrips li{border-top:1px solid var(--hair);padding:12px 0 4px}
+.ftrips li:first-child{border-top:0;padding-top:4px}
+.ftrips .when{margin-bottom:6px}
+.ftrips li.sold .when{color:var(--mute)}
 .legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--ink2);margin:8px 0}
 .legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:0}
 .wkrow{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin:10px 0}
@@ -228,10 +233,20 @@ function render() {
     var nx = nextFlight(byOp[op], T0);
     blocks.push({ key: nx != null ? nx : 1e15, node: calendar(op, byOp[op]) });
   });
+  // Sami aðili með fleiri en eina staka ferð á sama áfangastað (2027-01-02, t.d. Porto hjá Aventura): EITT spjald með öllum dögunum,
+  // næsta ferð efst. Raðast eftir fyrstu ferðinni. Ferðaraðir (vikulega) og ferðir sem tveir aðilar selja eru ekki sameinaðar.
+  var groups = {}, order = [];
   ALL.filter(function (f) { return f.kind !== "weekly"; }).forEach(function (f) {
     if (f.start == null || (f.last != null ? f.last : f.start) < T0) return; // ferð hverfur daginn eftir brottför
-    var nd = tripNext(f, T0);
-    blocks.push({ key: f.soldout ? 1e14 + nd : nd, node: trip(f) }); // uppseldar ferðir raðast neðst
+    var single = !(f.days && f.days.length) && !(f.book && f.book.length > 1);
+    var k = single ? f.operator + "|" + fmNorm(f.short || f.to) : "x" + order.length;
+    if (!groups[k]) { groups[k] = []; order.push(k); }
+    groups[k].push(f);
+  });
+  order.forEach(function (k) {
+    var g = groups[k].sort(function (a, b) { return tripNext(a, T0) - tripNext(b, T0); });
+    var open = g.filter(function (f) { return !f.soldout; }), nd = tripNext(open[0] || g[0], T0);
+    blocks.push({ key: open.length ? nd : 1e14 + nd, node: g.length > 1 ? trips(g) : trip(g[0]) }); // uppseldar ferðir raðast neðst
   });
   blocks.sort(function (a, b) { return a.key - b.key; });
   $("disclaimer").hidden = !blocks.length;
@@ -266,6 +281,32 @@ function trip(f) {
     c.appendChild(fb);
   } else if (f.link) { var a = el("a", "fbtn line", noArrow(f.linkText) || "Skoða"); a.href = f.link; a.target = "_blank"; a.rel = "noopener"; c.appendChild(a); }
   if (src(f)) c.appendChild(el("div", "src", "Heimild: " + src(f)));
+  return c;
+}
+
+// ---- Fleiri ferðir sama aðila á sama stað: eitt spjald, ein lína (dagar, staða, takki) á hverja ferð ----
+function pillTxt(dd) { return dd > 1 ? "Eftir " + dd + " daga" : dd === 1 ? "Á morgun" : dd === 0 ? "Í dag" : "Ferðin er hafin"; }
+function trips(g) {
+  var f0 = g[0], c = el("article", "fcard");
+  c.appendChild(fmFig(f0.short || f0.to, (f0.note || "") + " " + (f0.link || "")));
+  c.appendChild(el("div", "op", f0.operator + " · leiguflug"));
+  var h = el("h2"); h.appendChild(el("span", "", "Akureyri – " + f0.to)); c.appendChild(h);
+  c.appendChild(el("div", "meta", g.length + " ferðir"));
+  var ul = el("ul", "ftrips");
+  g.forEach(function (f) {
+    var li = el("li", f.soldout ? "sold" : ""), dd = Math.round((tripNext(f, T0) - T0) / DAY);
+    li.appendChild(el("div", "when", range(f)));
+    li.appendChild(el("span", "pill" + (dd > 0 && dd <= 14 ? " warm" : ""), pillTxt(dd)));
+    if (f.soldout) { li.appendChild(document.createTextNode(" ")); li.appendChild(el("span", "pill sold", "Uppselt")); }
+    if (f.times) li.appendChild(el("div", "meta", "Tímar: " + f.times));
+    if (f.price) li.appendChild(el("div", "meta", f.price)).style.fontWeight = "600";
+    if (f.note) li.appendChild(el("div", "meta", f.note));
+    if (f.link && !f.soldout) { var a = el("a", "fbtn line", noArrow(f.linkText) || "Skoða"); a.href = f.link; a.target = "_blank"; a.rel = "noopener"; li.appendChild(a); }
+    ul.appendChild(li);
+  });
+  c.appendChild(ul);
+  var hs = g.map(src).filter(function (x, i, a) { return x && a.indexOf(x) === i; });
+  if (hs.length) c.appendChild(el("div", "src", "Heimild: " + hs.join(" og ")));
   return c;
 }
 
