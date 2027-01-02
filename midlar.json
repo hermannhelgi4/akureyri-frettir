@@ -1,5 +1,5 @@
 {
- "uppfaert": "2027-01-02T10:00:57+00:00",
+ "uppfaert": "2027-01-02T10:11:00+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -274,14 +274,14 @@
   {
    "midill": "Vísir",
    "veitur": {
-    "https://www.visir.is/rss/allt": "ok, 74 fréttir"
+    "https://www.visir.is/rss/allt": "ok, 76 fréttir"
    },
    "robots": {
     "www.visir.is": "lesið (HTTP 200)"
    },
    "lestur": {
     "www.visir.is": {
-     "tokst": 1,
+     "tokst": 2,
      "mistokst": 0,
      "bannad_robots": 0,
      "sidasta_villa": null
