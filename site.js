@@ -344,7 +344,11 @@ function visit(view) {
     off = localStorage.getItem("ekkitelja") === "1";
   } catch (e) {}
   if (off) return;
-  function ping() { if (document.hidden) return; try { navigator.sendBeacon(API + "/visit", JSON.stringify({ i: id, v: view })); } catch (e) {} }
+  // Tækjategund (2027-01-02): aðeins s = sími, t = tölva, p = spjaldtölva. iPad segist oft vera Mac → Mac með snertiskjá telst spjaldtölva.
+  var ua = navigator.userAgent || "", touch = navigator.maxTouchPoints || 0;
+  var dt = /iPad|Tablet|PlayBook|Silk|Kindle/i.test(ua) || (/Android/i.test(ua) && !/Mobile/i.test(ua)) || (/Macintosh/i.test(ua) && touch > 1) ? "p"
+    : /Mobi|iPhone|iPod|Android|Windows Phone/i.test(ua) ? "s" : "t";
+  function ping() { if (document.hidden) return; try { navigator.sendBeacon(API + "/visit", JSON.stringify({ i: id, v: view, d: dt })); } catch (e) {} }
   ping(); setInterval(ping, 120000); document.addEventListener("visibilitychange", function () { if (!document.hidden) ping(); });
 }
 function alertBar(msg) {
