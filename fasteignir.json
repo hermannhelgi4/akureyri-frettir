@@ -226,7 +226,7 @@
    "herb": null,
    "verd": 51900000,
    "nr": 1177543,
-   "mynd": "https://api-beta.fasteignir.is/pictures/1177543/3647b77fd426ddcb5e04abfa38dccd50-640x400.jpg",
+   "mynd": "https://api-beta.fasteignir.is/pictures/1177543/3647b77fd426ddcb5e04abfa38dccd50-358x224.jpg",
    "solur": [
     {
      "s": "kaupa",
@@ -1630,7 +1630,7 @@
    "o": 74
   },
   {
-   "a": "Lónsvegur 9, íb. 203",
+   "a": "Lónsvegur",
    "gata": "Lónsvegur",
    "pn": 604,
    "teg": "Fjölbýli",
@@ -1638,7 +1638,7 @@
    "herb": null,
    "verd": 66900000,
    "nr": 1171278,
-   "mynd": "https://api-beta.fasteignir.is/pictures/1171278/bf72ec10af7f59f941cb4318c22df543-358x224.jpg",
+   "mynd": "https://api-beta.fasteignir.is/pictures/1171278/bf72ec10af7f59f941cb4318c22df543-640x400.jpg",
    "solur": [
     {
      "s": "kasa",
