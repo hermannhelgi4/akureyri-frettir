@@ -544,7 +544,14 @@ var sides = AB.sides = function (e) { var p = (e.title || "").split(" – "); re
 function fiba(e) { return e.fiba || (((e.live || "").match(/\/u\/KKI\/(\d+)/) || [])[1]) || ""; }
 function liveWindow(e) { var ms = startOf(e) - nowUTC().getTime(); return e.time && ms <= 9e5 && ms > -108e5; }
 // Bein staða (handbolti: hbstatz gegnum /hb; körfubolti: FIBA gegnum /kki) aðeins fyrir leiki sem eru að hefjast eða í gangi
+// Íshokkí í gangi (2027-01-02): engin bein gögn (stats.iihf.com leyfir ekki sjálfvirkan lestur) – leikur telst í gangi frá upphafi í 2,5 klst. ef engin úrslit.
+// Aðeins tengill á beina stöðu IIHF (karlar 99, konur 100). Engin markatala sýnd.
+var IH_LIVE_MS = 2.5 * 3600e3, IH_URL = { Karlar: "https://stats.iihf.com/ihi/99/index.html", Konur: "https://stats.iihf.com/ihi/100/index.html" }, ihSeen = {};
+function ihLive(e) { if (e.sport !== "Íshokkí" || e.res || !e.time) return false; var ms = nowUTC().getTime() - startOf(e); return ms >= 0 && ms < IH_LIVE_MS; }
 AB.pollLive = function (games, cb) {
+  // íshokkí: teikna aftur þegar leikur byrjar eða 2,5 klst. eru liðnar (spjaldið skiptir um stöðu án endurhleðslu)
+  var ihc = false; games.forEach(function (e) { if (e.sport !== "Íshokkí") return; var k = e.start + e.time + e.title, v = ihLive(e) && !/frestað|aflýst/i.test(e.note || ""); if (k in ihSeen && ihSeen[k] !== v) ihc = true; ihSeen[k] = v; });
+  if (ihc) cb();
   var need = games.filter(function (e) { return !e.res && liveWindow(e); });
   if (need.some(function (e) { return e.sport === "Handbolti"; }) && Date.now() - hbT > 25000) {
     hbT = Date.now();
@@ -564,6 +571,7 @@ var gState = AB.gState = function (e) {
   if (hb && hb.st === "finished") return { k: "fin", h: hb.h, a: hb.a };
   if (bb && bb.st === "finished") return { k: "fin", h: bb.h, a: bb.a };
   if (e.res) { var p = e.res.split("–"); return { k: "fin", h: (p[0] || "").trim(), a: (p[1] || "").trim() }; }
+  if (ihLive(e)) return { k: "live", ih: true, txt: "Í gangi" };
   if (liveWindow(e) && startOf(e) <= nowUTC().getTime()) return { k: "next", started: true };
   return { k: "next" };
 };
@@ -571,24 +579,25 @@ AB.gameRank = { live: 0, next: 1, post: 2, fin: 3 };
 // Leikjaspjald: íþrótt og kyn sem merki, lið, staða, deild og völlur
 AB.gameCard = function (e, opt) {
   opt = opt || {};
-  var t0 = ymd(nowUTC()), g = gState(e), s = sides(e), a = el("a", "game"); a.href = e.live || e.link || "ithrottir.html"; a.target = "_blank"; a.rel = "noopener";
+  var t0 = ymd(nowUTC()), g = gState(e), s = sides(e), a = el("a", "game"); a.href = (g.ih && (IH_URL[e.gender] || IH_URL.Karlar)) || e.live || e.link || "ithrottir.html"; a.target = "_blank"; a.rel = "noopener";
   var tags = el("div", "tags");
   tags.appendChild(el("span", "tag", (SPORT_ICON[e.sport] || "") + " " + e.sport));
   if (e.gender) tags.appendChild(el("span", "tag g", e.gender));
   if (gameMine(e)) tags.appendChild(el("span", "tag mine", "Mitt lið"));
-  if (g.k === "live") tags.appendChild(el("span", "tag live", "Í gangi"));
+  if (g.k === "live") tags.appendChild(el("span", "tag live" + (g.ih ? " ih" : ""), "Í gangi"));
   a.appendChild(tags);
   var tm = el("div", "teams"), win = g.k === "fin" ? (+g.h > +g.a ? 0 : +g.a > +g.h ? 1 : -1) : -1;
   [0, 1].forEach(function (i) {
     var row = el("div", "tm" + (win >= 0 && win !== i ? " lose" : "")); row.appendChild(crest(s[i], e.sport)); row.appendChild(el("span", "", s[i])); tm.appendChild(row);
-    tm.appendChild(el("div", "sc" + (g.k === "live" ? " live" : ""), g.k === "live" || g.k === "fin" ? String(i ? g.a : g.h) : (i === 0 ? (e.time || "") : "")));
+    tm.appendChild(el("div", "sc" + (g.k === "live" && !g.ih ? " live" : ""), (g.k === "live" && !g.ih) || g.k === "fin" ? String(i ? g.a : g.h) : (i === 0 ? (e.time || "") : ""))); // íshokkí í gangi: upphafstími, engin markatala
   });
   a.appendChild(tm);
   var info = (e.note || "").split(" · ").filter(function (x) { return x && x !== "Heimaleikur" && x !== "Útileikur" && !/frestað|aflýst/i.test(x); }).slice(0, 2).join(" · ");
   var day = e.start.slice(0, 10), dl = day === t0 ? "Í dag" : (opt.withDate ? AB.dayHead(day) : "");
-  var st = g.k === "live" ? el("div", "gst live", g.txt) : g.k === "fin" ? el("div", "gst", "Lokið" + (opt.withDate && day !== t0 ? " " + AB.dayHead(day).toLowerCase() : "") + (info ? " · " + info : ""))
+  var st = g.k === "live" ? el("div", "gst live" + (g.ih ? " ih" : ""), g.txt + (g.ih && info ? " · " + info : "")) : g.k === "fin" ? el("div", "gst", "Lokið" + (opt.withDate && day !== t0 ? " " + AB.dayHead(day).toLowerCase() : "") + (info ? " · " + info : ""))
     : g.k === "post" ? el("div", "gst", g.txt + " · nýr tími kemur síðar") : el("div", "gst", [dl, info].filter(Boolean).join(" · "));
   a.appendChild(st);
+  if (g.ih) { a.appendChild(el("span", "livebtn", "Í beinni ›")); a.setAttribute("aria-label", s[0] + " – " + s[1] + ", í gangi. Opna beina stöðu á vef IIHF"); }
   return a;
 };
 

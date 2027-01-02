@@ -111,6 +111,10 @@ html{scroll-padding-top:calc(var(--navbar-h) + 12px)}
 .sc.live{color:var(--amber)}
 .gst{font-size:13px;color:var(--mute);margin-top:6px}
 .gst.live{color:var(--amber);font-weight:600}
+/* Íshokkí í gangi (2027-01-02): rautt merki + takki á beina stöðu IIHF */
+.tag.live.ih{background:var(--brand-red);color:#fff}.gst.live.ih{color:var(--brand-red)}
+.livebtn{display:inline-flex;align-items:center;min-height:40px;margin-top:10px;padding:0 16px;border-radius:999px;background:var(--brand-red);color:#fff;font-weight:700;font-size:14px;text-decoration:none}
+.game:hover .livebtn,.game:focus-visible .livebtn{filter:brightness(.92)}
 .gv{font-size:13px;color:var(--mute)}
 
 /* Staðan */

@@ -619,7 +619,7 @@ PRIVACY_HTML = """<!doctype html><html lang="is"><head><meta charset="utf-8"><me
 </head><body>
 <div id="site-header"></div>
 <main class="wrap">
-<div class="page-h"><h1>Persónuverndarstefna Hjarta Akureyrar</h1><p class="pp-date">Síðast uppfært: 9. desember 2026</p></div>
+<div class="page-h"><h1>Persónuverndarstefna Hjarta Akureyrar</h1><p class="pp-date">Síðast uppfært: 2. janúar 2027</p></div>
 <article class="prose" style="margin-top:8px">
 <h2 id="stutt">Í stuttu máli</h2>
 <p>Hjarta Akureyrar safnar fréttum, viðburðum, íþróttaleikjum, flugi og öðru efni um Akureyri á einn stað. Við biðjum aldrei um nafn, netfang, kennitölu eða innskráningu, og við seljum hvorki né afhendum upplýsingar um notendur. Þessi stefna lýsir hvaða upplýsingar verða til þegar þú notar vefinn, í hvaða tilgangi og hver réttindi þín eru samkvæmt lögum nr. 90/2018 um persónuvernd og vinnslu persónuupplýsinga.</p>
@@ -631,7 +631,7 @@ PRIVACY_HTML = """<!doctype html><html lang="is"><head><meta charset="utf-8"><me
 <tr><td>Hvaða síða er opin og hvenær</td><td>Sjá hvaða hlutar eru notaðir</td><td>Í talningarkerfi okkar</td></tr>
 <tr><td>Smellur á frétt eða tilboð</td><td>Sýna „Mest lesið“ og vita hvað er vinsælt</td><td>Í talningarkerfi okkar, án auðkennis</td></tr>
 </tbody></table></div>
-<p>Auðkennið er búið til af handahófi í vafranum og tengist hvorki nafni né netfangi. Við vistum hvorki IP-tölu né staðsetningu og búum ekki til persónusnið. Vefurinn safnar ekki staðsetningu, tengiliðum, myndum eða hljóði.</p>
+<p>Auðkennið er búið til af handahófi í vafranum og tengist hvorki nafni né netfangi. Við skráum líka hvort tækið er sími, tölva eða spjaldtölva, en ekki gerð tækisins eða vafrans. Við vistum hvorki IP-tölu né staðsetningu og búum ekki til persónusnið. Vefurinn safnar ekki staðsetningu, tengiliðum, myndum eða hljóði.</p>
 <h2 id="kokur">Vefkökur og geymsla í vafranum</h2>
 <p>Vefurinn notar engar auglýsinga- eða rakningarkökur. Hann geymir aðeins smáar stillingar í vafranum þínum (localStorage) svo vefurinn muni val þitt: ljóst eða dökkt útlit, liðin sem þú hefur valið („Mín lið“), svar þitt við spurningu vikunnar og nafnlausa auðkennið sem notað er við talningu. Þessar upplýsingar fara ekki frá tækinu nema auðkennið við talningu. Þú getur eytt þeim hvenær sem er með því að hreinsa gögn vefsins í vafranum.</p>
 <h2 id="thjonusta">Þjónusta annarra fyrirtækja</h2>
@@ -1995,8 +1995,13 @@ ISHOKKI_MON = {"jan": 1, "feb": 2, "mar": 3, "apr": 4, "maí": 5, "mai": 5, "jú
 ISHOKKI_HALL = {"Skautasvellið Egilshöll": "Egilshöll"}  # sama heiti og áður
 
 
-def ishokki_parse(page, gender, comp, link):
-    """Les leikjadagskrá ishokki.is. Úrslit aðeins ef markatalan er birt (<h4>)."""
+IHI_FINAL_MIN = 150  # 2,5 klst.: markatala verður ekki lokaúrslit fyrr (nema síðan segi skýrt „lokið“) – annars gæti staða í miðjum leik orðið „úrslit“
+
+
+def ishokki_parse(page, gender, comp, link, now=None):
+    """Les leikjadagskrá ishokki.is. Úrslit aðeins ef markatalan er birt (<h4>) OG annaðhvort eru 2,5 klst. liðnar frá upphafi
+    eða röðin segir skýrt að leik sé lokið („Leik lokið“, „Lokið“, „Final“). now = núna í UTC (íslenskur tími), til prófunar."""
+    now = now or datetime.now(timezone.utc).replace(tzinfo=None)
     out = []
     for r in page.split("<div class='row'>")[1:]:
         tm = re.search(r"class='time'>\s*(\d{1,2})\.\s*([^\s<]+)\s+(\d{4})\s+kl\.?\s*(\d{1,2}):(\d{2})", r)
@@ -2016,6 +2021,11 @@ def ishokki_parse(page, gender, comp, link):
             sc = re.findall(r"<span[^>]*>\s*(\d{1,2})\s*</span>", h4.group(1))
             if len(sc) == 2:
                 rh, ra = sc
+        if rh:
+            start = datetime(int(tm.group(3)), mon, int(tm.group(1)), int(tm.group(4)), int(tm.group(5)))
+            said_final = re.search(r"(?i)\b(?:leik\s+)?loki[ðd]\b|\bfinal\b", re.sub(r"<[^>]+>", " ", r))
+            if not said_final and now < start + timedelta(minutes=IHI_FINAL_MIN):
+                rh = ra = ""  # leikur í gangi (eða nýhafinn): engin úrslit enn
         out.append({"sport": "Íshokkí", "gender": gender, "comp": comp,
                     "date": "%s-%02d-%02d" % (tm.group(3), mon, int(tm.group(1))),
                     "time": "%02d:%s" % (int(tm.group(4)), tm.group(5)),
@@ -4955,7 +4965,21 @@ def ishokki_prof():
     if E3[0].get("res"):
         bad += 1
         print("VILLA: fréttir stangast á – engin úrslit áttu að koma, fékk %r" % E3[0].get("res"))
-    print("Sjálfprófanir íshokkíúrslita: %d villur af 6" % bad)
+    # ishokki.is: markatala í miðjum leik er EKKI úrslit fyrr en 2,5 klst. eftir upphaf (nema „Leik lokið“)
+    def row(score, extra=""):
+        return ("<div class='row'><div class='location'>Skautahöllin á Akureyri</div><div class='time'>2. jan 2027 kl.16:45</div>"
+                "<p>U20</p><p>SA</p><div class='results'><h4><span>%s</span><span>-</span><span>%s</span></h4>%s</div></div>" % (score[0], score[1], extra))
+    for now_, extra, want, txt in [(datetime(2027, 1, 2, 17, 30), "", "", "í miðjum leik (45 mín.)"),
+                                  (datetime(2027, 1, 2, 19, 14), "", "", "2 klst. 29 mín. eftir upphaf"),
+                                  (datetime(2027, 1, 2, 19, 15), "", "2", "2,5 klst. eftir upphaf"),
+                                  (datetime(2027, 1, 2, 18, 40), "<p>Leik lokið</p>", "2", "síðan segir „Leik lokið“"),
+                                  (datetime(2027, 1, 2, 16, 0), "", "", "fyrir leik")]:
+        g = ishokki_parse(row(("2", "5"), extra), "Karlar", "Toppdeild karla", "x", now=now_)
+        got = g[0]["rh"] if g else None
+        if got != want:
+            bad += 1
+            print("VILLA: ishokki.is %s: fékk rh=%r, átti að vera %r" % (txt, got, want))
+    print("Sjálfprófanir íshokkíúrslita: %d villur af 11" % bad)
     return 1 if bad else 0
 
 
