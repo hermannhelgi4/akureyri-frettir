@@ -20,6 +20,11 @@
    "nafn": "Hvammur",
    "url": "https://www.kaupa.is/soluskra"
   },
+  "v345": {
+   "nafn": "Betri Stofan",
+   "url": "https://fasteignir.visir.is/realestate/view/345",
+   "visir": true
+  },
   "v213": {
    "nafn": "Borg",
    "url": "https://fastborg.is",
@@ -43,11 +48,6 @@
   "v246": {
    "nafn": "Fasteignaland",
    "url": "https://fasteignir.visir.is/realestate/view/246",
-   "visir": true
-  },
-  "v345": {
-   "nafn": "Betri Stofan",
-   "url": "https://fasteignir.visir.is/realestate/view/345",
    "visir": true
   },
   "v274": {
@@ -226,7 +226,7 @@
    "herb": null,
    "verd": 51900000,
    "nr": 1177543,
-   "mynd": "https://api-beta.fasteignir.is/pictures/1177543/3647b77fd426ddcb5e04abfa38dccd50-358x224.jpg",
+   "mynd": "https://api-beta.fasteignir.is/pictures/1177543/3647b77fd426ddcb5e04abfa38dccd50-640x400.jpg",
    "solur": [
     {
      "s": "kaupa",
@@ -9193,8 +9193,8 @@
     },
     {
      "s": "v345",
-     "id": 1172484,
-     "url": "https://fasteignir.visir.is/property/1172484",
+     "id": 1177971,
+     "url": "https://fasteignir.visir.is/property/1177971",
      "verd": 105000000
     }
    ],
@@ -10191,7 +10191,7 @@
    "herb": null,
    "verd": 29600000,
    "nr": 1108997,
-   "mynd": "https://api-beta.fasteignir.is/pictures/1108997/075697fa26751330f8b062b594ede11b-358x224.jpg",
+   "mynd": "https://api-beta.fasteignir.is/pictures/1108997/49eaeee630fd6cc98e4d22d64658cadb-358x224.jpg",
    "solur": [
     {
      "s": "eignaver",
