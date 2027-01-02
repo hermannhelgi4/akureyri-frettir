@@ -546,6 +546,7 @@ function liveWindow(e) { var ms = startOf(e) - nowUTC().getTime(); return e.time
 // Bein staða (handbolti: hbstatz gegnum /hb; körfubolti: FIBA gegnum /kki) aðeins fyrir leiki sem eru að hefjast eða í gangi
 // Íshokkí í gangi (2027-01-02): engin bein gögn (stats.iihf.com leyfir ekki sjálfvirkan lestur) – leikur telst í gangi frá upphafi í 2,5 klst. ef engin úrslit.
 // Aðeins tengill á beina stöðu IIHF (karlar 99, konur 100). Engin markatala sýnd.
+// Leiknir íshokkíleikir (lokið) opna líka síðu IIHF (2027-01-02, Hermann); leikir sem eru ekki byrjaðir halda sínum tengli.
 var IH_LIVE_MS = 2.5 * 3600e3, IH_URL = { Karlar: "https://stats.iihf.com/ihi/99/index.html", Konur: "https://stats.iihf.com/ihi/100/index.html" }, ihSeen = {};
 function ihLive(e) { if (e.sport !== "Íshokkí" || e.res || !e.time) return false; var ms = nowUTC().getTime() - startOf(e); return ms >= 0 && ms < IH_LIVE_MS; }
 AB.pollLive = function (games, cb) {
@@ -579,7 +580,7 @@ AB.gameRank = { live: 0, next: 1, post: 2, fin: 3 };
 // Leikjaspjald: íþrótt og kyn sem merki, lið, staða, deild og völlur
 AB.gameCard = function (e, opt) {
   opt = opt || {};
-  var t0 = ymd(nowUTC()), g = gState(e), s = sides(e), a = el("a", "game"); a.href = (g.ih && (IH_URL[e.gender] || IH_URL.Karlar)) || e.live || e.link || "ithrottir.html"; a.target = "_blank"; a.rel = "noopener";
+  var t0 = ymd(nowUTC()), g = gState(e), s = sides(e), a = el("a", "game"); a.href = (e.sport === "Íshokkí" && (g.ih || g.k === "fin") && (IH_URL[e.gender] || IH_URL.Karlar)) || e.live || e.link || "ithrottir.html"; a.target = "_blank"; a.rel = "noopener";
   var tags = el("div", "tags");
   tags.appendChild(el("span", "tag", (SPORT_ICON[e.sport] || "") + " " + e.sport));
   if (e.gender) tags.appendChild(el("span", "tag g", e.gender));

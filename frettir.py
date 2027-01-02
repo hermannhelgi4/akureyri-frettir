@@ -2499,6 +2499,48 @@ def fiba_url(fiba, home, away, day, today):
     return ""
 
 
+def handvirk_urslit(path="urslit_handvirk.json"):
+    """Úrslit sem Hermann gefur upp (2027-01-02): {(íþrótt, kyn, dagur, heimalið, útilið): (h, ú)}."""
+    out = {}
+    try:
+        rows = json.load(open(path, encoding="utf-8")).get("urslit", [])
+    except FileNotFoundError:
+        return out
+    except Exception as e:
+        print("X  urslit_handvirk.json ólæsileg (%s)" % e)
+        return out
+    for r in rows:
+        m = re.fullmatch(r"\s*(\d{1,3})\s*[-–:]\s*(\d{1,3})\s*", str(r.get("urslit") or ""))
+        if m and r.get("dagur") and r.get("heimalid") and r.get("utilid"):
+            out[(r.get("ithrott"), r.get("kyn"), r["dagur"], r["heimalid"].strip(), r["utilid"].strip())] = (m.group(1), m.group(2))
+    return out
+
+
+def apply_handvirk(fresh, events, man):
+    """Handvirk úrslit á leiki án opinberra úrslita. Opinber úrslit gilda alltaf; ef þau stangast á → VIÐVÖRUN."""
+    if not man:
+        return
+    for m in fresh:
+        k = (m.get("sport"), m.get("gender"), m.get("date"), m.get("home"), m.get("away"))
+        if k not in man:
+            continue
+        h, a = man[k]
+        if m.get("rh") and m.get("ra"):
+            if (str(m["rh"]), str(m["ra"])) != (h, a):
+                print("VIÐVÖRUN Úrslit stangast á: %s %s %s %s – %s: opinber %s–%s, handvirk %s–%s (opinber gildir)" % (k[0], k[1], k[2], k[3], k[4], m["rh"], m["ra"], h, a))
+        else:
+            m["rh"], m["ra"] = h, a
+            print("   Handvirk úrslit: %s %s %s %s – %s %s–%s" % (k[0], k[1], k[2], k[3], k[4], h, a))
+    for e in events:
+        try:
+            home, away = [x.strip() for x in e["title"].split(" – ")]
+        except (KeyError, ValueError):
+            continue
+        k = (e.get("sport"), e.get("gender"), e.get("start"), home, away)
+        if k in man and not e.get("res"):
+            e["res"] = "%s–%s" % man[k]
+
+
 def collect_sports(old, today):
     hb_date, hb_urls = hbstatz_live()
     fiba = fiba_matches()
@@ -2530,6 +2572,9 @@ def collect_sports(old, today):
             events += [e for e in lst if e.get("end", "") >= cutoff]
         else:
             fresh += lst
+
+    man = handvirk_urslit()
+    apply_handvirk(fresh, events, man)
 
     def played(m):
         return bool(m["rh"] and m["ra"]) and m["date"] <= t0
@@ -2603,6 +2648,7 @@ def collect_sports(old, today):
             continue
         seen.add(k)
         uniq.append(e)
+    apply_handvirk([], uniq, man)  # leikir sem haldið var í (heimild brást) fá líka handvirk úrslit
     try:
         with open("news.json", encoding="utf-8") as f:
             ihi_results_from_news(uniq, json.load(f), today)
@@ -2615,7 +2661,7 @@ def collect_sports(old, today):
 # Íshokkíúrslit úr fréttum (2026-12-14): stats.iihf.com lokar á sjálfvirkan lestur (robots.txt → 403 síðan ~2.12.), svo leikir sem
 # haldið er í fá engin úrslit. Staðbundnir miðlar segja frá úrslitunum („Lokatölur urðu 6-1“, „töpuðu 1-6 fyrir SR-ingum“).
 # Úrslit eru aðeins sett ef EIN frétt (0–3 dögum eftir leik) nefnir mótherjann, eitt kyn, eina markatölu og skýrt sigur EÐA tap.
-IHI_OPP = {"SR": r"\bSR\b|SR-ing|Skautafélag\w* Reykjavíkur", "Fjölnir": r"Fjölni"}
+IHI_OPP = {"SR": r"\bSR\b|SR-ing|Skautafélag\w* Reykjavíkur", "Fjölnir": r"Fjölni", "U20": r"\bU[- ]?20\b"}
 IHI_NEWS_SRC = {"Akureyri.net", "Skautafélag Akureyrar", "Vikudagur", "Kaffið", "RÚV", "Vísir", "mbl.is"}
 _IHI_WIN = re.compile(r"\b(?:sigur|sigri|sigraði|sigruðu|vann|vannst|unnu|lögðu)\b", re.I)
 _IHI_LOSS = re.compile(r"\b(?:tap|töpuðu|tapaði|tapið|lutu|biðu lægri)\b", re.I)
@@ -4979,7 +5025,23 @@ def ishokki_prof():
         if got != want:
             bad += 1
             print("VILLA: ishokki.is %s: fékk rh=%r, átti að vera %r" % (txt, got, want))
-    print("Sjálfprófanir íshokkíúrslita: %d villur af 11" % bad)
+    # U20 (2027-01-02): útileikur gegn U20-landsliðinu, SA vann 10-2 → 2–10
+    E4 = [ev("U20 – SA", "Karlar", "2027-01-02")]
+    ihi_results_from_news(E4, [nw("SA Víkingar unnu stórsigur", "SA Víkingar unnu U20-landsliðið 10-2 í Toppdeild karla í íshokkí í kvöld.", "2027-01-02T21:00:00+00:00")], date(2027, 1, 4))
+    if E4[0].get("res") != "2–10":
+        bad += 1
+        print("VILLA: U20 – SA átti að fá 2–10 úr frétt, fékk %r" % E4[0].get("res"))
+    # handvirk úrslit: sett ef opinber vantar; opinber gilda ef þau eru til
+    man = {("Íshokkí", "Karlar", "2027-01-02", "U20", "SA"): ("2", "10")}
+    F1 = [{"sport": "Íshokkí", "gender": "Karlar", "date": "2027-01-02", "home": "U20", "away": "SA", "rh": "", "ra": ""}]
+    F2 = [{"sport": "Íshokkí", "gender": "Karlar", "date": "2027-01-02", "home": "U20", "away": "SA", "rh": "3", "ra": "10"}]
+    E5 = [ev("U20 – SA", "Karlar", "2027-01-02")]
+    apply_handvirk(F1, E5, man)
+    apply_handvirk(F2, [], man)
+    if (F1[0]["rh"], F1[0]["ra"]) != ("2", "10") or E5[0].get("res") != "2–10" or (F2[0]["rh"], F2[0]["ra"]) != ("3", "10"):
+        bad += 1
+        print("VILLA: handvirk úrslit: %r %r %r" % (F1[0], E5[0].get("res"), F2[0]))
+    print("Sjálfprófanir íshokkíúrslita: %d villur af 13" % bad)
     return 1 if bad else 0
 
 

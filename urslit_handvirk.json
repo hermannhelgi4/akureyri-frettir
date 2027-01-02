@@ -1,0 +1,6 @@
+{
+ "_lysing": "Úrslit sem Hermann gefur upp (frettir.py handvirk_urslit). Sett á leikinn ef opinber úrslit vantar; opinber úrslit (t.d. ishokki.is) taka við þegar þau koma og VIÐVÖRUN í log ef þau stangast á. úrslit = heimalið–útilið.",
+ "urslit": [
+  {"ithrott": "Íshokkí", "kyn": "Karlar", "dagur": "2027-01-02", "heimalid": "U20", "utilid": "SA", "urslit": "2–10"}
+ ]
+}
