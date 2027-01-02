@@ -132,10 +132,6 @@
    "lm": "2024-08-16T11:46:08Z",
    "ak": false
   },
-  "hlutastarf-sem-hentar-med-nami": {
-   "lm": "2026-11-20T12:26:49Z",
-   "ak": false
-  },
   "general-application": {
    "lm": "2026-04-21T17:01:01Z",
    "ak": false
@@ -459,10 +455,6 @@
    "lm": "2026-11-30T13:51:02Z",
    "ak": false
   },
-  "fjolbreytt-starf-fyrir-snyrtifrding": {
-   "lm": "2026-12-14T15:59:20Z",
-   "ak": false
-  },
   "ert-thu-frabr-rafvirki": {
    "lm": "2026-12-03T10:14:53Z",
    "ak": false
@@ -627,10 +619,6 @@
    "lm": "2026-12-09T15:54:26Z",
    "ak": false
   },
-  "serfrdingur-i-tkni-og-virknisprofunum-2": {
-   "lm": "2026-12-10T11:00:29Z",
-   "ak": false
-  },
   "fulltrui-i-bakvinnslu-eimskips-a-austurlandi": {
    "lm": "2026-12-10T15:15:49Z",
    "ak": false
@@ -777,10 +765,6 @@
   },
   "starfsfolk-i-felagslega-heimathjonustu-10": {
    "lm": "2026-12-14T14:12:20Z",
-   "ak": false
-  },
-  "verkefnastjori-i-byggingar-og-mannvirkjagerd-project-manager-in-construction": {
-   "lm": "2026-12-14T14:32:22Z",
    "ak": false
   },
   "starfsmadur-i-textilflokkun-fullt-starf": {
@@ -1157,10 +1141,6 @@
   },
   "skola-og-fristundalidi-vidistadaskoli-9": {
    "lm": "2026-12-18T14:35:57Z",
-   "ak": false
-  },
-  "skola-og-fristundalidi-skardshlidarskoli-13": {
-   "lm": "2026-12-18T14:39:52Z",
    "ak": false
   },
   "sumarstorf-2027": {
@@ -1881,7 +1861,7 @@
    "ak": false
   },
   "framkvmdastjori-lkninga-1": {
-   "lm": "2026-12-30T13:16:51Z",
+   "lm": "2027-01-02T11:45:37Z",
    "ak": false
   },
   "vidskiptastjori-143": {
@@ -1945,7 +1925,7 @@
    "ak": false
   }
  },
- "fjoldi": 435,
+ "fjoldi": 430,
  "sidast": {
   "alfred": [
    {
