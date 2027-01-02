@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:04:16+00:00",
+ "updated": "2027-01-02T03:04:02+00:00",
  "trips": [
   {
    "kind": "trip",
@@ -187,23 +187,12 @@
    "last": "2027-04-09",
    "link": "https://www.verditravel.is/is/ferdir/liverpool-newcastle-aey",
    "soldout": false
-  },
-  {
-   "operator": "easyJet",
-   "to": "Manchester",
-   "agency": "Verdi Travel",
-   "title": "Liverpool - Coventry",
-   "dest": "Liverpool",
-   "dates": "Flogið til Manchester · 1.–4.1.2027",
-   "first": "2027-01-01",
-   "last": "2027-01-01",
-   "link": "https://www.verditravel.is/is/ferdir/liverpool-coventry-aey",
-   "soldout": true
   }
  ],
  "unclear": [
   "Verdi Travel · Man. Utd 22.1.2027: nefnir easyJet en passar ekki við dagatal",
   "Verdi Travel · Man. Utd 26.2.2027: nefnir easyJet en passar ekki við dagatal",
+  "Verdi Travel · Liverpool 1.1.2027: nefnir easyJet en passar ekki við dagatal",
   "Verdi Travel · Manchester frá Akureyri: engar dagsetningar á síðunni",
   "Verdi Travel · London frá Akureyri: engar dagsetningar á síðunni",
   "Verdi Travel · Brighton frá Akureyri: engar dagsetningar á síðunni"
