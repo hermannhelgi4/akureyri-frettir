@@ -1,5 +1,5 @@
 {
- "uppfaert": "2027-01-02T08:01:10+00:00",
+ "uppfaert": "2027-01-02T08:11:12+00:00",
  "dagar_vidvorun": 3,
  "midlar": [
   {
@@ -274,7 +274,7 @@
   {
    "midill": "Vísir",
    "veitur": {
-    "https://www.visir.is/rss/allt": "ok, 67 fréttir"
+    "https://www.visir.is/rss/allt": "ok, 69 fréttir"
    },
    "robots": {
     "www.visir.is": "lesið (HTTP 200)"
