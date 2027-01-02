@@ -416,11 +416,10 @@ AB.firstSentence = function (txt) {
   }
   return txt.replace(/\s*(\.\.\.|…)$/, "…");
 };
-AB.newsLead = function (lead, oneSentence) {
+AB.newsLead = function (lead) { // stóra fréttin: mynd, fyrirsögn, miðill og tími – enginn inngangstexti (Hermann 2027-01-02)
   var a = el("a"); a.href = lead.link; a.target = "_blank"; a.rel = "noopener"; a.dataset.track = "1";
   if (lead.image) { var im = el("div", "img"), i = el("img"); i.src = lead.image; i.alt = lead.title; im.appendChild(i); a.appendChild(im); }
   a.appendChild(el("h3", "hl", lead.title));
-  if (lead.summary) a.appendChild(el("p", "", oneSentence ? AB.firstSentence(lead.summary) : lead.summary));
   a.appendChild(byline(lead));
   return a;
 };
