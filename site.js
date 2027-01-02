@@ -62,8 +62,8 @@ var gameMine = AB.gameMine = function (e) { return (e.teams || []).some(function
 var LOGOS = {};
 AB.loadLogos = function () { return getJSON("logos.json").then(function (l) { LOGOS = l || {}; }, function () {}); };
 function logoFor(n) { n = teamName(n); return LOGOS[n] || LOGOS[n === "Þór" ? "Þór Ak." : n] || ""; }
-var crest = AB.crest = function (n) {
-  var u = logoFor(n);
+var crest = AB.crest = function (n, sport) {
+  var u = (sport && LOGOS[teamName(n) + "|" + sport]) || logoFor(n); // „lið|íþrótt“ fyrst (t.d. U20|Íshokkí), svo bara nafnið
   if (u) { var i = el("img", "crest"); i.src = u; i.alt = ""; i.loading = "lazy"; i.onerror = function () { i.replaceWith(ph(n)); }; return i; }
   return ph(n);
   function ph(n) { var s = el("span", "crest ph", (n || "?").replace(/[^A-Za-zÁÐÉÍÓÚÝÞÆÖáðéíóúýþæö]/g, "").slice(0, 3).toUpperCase()); s.setAttribute("aria-hidden", "true"); return s; }
@@ -577,7 +577,7 @@ AB.gameCard = function (e, opt) {
   a.appendChild(tags);
   var tm = el("div", "teams"), win = g.k === "fin" ? (+g.h > +g.a ? 0 : +g.a > +g.h ? 1 : -1) : -1;
   [0, 1].forEach(function (i) {
-    var row = el("div", "tm" + (win >= 0 && win !== i ? " lose" : "")); row.appendChild(crest(s[i])); row.appendChild(el("span", "", s[i])); tm.appendChild(row);
+    var row = el("div", "tm" + (win >= 0 && win !== i ? " lose" : "")); row.appendChild(crest(s[i], e.sport)); row.appendChild(el("span", "", s[i])); tm.appendChild(row);
     tm.appendChild(el("div", "sc" + (g.k === "live" ? " live" : ""), g.k === "live" || g.k === "fin" ? String(i ? g.a : g.h) : (i === 0 ? (e.time || "") : "")));
   });
   a.appendChild(tm);

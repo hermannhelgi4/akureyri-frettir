@@ -1905,6 +1905,9 @@ HOCKEY_LOGOS = {
     "Njarðvík": "https://upload.wikimedia.org/wikipedia/en/thumb/b/bb/Njar%C3%B0v%C3%ADkur_logo.png/120px-Njar%C3%B0v%C3%ADkur_logo.png",
     "SA": "https://upload.wikimedia.org/wikipedia/en/thumb/b/b9/Skautaf%C3%A9lag_Akureyrar_logo.png/120px-Skautaf%C3%A9lag_Akureyrar_logo.png",
     "SR": "https://upload.wikimedia.org/wikipedia/en/thumb/e/ed/Skautaf%C3%A9lag_Reykjav%C3%ADkur_logo.png/120px-Skautaf%C3%A9lag_Reykjav%C3%ADkur_logo.png",
+    # U20-landsliðið í Toppdeild karla (2027-01-02, Hermann): merki ÍHÍ vistað í repo-inu. Lykillinn „lið|íþrótt“ gildir AÐEINS um íshokkí
+    # (site.js crest(n, sport)); U20 í blaki fær ekki þetta merki.
+    "U20|Íshokkí": "https://hjartaakureyrar.is/u20-ishokki.png",
 }
 LOGOS = {}  # liðsnafn -> slóð á merki (fyllist þegar leikir eru sóttir)
 
