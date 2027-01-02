@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T18:13:12+00:00",
+ "updated": "2027-01-02T20:33:26+00:00",
  "trips": [
   {
    "kind": "trip",
@@ -14,28 +14,56 @@
    "note": "Skíðaferð til Madonna di Campiglio",
    "flag": "🇮🇹",
    "link": "https://kompaniferdir.is/einstaklingsferdir/madonna-skidaferd-akureyri-januar2026",
-   "linkText": "Skoða hjá Kompaníferðir ›",
+   "linkText": "Skoða hjá Kompaníferðum ›",
    "confirmed": true,
    "soldout": false,
-   "source": "auto"
+   "source": "auto",
+   "book": [
+    {
+     "agency": "Kompaníferðir",
+     "name": "Kompaníferðum",
+     "link": "https://kompaniferdir.is/einstaklingsferdir/madonna-skidaferd-akureyri-januar2026",
+     "basis": "",
+     "price": "",
+     "soldout": false
+    }
+   ]
   },
   {
    "kind": "trip",
    "to": "Tenerife",
    "short": "Tenerife",
-   "operator": "Úrval Útsýn",
-   "agency": "Úrval Útsýn",
+   "operator": "Heimsferðir og Úrval Útsýn",
+   "agency": "Heimsferðir og Úrval Útsýn",
    "start": "2027-01-25",
    "end": "2027-02-04",
    "times": "",
-   "price": "Verð á mann frá 180.900 kr.",
+   "price": "",
    "note": "",
    "flag": "🇪🇸",
-   "link": "https://www.uu.is/packages/results.aspx?clp=BEA&destinationID=176137&ages=0505&packageType=packages&originID=181103&endDate=2027-02-04&paxs=22&accion=searchpackages&duration=11&startDate=2027-01-25",
-   "linkText": "Skoða hjá Úrval Útsýn ›",
+   "link": "https://hjartaakureyrar.is/flug.html",
+   "linkText": "Sjá á Flug-flipanum ›",
    "confirmed": true,
    "soldout": false,
-   "source": "auto"
+   "source": "auto",
+   "book": [
+    {
+     "agency": "Heimsferðir",
+     "name": "Heimsferðum",
+     "link": "https://www.heimsferdir.is/flights/results.aspx?duration=1&paxs=10&originID=181103&searchtype=groupedByPrice&roundtrip=roundtrip&fareBasisConfig=VuelosTarifaPublica%2CVuelosTarifaNegociadas%2CVuelosTarifaNegociadaNeta&destinationID=TFS&startDate=2027-01-25&endDate=2027-02-04&discount=0&accion=searchflights&appendHashParams=discount%3D0",
+     "basis": "bara flug",
+     "price": "frá 119.900 kr.",
+     "soldout": false
+    },
+    {
+     "agency": "Úrval Útsýn",
+     "name": "Úrval Útsýn",
+     "link": "https://www.uu.is/packages/results.aspx?clp=BEA&destinationID=176137&ages=0505&packageType=packages&originID=181103&endDate=2027-02-04&paxs=22&accion=searchpackages&duration=11&startDate=2027-01-25",
+     "basis": "pakkaferð",
+     "price": "frá 180.900 kr. á mann",
+     "soldout": false
+    }
+   ]
   },
   {
    "kind": "trip",
@@ -54,6 +82,16 @@
    "confirmed": true,
    "soldout": false,
    "source": "auto",
+   "book": [
+    {
+     "agency": "Verdi Travel",
+     "name": "Verdi Travel",
+     "link": "https://www.verditravel.is/is/ferdir/amsterdam-vetur-1",
+     "basis": "",
+     "price": "",
+     "soldout": false
+    }
+   ],
    "days": [
     "lau"
    ],
@@ -75,7 +113,101 @@
    "linkText": "Skoða hjá Aventura ›",
    "confirmed": true,
    "soldout": false,
-   "source": "auto"
+   "source": "auto",
+   "book": [
+    {
+     "agency": "Aventura",
+     "name": "Aventura",
+     "link": "https://aventura.is/is/krakaaey",
+     "basis": "",
+     "price": "",
+     "soldout": false
+    }
+   ]
+  },
+  {
+   "kind": "trip",
+   "to": "Zagreb",
+   "short": "Zagreb",
+   "operator": "Heimsferðir",
+   "agency": "Heimsferðir",
+   "start": "2027-05-06",
+   "end": "2027-05-10",
+   "times": "",
+   "price": "Pakkaferð · frá 156.007 kr. á mann",
+   "note": "",
+   "flag": "",
+   "link": "https://www.heimsferdir.is/packages/results.aspx?clp=CTY&destinationID=257102&packageType=packages&originID=181103&endDate=2027-05-10&paxs=20&accion=searchpackages&duration=5&startDate=2027-05-06",
+   "linkText": "Skoða hjá Heimsferðum ›",
+   "confirmed": true,
+   "soldout": false,
+   "source": "auto",
+   "book": [
+    {
+     "agency": "Heimsferðir",
+     "name": "Heimsferðum",
+     "link": "https://www.heimsferdir.is/packages/results.aspx?clp=CTY&destinationID=257102&packageType=packages&originID=181103&endDate=2027-05-10&paxs=20&accion=searchpackages&duration=5&startDate=2027-05-06",
+     "basis": "pakkaferð",
+     "price": "frá 156.007 kr. á mann",
+     "soldout": false
+    }
+   ]
+  },
+  {
+   "kind": "trip",
+   "to": "Prag",
+   "short": "Prag",
+   "operator": "Transatlantic",
+   "agency": "Transatlantic",
+   "start": "2027-05-06",
+   "end": "2027-05-09",
+   "times": "",
+   "price": "Pakkaferð · 189.500 kr. á mann í tvíbýli",
+   "note": "",
+   "flag": "🇨🇿",
+   "link": "https://www.transatlantic.is/is/serferdir/akureyri-prag-2027",
+   "linkText": "Skoða hjá Transatlantic ›",
+   "confirmed": true,
+   "soldout": false,
+   "source": "auto",
+   "book": [
+    {
+     "agency": "Transatlantic",
+     "name": "Transatlantic",
+     "link": "https://www.transatlantic.is/is/serferdir/akureyri-prag-2027",
+     "basis": "pakkaferð",
+     "price": "189.500 kr. á mann í tvíbýli",
+     "soldout": false
+    }
+   ]
+  },
+  {
+   "kind": "trip",
+   "to": "Ljubljana",
+   "short": "Ljubljana",
+   "operator": "Heimsferðir",
+   "agency": "Heimsferðir",
+   "start": "2027-05-13",
+   "end": "2027-05-17",
+   "times": "",
+   "price": "Pakkaferð · frá 207.800 kr. á mann",
+   "note": "",
+   "flag": "",
+   "link": "https://www.heimsferdir.is/packages/results.aspx?clp=CTY&destinationID=295504&packageType=packages&originID=181103&endDate=2027-05-17&paxs=20&accion=searchpackages&duration=5&startDate=2027-05-13",
+   "linkText": "Skoða hjá Heimsferðum ›",
+   "confirmed": true,
+   "soldout": false,
+   "source": "auto",
+   "book": [
+    {
+     "agency": "Heimsferðir",
+     "name": "Heimsferðum",
+     "link": "https://www.heimsferdir.is/packages/results.aspx?clp=CTY&destinationID=295504&packageType=packages&originID=181103&endDate=2027-05-17&paxs=20&accion=searchpackages&duration=5&startDate=2027-05-13",
+     "basis": "pakkaferð",
+     "price": "frá 207.800 kr. á mann",
+     "soldout": false
+    }
+   ]
   }
  ],
  "groups": [
@@ -100,8 +232,8 @@
    ],
    "last": "2027-04-20",
    "soldout": false,
-   "link": "https://aventura.is/is/londonaey",
-   "linkOk": false
+   "link": "https://aventura.is/is/beintfraakureyri",
+   "linkOk": true
   },
   {
    "operator": "easyJet",
@@ -130,24 +262,12 @@
   },
   {
    "operator": "easyJet",
-   "to": "Manchester",
-   "agency": "Aventura",
-   "title": "Manchester – flug og hótel",
-   "dest": "Manchester",
-   "dates": "Allir flugdagar 21.12.2026 – 22.3.2027",
-   "first": "2026-12-21",
-   "last": "2027-03-22",
-   "link": "https://aventura.is/is/manchesteraey",
-   "soldout": false
-  },
-  {
-   "operator": "easyJet",
    "to": "London",
    "agency": "Aventura",
    "title": "London – flug og hótel",
    "dest": "London",
-   "dates": "Allir flugdagar 22.12.2026 – 20.4.2027",
-   "first": "2026-12-22",
+   "dates": "Allir flugdagar 2.1.2027 – 20.4.2027",
+   "first": "2027-01-02",
    "last": "2027-04-20",
    "link": "https://aventura.is/is/londonaey",
    "soldout": false
@@ -158,10 +278,22 @@
    "agency": "Aventura",
    "title": "Brighton – flug og hótel",
    "dest": "Brighton",
-   "dates": "Flogið til London · Allir flugdagar 22.12.2026 – 20.4.2027",
-   "first": "2026-12-22",
+   "dates": "Flogið til London · Allir flugdagar 2.1.2027 – 20.4.2027",
+   "first": "2027-01-02",
    "last": "2027-04-20",
    "link": "https://aventura.is/is/brightonaey",
+   "soldout": false
+  },
+  {
+   "operator": "easyJet",
+   "to": "Manchester",
+   "agency": "Aventura",
+   "title": "Manchester – flug og hótel",
+   "dest": "Manchester",
+   "dates": "Allir flugdagar 4.1.2027 – 22.3.2027",
+   "first": "2027-01-04",
+   "last": "2027-03-22",
+   "link": "https://aventura.is/is/manchesteraey",
    "soldout": false
   },
   {
@@ -197,18 +329,42 @@
   "Verdi Travel · London frá Akureyri: engar dagsetningar á síðunni",
   "Verdi Travel · Brighton frá Akureyri: engar dagsetningar á síðunni"
  ],
- "skipped": [],
+ "skipped": [
+  "Aventura · Portó 30.9.2027: er þegar handskráð í flug.json",
+  "Aventura · Portó 28.10.2027: er þegar handskráð í flug.json"
+ ],
  "notes": [
-  "Aventura: gat ekki sótt yfirlitssíðu (robots.txt bannar https://aventura.is/is/beintfraakureyri)",
-  "SLÓÐ ÓLJÓS: Aventura · London, Brighton, Manchester (easyJet) – yfirlitssíðan https://aventura.is/is/beintfraakureyri sýnir ekki allar ferðirnar; tengill fer á fyrstu ferðina"
+  "Transatlantic · Krakow 2027 | Beint flug frá Akureyri: engar dagsetningar – ekki birt"
  ],
  "status": {
-  "Aventura": "villa",
+  "Aventura": "ok",
   "Verdi Travel": "ok",
   "Heimsferðir": "ok",
   "Úrval Útsýn": "ok",
   "Kompaníferðir": "ok",
-  "Tripical": "ok",
-  "Atlantis Travel": "villa"
+  "Tripical": "tómt",
+  "Atlantis Travel": "villa",
+  "Transatlantic": "ok"
+ },
+ "vikuleg": {
+  "checked": "2027-01-02T20:28:27+00:00",
+  "listed": [
+   ": easyJet",
+   "London  Gatwick, á laugardögum og þriðjudögum frá október 2026 – mars 2027: easyJet",
+   "Manchester, á föstudögum og mánudögum frá október 2026 – apríl 2027: Transavia",
+   "Amsterdam, á laugardögum frá janúar – mars 2027: Edelweizz",
+   "Zurich, á sunnudögum frá janúar - mars 2027: Kompaníferðir",
+   "Madonna Ítalía, 6.-13. janúar 2027: Úrval Útsýn",
+   "Tenerife, 25. janúar - 4. febrúar 2027: Icelandair"
+  ],
+  "missing": [
+   " – easyJet",
+   "London  Gatwick, á laugardögum og þriðjudögum frá október 2026 – mars 2027 – easyJet",
+   "Manchester, á föstudögum og mánudögum frá október 2026 – apríl 2027 – Transavia",
+   "Amsterdam, á laugardögum frá janúar – mars 2027 – Edelweizz",
+   "Zurich, á sunnudögum frá janúar - mars 2027 – Kompaníferðir",
+   "Madonna Ítalía, 6.-13. janúar 2027 – Úrval Útsýn",
+   "Tenerife, 25. janúar - 4. febrúar 2027 – Icelandair"
+  ]
  }
 }

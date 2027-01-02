@@ -3009,13 +3009,89 @@ def fd_verdi(log):
     return out
 
 
+HF_API = "https://kerfi.heimsferdir.cloud/api/departures/AEY"   # síða Heimsferða „Frá Akureyri“ sækir ferðirnar héðan (JSON)
+
+
 def fd_heimsferdir(log):
-    st = fd_text(fd_fetch("https://www.heimsferdir.is/content/content.aspx?id=2837916"))
-    parts = st.split("Frá Akureyri")
-    body = parts[2] if len(parts) > 2 else ""
-    if re.search(r"\d{1,2}\.\s*\w+\s*20\d\d", body):
-        log.append("Heimsferðir: síðan „Frá Akureyri“ er komin með efni – lesarann þarf að klára")
-    return []
+    """Heimsferðir (2027-01-02): {"offers": [...]} – col_a áfangastaður, col_d tengill (startDate/endDate), kind tegund,
+    price eða solar.adults.per = verð á mann. 60+ ferðir eru sama flug og venjulegu ferðirnar – sleppt.
+    Ein lína á (áfangastað, dagana): lægsta verðið („frá“), merkt „bara flug“ (kind flight) eða „pakkaferð“."""
+    from datetime import date as _d
+    data = json.loads(fd_fetch(HF_API))
+    best = {}
+    for o in data.get("offers") or []:
+        if not isinstance(o, dict) or re.search(r"60\s*\+", o.get("kind") or ""):
+            continue
+        link = o.get("col_d") or ""
+        q = urllib.parse.parse_qs(urlparse(link).query)
+        try:
+            d0 = _d.fromisoformat((o.get("depart_date") or q.get("startDate", [""])[0])[:10])
+            d1 = _d.fromisoformat(q["endDate"][0][:10])
+        except Exception:
+            log.append("Heimsferðir: dagsetningar vantar (%s)" % (o.get("col_a") or "?"))
+            continue
+        to = re.sub(r"(?i)\s*[-–]\s*flogi[ðd] fr[áa] akureyri.*$", "", (o.get("col_a") or "").strip())
+        price = o.get("price") or ((o.get("solar") or {}).get("adults") or {}).get("per")
+        try:
+            price = int(round(float(price)))
+        except (TypeError, ValueError):
+            price = None
+        basis = "bara flug" if (o.get("kind") or "").lower() == "flight" else "pakkaferð"
+        k = (fd_norm(to), d0, d1)
+        r = {"agency": "Heimsferðir", "title": to, "to": to, "link": link, "start": d0, "end": d1, "text": "", "soldout": False,
+             "price": price, "basis": basis, "nights": o.get("col_e") or ""}
+        if k not in best or (price is not None and (best[k]["price"] is None or price < best[k]["price"])):
+            best[k] = r
+    return list(best.values())
+
+
+def fd_transatlantic(log):
+    """Transatlantic (2027-01-02): sérferðir merktar „beint flug frá Akureyri“ með skýrum dögum (ártal). Ferðir án dagsetninga
+    fara ekki inn. Verð á mann í tvíbýli af síðu ferðarinnar. robots: Crawl-delay 5 (fd_fetch virðir það)."""
+    from datetime import date as _d
+    base = "https://www.transatlantic.is"
+    page = fd_nocomments(fd_fetch(base + "/is/serferdir"))
+    out = []
+    for m in re.finditer(r'<div class="item ([\w-]+)\s*">(.*?)(?=<div class="item [\w-]+\s*">|$)', page, re.S):
+        blk = m.group(2)
+        a = re.search(r'href="(/is/serferdir/[^"]+)"', blk)
+        h2 = re.search(r"<h2>(.*?)</h2>", blk, re.S)
+        if not a or not h2:
+            continue
+        title = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", h2.group(1)))).strip()
+        txt = fd_text(blk)
+        if not re.search(r"(?i)beint\s+flug\s+fr[áa]\s+akureyri", title + " " + txt):
+            continue
+        rg = fd_range(title) or fd_range(txt)
+        if not rg:
+            ban = " ".join(re.findall(r"<p>([^<]*)</p>", (re.search(r'class="banner"(.*?)</div>\s*</div>', blk, re.S) or [None, ""])[1] if re.search(r'class="banner"', blk) else ""))
+            yr = re.search(r"\b(20\d\d)\b", title)
+            rg = fd_range("%s %s" % (ban, yr.group(1))) if yr and ban else None
+        if not rg:
+            log.append("Transatlantic · %s: engar dagsetningar – ekki birt" % title)
+            continue
+        d0, d1 = rg
+        if d1 < datetime.now().date():
+            continue
+        to = re.search(r"(?i)\btil\s+([A-ZÁÐÉÍÓÚÝÞÆÖ][\w-]+)", title)
+        if to:
+            to = to.group(1)
+        else:
+            segs = [x.strip() for x in title.split("|")]
+            segs = [re.sub(r"(?i)aðventuferð|beint flug fr[áa] akureyri|\b20\d\d\b", "", x).strip(" -") for x in segs]
+            to = next((x for x in segs if x), title)
+        link = urllib.parse.urljoin(base, a.group(1))
+        price = ""
+        try:
+            st = fd_text(fd_fetch(link))
+            pm = re.search(r"(?i)ver[ðd][^\n]{0,40}(?:2ja|tveggja)\s*manna[^\n:]*:?\s*([\d.]{5,})", st)
+            if pm:
+                price = "%s kr. á mann í tvíbýli" % pm.group(1)
+        except Exception as e:
+            log.append("Transatlantic · %s: síða ferðar (%s)" % (title, e))
+        out.append({"agency": "Transatlantic", "title": title, "to": to, "link": link, "start": d0, "end": d1, "text": "",
+                    "soldout": bool(re.search(r"(?i)\buppselt\b", txt)), "price": price, "basis": "pakkaferð"})
+    return out
 
 
 def fd_uu(log):
@@ -3105,7 +3181,18 @@ def fd_atlantis(log):
 
 
 FD_READERS = [("Aventura", fd_aventura), ("Verdi Travel", fd_verdi), ("Heimsferðir", fd_heimsferdir),
-              ("Úrval Útsýn", fd_uu), ("Kompaníferðir", fd_kompani), ("Tripical", fd_tripical), ("Atlantis Travel", fd_atlantis)]
+              ("Úrval Útsýn", fd_uu), ("Kompaníferðir", fd_kompani), ("Tripical", fd_tripical), ("Atlantis Travel", fd_atlantis),
+              ("Transatlantic", fd_transatlantic)]
+FD_OVERVIEW.setdefault("Transatlantic", "https://www.transatlantic.is/is/serferdir")
+# „Bóka hjá …“ (þágufall) þegar tvær ferðaskrifstofur selja sama flug (eitt spjald, einn takki á hvora)
+FD_DAT = {"Heimsferðir": "Heimsferðum", "Kompaníferðir": "Kompaníferðum"}
+
+
+def fd_kr(n):
+    try:
+        return "{:,}".format(int(n)).replace(",", ".") + " kr."
+    except (TypeError, ValueError):
+        return str(n or "")
 
 
 # „Tenerife Frá Akureryi“ (Úrval Útsýn, 2026-12-18): „Frá Akureyri“ (líka innsláttarvillur, t.d. Akureryi) er ekki hluti áfangastaðar
@@ -3116,7 +3203,57 @@ def fd_clean_to(to):
     return FD_FROM_AK.sub("", to or "").strip() or (to or "")
 
 
+IFV_URL = "https://www.innanlandsflugvellir.is/akureyrarflugvollur"
+IFV_IGNORE = {"glasgow"}   # Hermann 2027-01-02: Glasgow í skoðun – sleppt í bili
+IFV_ALIAS = {"madonna": "verona"}   # skíðaferð Kompaníferða til Madonna er flogin til Veróna (spjaldið heitir Veróna)
+
+
+def fd_weekly_check(prev, flights, trips, packages):
+    """Einu sinni í viku: „Bein flug frá Akureyri“ á innanlandsflugvellir.is borið saman við Flug-flipann. Bætir ENGU við –
+    aðeins „VANTAR Á FLUG-FLIPA“ í log + GITHUB_STEP_SUMMARY og ferdir.json „vikuleg“."""
+    import os
+    try:
+        if (datetime.now(timezone.utc) - datetime.fromisoformat(prev.get("checked", ""))).days < 7:
+            return prev
+    except Exception:
+        pass
+    try:
+        t = fd_text(fd_fetch(IFV_URL))
+    except Exception as e:
+        print("X  Vikuleg athugun flugs: %s" % e)
+        return prev
+    seg = t.split("Bein flug frá Akureyri", 1)[-1].split("Reykjavíkurflugvöllur", 1)[0]
+    lines = [l.strip() for l in seg.split("\n") if l.strip() and l.strip() not in ("Flugfélag", "Tímabil")]
+    ours = " ".join(fd_norm(x) for x in [f.get("to", "") + " " + f.get("short", "") for f in flights if isinstance(f, dict)]
+                    + [t.get("to", "") for t in trips] + [p.get("dest", "") + " " + p.get("to", "") for p in packages])
+    ours = ours.replace("zürich", "zurich")
+    missing, listed = [], []
+    for i in range(0, len(lines) - 1, 2):
+        airline, period = lines[i].strip(), lines[i + 1].strip()
+        dest = re.split(r",", period)[0].strip()
+        key = fd_norm(dest.split()[0]) if dest else ""
+        if not key:
+            continue
+        listed.append("%s: %s" % (airline, period))
+        if key in IFV_IGNORE:
+            continue
+        if key.replace("ü", "u") not in ours and IFV_ALIAS.get(key, "-") not in ours:
+            missing.append("%s – %s" % (airline, period))
+    for m in missing:
+        msg = "VANTAR Á FLUG-FLIPA (innanlandsflugvellir.is): %s" % m
+        print(msg)
+        try:
+            if os.environ.get("GITHUB_STEP_SUMMARY"):
+                with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
+                    f.write("- " + msg + "\n")
+        except Exception:
+            pass
+    print("OK Vikuleg athugun flugs: %d á lista innanlandsflugvalla, %d vantar hjá okkur" % (len(listed), len(missing)))
+    return {"checked": datetime.now(timezone.utc).isoformat(timespec="seconds"), "listed": listed, "missing": missing}
+
+
 def collect_ferdir(today, force=False):
+    import os
     from datetime import timedelta as _td
     old = _load("ferdir.json", {}) or {}
     try:
@@ -3135,6 +3272,11 @@ def collect_ferdir(today, force=False):
 
     seen_link = set()
 
+    def booking(r, price, sold):
+        """Bókunartakki: {agency, name (þgf.), link, basis, price, soldout}. basis = „bara flug“/„pakkaferð“ ef þekkt."""
+        return {"agency": r["agency"], "name": FD_DAT.get(r["agency"], r["agency"]), "link": r["link"], "basis": r.get("basis") or "",
+                "price": r.get("book_price") or "", "soldout": bool(sold)}
+
     def add_trip(r, to, d0, d1, sold, airline="", note="", price="", days=None):
         to = fd_clean_to(to)
         last = d1 if days else d0     # röð vikulegra fluga: helst inni fram að síðasta flugi
@@ -3145,14 +3287,27 @@ def collect_ferdir(today, force=False):
             return
         k = (fd_norm(to), d0.isoformat())
         kl = (r["link"], d0.isoformat(), d1.isoformat())  # sama slóð + sömu dagar = sama ferð (þótt heitið sé ólíkt)
+        if k in seen and kl not in seen_link:
+            same = next((t for t in trips if fd_norm(t["to"]) == k[0] and t["start"] == k[1] and t["end"] == d1.isoformat()
+                         and r["agency"] not in [b["agency"] for b in t.get("book", [])] and not days and not t.get("days")), None)
+            if same:
+                same["book"].append(booking(r, price, sold))
+                same["book"].sort(key=lambda b: fd_norm(b["agency"]))
+                same["agency"] = " og ".join(b["agency"] for b in same["book"])
+                same["operator"] = same["agency"]
+                same["soldout"] = all(b["soldout"] for b in same["book"])
+                # eitt verð/einn tengill ætti ekki við um báða: spjaldið sýnir takka hvors; forsíðulínan vísar á Flug-flipann
+                same["price"], same["link"], same["linkText"] = "", "https://hjartaakureyrar.is/flug.html", "Sjá á Flug-flipanum ›"
+                seen_link.add(kl)
+                return
         if k in seen or kl in seen_link:
             return
         seen.add(k)
         seen_link.add(kl)
         t = {"kind": "trip", "to": to, "short": to, "operator": ("%s (%s)" % (airline, r["agency"])) if airline else r["agency"],
              "agency": r["agency"], "start": d0.isoformat(), "end": d1.isoformat(), "times": "", "price": price,
-             "note": note, "flag": fd_flag(to), "link": r["link"], "linkText": "Skoða hjá %s ›" % r["agency"],
-             "confirmed": True, "soldout": bool(sold), "source": "auto"}
+             "note": note, "flag": fd_flag(to), "link": r["link"], "linkText": "Skoða hjá %s ›" % FD_DAT.get(r["agency"], r["agency"]),
+             "confirmed": True, "soldout": bool(sold), "source": "auto", "book": [booking(r, price, sold)]}
         if days:
             t["days"] = days
             t["last"] = d1.isoformat()
@@ -3184,7 +3339,16 @@ def collect_ferdir(today, force=False):
         log = []
         try:
             raw = fn(log)
-            status[agency] = "ok"
+            status[agency] = "ok" if raw else "tómt"
+            if not raw:
+                msg = "VIÐVÖRUN Ferðir %s: lesarinn skilaði engum ferðum (tómt)" % agency
+                print(msg)
+                try:
+                    if os.environ.get("GITHUB_STEP_SUMMARY"):
+                        with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
+                            f.write("- " + msg + "\n")
+                except Exception:
+                    pass
         except Exception as e:
             print("X  Ferðir %s: %s – held síðustu þekktu ferðum" % (agency, e))
             status[agency] = "villa"
@@ -3250,8 +3414,17 @@ def collect_ferdir(today, force=False):
                     else:
                         one(r, to, d0, d1, r["soldout"], fd_airline(r["text"]), "", price, title=r["title"])
                 elif agency == "Úrval Útsýn":
+                    r["basis"], r["book_price"] = "pakkaferð", ("frá %s kr. á mann" % r["price"]) if r["price"] else ""
                     one(r, r["to"], r["start"], r["end"], r["soldout"], "", "",
                         ("Verð á mann frá %s kr." % r["price"]) if r["price"] else "", title=r["title"].title())
+                elif agency == "Heimsferðir":
+                    pr = fd_kr(r["price"]) if r["price"] else ""
+                    r["book_price"] = ("frá %s%s" % (pr, " á mann" if r["basis"] == "pakkaferð" else "")) if pr else ""
+                    txt = ("Pakkaferð · frá %s á mann" % pr) if r["basis"] == "pakkaferð" else ("Bara flug · frá %s" % pr)
+                    one(r, r["to"], r["start"], r["end"], False, "", "", txt if pr else "", title=r["title"])
+                elif agency == "Transatlantic":
+                    r["book_price"] = r["price"]
+                    one(r, r["to"], r["start"], r["end"], r["soldout"], "", "", ("Pakkaferð · %s" % r["price"]) if r["price"] else "Pakkaferð", title=r["title"])
                 else:  # Kompaníferðir, Tripical, Atlantis
                     if r.get("from") and r["from"] != "AEY":
                         continue
@@ -3307,6 +3480,7 @@ def collect_ferdir(today, force=False):
     groups.sort(key=lambda g: (g["operator"], g["soldout"], g["agency"]))
     data = {"updated": datetime.now(timezone.utc).isoformat(timespec="seconds"), "trips": trips, "groups": groups, "packages": packages,
             "unclear": unclear, "skipped": skipped, "notes": notes, "status": status}
+    data["vikuleg"] = fd_weekly_check(old.get("vikuleg") or {}, flights, trips, packages)
     with open("ferdir.json", "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
     print("OK Ferðir: %d spjöld, %d pakkaferðir í %d línum, %d óljóst (%s)" % (

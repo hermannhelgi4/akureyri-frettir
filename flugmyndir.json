@@ -111,6 +111,42 @@
    "ljosmyndari": "Konrad Zieliński",
    "leyfi": "CC BY-SA 3.0",
    "uppruni": "https://commons.wikimedia.org/wiki/File%3AMadonna_di_Campiglio_%283%29.jpg"
+  },
+  "prag": {
+   "nafn": "Prag",
+   "rithaettir": [
+    "prague",
+    "praha",
+    "prag"
+   ],
+   "mynd": "prag.webp",
+   "alt": "Karlsbrúin og Vltava-áin í Prag",
+   "ljosmyndari": "DXR",
+   "leyfi": "CC BY-SA 4.0",
+   "uppruni": "https://commons.wikimedia.org/wiki/File%3ANorth_view_of_Charles_Bridge_from_M%C3%A1nes%C5%AFv_most%2C_Prague_20160808_1.jpg"
+  },
+  "zagreb": {
+   "nafn": "Zagreb",
+   "rithaettir": [
+    "zagreb"
+   ],
+   "mynd": "zagreb.webp",
+   "alt": "Markúsarkirkjan með litríka þakinu í Zagreb",
+   "ljosmyndari": "Bernard Gagnon",
+   "leyfi": "CC BY-SA 4.0",
+   "uppruni": "https://commons.wikimedia.org/wiki/File%3ASt._Mark%27s_Church%2C_Zagreb_02.jpg"
+  },
+  "ljubljana": {
+   "nafn": "Ljubljana",
+   "rithaettir": [
+    "ljubljana",
+    "ljúblíana"
+   ],
+   "mynd": "ljubljana.webp",
+   "alt": "Drekabrúin yfir Ljubljanica-ána í Ljubljana",
+   "ljosmyndari": "Jakub Hałun",
+   "leyfi": "CC BY 4.0",
+   "uppruni": "https://commons.wikimedia.org/wiki/File%3ADragon_Bridge%2C_Ljubljana%2C_20240502_1822_7810.jpg"
   }
  }
 }
