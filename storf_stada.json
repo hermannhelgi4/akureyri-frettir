@@ -1067,10 +1067,6 @@
    "lm": "2026-12-17T16:01:54Z",
    "ak": false
   },
-  "adstodarleikskolastjori-51": {
-   "lm": "2027-01-01T12:14:16Z",
-   "ak": false
-  },
   "umsjonarmadur-rannsokna-i-barnalkningum-1": {
    "lm": "2026-12-18T08:10:15Z",
    "ak": false
@@ -1927,9 +1923,17 @@
   "starfsmadur-i-voruhusi-byko-fossaleyni-1": {
    "lm": "2027-01-02T13:46:47Z",
    "ak": false
+  },
+  "chef-matreidslumadur-voruhusid": {
+   "lm": "2027-01-02T16:49:17Z",
+   "ak": false
+  },
+  "pizza-chef-pitsukokkur-voruhusid": {
+   "lm": "2027-01-02T16:49:54Z",
+   "ak": false
   }
  },
- "fjoldi": 431,
+ "fjoldi": 432,
  "sidast": {
   "alfred": [
    {
